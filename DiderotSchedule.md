@@ -1,103 +1,73 @@
-# Schedule Outline (Draft)
+# Monday to Wednesday: Plenary (Draft)
 
-|                     |       |                                                                                                                                |
-|:-------------------:|:-----:|:------------------------------------------------------------------------------------------------------------------------------:|
-| **Monday, June 18** |       |                                                                                                                                |
-|        9:30         | 11:00 |                                      *Session 1* (Chair: [DanFlickinger](DanFlickinger))                                       |
-|        9:30         | 10:30 |                                                          Site Updates                                                          |
-|        10:30        | 11:00 | Information Extraction in the Oil & Gas Domain Using the IBM English Slot Grammar \[[AlexandreRademaker](AlexandreRademaker)\] |
-|        11:00        | 12:30 |                                                          *Session 2*                                                           |
-|        14:30        | 16:00 |                                                          *Session 3*                                                           |
-|        16:30        | 18:00 |                                                          *Session 4*                                                           |
+|                                               |                                                                                                                |
+|:---------------------------------------------:|:--------------------------------------------------------------------------------------------------------------:|
+|              **Monday, 18 June**              |                                                                                                                |
+| 9:30-11:00 *Plenary Session 1 -- Chair: TBA*  |                                                                                                                |
+|                   9:30-9:50                   |                                               **Introductions**                                                |
+|                  9:50-10:40                   |                                       **Site Updates** (8 minutes each)                                        |
+|                                               |                                            Cambridge (Guy Emerson)                                             |
+|                                               |                                           Paris (Berthold Crysmann)                                            |
+|                                               |                                            Singapore (Francis Bond)                                            |
+|                                               |                                           Stanford (Dan Flickinger)                                            |
+|                                               |                                             Sussex (John Carroll)                                              |
+|                                               |                                           Washington (Emily Bender)                                            |
+|                  10:40-11:00                  | Information extraction in the oil & gas domain using the IBM English Slot Grammar (Alexandre Rademaker: 10+10) |
+|          11:00-11:30 *Coffee Break*           |                                                                                                                |
+| 11:30-13:00 *Plenary Session 2 -- Chair: TBA* |                                                                                                                |
+|                     11:30                     |       Nominalized clauses in the Grammar Matrix (Kristen Howell, Olga Zamaraeva & Emily Bender: 5 Blitz)       |
+|                                               |            Clausal modifiers in the LinGO Grammar Matrix (Kristen Howell & Olga Zamaraeva: 5 Blitz)            |
+|                                               |         Modeling adnominal possession in multilingual grammar engineering (Elizabeth Nielsen: 5 Blitz)         |
+|                                               |                Feature resolution via lists (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                |
+|                                               |        Clausal complements in the Grammar Matrix (Olga Zamaraeva, Kristen Howell & Emily Bender: 20+10)        |
+|              13:00-14:30 *Lunch*              |                                                                                                                |
+| 14:30-16:00 *Plenary Session 3 -- Chair: TBA* |                                                                                                                |
+|                  14:30-16:00                  |   Discussion: Applications of MRS to downstream NLP tasks, in particular for language generation (Jan Buys)    |
+|          16:00-16:30 *Coffee Break*           |                                                                                                                |
+| 16:30-18:00 *Plenary Session 4 -- Chair: TBA* |                                                                                                                |
+|                     16:30                     |                                       Indra update (David Moeljadi: 5+5)                                       |
+|                                               |                 Recent partnership for the development of BrGram (Alexandre Rademaker: 10+10)                  |
+|                                               |                     Error analysis of a neural MRS parser (Jan Buys & Emily Bender: 20+10)                     |
+|                                               |                            Towards a new release of the ERG (Dan Flickinger: 20+10)                            |
+|                                               |                                                                                                                |
 
-# Site Updates
+|                                               |                                                                                                                                                 |
+|:---------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------:|
+|             **Tuesday, 19 June**              |                                                                                                                                                 |
+| 9:30-11:00 *Plenary Session 5 -- Chair: TBA*  |                                                                                                                                                 |
+|                     9:30                      |                          Neural networks for transducing between DMRS graphs in English and Japanese (Jan Buys: 10+10)                          |
+|                                               |                                      Improved type hierarchy processing and display (John Carroll: 20+10)                                       |
+|                                               |                                         DMRS to text generation with neural networks (Jan Buys: 20+10)                                          |
+|          11:00-11:30 *Coffee Break*           |                                                                                                                                                 |
+| 11:30-13:00 *Plenary Session 6 -- Chair: TBA* |                                                                                                                                                 |
+|                  11:30-13:00                  |                                    Discussion: WH-questions in the Grammar Matrix: A start (Olga Zamaraeva)                                     |
+|              13:00-14:30 *Lunch*              |                                                                                                                                                 |
+| 14:30-16:00 *Plenary Session 7 -- Chair: TBA* |                                                                                                                                                 |
+|                     14:30                     |                                             Linguistic type database update (Francis Bond: 5 Blitz)                                             |
+|                                               |                                                Integrated semantic framework (Francis Bond: 5+5)                                                |
+|                                               | Raising/control safari: How the ERG's inventory compares to what's studied in the theoretical literature (Emily Bender & Dan Flickinger: 10+10) |
+|                                               |             Scope of temporal modifiers: Or how I learned to stop worrying and love the MRS scoping machinery (Guy Emerson: 20+10)              |
+|          16:00-16:30 *Coffee Break*           |                                                                                                                                                 |
+| 16:30-18:00 *Plenary Session 8 -- Chair:TBA*  |                                                                                                                                                 |
+|                  16:30-18:00                  |                     Discussion: ERG Semantic Documentation (ESD) focus group (Dan Flickinger, Stephan Oepen & Emily Bender)                     |
+|                                               |                                                                                                                                                 |
 
--   UW \[[EmilyBender](EmilyBender)\]
+|                                                |                                                                                                                                      |
+|:----------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------:|
+|             **Wednesday, 20 June**             |                                                                                                                                      |
+|  9:30-11:00 *Plenary Session 9 -- Chair: TBA*  |                                                                                                                                      |
+|                      9:30                      |                                    Technologically enhanced learning (Luis Morgado da Costa: 5+5)                                    |
+|                                                |                     Using the DELPH-IN resources for second language acquisition studies (Sanghoun Song: 10+10)                      |
+|                                                |                                Dialogue management framework for virtual agents (Bernd Kiefer: 20+10)                                |
+|                                                |                                                    **Business meeting** (All: 30)                                                    |
+|           11:00-11:30 *Coffee Break*           |                                                                                                                                      |
+| 11:30-13:00 *Plenary Session 10 -- Chair: TBA* |                                                                                                                                      |
+|                  11:30-12:30                   | Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker) |
+|                  12:30-13:00                   |                                       **Planning Special Interest Groups** (John Carroll: 30)                                        |
+|              13:00-14:30 *Lunch*               |                                                                                                                                      |
+|          14:30- *Excursion & Dinner*           |                                                                                                                                      |
 
--   Cambridge \[[GuyEmerson](GuyEmerson)\]
-
--   Sussex \[[JohnCarroll](JohnCarroll)\]
-
--   NTU \[[FrancisBond](FrancisBond)\]
-
--   LLF \[[BertholdCrysmann](BertholdCrysmann)\]
-
-# Suggestions for Plenary Slots
-
--   Discussion: How could the HPSG and Universal Dependencies
-    communities benefit each other for some integration?
-    \[[AlexandreRademaker](AlexandreRademaker)\]
-
--   Short: Information extraction in the oil & gas domain using the IBM
-    English Slot Grammar \[[AlexandreRademaker](AlexandreRademaker)\]
-
--   Short: Recent partnership for the development of BrGram
-    \[[AlexandreRademaker](AlexandreRademaker)\]
-
--   Long: DMRS to text generation with neural networks \[JanBuys\]
-
--   Short: Neural networks for transducing between DMRS graphs in
-    English and Japanese \[JanBuys\]
-
--   Long: Error analysis of a neural MRS parser \[JanBuys &
-    [EmilyBender](EmilyBender)\]
-
--   Discussion: Applications of MRS to downstream NLP tasks, in
-    particular for language generation \[JanBuys\]
-
--   Blitz: Nominalized clauses in the Grammar Matrix \[KristenHowell,
-    [OlgaZamaraeva](OlgaZamaraeva) & [EmilyBender](EmilyBender)\]
-
--   Blitz: Clausal modifiers in the LinGO Grammar Matrix \[KristenHowell
-    & [OlgaZamaraeva](OlgaZamaraeva)\]
-
--   Long: Clausal complements in the Grammar Matrix
-    \[[OlgaZamaraeva](OlgaZamaraeva), KristenHowell &
-    [EmilyBender](EmilyBender)\]
-
--   Discussion: WH-questions in the Grammar Matrix: A start
-    \[[OlgaZamaraeva](OlgaZamaraeva)\]
-
--   Short: Using the DELPH-IN resources for second language acquisition
-    studies \[[SanghounSong](SanghounSong)\]
-
--   Long: Towards a New Release of the ERG
-    \[[DanFlickinger](DanFlickinger)\]
-
--   Short: Raising/control safari: How the ERG's inventory compares to
-    what's studied in the theoretical literature
-    \[[EmilyBender](EmilyBender) & [DanFlickinger](DanFlickinger)\]
-
--   Discussion: ERG Semantic Documentation (ESD) focus group
-    \[DanFlickinger, StephanOepen & [EmilyBender](EmilyBender)\]
-
--   Long: Scope of temporal modifiers: Or how I learned to stop worrying
-    and love the MRS scoping machinery \[[GuyEmerson](GuyEmerson)\]
-
--   Long: Improved type hierarchy processing and display
-    \[[JohnCarroll](JohnCarroll)\]
-
--   Blitz/Short: Indra update \[[DavidMoeljadi](DavidMoeljadi)\]
-
--   Blitz/Short: Technologically enhanced learning
-    \[[LuisMorgadoCosta](LuisMorgadoCosta)\]
-
--   Blitz/Short: Integrated semantic framework
-    \[[FrancisBond](FrancisBond)\]
-
--   Blitz: Linguistic type database update
-    \[[FrancisBond](FrancisBond)\]
-
--   Long: Feature Resolution via lists \[Gabriel Aguila-Multner &
-    [BertholdCrysmann](BertholdCrysmann)\]
-
--   Long: Dialogue management framework for virtual agents
-    \[BerndKiefer\]
-
--   Blitz: Modeling adnominal possession in multilingual grammar
-    engineering \[ElizabethNielsen\]
-
-# Suggestions for Subgroup Activities
+# Thursday and Friday: Sub-Group Meetings
 
 -   Tutorial request: The ERG - how to use it and how to contribute to
     improving results with technical/scientific texts
