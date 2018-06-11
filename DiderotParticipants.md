@@ -121,7 +121,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ElizabethNielsen](/ElizabethNielsen) (Mon-Fri)
 
--   [StephanOepen](StephanOepen) (Monday through Wednesday, at least)
+-   [StephanOepen](StephanOepen) (regretful)
 
 -   [PetyaOsenova](PetyaOsenova)
 
