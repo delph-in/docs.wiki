@@ -35,12 +35,12 @@
 |:---------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------:|
 |             **Tuesday, 19 June**              |                                                                                                                                                 |
 | 9:30-11:00 *Plenary Session 5 -- Chair: TBA*  |                                                                                                                                                 |
-|                     9:30                      |                          Neural networks for transducing between DMRS graphs in English and Japanese (Jan Buys: 10+10)                          |
-|                                               |                                      Improved type hierarchy processing and display (John Carroll: 20+10)                                       |
-|                                               |                                         DMRS to text generation with neural networks (Jan Buys: 20+10)                                          |
+|                     9:30                      |                                    Discussion: WH-questions in the Grammar Matrix: A start (Olga Zamaraeva)                                     |
 |          11:00-11:30 *Coffee Break*           |                                                                                                                                                 |
 | 11:30-13:00 *Plenary Session 6 -- Chair: TBA* |                                                                                                                                                 |
-|                  11:30-13:00                  |                                    Discussion: WH-questions in the Grammar Matrix: A start (Olga Zamaraeva)                                     |
+|                     11:30                     |                                         DMRS to text generation with neural networks (Jan Buys: 20+10)                                          |
+|                                               |                                      Improved type hierarchy processing and display (John Carroll: 20+10)                                       |
+|                                               |                          Neural networks for transducing between DMRS graphs in English and Japanese (Jan Buys: 10+10)                          |
 |              13:00-14:30 *Lunch*              |                                                                                                                                                 |
 | 14:30-16:00 *Plenary Session 7 -- Chair: TBA* |                                                                                                                                                 |
 |                     14:30                     |                                             Linguistic type database update (Francis Bond: 5 Blitz)                                             |
@@ -63,7 +63,7 @@
 |           11:00-11:30 *Coffee Break*           |                                                                                                                                      |
 | 11:30-13:00 *Plenary Session 10 -- Chair: TBA* |                                                                                                                                      |
 |                  11:30-12:30                   | Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker) |
-|                  12:30-13:00                   |                                       **Planning Special Interest Groups** (John Carroll: 30)                                        |
+|                  12:30-13:00                   |                                            **Planning Special Interest Groups** (All: 30)                                            |
 |              13:00-14:30 *Lunch*               |                                                                                                                                      |
 |          14:30- *Excursion & Dinner*           |                                                                                                                                      |
 
