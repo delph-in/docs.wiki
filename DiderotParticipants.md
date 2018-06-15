@@ -87,6 +87,8 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [PrescottKlassen](/PrescottKlassen)
 
+-   [AlexanderKoller](AlexanderKoller)
+
 -   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
