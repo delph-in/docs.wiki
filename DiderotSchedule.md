@@ -20,7 +20,6 @@ coffee on arrival from 9:00 onwards.
 |   11:30-13:00 *Plenary Session 2 -- Chair: Dan*   |                                                                                                                |
 |                       11:30                       |       Nominalized clauses in the Grammar Matrix (Kristen Howell, Olga Zamaraeva & Emily Bender: 5 Blitz)       |
 |                                                   |            Clausal modifiers in the LinGO Grammar Matrix (Kristen Howell & Olga Zamaraeva: 5 Blitz)            |
-|                                                   |         Modeling adnominal possession in multilingual grammar engineering (Elizabeth Nielsen: 5 Blitz)         |
 |                                                   |        Clausal complements in the Grammar Matrix (Olga Zamaraeva, Kristen Howell & Emily Bender: 20+10)        |
 |                                                   |                     Dialogue management framework for virtual agents (Bernd Kiefer: 20+10)                     |
 |                13:00-14:30 *Lunch*                |                                                                                                                |
