@@ -1,5 +1,8 @@
 # Monday to Wednesday: Plenary (Draft)
 
+University of Chicago Center in Paris (6 rue Thomas Mann). Welcome
+coffee on arrival from 9:00 onwards.
+
 |                                                   |                                                                                                                |
 |:-------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------:|
 |                **Monday, 18 June**                |                                                                                                                |
@@ -52,22 +55,24 @@
 |                    16:30-18:00                     |                     Discussion: ERG Semantic Documentation (ESD) focus group (Dan Flickinger, Stephan Oepen & Emily Bender)                     |
 |                                                    |                                                                                                                                                 |
 
-|                                                 |                                                                                                                                      |
-|:-----------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------:|
-|             **Wednesday, 20 June**              |                                                                                                                                      |
-|  9:30-11:00 *Plenary Session 9 -- Chair: Jan*   |                                                                                                                                      |
-|                      9:30                       |                                    Technologically enhanced learning (Luis Morgado da Costa: 5+5)                                    |
-|                                                 |                     Using the DELPH-IN resources for second language acquisition studies (Sanghoun Song: 10+10)                      |
-|                                                 |                           Feature resolution via lists (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                           |
-|                                                 |                                                    **Business Meeting** (All: 30)                                                    |
-|           11:00-11:30 *Coffee Break*            |                                                                                                                                      |
-| 11:30-13:00 *Plenary Session 10 -- Chair: John* |                                                                                                                                      |
-|                   11:30-12:30                   | Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker) |
-|                   12:30-13:00                   |                                            **Planning Special Interest Groups** (All: 30)                                            |
-|               13:00-14:30 *Lunch*               |                                                                                                                                      |
-|           14:30- *Excursion & Dinner*           |                                                                                                                                      |
+|                                                                                                       |                                                                                                                                      |
+|:-----------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------:|
+|                                        **Wednesday, 20 June**                                         |                                                                                                                                      |
+|                             9:30-11:00 *Plenary Session 9 -- Chair: Jan*                              |                                                                                                                                      |
+|                                                 9:30                                                  |                                    Technologically enhanced learning (Luis Morgado da Costa: 5+5)                                    |
+|                                                                                                       |                     Using the DELPH-IN resources for second language acquisition studies (Sanghoun Song: 10+10)                      |
+|                                                                                                       |                           Feature resolution via lists (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                           |
+|                                                                                                       |                                                    **Business Meeting** (All: 30)                                                    |
+|                                      11:00-11:30 *Coffee Break*                                       |                                                                                                                                      |
+|                            11:30-13:00 *Plenary Session 10 -- Chair: John*                            |                                                                                                                                      |
+|                                              11:30-12:30                                              | Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker) |
+|                                              12:30-13:00                                              |                                            **Planning Special Interest Groups** (All: 30)                                            |
+|                                          13:00-14:30 *Lunch*                                          |                                                                                                                                      |
+| 14:30- *Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner* |                                                                                                                                      |
 
 # Thursday and Friday: Sub-Group Meetings
+
+University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 
 -   Tutorial request: The ERG - how to use it and how to contribute to
     improving results with technical/scientific texts
