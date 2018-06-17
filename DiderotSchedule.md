@@ -13,7 +13,7 @@ coffee on arrival from 9:00 onwards.
 |                                                   |                                           Paris (Berthold Crysmann)                                            |
 |                                                   |                                            Singapore (Francis Bond)                                            |
 |                                                   |                                           Stanford (Dan Flickinger)                                            |
-|                                                   |                                             Sussex (John Carroll)                                              |
+|                                                   |               [Sussex](http://users.sussex.ac.uk/~johnca/summit-2018/sussex.pdf) (John Carroll)                |
 |                                                   |                                           Washington (Emily Bender)                                            |
 |                    10:40-11:00                    | Information extraction in the oil & gas domain using the IBM English Slot Grammar (Alexandre Rademaker: 10+10) |
 |            11:00-11:30 *Coffee Break*             |                                                                                                                |
@@ -41,7 +41,7 @@ coffee on arrival from 9:00 onwards.
 |             11:00-11:30 *Coffee Break*             |                                                                                                                                                 |
 |   11:30-13:00 *Plenary Session 6 -- Chair: Guy*    |                                                                                                                                                 |
 |                       11:30                        |                                         DMRS to text generation with neural networks (Jan Buys: 20+10)                                          |
-|                                                    |                                      Improved type hierarchy processing and display (John Carroll: 20+10)                                       |
+|                                                    |       [Improved type hierarchy processing and display](http://users.sussex.ac.uk/~johnca/summit-2018/hierarchy.pdf) (John Carroll: 20+10)       |
 |                                                    |                          Neural networks for transducing between DMRS graphs in English and Japanese (Jan Buys: 10+10)                          |
 |                13:00-14:30 *Lunch*                 |                                                                                                                                                 |
 | 14:30-16:00 *Plenary Session 7 -- Chair: Berthold* |                                                                                                                                                 |
