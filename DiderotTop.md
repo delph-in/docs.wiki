@@ -14,8 +14,16 @@ On Sun 17, we are going to have a warming up in Belleville, including a
 guided tour on street art (15 €) followed by drinks and food in the best
 neighbourhood of Paris.
 
+Meeting place: in front of the restaurant « Le président », metro
+Belleville (lines 2 & 11). There'll be me, as well as our guide with a
+sign « My Urban Experience ».
+
 Anyone interested in the street art excursion should quickly register on
 <https://doodle.com/poll/nxxk2ct2vz65t7hz> Price is 15€ per person.
+
+Dinner will be at « Le lieu dit », 6 rue Sorbier (20e), just off rue de
+Ménilmontant. Closest Metros are Ménilmontant (line 2) and Gambetta
+(line 3 and 3bis).
 
 # Accomodation
 
