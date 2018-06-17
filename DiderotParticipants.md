@@ -138,7 +138,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 -   [AlexandreRademaker](AlexandreRademaker) (Mon-Fri)
 
 -   [UlrichSchaefer](UlrichSchaefer) (lundi, arrivant vers 15:00 à cause
-    de la grève SNCF, jusqu'au jeudi après-midi)
+    d'un glissement de terrain, jusqu'au jeudi après-midi)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
