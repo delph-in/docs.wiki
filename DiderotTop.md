@@ -184,3 +184,8 @@ smaller-group sessions (location to be determined). The programme will
 be constructed collectively using the [DiderotSchedule](DiderotSchedule)
 page. John Carroll and Stephan Oepen serve as the programme chairs for
 the 2018 Summit.
+
+# Photos
+
+[Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2018/)
+password: U-Diderot
