@@ -1,4 +1,4 @@
-# Monday to Wednesday: Plenary (Draft)
+# Monday to Wednesday: Plenary
 
 University of Chicago Center in Paris (6 rue Thomas Mann). Welcome
 coffee on arrival from 9:00 onwards.
