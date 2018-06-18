@@ -1,7 +1,8 @@
 # Monday to Wednesday: Plenary
 
-University of Chicago Center in Paris (6 rue Thomas Mann). Welcome
-coffee on arrival from 9:00 onwards.
+Schedule for the [2018 DELPH-IN Summit](DiderotTop) at the University of
+Chicago Center in Paris (6 rue Thomas Mann). Welcome coffee on arrival
+from 9:00 onwards.
 
 |                                                   |                                                                                                                                                                             |
 |:-------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
