@@ -30,7 +30,7 @@ coffee on arrival from 9:00 onwards.
 |                       16:30                       |                                                                     Indra update (David Moeljadi: 5+5)                                                                      |
 |                                                   |                                                Recent partnership for the development of BrGram (Alexandre Rademaker: 10+10)                                                |
 |                                                   |          [Error analysis of a neural MRS parser](http://users.sussex.ac.uk/~johnca/summit-2018/ErrorAnalysis-BuysBenderChen.pdf) (Jan Buys & Emily Bender: 20+10)           |
-|                                                   |                                                          Towards a new release of the ERG (Dan Flickinger: 20+10)                                                           |
+|                                                   |                            [Towards a new release of the ERG](http://users.sussex.ac.uk/~johnca/summit-2018/erg2018.pdf) (Dan Flickinger: 20+10)                            |
 |                                                   |                                                                                                                                                                             |
 
 |                                                    |                                                                                                                                                                                   |
