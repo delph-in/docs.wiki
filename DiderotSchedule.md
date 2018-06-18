@@ -11,10 +11,10 @@ coffee on arrival from 9:00 onwards.
 |                    9:50-10:40                     |                                                          **Site Updates** (8 minutes each)                                                          |
 |                                                   |                                                               Cambridge (Guy Emerson)                                                               |
 |                                                   |                                                              Paris (Berthold Crysmann)                                                              |
-|                                                   |                                                              Singapore (Francis Bond)                                                               |
+|                                                   |                              [Singapore](http://users.sussex.ac.uk/~johnca/summit-2018/ntu-update.pdf) (Francis Bond)                               |
 |                                                   |                                                              Stanford (Dan Flickinger)                                                              |
 |                                                   |                                  [Sussex](http://users.sussex.ac.uk/~johnca/summit-2018/sussex.pdf) (John Carroll)                                  |
-|                                                   |                                                              Washington (Emily Bender)                                                              |
+|                                                   |                            [Washington](http://users.sussex.ac.uk/~johnca/summit-2018/UW-site-update.pdf) (Emily Bender)                            |
 |                    10:40-11:00                    |                   Information extraction in the oil & gas domain using the IBM English Slot Grammar (Alexandre Rademaker: 10+10)                    |
 |            11:00-11:30 *Coffee Break*             |                                                                                                                                                     |
 |   11:30-13:00 *Plenary Session 2 -- Chair: Dan*   |                                                                                                                                                     |
