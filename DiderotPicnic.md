@@ -18,5 +18,8 @@ bring (e.g.: cheese, bread, wine).
 \* While for many people picnic means a blanket, *true* Parisians just
 sit on the stone :).
 
-Olga: red wine (1), plastic glasses, napkins Kristen: red wine Angie:
-sweets
+Olga: red wine (1), plastic glasses, napkins
+
+Kristen: red wine (1)
+
+Angie: sweets (dried fruit maybe?)
