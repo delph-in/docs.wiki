@@ -1,3 +1,5 @@
+[Slides](http://users.sussex.ac.uk/~johnca/summit-2018/constituent-wh.pdf)
+
 Olga: \[Uses the word "gapping".\]
 
 Dan: "gapping" refers to a funny construction -- "Kim gave Sandy a book
