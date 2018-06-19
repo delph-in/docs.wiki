@@ -89,11 +89,17 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 -   SIG: Machine learning / neural network methods for deep linguistic
     representations \[JanBuys\]
 
+-   SIG: Comparing and combining methods for mapping between strings and
+    graphs \[[AlexanderKoller](AlexanderKoller)\]
+
 -   Mini-tutorial offer: Deep learning for parsing and generation with
     MRS or related representations \[JanBuys\]
 
 -   SIG: How to teach grammar engineering
     \[[SanghounSong](SanghounSong)\]
+
+-   SIG: Teaching old-school semantics to new people who are trying to
+    reinvent semantics \[[AlexanderKoller](AlexanderKoller)\]
 
 -   SIG: Noun incorporation \[AngelinaMcMillanMajor\]
 
