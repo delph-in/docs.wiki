@@ -1,6 +1,6 @@
-# Picnic on the Seine
+# Picnic\* on the Seine
 
-**When**: Tuesday, June 19, 7:30 pm - 10 pm (or however late you
+**When**: Tuesday, June 19, 7:30 pm - 10 pm (or stay however late you
 like...)
 
 **Where**: Right bank of the Seine river, roughly across Musee D'Orsay
@@ -14,5 +14,8 @@ location once we set up.
 
 **Who**: If you plan to join, please sign up and indicate what you will
 bring (e.g.: cheese, bread, wine).
+
+\* While for many people picnic means a blanket, *true* Parisians just
+sit on the stone :).
 
 Olga: red wine (1), plastic glasses, napkins
