@@ -333,6 +333,10 @@ Guy: no.
 
 Weiwei: \[Confirms.\]
 
+\[Glenn (not present at discussion): Same special-word disjunctive
+question also exists in Thai, “reuu.” The construction has interesting
+negation effects.\]
+
 Emily: So the hai2shi4 carries the question force.
 
 Weiwei: Reminded of research on L1 acquisition of logical connectives.
