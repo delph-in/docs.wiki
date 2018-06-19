@@ -225,5 +225,5 @@ is probably only partial, and additional links are welcome.
 
 -   From [SynSem](SynSem) at CAS, 2017-2018
 
-    -   [SynSem/PolymorphicVariadicPredicates](SynSem_PolymorphicVariadicPredicates)
+    -   [SynSem/Activities/PolymorphicVariadicPredicates](SynSem_Activities_PolymorphicVariadicPredicates)
         (April 2018)
