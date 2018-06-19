@@ -84,7 +84,7 @@ off the MRS only anyway.
 -   *Kim saw(e1) the astronomers(x1) on the hill(x2) with a scope(x3)*
 
     -   on(e1\|x1, x2)
-    -   in(x2,x1,e1\|x3)
+    -   with(x2\|x1\|e1,x3)
 
 High attachment of on to e1 makes inaccessible the low attachment of
 second PP. =&gt; Attachment resolution will be like scope resolution:
