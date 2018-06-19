@@ -49,7 +49,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [DanFlickinger](DanFlickinger) (Mon-Fri)
 
--   [AntskeFokkens](AntskeFokkens) (Wed-Fri, probably)
+-   [AntskeFokkens](AntskeFokkens) (Th-Fri, trying...)
 
 -   [SanaeFujita](/SanaeFujita)
 
