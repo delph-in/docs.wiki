@@ -19,7 +19,7 @@ bring (e.g.: cheese, bread, wine).
 sit on the stone :).
 
 Olga: red wine (1), plastic glasses, napkins (sms/whatsapp:
-+\`(425)246-3957
++(425)246-3957)
 
 Kristen: red wine (1), bread (1), cheese (1)
 
