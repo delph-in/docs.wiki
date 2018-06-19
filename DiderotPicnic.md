@@ -20,6 +20,6 @@ sit on the stone :).
 
 Olga: red wine (1), plastic glasses, napkins
 
-Kristen: red wine (1)
+Kristen: red wine (1), bread (1), cheese (1)
 
 Angie: sweets (dried fruit maybe?)
