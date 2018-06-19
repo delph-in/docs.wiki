@@ -27,3 +27,5 @@ Angie: sweets (dried fruit maybe?)
 Paula: cheese and crackers
 
 Uli: red wine(1), baguette (1), Camembert
+
+Jan: bread (1), dried fruit
