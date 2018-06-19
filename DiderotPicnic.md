@@ -25,3 +25,5 @@ Kristen: red wine (1), bread (1), cheese (1)
 Angie: sweets (dried fruit maybe?)
 
 Paula: cheese and crackers
+
+Uli: red wine(1), baguette (1), Camembert
