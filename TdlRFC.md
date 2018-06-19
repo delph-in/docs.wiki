@@ -26,3 +26,12 @@ Formalism
 Notes: Arguments for case insensitive include shouting (call caps);
 Arguments for case sensitive include the use of upper case vowels in
 vowel harmony languages (linguistic representations, not orthography)
+
+## Doc Strings
+
+TDL types allow a doc string:
+
+    n_-_c_le := n_intr_lex_entry &
+    "Intransitive count noun (icn)    
+    <ex>The dog barked.
+    <nex>Much dog bark.".
