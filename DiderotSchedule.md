@@ -118,43 +118,41 @@ through the glass doors near the terrace at the end of the green. Take
 the stairs (inside the building) to your left, go up one flight and
 through the green door.
 
--   Tutorial: The ERG - how to use it and how to contribute to improving
-    results with technical/scientific texts (Dan Flickinger; requester:
-    Alexandre Rademaker)
+|                             |                                                                                                     |
+|:---------------------------:|:---------------------------------------------------------------------------------------------------:|
+|    **Thursday, 21 June**    |                                                                                                     |
+| 9:30-11:00 *SIG Session 1*  |                                                                                                     |
+|            9:30             |          Tutorial and Discussion: Deep learning for NLP, parsing and generation (Jan Buys)          |
+|            9:30             |                          How to teach grammar engineering (Sanghoun Song)                           |
+| 11:00-11:30 *Coffee Break*  |                                                                                                     |
+| 11:30-13:00 *SIG Session 2* |                                                                                                     |
+|            11:30            | Teaching old-school semantics to new people who are trying to reinvent semantics (Alexander Koller) |
+|            11:30            |        Use of DELPH-IN technology and resources for flexible dialogue systems (Bernd Kiefer)        |
+|     13:00-14:30 *Lunch*     |                                                                                                     |
+| 14:30-16:00 *SIG Session 3* |                                                                                                     |
+|            14:30            |         Unifying lexical resources (e.g. using WordNet or PARC's UL) (Alexandre Rademaker)          |
+|            14:30            |                              Constraining composition (Ann Copestake)                               |
+| 16:00-16:30 *Coffee Break*  |                                                                                                     |
+| 16:30-18:00 *SIG Session 4* |                                                                                                     |
+|            16:30            |      Comparing and combining methods for mapping between strings and graphs (Alexander Koller)      |
+|            16:30            |         Grammar engineering environment on top of LKB-FOS (Berthold Crysmann, John Carroll)         |
+|                             |                                                                                                     |
 
--   Tutorial: HPSG grammar development starting from an existing grammar
-    (Kristen Howell, Olga Zamaraeva; requester: Alexandre Rademaker)
-
--   Tutorial: Introduction to Jacy (David Moeljadi)
-
--   SIG: Unifying lexical resources (e.g. using WordNet or PARC's UL)
-    (Alexandre Rademaker)
-
--   Tutorial and Discussion: Deep learning for NLP, parsing and
-    generation (Jan Buys)
-
--   SIG: Comparing and combining methods for mapping between strings and
-    graphs (Alexander Koller)
-
--   SIG: How to teach grammar engineering (Sanghoun Song)
-
--   SIG: Teaching old-school semantics to new people who are trying to
-    reinvent semantics (Alexander Koller)
-
--   SIG: Noun incorporation (Angelina McMillan-Major)
-
--   SIG: Pragmatic reasoning in the Rational Speech Acts framework (Guy
-    Emerson)
-
--   SIG: Constraining composition (Ann Copestake)
-
--   SIG: Use of DELPH-IN technology and resources for flexible dialogue
-    systems (Bernd Kiefer)
-
--   SIG: Underspecification of PP attachment (Emily Bender, Guy Emerson)
-
--   SIG: Grammar engineering environment on top of LKB-FOS \[Berthold
-    Crysmann, John Carroll\]
-
--   SIG: NL Generation from MRS-induced/deduced/reduced meaning
-    representations (Weiwei Sun)
+|                             |                                                                                                                                                               |
+|:---------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|     **Friday, 22 June**     |                                                                                                                                                               |
+| 9:30-11:00 *SIG Session 5*  |                                                                                                                                                               |
+|            9:30             | Tutorial: The ERG - how to use it and how to contribute to improving results with technical/scientific texts (Dan Flickinger; requester: Alexandre Rademaker) |
+|            9:30             |                                            Pragmatic reasoning in the Rational Speech Acts framework (Guy Emerson)                                            |
+| 11:00-11:30 *Coffee Break*  |                                                                                                                                                               |
+| 11:30-13:00 *SIG Session 6* |                                                                                                                                                               |
+|            11:30            |             Tutorial: HPSG grammar development starting from an existing grammar (Kristen Howell, Olga Zamaraeva; requester: Alexandre Rademaker)             |
+|            11:30            |                                                Underspecification of PP attachment (Emily Bender, Guy Emerson)                                                |
+|     13:00-14:30 *Lunch*     |                                                                                                                                                               |
+| 14:30-16:00 *SIG Session 7* |                                                                                                                                                               |
+|            14:30            |                                                        Tutorial: Introduction to Jacy (David Moeljadi)                                                        |
+|            14:30            |                                      NL Generation from MRS-induced/deduced/reduced meaning representations (Weiwei Sun)                                      |
+| 16:00-16:30 *Coffee Break*  |                                                                                                                                                               |
+| 16:30-18:00 *SIG Session 8* |                                                                                                                                                               |
+|            16:30            |                                                         Noun incorporation (Angelina McMillan-Major)                                                          |
+|                             |                                                                                                                                                               |
