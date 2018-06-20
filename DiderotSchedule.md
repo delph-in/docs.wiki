@@ -92,7 +92,7 @@ from 9:00 onwards.
 </tr>
 <tr class="odd">
 <td style="text-align: center;"><p>11:30-12:30</p></td>
-<td style="text-align: center;"><p>Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker)</p></td>
+<td style="text-align: center;"><p>Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker) <a href="DiderotHPSGandUG">notes</a></p></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;"><p>12:30-13:00</p></td>
