@@ -83,6 +83,9 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
     from an existing grammar (e.g. LxGram) and/or from the Grammar
     Matrix \[[AlexandreRademaker](AlexandreRademaker)\]
 
+-   Tutorial/SIG: Jacy Japanese grammar demo
+    \[[DavidMoeljadi](DavidMoeljadi)\]
+
 -   SIG: Unifying lexical resources (e.g. using WordNet or PARC's UL)
     \[[AlexandreRademaker](AlexandreRademaker)\]
 
