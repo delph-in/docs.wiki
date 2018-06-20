@@ -126,8 +126,8 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 -   SIG: Unifying lexical resources (e.g. using WordNet or PARC's UL)
     \[[AlexandreRademaker](AlexandreRademaker)\]
 
--   SIG: Machine learning / neural network methods for deep linguistic
-    representations \[JanBuys\]
+-   SIG: Deep learning for NLP, parsing and generation: Tutorial +
+    discussion \[JanBuys\]
 
 -   SIG: Comparing and combining methods for mapping between strings and
     graphs \[[AlexanderKoller](AlexanderKoller)\]
