@@ -103,7 +103,7 @@ from 9:00 onwards.
 <td style="text-align: center;" colspan="2"><p>13:00-14:30 <em>Lunch</em></p></td>
 </tr>
 <tr class="even">
-<td style="text-align: center;" colspan="2"><p>17:00 <em>Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner @ Le Loubnane</em></p></td>
+<td style="text-align: center;" colspan="2"><p>17:00 <em>Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner @ Le Loubnane (8pm)</em> Itinerary: Presse Café (meeting place), Batofar, Austerlitz, Jardin des Plantes, Mosquée de Paris, Austerlitz, along the Seine to Institut du monde arabe (roof terrace), Boulevard St. German, rue des Bernadins (I.L.P.G.A.) etc.</p></td>
 </tr>
 </tbody>
 </table>
