@@ -103,8 +103,8 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 
 -   SIG: Noun incorporation \[AngelinaMcMillanMajor\]
 
--   SIG/Discussion: Pragmatic reasoning in the Rational Speech Acts
-    framework \[[GuyEmerson](GuyEmerson)\]
+-   SIG: Pragmatic reasoning in the Rational Speech Acts framework
+    \[[GuyEmerson](GuyEmerson)\]
 
 -   SIG: Constraining composition \[[AnnCopestake](AnnCopestake)\]
 
