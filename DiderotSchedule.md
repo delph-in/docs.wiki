@@ -112,46 +112,43 @@ from 9:00 onwards.
 
 University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 
--   Tutorial request: The ERG - how to use it and how to contribute to
-    improving results with technical/scientific texts
-    \[[AlexandreRademaker](AlexandreRademaker)\]
+-   Tutorial: The ERG - how to use it and how to contribute to improving
+    results with technical/scientific texts (Dan Flickinger; requester:
+    Alexandre Rademaker)
 
--   Tutorial request: Introduction to HPSG grammar development starting
-    from an existing grammar (e.g. LxGram) and/or from the Grammar
-    Matrix \[[AlexandreRademaker](AlexandreRademaker)\]
+-   Tutorial: HPSG grammar development starting from an existing grammar
+    (Kristen Howell, Olga Zamaraeva; requester: Alexandre Rademaker)
 
--   Tutorial/SIG: Jacy Japanese grammar demo
-    \[[DavidMoeljadi](DavidMoeljadi)\]
+-   Tutorial: Introduction to Jacy (David Moeljadi)
 
 -   SIG: Unifying lexical resources (e.g. using WordNet or PARC's UL)
-    \[[AlexandreRademaker](AlexandreRademaker)\]
+    (Alexandre Rademaker)
 
--   SIG: Deep learning for NLP, parsing and generation: Tutorial +
-    discussion \[JanBuys\]
+-   Tutorial and Discussion: Deep learning for NLP, parsing and
+    generation (Jan Buys)
 
 -   SIG: Comparing and combining methods for mapping between strings and
-    graphs \[[AlexanderKoller](AlexanderKoller)\]
+    graphs (Alexander Koller)
 
--   SIG: NL Generation from MRS-induced/deduced/reduced meaning
-    representations \[[WeiweiSun](WeiweiSun)\]
-
--   SIG: How to teach grammar engineering
-    \[[SanghounSong](SanghounSong)\]
+-   SIG: How to teach grammar engineering (Sanghoun Song)
 
 -   SIG: Teaching old-school semantics to new people who are trying to
-    reinvent semantics \[[AlexanderKoller](AlexanderKoller)\]
+    reinvent semantics (Alexander Koller)
 
--   SIG: Noun incorporation \[AngelinaMcMillanMajor\]
+-   SIG: Noun incorporation (Angelina McMillan-Major)
 
--   SIG: Pragmatic reasoning in the Rational Speech Acts framework
-    \[[GuyEmerson](GuyEmerson)\]
+-   SIG: Pragmatic reasoning in the Rational Speech Acts framework (Guy
+    Emerson)
 
--   SIG: Constraining composition \[[AnnCopestake](AnnCopestake)\]
+-   SIG: Constraining composition (Ann Copestake)
 
 -   SIG: Use of DELPH-IN technology and resources for flexible dialogue
-    systems \[[BerndKiefer](BerndKiefer)\]
+    systems (Bernd Kiefer)
 
--   SIG: Underspecification of PP attachment
-    \[[EmilyBender](EmilyBender),[GuyEmerson](GuyEmerson)\]
+-   SIG: Underspecification of PP attachment (Emily Bender, Guy Emerson)
 
--   SIG: Grammar engineering environment on top of LKB FOSS \[Crysmann\]
+-   SIG: Grammar engineering environment on top of LKB-FOS \[Berthold
+    Crysmann, John Carroll\]
+
+-   SIG: NL Generation from MRS-induced/deduced/reduced meaning
+    representations (Weiwei Sun)
