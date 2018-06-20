@@ -1,6 +1,6 @@
 ## Your Name
 
-Email: &lt;kiefr AT dfki.e&gt;
+Email: &lt;kiefer@dfki.de&gt;
 
 ...
 
