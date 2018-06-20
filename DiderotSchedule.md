@@ -110,7 +110,8 @@ from 9:00 onwards.
 
 # Thursday and Friday: Sub-Group Meetings
 
-University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
+University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127,
+8 rue Albert Einstein, 75013 Paris.
 
 -   Tutorial: The ERG - how to use it and how to contribute to improving
     results with technical/scientific texts (Dan Flickinger; requester:
