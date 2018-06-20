@@ -49,7 +49,8 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [DanFlickinger](DanFlickinger) (Mon-Fri)
 
--   [AntskeFokkens](AntskeFokkens) (Th-Fri, trying...)
+-   [AntskeFokkens](AntskeFokkens) (Thursday: arriving 10:35 at gare du
+    Nord-Fri)
 
 -   [SanaeFujita](/SanaeFujita)
 
