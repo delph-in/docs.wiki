@@ -103,7 +103,7 @@ from 9:00 onwards.
 <td style="text-align: center;" colspan="2"><p>13:00-14:30 <em>Lunch</em></p></td>
 </tr>
 <tr class="even">
-<td style="text-align: center;" colspan="2"><p>14:30- <em>Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner</em></p></td>
+<td style="text-align: center;" colspan="2"><p>17:00 <em>Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner @ Le Loubnane</em></p></td>
 </tr>
 </tbody>
 </table>
