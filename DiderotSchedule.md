@@ -149,7 +149,7 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 -   SIG: Constraining composition \[[AnnCopestake](AnnCopestake)\]
 
 -   SIG: Use of DELPH-IN technology and resources for flexible dialogue
-    systems \[BerndKiefer\]
+    systems \[[BerndKiefer](BerndKiefer)\]
 
 -   SIG: Underspecification of PP attachment
     \[[EmilyBender](EmilyBender),[GuyEmerson](GuyEmerson)\]
