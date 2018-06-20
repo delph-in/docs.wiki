@@ -113,6 +113,11 @@ from 9:00 onwards.
 University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127,
 8 rue Albert Einstein, 75013 Paris.
 
+Access: go through main gates straight to the garden. Enter the building
+through the glass doors near the terrace at the end of the green. Take
+the stairs (inside the building) to your left, go up one flight and
+through the green door.
+
 -   Tutorial: The ERG - how to use it and how to contribute to improving
     results with technical/scientific texts (Dan Flickinger; requester:
     Alexandre Rademaker)
