@@ -115,3 +115,6 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
     \[[EmilyBender](EmilyBender),[GuyEmerson](GuyEmerson),Crysmann\]
 
 -   SIG: Grammar engineering environment on top of LKB FOSS \[Crysmann\]
+
+-   SIG: NL Generation from MRS-induced/deduced/reduced meaning
+    representations \[[WeiweiSun](WeiweiSun)\]
