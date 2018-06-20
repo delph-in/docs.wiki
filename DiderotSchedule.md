@@ -56,20 +56,57 @@ from 9:00 onwards.
 |                    16:50-18:00                     |                        [Discussion: ERG Semantic Documentation (ESD) focus group](http://users.sussex.ac.uk/~johnca/summit-2018/ESD-focus-group.pdf) (Dan Flickinger, Stephan Oepen & Emily Bender)                         |
 |                                                    |                                                                                                                                                                                                                             |
 
-|                                                                                                       |                                                                                                                                                                                                          |
-|:-----------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|                                        **Wednesday, 20 June**                                         |                                                                                                                                                                                                          |
-|                             9:30-11:00 *Plenary Session 9 -- Chair: Jan*                              |                                                                                                                                                                                                          |
-|                                                 9:30                                                  |                           [Helping engineering students writing better English](http://users.sussex.ac.uk/~johnca/summit-2018/better-english.pdf) (Luis Morgado da Costa: 5+5)                           |
-|                                                                                                       |                    [Using the DELPH-IN resources for second language acquisition studies](http://users.sussex.ac.uk/~johnca/summit-2018/overpassivization.pdf) (Sanghoun Song: 10+10)                    |
-|                                                                                                       |                         [Feature resolution via lists](http://users.sussex.ac.uk/~johnca/summit-2018/feature-resolution.pdf) (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                         |
-|                                                                                                       |                                                                                      **Business Meeting** (All: 30)                                                                                      |
-|                                      11:00-11:30 *Coffee Break*                                       |                                                                                                                                                                                                          |
-|                            11:30-13:00 *Plenary Session 10 -- Chair: John*                            |                                                                                                                                                                                                          |
-|                                              11:30-12:30                                              |                                   Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker)                                   |
-|                                              12:30-13:00                                              | **Planning Special Interest Groups** (All: 30) [Spreadsheet](https://docs.google.com/spreadsheets/d/1MVoVdj7joAPmByuozOPBq-t0HSvFXbx-uGG9JHImZjY/edit?usp=sharing) --- max=8 --- 0.5, 1 to show interest |
-|                                          13:00-14:30 *Lunch*                                          |                                                                                                                                                                                                          |
-| 14:30- *Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner* |                                                                                                                                                                                                          |
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;" colspan="2"><p><strong>Wednesday, 20 June</strong></p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;" colspan="2"><p>9:30-11:00 <em>Plenary Session 9 -- Chair: Jan</em></p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><p>9:30</p></td>
+<td style="text-align: center;"><p><a href="http://users.sussex.ac.uk/~johnca/summit-2018/better-english.pdf">Helping engineering students writing better English</a> (Luis Morgado da Costa: 5+5)</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><p><a href="http://users.sussex.ac.uk/~johnca/summit-2018/overpassivization.pdf">Using the DELPH-IN resources for second language acquisition studies</a> (Sanghoun Song: 10+10)</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><p><a href="http://users.sussex.ac.uk/~johnca/summit-2018/feature-resolution.pdf">Feature resolution via lists</a> (Gabriel Aguila-Multner &amp; Berthold Crysmann: 20+10)</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><p><strong>Business Meeting</strong> (All: 30)</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;" colspan="2"><p>11:00-11:30 <em>Coffee Break</em></p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;" colspan="2"><p>11:30-13:00 <em>Plenary Session 10 -- Chair: John</em></p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><p>11:30-12:30</p></td>
+<td style="text-align: center;"><p>Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker)</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><p>12:30-13:00</p></td>
+<td style="text-align: center;"><p><strong>Planning Special Interest Groups</strong> (All: 30)<br />
+<a href="https://docs.google.com/spreadsheets/d/1MVoVdj7joAPmByuozOPBq-t0HSvFXbx-uGG9JHImZjY/edit?usp=sharing">Spreadsheet</a> --- max=8 --- 0.5, 1 to show interest</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;" colspan="2"><p>13:00-14:30 <em>Lunch</em></p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;" colspan="2"><p>14:30- <em>Excursion (walk along the Seine towards île St Louis and île de la Cité), followed by Dinner</em></p></td>
+</tr>
+</tbody>
+</table>
 
 # Thursday and Friday: Sub-Group Meetings
 
