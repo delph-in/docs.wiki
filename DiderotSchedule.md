@@ -112,4 +112,6 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
     systems \[BerndKiefer\]
 
 -   SIG: Underspecification of PP attachment
-    \[[EmilyBender](EmilyBender),[GuyEmerson](GuyEmerson)\]
+    \[[EmilyBender](EmilyBender),[GuyEmerson](GuyEmerson),Crysmann\]
+
+-   SIG: Grammar engineering environment on top of LKB FOSS \[Crysmann\]
