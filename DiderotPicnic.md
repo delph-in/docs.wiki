@@ -34,3 +34,5 @@ Jan: bread (1), dried fruit
 Berthold: Terrine de campagne, saucisson sec
 
 Bernd: bread(1), cheese
+
+[photos](http://www.dfki.de/~uschaefer/delph-in_2018/)
