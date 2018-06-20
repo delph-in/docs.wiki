@@ -92,8 +92,8 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
 -   SIG: Comparing and combining methods for mapping between strings and
     graphs \[[AlexanderKoller](AlexanderKoller)\]
 
--   Mini-tutorial offer: Deep learning for parsing and generation with
-    MRS or related representations \[JanBuys\]
+-   SIG: NL Generation from MRS-induced/deduced/reduced meaning
+    representations \[[WeiweiSun](WeiweiSun)\]
 
 -   SIG: How to teach grammar engineering
     \[[SanghounSong](SanghounSong)\]
@@ -115,6 +115,3 @@ University of Paris Diderot, bâtiment Olympe de Gouges, rooms 126 & 127.
     \[[EmilyBender](EmilyBender),[GuyEmerson](GuyEmerson)\]
 
 -   SIG: Grammar engineering environment on top of LKB FOSS \[Crysmann\]
-
--   SIG: NL Generation from MRS-induced/deduced/reduced meaning
-    representations \[[WeiweiSun](WeiweiSun)\]
