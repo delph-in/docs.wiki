@@ -79,4 +79,4 @@ list](http://lists.delph-in.net/) manager. If you click on a list, there
 is a link to the archive near the top of the page.
 
 There is also an [experimental stack-exchange style
-forum](http://discourse.delph-in.net).
+forum](http://discourse.delph-in.net), using the Discourse platform.
