@@ -192,3 +192,12 @@ the 2018 Summit.
 
 -   [Uli's photos from the
     picnic](https://erbonzo.smugmug.com/Sharing/DiderotPicnic/)
+
+-   David's photos:
+    [134437](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180619_134437.jpg),
+    [134440](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180619_134440.jpg),
+    [141553](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180619_141553.jpg),
+    [175420](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180620_175420.jpg),
+    [175424](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180620_175424.jpg),
+    [175432](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180620_175432.jpg),
+    [175450](http://users.sussex.ac.uk/~johnca/summit-2018/David-photos/IMG_20180620_175450.jpg)
