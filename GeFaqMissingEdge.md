@@ -19,7 +19,6 @@ nodes are there. That is, look for the lowest edge that you expect to
 find but don't. Now, find the edge(s) that you expect to be the
 daughter(s) of the missing edge and determine which rule (grammar rule
 or lexical rule) should be licensing the edge. Then, follow the
-directions for doing [interactive
-unification](/GeFaqInteractiveUnification).
+directions for doing [interactive unification](GeFaqInteractiveUnify).
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
