@@ -188,4 +188,5 @@ the 2018 Summit.
 # Photos
 
 [Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2018/)
-password: U-Diderot
+password: U-Diderot [Uli's photos from the
+picnic](https://erbonzo.smugmug.com/Sharing/DiderotPicnic/)
