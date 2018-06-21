@@ -217,8 +217,14 @@ scary?
 Dan/Guy: When you have to keep track of more than three things in the
 HOOK.
 
-Berthold: How about partial VP fronting? German example glossed as:
-Clean up have you the kitchen already could?
+Berthold: How about partial VP fronting?
+
+    Aufräumen hättest Du  die Küche   ja   auch schon   mal  können. 
+    clean.up  had     you the kitchen PART also already once could
+    `Could you have already cleaned up the kitchen?'
+
+\[deu,
+[source](https://books.google.fr/books?id=3z29CwAAQBAJ&pg=PA326&lpg=PA326&dq=ein+M%C3%A4rchen+erz%C3%A4hlen+Stefan+M%C3%BCller&source=bl&ots=-VscdtNaF9&sig=KbB7Z3wkm5PBDhNTmDp2wb7EzkQ&hl=en&sa=X&ved=0ahUKEwjvy46o-eTbAhWMOBQKHWmeBRkQ6AEIYzAQ#v=onepage&q=ein%20M%C3%A4rchen%20erz%C3%A4hlen%20Stefan%20M%C3%BCller&f=false)\]
 
 Guy: I don't think it's too problematic though, because the actual
 contentful verb goes on the slash list and take over its arguments.
