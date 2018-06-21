@@ -118,25 +118,25 @@ flight of steps. Enter the building through the glass doors near the
 terrace at the end of the green. Take the stairs (inside the building)
 to your left, go up one flight and through the green door.
 
-|                             |                                                                                                     |
-|:---------------------------:|:---------------------------------------------------------------------------------------------------:|
-|    **Thursday, 21 June**    |                                                                                                     |
-| 9:30-11:00 *SIG Session 1*  |                                                                                                     |
-|         9:30 in 126         |          Tutorial and Discussion: Deep learning for NLP, parsing and generation (Jan Buys)          |
-|         9:30 in 127         |                          How to teach grammar engineering (Sanghoun Song)                           |
-| 11:00-11:30 *Coffee Break*  |                                                                                                     |
-| 11:30-13:00 *SIG Session 2* |                                                                                                     |
-|        11:30 in 126         | Teaching old-school semantics to new people who are trying to reinvent semantics (Alexander Koller) |
-|        11:30 in 127         |        Use of DELPH-IN technology and resources for flexible dialogue systems (Bernd Kiefer)        |
-|     13:00-14:30 *Lunch*     |                                                                                                     |
-| 14:30-16:00 *SIG Session 3* |                                                                                                     |
-|        14:30 in 126         |         Unifying lexical resources (e.g. using WordNet or PARC's UL) (Alexandre Rademaker)          |
-|        14:30 in 127         |                              Constraining composition (Ann Copestake)                               |
-| 16:00-16:30 *Coffee Break*  |                                                                                                     |
-| 16:30-18:00 *SIG Session 4* |                                                                                                     |
-|        16:30 in 126         |      Comparing and combining methods for mapping between strings and graphs (Alexander Koller)      |
-|        16:30 in 127         |         Grammar engineering environment on top of LKB-FOS (Berthold Crysmann, John Carroll)         |
-|                             |                                                                                                     |
+|                             |                                                                                                                                  |
+|:---------------------------:|:--------------------------------------------------------------------------------------------------------------------------------:|
+|    **Thursday, 21 June**    |                                                                                                                                  |
+| 9:30-11:00 *SIG Session 1*  |                                                                                                                                  |
+|         9:30 in 126         |                        Tutorial and Discussion: Deep learning for NLP, parsing and generation (Jan Buys)                         |
+|         9:30 in 127         |                                         How to teach grammar engineering (Sanghoun Song)                                         |
+| 11:00-11:30 *Coffee Break*  |                                                                                                                                  |
+| 11:30-13:00 *SIG Session 2* |                                                                                                                                  |
+|        11:30 in 126         | [Teaching old-school semantics to new people who are trying to reinvent semantics](DiderotOldSchoolSemantics) (Alexander Koller) |
+|        11:30 in 127         |                      Use of DELPH-IN technology and resources for flexible dialogue systems (Bernd Kiefer)                       |
+|     13:00-14:30 *Lunch*     |                                                                                                                                  |
+| 14:30-16:00 *SIG Session 3* |                                                                                                                                  |
+|        14:30 in 126         |                        Unifying lexical resources (e.g. using WordNet or PARC's UL) (Alexandre Rademaker)                        |
+|        14:30 in 127         |                                             Constraining composition (Ann Copestake)                                             |
+| 16:00-16:30 *Coffee Break*  |                                                                                                                                  |
+| 16:30-18:00 *SIG Session 4* |                                                                                                                                  |
+|        16:30 in 126         |                    Comparing and combining methods for mapping between strings and graphs (Alexander Koller)                     |
+|        16:30 in 127         |                       Grammar engineering environment on top of LKB-FOS (Berthold Crysmann, John Carroll)                        |
+|                             |                                                                                                                                  |
 
 |                             |                                                                                                                                                               |
 |:---------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
