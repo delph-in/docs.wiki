@@ -163,9 +163,9 @@ state-of-the-art results (as of the time of writing).
 ## Robot Control
 
 -   Packard, W. 2014. UW-MRS: Leveraging a Deep Grammar for Robotic
-    Spatial Commands.\* In Proceedings of [SemEval](/SemEval)-2014.
-    Dublin, Ireland. [Paper
-    (pdf)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
+    Spatial Commands.\* In Proceedings of SemEval-2014. Dublin, Ireland.
+    [Paper (pdf)](http://www.aclweb.org/anthology/S14-2144) and
+    [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
 
 -   Hristov, Y, S. Penkov, A. Lascarides and S. Ramamoorthy (2017)
@@ -197,16 +197,16 @@ state-of-the-art results (as of the time of writing).
 ## Semantic Parsing
 
 -   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Dan
-    Flickinger, Jan Hajič, Angelina Ivanova, and Yi Zhang. 2014.
-    [SemEval](/SemEval) 2014 Task 8: Broad-Coverage Semantic Dependency
-    Parsing. [Paper (pdf)](http://aclweb.org/anthology/S14-2008) [Task
+    Flickinger, Jan Hajič, Angelina Ivanova, and Yi Zhang. 2014. SemEval
+    2014 Task 8: Broad-Coverage Semantic Dependency Parsing. [Paper
+    (pdf)](http://aclweb.org/anthology/S14-2008) [Task
     Website](http://alt.qcri.org/semeval2014/task8/)
 
 -   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Silvie
     Cinková, Dan Flickinger, Jan Hajič, and Zdeňka Urešová. 2015.
-    [SemEval](/SemEval) 2015 Task 18: Broad-Coverage Semantic Dependency
-    Parsing. [Paper (pdf)](http://www.aclweb.org/anthology/S15-2153)
-    [Task Website](http://alt.qcri.org/semeval2015/task18/)
+    SemEval 2015 Task 18: Broad-Coverage Semantic Dependency Parsing.
+    [Paper (pdf)](http://www.aclweb.org/anthology/S15-2153) [Task
+    Website](http://alt.qcri.org/semeval2015/task18/)
 
 -   Jan Buys and Phil Blunsom. 2017. Robust Incremental Neural Semantic
     Graph Parsing.\* In Proceedings of the 55th Annual Meeting of the
