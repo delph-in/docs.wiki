@@ -63,3 +63,8 @@
 -   [MRS in
     Applications](http://faculty.washington.edu/ebender/2014_575/),
     Emily Bender, UW, 2014
+
+## Grammar engineering in LFG
+
+-   [Grammar Engineering](http://web.stanford.edu/class/linguist187/),
+    Ron Kaplan, Martin Forst & Tracy Holloway King, Stanford, 2009
