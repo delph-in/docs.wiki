@@ -92,7 +92,7 @@
     and Dan Flickinger, HPSG 2017, Lexington, KY, July 7. (video
     available)
 
--   [English Resource Semantics](/ErgsTutorial) Dan Flickinger, Emily M.
+-   [English Resource Semantics](ErsTutorial) Dan Flickinger, Emily M.
     Bender and Woodley Packard, NAACL 2016, San Diego, CA, June 12.
     (video available)
 
