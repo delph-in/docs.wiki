@@ -32,7 +32,7 @@ state-of-the-art results (as of the time of writing).
     Proceedings of the 11th International Conference on Computational
     Semantics (IWCS). [Paper
     (pdf)](http://iwcs2015.github.io/static/proceedings/main/pdf/IWCS201501.pdf),
-    <https://ess.q-review.qmul.ac.uk/ess/echo/presentation/0f607ef9-19d6-4536-8e41-1cae7c7d3619>.
+    [Video](https://ess.q-review.qmul.ac.uk/ess/echo/presentation/0f607ef9-19d6-4536-8e41-1cae7c7d3619).
 
 ## Distributional Semantics
 
@@ -70,9 +70,22 @@ state-of-the-art results (as of the time of writing).
     Linguistics, Toulouse, France, pp. 98-105. [Paper
     (pdf)](http://www.aclweb.org/anthology/P01-1015)
 
+-   Matic Horvat and William Byrne. 2014. A Graph-Based Approach to
+    String Regeneration. In Proceedings of the Student Research Workshop
+    at the 14th Conference of the European Chapter of the Association
+    for Computational Linguistics (EACL), pages 85—95. [Paper
+    (pdf)](http://www.aclweb.org/anthology/E14-3010)
+
+-   Matic Horvat, Ann Copestake, and William Byrne. 2015. Hierarchical
+    Statistical Semantic Realization for Minimal Recursion Semantics. In
+    Proceedings of the 11th International Conference on Computational
+    Semantics (IWVS), pages 107–117. [Paper
+    (pdf)](http://www.aclweb.org/anthology/W15-0116)
+
 -   Ewa Muszyńska and Ann Copestake. 2017. Realization of long sentences
     using chunking. In Proceedings of the 10th International Conference
-    on Natural Language Generation (INLG).
+    on Natural Language Generation (INLG). [Paper
+    (pdf)](http://www.aclweb.org/anthology/W17-3533)
 
 ## Glossary Sentence Extraction
 
@@ -106,7 +119,13 @@ state-of-the-art results (as of the time of writing).
     quality-oriented machine translation: On linguistics and
     probabilities in MT. In Proceedings of 11th conference on
     theoretical and methodological issues in machine translation (p. 144
-    – 153). Skvde, Sweden.
+    – 153). Skvde, Sweden. [Paper
+    (pdf)](http://www.mt-archive.info/TMI-2007-Oepen.pdf)
+
+-   Matic Horvat. 2017. [Hierarchical statistical semantic translation
+    and
+    realization](http://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-913.pdf).
+    PhD thesis, University of Cambridge.
 
 ## MRS Alignment
 
