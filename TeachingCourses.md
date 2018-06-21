@@ -75,7 +75,7 @@
 
 -   [MRS in
     Applications](http://faculty.washington.edu/ebender/2016_575/),
-    Emily Bender, UW, 2014
+    Emily Bender, UW, 2016
 
 ## Grammar engineering in LFG
 
