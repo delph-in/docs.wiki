@@ -85,3 +85,22 @@
 -   [XLE Grammar Development Platform,
     Parser/Generator](http://ling.uni-konstanz.de/pages/home/butt/main/material/coling04-slides.pdf)
     Miriam Butt & Tracy Holloway King, Coling tutorial 2004
+
+== Tutorials ==
+
+-   [HPSG Introduction & Implementation](HpsgTutorial) Emily M. Bender
+    and Dan Flickinger, HPSG 2017, Lexington, KY, July 7. (video
+    available)
+
+-   [English Resource Semantics](/ErgsTutorial) Dan Flickinger, Emily M.
+    Bender and Woodley Packard, NAACL 2016, San Diego, CA, June 12.
+    (video available)
+
+-   [The LinGO Grammar Matrix: Rapid Grammar Development for Hypothesis
+    Testing](http://www.delph-in.net/matrix/HPSG2010.html) Emily M.
+    Bender and Antske Fokkens, HPSG 2010, Paris, July 7.
+
+-   [Grammar Customization with the LinGO Grammar
+    Matrix](http://www.delph-in.net/matrix/LREC2010.html) Emily M.
+    Bender, Antske Fokkens, and Safiyyah Saleem, LREC 2010, Valletta,
+    Malta, May 17.
