@@ -221,6 +221,13 @@ state-of-the-art results (as of the time of writing).
     Starsem 2014. [Paper
     (pdf)](http://aclweb.org/anthology/S/S14/S14-1003.pdf)
 
+## Substitution
+
+-   Aurélie Herbelot. 2009. Finding Word Substitutions Using a
+    Distributional Similarity Baseline and Immediate Context Overlap. In
+    Proceedings of the Student Session of EACL. [Paper
+    (pdf)](http://aurelieherbelot.net/resources/papers/eacl2009_word_substitutions.pdf)
+
 ## Summarisation
 
 -   Yimai Fang, Haoyue Zhu, Ewa Muszyńska, Alexander Kuhnle, & Simone
