@@ -63,6 +63,10 @@
     course](http://compling.hss.ntu.edu.sg/courses/hg4041/), Nanyang
     Technological University (similar to Emily's)
 
+-   [Tom Wasow and Dan Flickinger's
+    course](http://lingo.stanford.edu/courses/15/ling184/), Stanford
+    University
+
 ## Other courses using DELPH-IN technology
 
 -   [MRS in
