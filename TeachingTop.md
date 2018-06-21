@@ -13,7 +13,7 @@ Processing.
 
 -   For getting students set up with the LKB, consider using the
     [Ubuntu+LKB Virtual Box
-    appliance](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB)
+    appliance](https://wiki.ling.washington.edu/bin/view.cgi/Main/KnoppixLKB)
     from UW.
 
 -   The [Grammar Engineering FAQ](/GrammarEngineeringFaq) for grammar
