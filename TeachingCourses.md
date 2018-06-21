@@ -49,6 +49,10 @@
 -   Dan Flickinger and Stephan Oepen, [at ESSLLI
     2016](http://esslli2016.unibz.it/?page_id=244)
 
+-   [Copestake and
+    Flickinger (2000)](http://lrec.elra.info/proceedings/lrec2000/pdf/371.pdf) -
+    overview up till 2000
+
 ## Syntactic Theory
 
 -   [Emily Bender's course](http://courses.washington.edu/ling566),
