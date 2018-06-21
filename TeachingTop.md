@@ -5,7 +5,7 @@ Processing.
 
 -   [Courses](TeachingCourses)
 
--   [Topics for Projects](/TeachingTopicss)
+-   [Topics for Projects](/TeachingTopics)
 
 -   [Completed Theses](/TeachingTheses)
 
