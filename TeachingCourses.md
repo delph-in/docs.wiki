@@ -46,6 +46,9 @@
     [2008](http://lingo.stanford.edu/courses/08/ge/),
     [2009](http://lingo.stanford.edu/courses/09/ge/)
 
+-   Dan Flickinger and Stephan Oepen, [at ESSLLI
+    2016](http://esslli2016.unibz.it/?page_id=244)
+
 ## Syntactic Theory
 
 -   [Emily Bender's course](http://courses.washington.edu/ling566),
