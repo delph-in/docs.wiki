@@ -131,7 +131,7 @@ to your left, go up one flight and through the green door.
 |     13:00-14:30 *Lunch*     |                                                                                                                                  |
 | 14:30-16:00 *SIG Session 3* |                                                                                                                                  |
 |        14:30 in 126         |                        Unifying lexical resources (e.g. using WordNet or PARC's UL) (Alexandre Rademaker)                        |
-|        14:30 in 127         |                                             Constraining composition (Ann Copestake)                                             |
+|        14:30 in 127         |                            [Constraining composition](DiderotConstrainingComposition) (Ann Copestake)                            |
 | 16:00-16:30 *Coffee Break*  |                                                                                                                                  |
 | 16:30-18:00 *SIG Session 4* |                                                                                                                                  |
 |        16:30 in 126         |                    Comparing and combining methods for mapping between strings and graphs (Alexander Koller)                     |
