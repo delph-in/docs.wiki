@@ -143,7 +143,7 @@ to your left, go up one flight and through the green door.
 |     **Friday, 22 June**     |                                                                                                                                                               |
 | 9:30-11:00 *SIG Session 5*  |                                                                                                                                                               |
 |         9:30 in 126         | Tutorial: The ERG - how to use it and how to contribute to improving results with technical/scientific texts (Dan Flickinger; requester: Alexandre Rademaker) |
-|         9:30 in 127         |                                            Pragmatic reasoning in the Rational Speech Acts framework (Guy Emerson)                                            |
+|         9:30 in 127         |                             [Pragmatic reasoning in the Rational Speech Acts framework](DiderotRationalSpeechActs) (Guy Emerson)                              |
 | 11:00-11:30 *Coffee Break*  |                                                                                                                                                               |
 | 11:30-13:00 *SIG Session 6* |                                                                                                                                                               |
 |        11:30 in 126         |             Tutorial: HPSG grammar development starting from an existing grammar (Kristen Howell, Olga Zamaraeva; requester: Alexandre Rademaker)             |
