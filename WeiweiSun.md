@@ -2,7 +2,7 @@
 
 Email: &lt;ws@pku.edu.cn&gt;
 
-Please see www.icst.pku.edu.cn/lcwm/wsun
+www.icst.pku.edu.cn/lcwm/wsun
 
 ------------------------------------------------------------------------
 
