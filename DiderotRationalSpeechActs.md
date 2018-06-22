@@ -167,7 +167,8 @@ one:
 
 Angie: Reminds me of a game where one player has a VR set and can see
 part of the puzzles and the other ses the answers but not the puzzles,
-and they have to work together to solve. Game is "Don't stop talking."
+and they have to work together to solve. Game is "Keep talking and no
+one explodes."
 
 Guy: Also more work by Jacob Andreas:
 
