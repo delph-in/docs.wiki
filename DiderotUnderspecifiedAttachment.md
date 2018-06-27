@@ -1,7 +1,7 @@
 Berthold:
 
-    hat          in Labor er es blitzen   sehen
-    have.3sg.RPS in lab   he it flash.INF see.INF
+    hat          im     Labor er es blitzen   sehen
+    have.3sg.RPS in.the lab   he it flash.INF see.INF
 
     He has seen lightning in the lab
      -- lightning in the lab
@@ -33,15 +33,23 @@ Guy: Is that true with these German examples?
 
 Berthold:
 
-hat im Labor \[vom Garten aus\] er es blitzen sehen Has in the lab from
-the garden he it flashing seen
+    hat im     Labor [vom      Garten aus] er es blitzen sehen
+    has in.the lab   [from.the garden out] he it flash   see
+    'From the garden, he saw it flash in the lab'
 
 Each modifier can still attach to either verb, high attachment of one
 doesn't block low attachment of the other.
 
-Guy: What about erblicken --- is that the same kind of verb?
+Guy: What about "erblicken" --- is that the same kind of verb? With
+"sehen", we can't tell if it's an infinitive or a reduced participle
+(without "ge-").
 
-Berthold: No.
+Berthold: No, it's a very restricted class. But it includes "hören" --
+and it's "hören", not "hört". Called an "Ersatzinfinitiv" (replacement
+infinitive).
+
+    hat im     Labor er es klingen  hören
+    has in.the lab   he it ring.INF hear.INF
 
 Dan: *On Tuesday I thought John was going to win.* --- we currently need
 two different slash paths, can't underspecify. Does the same ambiguity
@@ -49,10 +57,10 @@ happen in German with fronted PPs.
 
 Berthold: Sure.
 
-Dan: And that's still independent of verb clusters, mittlefeld, etc.
+Dan: And that's still independent of verb clusters, mittelfeld, etc.
 
 Berthold: The explanatory account has a trace down by the lower verb,
-and you move things around in the mittlefeld. That's nasty because you
+and you move things around in the mittelfeld. That's nasty because you
 get two simultaneous movements. Can also get remnant movement: *Blitzen
 sehen hat er es im Labor*
 
@@ -60,7 +68,7 @@ Guy: To follow up on Dan's example, if the base version
 
 Dan: *When did you find out that Bill was going to the party?*
 
-Guy: But looking for an example where it's in the mittlefeld...
+Guy: But looking for an example where it's in the mittelfeld...
 
 Dan: I'm looking for a way to use the same underspecification in the
 fronted case.
@@ -112,8 +120,8 @@ Berthold: But you have types.
 Guy: To ground this in data... what if it were an argument of the lower
 verb instead of in Labor.
 
-    hat  den        Kindern  er es helfen   sehen
-    have the.PL.DAT child.PL he it help.INF see.INF
+    hat  den        Kindern      er es helfen   sehen
+    have the.PL.DAT child.PL.DAT he it help.INF see.INF
     `He saw it help the children.'
 
 so there's a very strong constraint that it has to be associated with
@@ -126,8 +134,8 @@ unification because that's all we've got. Are you putting it on the
 event?
 
 Emily: In the case of a complement, the constraint isn't on the event.
-It's becasue the one verb is looking for a complement, and the NP itself
-can't modifying anything. I think what Ann was saying is that in your
+It's because the one verb is looking for a complement, and the NP itself
+can't modify anything. I think what Ann was saying is that in your
 adverb case, it can get that whole list of targets, and only the events
 are possible resolutions.
 
@@ -250,13 +258,13 @@ walk?*
 Dan: Yes, there too. Used to have one modifying the other, but that's
 not what that means. Zero coodination rule cleans it up.
 
-Guy: 2018?
+Guy: 2018 version of the ERG?
 
 Dan: Yes. Paul Haley finally cornered me with some examples.
 
 Berthold: Fridge example reminds me of:
 
-    Sollen wir in Marz  noch    einen Termin      machen?
+    Sollen wir in März  noch    einen Termin      machen?
     shall  we  in March another one   appointment make?
 
 Dan: If we were going to adopt this underspecification, would we do it
@@ -282,7 +290,7 @@ based on earlier ones as something you accumulate as you go up the tree?
 Dan: The later attaching modifier can see the earlier attaching one
 being there and add a note relative to it.
 
-Ann: Then you need a catalan series number of constraints.
+Ann: Then you need a Catalan series number of constraints.
 
 Dan: Rarely looked at more than three...
 
@@ -307,7 +315,7 @@ Guy: Just leaving the modifiers underspecified?
 
 Emily: If so, then does the geometric solution come back into play.
 
-Ann: I remember there being a strong reason not to purse it.
+Ann: I remember there being a strong reason not to pursue it.
 
 Dan: Me too, but don't remember what it was.
 
@@ -365,8 +373,8 @@ complements as well in the TARGET list.
 Emily: But put requires that complement position, can't just say ---
 here's a thing something can attach to.
 
-Guy: *Put it in the fridge in the box* has more reading than *Find it in
-the ridge in the box* because of the zero coordination.
+Guy: *Put it in the fridge in the box* has one reading that *Find it in
+the fridge in the box* doesn't have, because of the zero coordination.
 
 Emily: That's not allowed?
 
@@ -411,7 +419,7 @@ structures and run a DMRS conversion machinery over the packed object.
 
 Dan: He does some miraculous things without unpacking.
 
-Ann: Don't need to manipulate, presumanbly it's just a change of
+Ann: Don't need to manipulate, presumably it's just a change of
 formalism.
 
 Emily/Dan: But the MRS isn't used in packing/is on the restrictor/would
