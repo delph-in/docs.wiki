@@ -136,8 +136,9 @@ necessitated by the constraints of our parsers. The formalism can allow
 discontinuous constituents ... we just never developed a parser that
 does. (Even though the generator can to a certain extent.)
 
-Guy: There's some work on higher dimensional trees. TAG & CCG class of
-languages can be reformulated in terms of 3 dimensional trees.
+Guy: As a concrete example of going beyond a CFG backbone, there's some
+work on higher-dimensional trees. TAG & CCG class of languages can be
+reformulated in terms of 3 dimensional trees.
 
 Dan: But CCG doesn't have much of a theory of constituents.
 
@@ -152,13 +153,13 @@ sensitive languages same thing over 3d trees. If we add unification...
 can see things in terms of a more expressive backbone instead of a CFG
 backbone.
 
-Dan: I can see that, it surely changes the grammarians task.
+Dan: I can see that, it surely changes the grammarian's task.
 
-Guy: Just saying this one way of achieving the goal.
+Guy: Just saying this is one way of achieving the goal.
 
 Ann: The more general point I would like to make is that I'm not sure
 that there's anything that would happen in terms of how discontinuous
-constituents show upwhich would absolutely worry me in terms of
+constituents show up which would absolutely worry me in terms of
 constraints on compositionality.
 
 Emily: It worries me as a syntactician because if I allow discontinuous
@@ -246,7 +247,7 @@ Antske: It works in Dutch.
 Berthold: It works with coherently constructing predicates (those that
 form verb clusters; not just modals but also many control verbs).
 
-Guy: Quirky case? ("helfen"'s ARG2 is dative, not accusative - dative
+Guy: Quirky case? ("helfen"'s ARG2 is dative, not accusative -- dative
 plural "-n" highlighted below).
 
     Helfen hättest    du  den        Kind-er-n       ja   auch schon   mal  können. 
