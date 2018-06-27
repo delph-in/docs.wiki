@@ -70,8 +70,8 @@ Emily: So externally *too tall* looks like *easy*, but internally
 there's more going on.
 
 Dan: Slight additional wrinkle: Can also put in a *for* phrase -- *That
-hamburger is too tall for Berndt to devour.* So *too* is actually
-putting in both the *for* and VP\[to\] onto the COMPS list. (Or it's a
+hamburger is too tall for Bernd to devour.* So *too* is actually putting
+in both the *for* and VP\[to\] onto the COMPS list. (Or it's a
 infinitival clause, underspecified between S and VP.)
 
 Emily: Other examples from the [Singapore
@@ -219,9 +219,9 @@ HOOK.
 
 Berthold: How about partial VP fronting?
 
-    Aufräumen hättest Du  die Küche   ja   auch schon   mal  können. 
+    Aufräumen hättest du  die Küche   ja   auch schon   mal  können. 
     clean.up  had     you the kitchen PART also already once could
-    `Could you have already cleaned up the kitchen?'
+    `You really could have cleaned up the kitchen by now'
 
 \[deu,
 [source](https://books.google.fr/books?id=3z29CwAAQBAJ&pg=PA326&lpg=PA326&dq=ein+M%C3%A4rchen+erz%C3%A4hlen+Stefan+M%C3%BCller&source=bl&ots=-VscdtNaF9&sig=KbB7Z3wkm5PBDhNTmDp2wb7EzkQ&hl=en&sa=X&ved=0ahUKEwjvy46o-eTbAhWMOBQKHWmeBRkQ6AEIYzAQ#v=onepage&q=ein%20M%C3%A4rchen%20erz%C3%A4hlen%20Stefan%20M%C3%BCller&f=false)\]
@@ -245,6 +245,17 @@ Antske: It works in Dutch.
 
 Berthold: It works with coherently constructing predicates (those that
 form verb clusters; not just modals but also many control verbs).
+
+Guy: Quirky case? ("helfen"'s ARG2 is dative, not accusative).
+
+    Helfen hättest du  den        Kind-er-n       ja   auch schon   mal  können. 
+    help   had     you the.DAT.PL child-PL-DAT.PL PART also already once could
+    `You really could have helped the children by now'
+
+Berthold: Sure!
+
+Guy: I take my comment back -- too much depends on the verb to build a
+structure without it.
 
 Ann: Back to *easy* adjectives --- do you think the current analysis is
 algebra compliant?
