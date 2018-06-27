@@ -209,7 +209,7 @@ is probably only partial, and additional links are welcome.
         Discussion following up on Ann's presentation [Revisiting
         Compositionality](http://www.delph-in.net/2016/compositionality.pdf)
 
--   Form the [Oslo Summit](OsloSchedule), August 2017
+-   From the [Oslo Summit](OsloSchedule), August 2017
 
     -   [OsloScopalNonScopal](OsloScopalNonScopal): What is the
         difference between scopal and non-scopal modifiers, and how do
@@ -227,3 +227,16 @@ is probably only partial, and additional links are welcome.
 
     -   [SynSem/Activities/PolymorphicVariadicPredicates](SynSem_Activities_PolymorphicVariadicPredicates)
         (April 2018)
+
+-   From the [Diderot Summit](DiderotSchedule), June 2018
+
+    -   [Scope of Temporal
+        Modifiers](http://users.sussex.ac.uk/~johnca/summit-2018/scope.pdf):
+        Quantifiers allow PP adverbials to scope above scopal modifiers
+
+    -   [DiderotConstrainingComposition](DiderotConstrainingComposition):
+        What constructions would push the limits of the composition
+        algebra?
+
+    -   [DiderotUnderspecifiedAttachment](DiderotUnderspecifiedAttachment):
+        Should we underspecify PP attachment, and if so, how?
