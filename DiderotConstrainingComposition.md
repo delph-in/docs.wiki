@@ -219,8 +219,8 @@ HOOK.
 
 Berthold: How about partial VP fronting?
 
-    Aufräumen hättest du  die Küche   ja   auch schon   mal  können. 
-    clean.up  had     you the kitchen PART also already once could
+    Aufräumen hättest    du  die Küche   ja   auch schon   mal  können. 
+    clean.up  would.have you the kitchen PART also already once can
     `You really could have cleaned up the kitchen by now'
 
 \[deu,
@@ -246,10 +246,11 @@ Antske: It works in Dutch.
 Berthold: It works with coherently constructing predicates (those that
 form verb clusters; not just modals but also many control verbs).
 
-Guy: Quirky case? ("helfen"'s ARG2 is dative, not accusative).
+Guy: Quirky case? ("helfen"'s ARG2 is dative, not accusative - dative
+plural "-n" highlighted below).
 
-    Helfen hättest du  den        Kind-er-n       ja   auch schon   mal  können. 
-    help   had     you the.DAT.PL child-PL-DAT.PL PART also already once could
+    Helfen hättest    du  den        Kind-er-n       ja   auch schon   mal  können. 
+    help   would.have you the.DAT.PL child-PL-DAT.PL PART also already once can
     `You really could have helped the children by now'
 
 Berthold: Sure!
