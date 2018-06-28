@@ -1,4 +1,156 @@
-\[FIXME --- put in summary of initial motivation\]
+Summary: The current representation of questions has two parts -- a
+sentence force feature on the verb's event \[SF: ques\], and a
+wh-quantifier (for wh-questions). However, if there is an embedded
+clause, there are two verbal events. Either of these may be a question,
+and either may have wh-constituents, but there is nothing in the MRS
+that directly linking the wh-quantifiers to the correct verbal event.
+This linking could perhaps be done using ICONS, from the question event
+to the wh-individual.
+
+A previous discussion brought up cases with questionably-grammatical
+gaps inside embedded clauses:
+
+-   Do you know who Kim saw?
+-   ? Who do you know whether Kim saw?
+
+Supposing the latter sentence is grammatical, there is no difference in
+the MRS between the two. The first is a polar question embedding a
+wh-question, and the second is a wh-question embedding a polar question
+(with the wh-constituent from the embedded clause). I prefer the
+sentence with a resumptive pronoun, although this is also questionably
+grammatical. It sounds better with some context:
+
+**SCENE 1**
+
+A: As you know, Kim has been accused of financial fraud. I need to know
+all the people she saw yesterday.  
+B: Okay.  
+A: Did she see Sandy?  
+B: I think so.  
+A: But you're not certain?  
+B: No, not completely.  
+A: What about Alex?  
+B: Probably not.  
+A: But you're also not certain?  
+B: No.  
+A: Okay, so who do you know for certain whether Kim saw them?  
+
+To avoid extracting a wh-constituent from the embedded clause, we can
+use echo questions, so the wh-constituents are not fronted. It's also
+possible to echo what was already a question. To start with a simple
+example:
+
+**SCENE 2**
+
+A: Good afternoon, I need to ask you a few questions.  
+C: Okay, but please speak up, because I'm hard of hearing.  
+A: Do you know Kim?  
+C: Do I know \*who\*?  
+A: Kim.  
+C: Oh, yes, of course. I know everyone who works here. In fact, I've
+been working here since...  
+A: Okay, that's enough.  
+C: Sorry, carry on with your questions.  
+A: Who did Kim see yesterday?  
+C: Who did \*who\* see yesterday?  
+
+Scene 2 was not presented at the discussion, but a request was made for
+simple examples of echo-questioning a question.
+
+**SCENE 3**
+
+D: Right, I've got a list of everyone Kim saw yesterday.  
+A: Okay, but I've been getting conflicting reports.  
+D: Well, this is what I've been told.  
+A: So who told you who Kim saw?  
+D: Well, Jimmy told me that Kim saw Alice and Bob.  
+A: At least he's being consistent.  
+D: And Jinny told me that Kim saw Alison and Bobby.  
+A: That's new. Did you get to speak to the rest of Jinny's team?  
+D: Yeah.  
+A: Okay, so who did Jenny say Kim saw?  
+D: Wait, who did \*who\* say Kim saw?  
+
+Technically speaking, in this particular example, we could look at the
+SF of the embedded clause, and deduce in the second case that it's a
+proposition, so both of the which\_q's must belong to the matrix clause.
+If the embedded clause is also a question, this approach won't work.
+
+**SCENE 4**
+
+Kim's associates Kimi and Kami are now also under investigation.
+
+A: Any new information?  
+D: Yes, Sandy told me who saw Alice.  
+A: Wait, Sandy told you who saw \*who\*?  
+D: Alice. Not Alison, who doesn't seem to be involved. Sandy said Kim
+and Kami saw Alice.  
+A: Okay.  
+D: Sandy also said who Kimi saw.  
+A: Sorry, Sandy said who \*who\* saw?  
+
+Scene 4 was not presented at the discussion, but similar examples were
+given. The additional context makes the intended readings clearer. The
+contrast is between:
+
+(1a) Sandy said who saw Alice.  
+(1b) Sandy said who saw \*who\*?  
+(2a) Sandy said who Kim saw.  
+(2b) Sandy said who \*who\* saw?  
+
+In (1b) and (2b), both clauses are wh-questions, and there are two
+which\_q's, but we don't know which which is which.
+
+Unfortunately, such echo questions are not reliably parsed by the ERG.
+With the 1214 grammar, (1b) parses. During the discussion, I mistakenly
+said that (1b) parses with the correct reading. However, I think this is
+actually an polar question (an intonation question), based on a
+proposition with both wh-constituents in the embedded clause, as shown
+in (3a). The questions (3b) and (3c) are equivalent.
+
+(3a) Sandy said who saw who.  
+(3b) Sandy said who saw who?  
+(3c) Did Sandy say who saw who?  
+
+To see that echo-wh-constituents in embedded clauses don't parse, we can
+look at the simpler case below. (4b) and (4c) don't parse with the
+intended reading.
+
+(4a) Sandy said Kim saw Alice.  
+(4b) Sandy said \*who\* saw Alice?  
+(4c) Sandy said Kim saw \*who\*?  
+
+Supposing that the ERG should be extended to allow echo questions with
+embedded clauses, we need to extend the MRSs to distinguish between
+(1b), (2b), (3b/c). This could perhaps be done using ICONS -- we could
+add a link from the event variable with \[SF: ques\] to the instance
+variable quantified by the which\_q. In each of (1b), (2b), (3b/c),
+there would be two such links.
+
+This would roughly match what Ginzburg and Sag propose in "Interrogative
+Investigations". Their semantics has two features: PROP, whose value is
+a proposition; and PARAMS, whose value is a set of parameters, one for
+each wh-constituent. A polar question has an empty PARAMS set. With the
+above proposal, ICONS would take over the role of PARAMS.
+
+\[An afterthought while typing up these notes -- arguably,
+echo-questions should be treated differently from normal wh-questions.
+For example:
+
+(5a) Who is here?  
+(5b) Kim, Sandy, and Alice.  
+
+(6a) Is Kim here?  
+(6b) Is \*who\* here?  
+(6c) Kim.  
+(6d) Yes.  
+
+The answer to (5a) is a list of people, as shown in (5b). However, the
+answer to (6b) is a single person, as shown in (6c) -- having clarified
+the original question (6a), the answer (6d) can be given. Should check
+how Ginzburg and Sag deal with this distinction.\]
+
+------------------------------------------------------------------------
 
 oe: What does it mean for an eventuality to be \[ SF ques \]?
 
