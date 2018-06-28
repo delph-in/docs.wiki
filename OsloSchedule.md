@@ -118,18 +118,18 @@ gchat) us so we can let you in: Francis +1-206-981-9575 or Luis +351 925
 
 # Thursday and Friday: Sub-Group Meetings
 
-|                                                                                                               |     |
-|:-------------------------------------------------------------------------------------------------------------:|:---:|
-|                                            **Thursday, 10 August**                                            |     |
-|                                     9:00-15:00 *Special Interest Groups*                                      |     |
-| 9:00-10:30 SIG session 3: [Rep of Qs](OsloQuestionRepresentation) (orange), [ShapeWorld](/ShapeWorld) (black) |     |
-|                                              10:30-11:00 *break*                                              |     |
-|                       11:00-12:30 SIG session 4: Doc party (orange), Efficiency (black)                       |     |
-|                                              12:30-13:30 *lunch*                                              |     |
-|                       13:30-15:00 SIG session 5: FFTB models (orange), EDS/DMRS (black)                       |     |
-|                                    15:00-19:00 [Excursion](OsloExcursion)                                     |     |
-|                                               19:30- *Banquet*                                                |     |
-|                                                                                                               |     |
+|                                                                                                                          |     |
+|:------------------------------------------------------------------------------------------------------------------------:|:---:|
+|                                                 **Thursday, 10 August**                                                  |     |
+|                                           9:00-15:00 *Special Interest Groups*                                           |     |
+| 9:00-10:30 SIG session 3: [Rep of Qs](OsloQuestionRepresentation) (orange), [ShapeWorld](MultilingualShapeworld) (black) |     |
+|                                                   10:30-11:00 *break*                                                    |     |
+|                            11:00-12:30 SIG session 4: Doc party (orange), Efficiency (black)                             |     |
+|                                                   12:30-13:30 *lunch*                                                    |     |
+|                            13:30-15:00 SIG session 5: FFTB models (orange), EDS/DMRS (black)                             |     |
+|                                          15:00-19:00 [Excursion](OsloExcursion)                                          |     |
+|                                                     19:30- *Banquet*                                                     |     |
+|                                                                                                                          |     |
 
 |                                                                                |     |     |     |
 |:------------------------------------------------------------------------------:|:---:|-----|-----|
@@ -151,13 +151,13 @@ magic. To make that remotely possible, please abstain from trying to
 attend more than *six* sub-groups.
 
 -   LAD: The clitic or non-clitic nature of the copula in Kazakh
-    (Angelina [McMillan](/McMillan)-Major and Mike Haeger)
+    (Angelina McMillan-Major and Mike Haeger)
 
 -   LAD: Identifying modifiers with heads across intervening material
     (David Inman)
 
--   Demo/Tutorial: Training [MaxEnt](/MaxEnt) models on full forest
-    treebanks (Woodley Packard)
+-   Demo/Tutorial: Training MaxEnt models on full forest treebanks
+    (Woodley Packard)
 
 -   Demo/Tutorial: pyDelphin and GTest (Michael Goodman)
 
@@ -166,7 +166,8 @@ attend more than *six* sub-groups.
 
 -   Discussion: EDS and DMRS (Michael Goodman)
 
--   Discussion: Representation of questions (Guy Emerson)
+-   Discussion: [Representation of
+    questions](OsloQuestionRepresentation) (Guy Emerson)
 
 -   Discussion: Machine translation (Francis Bond, Michael Goodman)
 
