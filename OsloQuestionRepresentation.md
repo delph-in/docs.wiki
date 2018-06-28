@@ -199,22 +199,24 @@ Emily: But the echo question ones also go on the params list, they just
 belong to the list associated with the top-most EP (e associated to ARG0
 of EP with LTOP).
 
-oe: *Did Kim say who saw who?* -- I thought that the params list would
+oe: *Did Sandy say who saw who?* -- I thought that the params list would
 be empty, because we're not asking anything other than yes or no. But
 now I see that one flat params list doesn't do it. So we need something
 like binary relations ... like what's on ICONS.
 
 Emily: Trying to get away from echo questions, working on constructing
-data from Mandarin:
+data from Mandarin, because wh-constituents are in situ, rather than
+fronted as in English:
 
-    Kim 说    谁     看   了  谁    吗
-    Kim shuo1 shei2 kan4 le  shei2 ma
-    Kim say   who   see  PRF who   Q
+    Sandy 说    谁     看   了  谁    吗
+    Sandy shuo1 shei2 kan4 le  shei2 ma
+    Sandy say   who   see  PRF who   Q
 
-With *ma* -- only means 'Did Kim say who saw who?'
+With *ma* -- only means 'Did Sandy say who saw who?' \[cf. (3b/c)\]
 
-Without *ma* -- ambiguous: 'Who did Kim say \_ saw who?' or 'Who did Kim
-say who saw \_?' or 'Kim said who saw who'
+Without *ma* -- ambiguous: 'Who did Sandy say \_ saw who?' \[cf. (2b)\]
+or 'Who did Sandy say who saw \_?' \[cf. (1b)\] or 'Sandy said who saw
+who' \[cf. (3a)\]
 
 Guy: So it's a strength of the current analysis for Mandarin that it's
 all underspecified?
@@ -222,7 +224,7 @@ all underspecified?
 Emily: No, because we need to be able to model the fact that with the
 *ma* the wh words must stay low. If we don't indicate somehow that the
 wh params only attach low, we've lost information that the grammar
-should give us information.
+should give us.
 
 Emily/oe summary: When we got rid of messages, we lost the place to
 store the parameters as associated to a particular
@@ -234,14 +236,15 @@ oe: So what about scopal modification then? If we pick the event of the
 main verb, we've made a commitment.
 
 Guy: G&S say that aren't scopally active ... but still somewhat? *Who
-read every book?* is absoultely ambiguous.
+read every book?* is absolutely ambiguous.
 
 Guy/oe/Glenn: The things we need to worry about are scopal modifiers:
 negation, probably.
 
 Guy: *Who didn't leave* isn't ambiguous --- so maybe it's fine to take
 the event variable of the main verb. G&S might have a story about *Who
-read every book?* that is other than ordinary scope ambiguity.
+read every book?* that is other than ordinary scope ambiguity (cf.
+collective/distributive readings).
 
 Woodley: How does attaching to a particular event variable say anything
 about scope?
