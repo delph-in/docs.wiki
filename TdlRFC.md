@@ -145,3 +145,11 @@ included in the syntax description?
 
     For that matter, are comments allowed anywhere that whitespace is
     (except maybe letter-sets and lex-rule affix patterns)?
+
+## Discussions
+
+-   [ParisDefeasibleConstraints](ParisDefeasibleConstraints)
+
+-   [StanfordDefaults](StanfordDefaults)
+
+-   [(Diff)List Appends in TDL](http://www.delph-in.net/2017/append.pdf)
