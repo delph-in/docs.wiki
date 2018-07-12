@@ -69,7 +69,7 @@ TDL types allow a doc string:
   28 FeatureTerm  := LBrack AttrVals? RBrack
   29 AttrVals     := AttrVal ( Comma AttrVal )*
   30 AttrVal      := Attribute ( Dot Attribute )* Conjunction
-  31 Attribute    := Identifier
+  31 Attribute    := Identifier Spacing
   32 DiffList     := DLOpen Conjunctions? DLClose
   33 ConsList     := CLOpen ( Conjunctions ConsEnd? )? CLClose
   34 ConsEnd      := Comma Ellipsis | Dot Conjunction
@@ -86,9 +86,9 @@ TDL types allow a doc string:
   45 LetterSet    := /([^)\\]|\\.)+/
   46 Affix        := AffixClass AffixPattern+ Spacing
   47 AffixClass   := "%prefix" | "%suffix"
-  48 AffixPattern := Space? "(" AffixSubPat Space AffixSubPat ")"
-  49 AffixSubPat  := LetterSetVar | WildCardVar | AffixNull | AffixChar
-  50 AffixNull    := "*"
+  48 AffixPattern := Space? "(" ( NullChar | CharList ) Space CharList ")"
+  49 CharList     := ( LetterSetVar | WildCardVar | AffixChar )+
+  50 NullChar     := "*"
   51 AffixChar    := /([^!?\s*\\]|\\[^ ])+/
   52 
   53 # Whitespace and Comments
