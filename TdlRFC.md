@@ -203,7 +203,7 @@ Example:
       [ ... ].
 
     type2 := supertype1 &
-      """what about this?***
+      """what about this?"""
       [ ... ] & supertype2.
 
 This is not hard to implement. If it only needs to appear after \*a\*
