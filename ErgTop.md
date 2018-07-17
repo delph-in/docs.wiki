@@ -27,8 +27,8 @@ interface to it for parsing or generation:
 
 -   [Tokenization Assumptions](ErgTokenization)
 
--   [The Redwoods Treebank](http://moin.delph-in.net/RedwoodsTop) Many
-    sentences parsed with the ERG.
+-   [The Redwoods Treebank](RedwoodsTop) Many sentences parsed with the
+    ERG.
 
 # Sample Applications
 
