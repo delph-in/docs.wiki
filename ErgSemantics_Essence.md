@@ -50,7 +50,7 @@ comparatives):
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" />
 
-In this example, the instance variable *x<sub>5</sub>* (highlighted in
+In this example, the instance variable *x<sub>6</sub>* (highlighted in
 red) is the first argument of both the (semantics of the) attribute
 adjective *cheerful*, the subject control predicate *try*, and both
 predications corresponding to the coordinated verb phrase.
