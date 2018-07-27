@@ -34,7 +34,7 @@ following pages:
     information and the downloadable.
 
 -   [libtsdb and art](http://sweaglesw.org/linguistics/libtsdb/) can be
-    used to process [TSDB](/%5Bhttp%3A//moin.delph-in.net/ItsdbTop)
+    used to process [TSDB](/%5Bhttp%3A//moin.delph-in.net/TsdbTop)
     profiles with ACE.
 
 Read-only public SVN access to the ACE source code is available to
