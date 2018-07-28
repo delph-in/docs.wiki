@@ -1,7 +1,7 @@
 *What were you looking for?*
 
-Francis: Enlightenment ... don't remmeber. Has been a long time.
-Arg/adjunct disinction? What guidlines you used to make it.
+Francis: Enlightenment ... don't remember. Has been a long time.
+Arg/adjunct distinction? What guidelines you used to make it.
 
 *Did you find it?*
 
