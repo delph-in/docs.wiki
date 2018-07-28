@@ -53,7 +53,7 @@ from 9:00 onwards.
 |             16:00-16:30 *Coffee Break*             |                                                                                                                                                                                                                             |
 |  16:30-18:00 *Plenary Session 8 -- Chair: Bernd*   |                                                                                                                                                                                                                             |
 |                    16:30-16:50                     | [Raising/control safari: How the ERG's inventory compares to what's studied in the theoretical literature](http://users.sussex.ac.uk/~johnca/summit-2018/raising-control-safari.pdf) (Emily Bender & Dan Flickinger: 10+10) |
-|                    16:50-18:00                     |                        [Discussion: ERG Semantic Documentation (ESD) focus group](http://users.sussex.ac.uk/~johnca/summit-2018/ESD-focus-group.pdf) (Dan Flickinger, Stephan Oepen & Emily Bender)                         |
+|                    16:50-18:00                     |         [Discussion: ERG Semantic Documentation (ESD) focus group](http://users.sussex.ac.uk/~johnca/summit-2018/ESD-focus-group.pdf) (Dan Flickinger, Stephan Oepen & Emily Bender) [notes](DiderotEsdFocusGroup)          |
 |                                                    |                                                                                                                                                                                                                             |
 
 <table>
