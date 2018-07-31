@@ -1,6 +1,3 @@
-acl
-[EmilyBender](EmilyBender),[DanFlickinger](DanFlickinger),[StephanOepen](StephanOepen),[AnnCopestake](AnnCopestake),WoodleyPackard:read,write,admin
-
 # Data/Software Companion for Layers of Interpretation: On Grammar and Compositionality
 
 *Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard and
