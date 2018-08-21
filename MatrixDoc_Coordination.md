@@ -106,6 +106,23 @@ coordination strategy for it to work.
 The feature resolution section allows you to add full feature
 resolution-style rule sets to a coordination strategy.
 
+### Adding a Feature Resolution Rule Set
+
+### Special Feature Resolution Values
+
+#### "The same": Identify two or more values
+
+#### "Any": An underspecified value
+
+#### "Any non-matching value in that list"
+
+Some languages have feature resolution patterns that define a "default"
+value for non-matching conjuncts. In this case, define a list of feature
+values (select the full list of possible mismatched values) using the
+drop-down list under Child 1. Then, select "Any non-matching value in
+that list" for Child 2. Define the "default" value by selecting a
+feature value under Parent. (example image/example from a language??)
+
 ## Feature Resolution Tips
 
 Some descriptive grammars do not include very much information about how
@@ -131,6 +148,14 @@ top-level node of the coordinated phrase will also have the matching
 case value.
 
 ## Distinguished Conjunct
+
+Compared to a feature resolution pattern, distinguished conjunct
+patterns are relatively simple to define.
+
+Click the "Add a distinguished conjunct pattern" button, then select one
+of the radio button options: "First," "Last," or "Closest Conjunct."
+
+(image here)
 
 ## Attaching an Agreement Pattern to a Coordination Strategy
 
