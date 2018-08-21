@@ -2,7 +2,14 @@
 
 # Introduction
 
-# Options
+While the coordination library is optional (you can create a grammar
+without using it), if your language has AND-style coordination of any
+constituent type it is a good idea to have it in the grammar from the
+beginning. Coordination interacts with many different phenomena, and so
+building your analyses of the various phenomena with coordination in the
+mix from the start is a good idea.
+
+# Coordination Strategy Options
 
 -   \[ This documentation is under construction. When it is more
     complete, this section should describe the effects of the various
@@ -10,16 +17,7 @@
     grammar. It is also a good place for tips on how to get the most
     from the library. \]
 
-## Tips
-
-While this library is optional (you can create a grammar without using
-it), if your language has AND-style coordination of any constituent type
-it is a good idea to have it in the grammar from the beginning.
-Coordination interacts with many different phenomena, and so building
-your analyses of the various phenomena with coordination in the mix from
-the start is a good idea.
-
-# Analyses
+# Coordination Strategy Analyses
 
 -   \[ This documentation is under construction. When it is more
     complete, this section should describe the analyses that are
@@ -55,10 +53,6 @@ The analyses implemented in this library are partially described in
     complete, this section should describe any modifications to or
     enhancements of this library that are either in progress or planned.
     \]
-
-While no future work is currently planned, feature value resolution
-would be an interesting addition, and likely a good MA/MS-thesis sized
-project.
 
 # References
 
