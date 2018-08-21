@@ -62,12 +62,17 @@ The analyses implemented in this library are partially described in
 
 # Agreement Features in Coordinated Phrases
 
+The following sections describe the additions to the Matrix that account
+for how agreement features work in coordinated phrases.
+
 # Agreement Pattern Options
 
-This section will describe the additions to the Matrix that account for
-how agreement features work in coordinated phrases. Generally, the
-agreement features of a coordinated phrase are decided one of two ways:
-feature resolution and distinguished (or closest) conjunct.
+Generally, the agreement features of a coordinated phrase are decided
+one of two ways: feature resolution and distinguished (or closest)
+conjunct. The term "agreement pattern" is used throughout these
+[MatrixDoc](/MatrixDoc) pages, as well as on the Coordination page, as
+an overarching term for the feature resolution and distinguished
+conjunct patterns defined on the page.
 
 In feature resolution, the grammar follows fairly predictable logic
 and/or sets of rules (e.g. "whenever a noun phrase includes a masculine
@@ -89,7 +94,7 @@ conjunct to the verb.
 
 # Agreement Pattern Analyses
 
-This section will describe the various options and typical paths for
+This section describes the various options and typical paths for
 defining how agreement features work in coordinated phrases.
 
 Once you have defined at least one agreement pattern, you may associate
@@ -126,6 +131,21 @@ top-level node of the coordinated phrase will also have the matching
 case value.
 
 ## Distinguished Conjunct
+
+## Attaching an Agreement Pattern to a Coordination Strategy
+
+As mentioned above, an agreement pattern must be "attached" to a
+coordination strategy. Coordination strategies are underspecified for
+agreement features by default. A coordination strategy with an
+associated agreement pattern will, when customized, allow only the
+feature combinations described in the agreement pattern.
+
+Note that it is possible to attach multiple agreement patterns to a
+coordination strategy.
+
+### Typical Path
+
+### "All Arguments" vs. "Subject/Object Only"
 
 # Upcoming Work
 
