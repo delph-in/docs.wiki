@@ -9,6 +9,19 @@ beginning. Coordination interacts with many different phenomena, and so
 building your analyses of the various phenomena with coordination in the
 mix from the start is a good idea.
 
+Generally, the Grammar Matrix Coordination customization page is divided
+into two pieces. The coordination library enables users to add
+coordination strategies to their grammars ("Add a Coordination
+Strategy"). Additionally, users may describe how agreement features
+(like person, number, and gender) work in coordinated phrases in the
+language they are describing.
+
+Descriptive grammars frequently describe coordination strategies, and
+somewhat less frequently describe how agreement features work within
+those coordination strategies. It may make sense to add a coordination
+strategy without also describing how agreement works in that language's
+coordinated phrases.
+
 # Coordination Strategy Options
 
 -   \[ This documentation is under construction. When it is more
@@ -46,6 +59,12 @@ based on the value of these features on the coordinands).
 The analyses implemented in this library are partially described in
 [Drellishak and Bender
 2005](http://cslipublications.stanford.edu/HPSG/6/drellishak-bender.pdf).
+
+# Agreement Features in Coordinated Phrases
+
+# Agreement Pattern Options
+
+# Agreement Pattern Analyses
 
 # Upcoming Work
 
