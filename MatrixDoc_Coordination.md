@@ -64,7 +64,41 @@ The analyses implemented in this library are partially described in
 
 # Agreement Pattern Options
 
+This section will describe the additions to the Matrix that account for
+how agreement features work in coordinated phrases. Generally, the
+agreement features of a coordinated phrase are decided one of two ways:
+feature resolution and distinguished (or closest) conjunct.
+
+In feature resolution, the grammar follows fairly predictable logic
+and/or sets of rules (e.g. "whenever a noun phrase includes a masculine
+conjunct, the gender of the entire phrase will be masculine", "all
+coordinated phrases are plural", "any noun phrase including a 1st person
+element is also 1st person") to derive the features to use for the
+entire coordinated phrase.
+
+In distinguished conjunct patterns, a single conjunct in a predictable
+position (first, last, or closest to the verb) decides the features used
+by a word agreeing with the coordinated phrase. No matter how long or
+what other elements the phrase contains, the agreement features are
+always decided by the first conjunct, last conjunct, or the closest
+conjunct to the verb.
+
+## Feature Resolution
+
+## Distinguished Conjunct
+
 # Agreement Pattern Analyses
+
+This section will describe the various options and typical paths for
+defining how agreement features work in coordinated phrases.
+
+After defining at least one agreement pattern, you may associate it with
+any coordination strategy. In fact, you must link it with a coordination
+strategy for it to work.
+
+## Feature Resolution
+
+## Distinguished Conjunct
 
 # Upcoming Work
 
