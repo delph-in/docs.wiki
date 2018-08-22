@@ -130,13 +130,14 @@ rules for person values, for example, can easily result in a dozen
 rules. Unfortunately, you must list these out yourself, making sure not
 to duplicate or leave out any combinations.
 
-Some things to remember: \* The "Any" value can be used to underspecify
-a feature value. This allows any feature value to fill that slot.
+Some things to remember:
 
-\* The "direction" of the rules does matter. For example, if you define
-a rule that a value "f" Child 1 and "any" Child 2 result in an "f"
-Parent, the Matrix will not create a rule for you with an "any" Child 1,
-"f" Child 2, and "f" Parent.
+-   The "Any" value can be used to underspecify a feature value. This
+    allows any feature value to fill that slot.
+-   The "direction" of the rules does matter. For example, if you define
+    a rule that a value "f" Child 1 and "any" Child 2 result in an "f"
+    Parent, the Matrix will not create a rule for you with an "any"
+    Child 1, "f" Child 2, and "f" Parent.
 
 #### First example: all coordinated phrases are plural
 
