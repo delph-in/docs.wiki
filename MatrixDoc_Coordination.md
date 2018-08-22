@@ -106,6 +106,11 @@ coordination strategy for it to work.
 The feature resolution section allows you to add full feature
 resolution-style rule sets to a coordination strategy.
 
+Optionally, you may define a name for each feature resolution pattern.
+The "name" is a label (e.g. "case\_only", "full", "resolution",
+"experimental") that will make the pattern easy to find when attaching
+it to a coordination strategy.
+
 ### Adding a Feature Resolution Rule Set
 
 ### Special Feature Resolution Values
@@ -178,6 +183,10 @@ patterns are relatively simple to define.
 
 Click the "Add a distinguished conjunct pattern" button, then select one
 of the radio button options: "First," "Last," or "Closest Conjunct."
+
+Optionally, you may define a name for the pattern. This is simply a
+label that will make the pattern easy to find when attaching it to a
+coordination strategy.
 
 ## Attaching an Agreement Pattern to a Coordination Strategy
 
