@@ -148,7 +148,11 @@ In some languages, there are two grammatical genders, e.g. "m" and "f",
 and any coordinated phrase including one value will always be that
 value. You can define this pattern using three rules:
 
-"any" & "f" = "f" "f" & "m" = "f" "m" & "m" = "m"
+"any" & "f" = "f"
+
+"f" & "m" = "f"
+
+"m" & "m" = "m"
 
 This covers all the possible combinations of the two values, without
 duplicating or skipping any.
@@ -161,11 +165,21 @@ If you want any phrase that includes a 1st person conjunct to resolve to
 1st person, you could follow the general pattern for defining a
 grammatical gender hierarchy:
 
-"any" & "1st" = "1st" "1st" & "2nd" = "1st" "1st" & "3rd" = "1st"
+"any" & "1st" = "1st"
+
+"1st" & "2nd" = "1st"
+
+"1st" & "3rd" = "1st"
 
 For subsequent person values, if the language used 1st, 2nd, and 3rd
 person, with no inclusive or exclusive values, you could continue like
-this: "2nd" & "3rd" = "2nd" "3rd" & "2nd" = "2nd" "3rd" & "3rd" = "3rd"
+this:
+
+"2nd" & "3rd" = "2nd"
+
+"3rd" & "2nd" = "2nd"
+
+"3rd" & "3rd" = "3rd"
 
 ### Special Feature Resolution Values
 
