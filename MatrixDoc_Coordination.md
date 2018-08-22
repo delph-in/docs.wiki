@@ -113,6 +113,60 @@ it to a coordination strategy.
 
 ### Adding a Feature Resolution Rule Set
 
+In feature resolution, some or all coordinated phrases use sets of rules
+to decide the agreement value of the coordinated phrase as a whole. You
+can add a feature resolution pattern, which will allow you to define
+these sets of rules.
+
+Feature resolution rules can be complex. Defining feature resolution
+rules for person values, for example, can easily result in a dozen
+rules. Unfortunately, you must list these out yourself, making sure not
+to duplicate or leave out any combinations.
+
+Some things to remember: \* The "Any" value can be used to underspecify
+a feature value. This allows any feature value to fill that slot.
+
+\* The "direction" of the rules does matter. For example, if you define
+a rule that a value "f" Child 1 and "any" Child 2 result in an "f"
+Parent, the Matrix will not create a rule for you with an "any" Child 1,
+"f" Child 2, and "f" Parent.
+
+#### First example: all coordinated phrases are plural
+
+Suppose, in your language, all coordinated noun phrases are plural.
+
+Define a feature resolution pattern. Then, add a feature. Select
+"number" from the feature list. Select "any" for both children, and "pl"
+for the parent. Now, all coordinated phrases that use this feature
+resolution pattern will be plural.
+
+"any" & "any" = "pl"
+
+#### Second example: two grammatical genders
+
+In some languages, there are two grammatical genders, e.g. "m" and "f",
+and any coordinated phrase including one value will always be that
+value. You can define this pattern using three rules:
+
+"any" & "f" = "f" "f" & "m" = "f" "m" & "m" = "m"
+
+This covers all the possible combinations of the two values, without
+duplicating or skipping any.
+
+#### Third example: Person
+
+Values for the person feature can require many rules.
+
+If you want any phrase that includes a 1st person conjunct to resolve to
+1st person, you could follow the general pattern for defining a
+grammatical gender hierarchy:
+
+"any" & "1st" = "1st" "1st" & "2nd" = "1st" "1st" & "3rd" = "1st"
+
+For subsequent person values, if the language used 1st, 2nd, and 3rd
+person, with no inclusive or exclusive values, you could continue like
+this: "2nd" & "3rd" = "2nd" "3rd" & "2nd" = "2nd" "3rd" & "3rd" = "3rd"
+
 ### Special Feature Resolution Values
 
 #### "The same": Identify two or more values
