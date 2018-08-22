@@ -192,7 +192,36 @@ coordination strategy.
 
 ### Typical Path
 
+Typically, "All arguments" is the correct option for attaching an
+agreement pattern to a coordination strategy.
+
+For example, if the language you're modeling uses feature resolution for
+all of its coordinated phrases, you would first define a feature
+resolution pattern. After defining as many coordination strategies as
+you would like, you would attach the feature resolution pattern to all
+coordination strategies, marking "all arguments" on each.
+
 ### "All Arguments" vs. "Subject/Object Only"
+
+Even when modeling languages whose verbs only agree with the subject,
+you should specify "all arguments" when attaching an agreement pattern
+to a coordination strategy, because feature resolution will typically be
+used for all coordinated phrases, whether they occur in the subject or
+object.
+
+The "subject only" and "object only" options support languages that
+allow particular agreement patterns in the subject or object position
+only, and exclude it in the others.
+
+For example, if a language allowed feature resolution for coordinated
+phrases in any argument, but additionally allowed closest conjunct for
+subjects, you could attach a feature resolution pattern for "all
+arguments" and the closest conjunct pattern for "subject only."
+
+Similarly, some languages use e.g. feature resolution in subject
+position, but closest conjunct in object position. In this case, you
+would attach a feature resolution pattern for "subject only" and a
+closest conjunct pattern for "object only."
 
 # Upcoming Work
 
