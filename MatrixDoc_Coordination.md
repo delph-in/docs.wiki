@@ -68,18 +68,29 @@ for how agreement features work in coordinated phrases.
 # Agreement Pattern Options
 
 Generally, the agreement features of a coordinated phrase are decided
-one of two ways: feature resolution and distinguished (or closest)
-conjunct. The term "agreement pattern" is used throughout these
-[MatrixDoc](/MatrixDoc) pages, as well as on the Coordination page, as
-an overarching term for the feature resolution and distinguished
-conjunct patterns defined on the page.
+one of two ways: **feature resolution** or **distinguished conjunct**
+(which includes closest conjunct and first/last conjunct). The term
+"agreement pattern" is used throughout these [MatrixDoc](/MatrixDoc)
+pages, as well as on the Coordination page, as an overarching term for
+the feature resolution and distinguished conjunct patterns defined on
+the page.
+
+## Feature Resolution
 
 In feature resolution, the grammar follows fairly predictable logic
 and/or sets of rules (e.g. "whenever a noun phrase includes a masculine
 conjunct, the gender of the entire phrase will be masculine", "all
 coordinated phrases are plural", "any noun phrase including a 1st person
-element is also 1st person") to derive the features to use for the
-entire coordinated phrase.
+element is also 1st person") to derive the entire coordinated phrase's
+agreement feature value.
+
+If a language uses any sort of hierarchy in a coordinated phrase, this
+section is where to define that hierarchy. In addition, you can define
+other patterns that depend on sets of rules: requiring conjuncts to have
+the same feature values for particular features, or defining "default"
+values for mismatched values of conjunct.
+
+## Distinguished Conjunct
 
 In distinguished conjunct patterns, a single conjunct in a predictable
 position (first, last, or closest to the verb) decides the features used
@@ -87,10 +98,6 @@ by a word agreeing with the coordinated phrase. No matter how long or
 what other elements the phrase contains, the agreement features are
 always decided by the first conjunct, last conjunct, or the closest
 conjunct to the verb.
-
-## Feature Resolution
-
-## Distinguished Conjunct
 
 # Agreement Pattern Analyses
 
