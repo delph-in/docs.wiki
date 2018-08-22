@@ -107,9 +107,9 @@ The feature resolution section allows you to add full feature
 resolution-style rule sets to a coordination strategy.
 
 Optionally, you may define a name for each feature resolution pattern.
-The "name" is a label (e.g. "case\_only", "full", "resolution",
-"experimental") that will make the pattern easy to find when attaching
-it to a coordination strategy.
+The "name" is a label you write yourself (e.g. "case\_only", "full",
+"resolution", "experimental") that will make the pattern easy to find
+when attaching it to a coordination strategy.
 
 ### Adding a Feature Resolution Rule Set
 
