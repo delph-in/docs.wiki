@@ -134,10 +134,17 @@ Some things to remember:
 
 -   The "Any" value can be used to underspecify a feature value. This
     allows any feature value to fill that slot.
+
 -   The "direction" of the rules does matter. For example, if you define
     a rule that a value "f" Child 1 and "any" Child 2 result in an "f"
     Parent, the Matrix will not create a rule for you with an "any"
     Child 1, "f" Child 2, and "f" Parent.
+
+-   Avoid accidentally duplicating rules using "any". For example, a
+    feature resolution rule set containing two rules: "f" & "any" = "f"
+    and "any" & "f" = "f" will effectively duplicate the "f" & "f" = "f"
+    rule. As a result, example sentences with two feminine conjuncts
+    would have two parses.
 
 #### First example: all coordinated phrases are plural
 
