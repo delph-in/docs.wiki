@@ -112,16 +112,41 @@ resolution-style rule sets to a coordination strategy.
 
 #### "The same": Identify two or more values
 
+"The same" is used to identify two or more values.
+
+For example, if your language has three genders, "m" , "n" , and "f",
+and a coordinated phrase with conjuncts of the same gender always has
+that gender value, you could use this option. By choosing "the same" for
+Child 1, "the same" for Child 2, and "the same" for Parent, these values
+will be identified.
+
 #### "Any": An underspecified value
+
+Selecting a value of "any" will leave the feature value for that child
+underspecified.
+
+For example, to write a feature resolution rule that any coordinated
+phrase including a 1st person conjunct is 1st person, you could choose
+"1st" for Child 1, "any" for Child 2, and "1st" for Parent.
+
+Note that in this case, you would also want to fill in the remaining two
+feature resolution rules, covering all possible combinations of person
+that include 1st person: "2nd" & "1st" = "1st"; "3rd" & "1st" = "1st".
 
 #### "Any non-matching value in that list"
 
 Some languages have feature resolution patterns that define a "default"
-value for non-matching conjuncts. In this case, define a list of feature
-values (select the full list of possible mismatched values) using the
-drop-down list under Child 1. Then, select "Any non-matching value in
-that list" for Child 2. Define the "default" value by selecting a
-feature value under Parent. (example image/example from a language??)
+value for non-matching conjuncts.
+
+For example, if a language has 5 noun classes, and any combination of
+two different noun classes resulted in a value of noun class 3, you
+would use this option.
+
+In this case, define a list of feature values under Child 1. The Child 1
+list allows you to select multiple options, so select all possible
+feature values (e.g. noun classes 1, 2, 3, 4, and 5). Then, select "Any
+non-matching value in that list" for Child 2. Define the "default" value
+by selecting a feature value under Parent (e.g. noun class 3).
 
 ## Feature Resolution Tips
 
@@ -139,9 +164,8 @@ can add some constraints on coordinated phrases.
 For example, even if you aren't specifically modeling how case works in
 coordinated phrases in the language we're modeling, it's possible to
 identify case values to reduce spurious ambiguity in sentences with
-coordinated phrases:
-
-(image goes here)
+coordinated phrases. (See the section on the "the same" value for
+information on how to identify feature values.)
 
 This will force both coordinands to have the same case value, and the
 top-level node of the coordinated phrase will also have the matching
@@ -154,8 +178,6 @@ patterns are relatively simple to define.
 
 Click the "Add a distinguished conjunct pattern" button, then select one
 of the radio button options: "First," "Last," or "Closest Conjunct."
-
-(image here)
 
 ## Attaching an Agreement Pattern to a Coordination Strategy
 
