@@ -309,6 +309,9 @@ closest conjunct pattern for "object only."
 
 # References
 
+Greville G Corbett. 2006. Agreement. Cambridge University Press,
+Cambridge, UK.
+
 Drellishak, Scott and Emily M. Bender. 2005. [A Coordination Module for
 a Crosslinguistic Grammar
 Resource](http://cslipublications.stanford.edu/HPSG/6/drellishak-bender.pdf).
