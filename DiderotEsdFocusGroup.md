@@ -29,7 +29,7 @@ Dan: Did it convince you to have one on neg\_rel?
 *What were you looking for?*
 
 Alexandre: Beginner's perspective. Looking for info about the output of
-the ERG, and kind of structure I canwork with after the parser. And for
+the ERG, and kind of structure I can work with after the parser. And for
 a reference about applications.
 
 *Did you find it?*
