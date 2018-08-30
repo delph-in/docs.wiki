@@ -104,12 +104,12 @@ that format and then highlight what is relevant to this phenomenon. That
 notation was widely understood in the workshop --- comes from AMR.
 Circles where each one is a predication not a surface token.
 
-Weiwei: I checked the page with two goals: (1) to find the mind the
-meaning of the ERS (2) we are trying to provide deep semantic
-annotations for Mandarin and I think the ERS can be a good reference. I
-checked here to find information about linguistic phenomena. Would help
-to have more references into the literature. Would also be interested in
-references to counterparts in other languages.
+Weiwei: I checked the page with two goals: (1) to find the meaning of
+the ERS (2) we are trying to provide deep semantic annotations for
+Mandarin and I think the ERS can be a good reference. I checked here to
+find information about linguistic phenomena. Would help to have more
+references into the literature. Would also be interested in references
+to counterparts in other languages.
 
 Dan: Making some attempt at moving beyond the very language and grammar
 specific representation.
@@ -217,7 +217,7 @@ would be better.
 Francis: I like the way it has the gramamr version there, becasue one
 problem with this kind of documentation is that it does get out of sync
 a little bit. If it changes is the plan to keep the old verion so people
-can see the evoluation of thought (that's my suggestion).
+can see the evolution of thought (that's my suggestion).
 
 Emily: At the moment you can see the edit history of the wiki.
 
