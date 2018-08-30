@@ -48,7 +48,7 @@ Alexandre: Read other papers first.
 Olga: Had I remembered that this exists, I would have probably come here
 in hopes of finding a simpler paraphrase of some of the definitions of
 Copestake et al 2005. Often go back to that paper when I have to remind
-myself or be prepared to explain to students. Woudl be looking for a
+myself or be prepared to explain to students. Would be looking for a
 simpler or more focused presentation.
 
 *Things you learned that you were interested in*
