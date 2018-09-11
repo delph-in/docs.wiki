@@ -1,15 +1,266 @@
 Type Description Language and other aspects of DELPH-IN Joint Reference
 Formalism
 
-## Case Sensitivity
+Contents
 
-### Case Sensitive
+1.  [TDL File Syntax](#TDL_File_Syntax)
+2.  [TDL File Interpretation and
+    Conventions](#TDL_File_Interpretation_and_Conventions)
+    1.  [Layout of a type definition](#Layout_of_a_type_definition)
+    2.  [Types versus instances](#Types_versus_instances)
+    3.  [Specifying the text encoding](#Specifying_the_text_encoding)
+    4.  [Feature interpretation of
+        lists](#Feature_interpretation_of_lists)
+    5.  [Type documentation](#Type_documentation)
+    6.  [Case sensitivity](#Case_sensitivity)
+3.  [Notes for implementation](#Notes_for_implementation)
+    1.  [DocStrings](#DocStrings)
+    2.  [Comments](#Comments)
+4.  [Open Questions](#Open_Questions)
+5.  [Discussions](#Discussions)
+
+## TDL File Syntax
+
+Productions are separated into thematic sections. ALL-CAPS rule names
+are for non-content terminals, which appear at the bottom of the
+description.
+
+```
+   1 # File Contents
+   2 
+   3 TdlTypeFile  := ( TypeDef | TypeAddendum | Spacing )* EOF
+   4 TdlRuleFile  := ( LexRuleDef | LetterSet | WildCard | Spacing )* EOF
+   5 
+   6 # Types and Lexical Rules
+   7 
+   8 TypeDef      := TypeName DEFOP TypeDefBody DOT
+   9 TypeAddendum := TypeName ADDOP AddendumBody DOT
+  10 TypeName     := Identifier Spacing
+  11 
+  12 LexRuleDef   := LexRuleId DEFOP Affix? TypeDefBody DOT
+  13 LexRuleId    := Identifier Spacing
+  14 
+  15 # Identifiers are used in several patterns
+  16 #
+  17 # Note: For some processors, like the LKB, there may be "break characters"
+  18 #       defined which determine what is allowed within an identifier.
+  19 
+  20 Identifier   := /[^\s.:<=&,#[]$()>!^\/]+/
+  21 
+  22 # Definition Bodies (top-level conjunctions of terms)
+  23 #
+  24 # Note: Definition bodies are most simply Conjunctions, but several
+  25 #       variations require special productions:
+  26 #
+  27 #       (1) """DocStrings""" may precede any top-level Term or the final DOT
+  28 #       (2) TypeDef and LexRuleDef require at least one TypeName
+  29 #       (3) TypeAddendum may use a DocString in place of a Conjunction
+  30 #           
+  31 
+  32 TypeDefBody  := TypedConj DocString?
+  33 AddendumBody := DocConj DocString? | DocString
+  34 
+  35 # Note: To accommodate TypeDefBody and AddendumBody, three special
+  36 #       conjunctions are added:
+  37 #
+  38 #       (1) TypedConj has an obligatory TypeName term
+  39 #       (2) FeatureConj excludes type terms (including strings, etc.)
+  40 #       (3) DocConj is a regular conjunction with optional DocStrings
+  41 #
+  42 #       Note that FeatureConj is only necessary to reduce ambiguity (e.g.,
+  43 #       for LALR parsing); if ambiguity is allowed, DocConj may be used.
+  44 
+  45 TypedConj    := ( FeatureConj AND )? DocString? TypeName ( AND DocConj )?
+  46 FeatureConj  := DocString? FeatureTerm ( AND DocString? FeatureTerm )*
+  47 DocConj      := DocString? Term ( AND DocString? Term )
+  48 
+  49 # Note: The DocString pattern may span multiple lines
+  50 
+  51 DocString    := /"""([^"\\]|\\.|"(?!")|""(?!"))*"""/ Spacing
+  52 
+  53 # Terms and Conjunctions
+  54 
+  55 Conjunction  := Term ( AND Term )*
+  56 Term         := TypeTerm | FeatureTerm | Coreference
+  57 TypeTerm     := TypeName
+  58               | DQString
+  59               | QSymbol
+  60               | Regex
+  61 FeatureTerm  := Avm
+  62               | DiffList
+  63               | ConsList
+  64 
+  65 DQString     := /"([^"\\]|\\.)*"/ Spacing
+  66 QSymbol      := "'" Identifier Spacing
+  67 Regex        := "^" /([^$\\]|\\.)*/ "$"
+  68 
+  69 Avm          := AVMOPEN AttrVals? AVMCLOSE
+  70 AttrVals     := AttrVal ( COMMA AttrVal )*
+  71 AttrVal      := AttrPath SPACE Conjunction
+  72 AttrPath     := Attribute ( DOT Attribute )*
+  73 Attribute    := Identifier Spacing
+  74 
+  75 DiffList     := DLOPEN Conjunctions? DLCLOSE
+  76 ConsList     := CLOPEN ( Conjunctions ConsEnd? )? CLCLOSE
+  77 ConsEnd      := COMMA ELLIPSIS | DOT Conjunction
+  78 Conjunctions := Conjunction ( COMMA Conjunction )*
+  79 
+  80 Coreference  := "#" Identifier Spacing
+  81 
+  82 # Letter-sets, Wild-cards, and Affixes
+  83 #
+  84 # Note: spacing is sensitive within these patterns, so many non-content
+  85 #       terminals are used directly with an explicit SPACE instead of in
+  86 #       a production with Spacing.
+  87 
+  88 LetterSet    := "%(letter-set" SPACE? LetterSetDef SPACE? ")"
+  89 WildCard     := "%(wild-card" SPACE? WildCardDef SPACE? ")"
+  90 LetterSetDef := "(" LetterSetVar SPACE Characters ")"
+  91 WildCardDef  := "(" WildCardVar SPACE Characters ")"
+  92 LetterSetVar := /![^ ]/
+  93 WildCardVar  := /\?[^ ]/
+  94 Characters   := /([^)\\]|\\.)+/
+  95 
+  96 # Note: When a LetterSetVar is used in an AffixMatch, the same LetterSetVar
+  97 #       in the AffixSub copies the matched character, in order, so there
+  98 #       should be the same number of LetterSetVars in both, but this is not
+  99 #       captured in the syntax.
+ 100 
+ 101 Affix        := AffixClass AffixPattern+ Spacing
+ 102 AffixClass   := "%prefix" | "%suffix"
+ 103 AffixPattern := SPACE? "(" AffixMatch SPACE AffixSub ")"
+ 104 AffixMatch   := NullChar | CharList
+ 105 AffixSub     := CharList
+ 106 NullChar     := "*"
+ 107 CharList     := ( LetterSetVar | WildCardVar | AffixChar )+
+ 108 AffixChar    := /([^!?\s*\\]|\\[^ ])+/
+ 109 
+ 110 # Whitespace and Comments
+ 111 #
+ 112 # Note: SPACE and BlockComment may span multiple lines
+ 113 
+ 114 Spacing      := SPACE? Comment*
+ 115 SPACE        := /\s+/
+ 116 Comment      := ( LineComment | BlockComment ) SPACE?
+ 117 LineComment  := /;.*$/
+ 118 BlockComment := "#|" /([^|\\]|\\.|\|(?!#))*/ "|#"
+ 119 
+ 120 # Non-content Terminals
+ 121 
+ 122 DEFOP        := ":=" Spacing
+ 123 ADDOP        := ":+" Spacing
+ 124 DOT          := "." Spacing
+ 125 AND          := "&" Spacing
+ 126 COMMA        := "," Spacing
+ 127 AVMOPEN      := "[" Spacing
+ 128 AVMCLOSE     := "]" Spacing
+ 129 DLOPEN       := "<!" Spacing
+ 130 DLCLOSE      := "!>" Spacing
+ 131 CLOPEN       := "<" Spacing
+ 132 CLCLOSE      := ">" Spacing
+ 133 ELLIPSIS     := "..." Spacing
+ 134 EOF          := ""  # end-of-file
+```
+
+## TDL File Interpretation and Conventions
+
+### Layout of a type definition
+
+### Types versus instances
+
+### Specifying the text encoding
+
+The text encoding of TDL files can be specified using a special comment
+on the first line of the file, as is done with many scripting languages.
+For instance, the following sets the encoding to UTF-8:
+
+```
+   1 ; -*- coding: utf-8 -*-
+```
+
+In some TDL files, attributes specific to the
+[Emacs](https://www.gnu.org/software/emacs/) text editor may be
+included:
+
+```
+   1 ;;; -*- Mode: tdl; Coding: utf-8; indent-tabs-mode: nil; -*-
+```
+
+### Feature interpretation of lists
+
+The &lt; ... &gt; and &lt;! ... !&gt; shorthand for lists ("cons lists")
+and diff-lists, respectively, correspond to normal attribute-value
+pairs. Regular cons lists may be terminated (fixed-length) or
+unterminated (expandable).
+
+```
+   1 ; an empty list is terminated (always empty)
+   2 [ ATTR < > ]             =>  [ ATTR *null* ]
+   3 ; single item goes on FIRST attribute and REST is terminated
+   4 [ ATTR < a > ]           =>  [ ATTR [ FIRST a,
+   5                                       REST *null* ] ]
+   6 ; items after the first go on (REST.)+FIRST
+   7 [ ATTR < a, b > ]        =>  [ ATTR [ FIRST a,
+   8                                       REST [ FIRST b,
+   9                                              REST *null* ] ] ]
+  10 ; an empty list with ... is not terminated
+  11 [ ATTR < ... > ]         =>  [ ATTR *list* ]
+  12 ; this also works with items on the list
+  13 [ ATTR < a, ... > ]      =>  [ ATTR [ FIRST a,
+  14                                       REST *list* ] ]
+  15 ; the . delimiter allows a non-*list*, non-*null* value for the last REST
+  16 [ ATTR < a . #coref > ]  =>  [ ATTR [ FIRST a,
+  17                                       REST #coref ] ]
+```
+
+Diff lists are regular lists under a LIST attribute, and LAST points to
+the last item. Diff lists don't support the unterminated-list
+functionality of cons lists, but they allow for appending lists of
+arbitrary size (see [GeFaqDiffList](GeFaqDiffList)).
+
+```
+   1 [ ATTR <! !> ]           =>  [ ATTR [ LIST #coref,
+   2                                       LAST #coref ] ]
+   3 [ ATTR <! a !> ]         =>  [ ATTR [ LIST [ FIRST a,
+   4                                              REST #coref & *null* ],
+   5                                       LAST #coref ] ]
+```
+
+### Type documentation
+
+TDL definitions allow documentation strings ("docstrings") before any
+term in the top-level conjunction or before the terminating dot (.)
+character:
+
+    n_-_c_le := n_intr_lex_entry
+    """Intransitive count noun (icn)
+    <ex>The dog barked.
+    <nex>Much dog bark.""".
+
+Before docstrings became well-supported, LTDB supported documentation in
+comments (normally preceding the documented type):
+
+```
+   1 ; <type val="case-p-lex-np-to">
+   2 ; <name-ja>承名詞目的格助詞ト
+   3 ; <description>case-p-lex-np-woを参照。このtypeは助詞「と」。
+   4 ; <ex>部長 と 会う
+   5 ; <nex>ゆっくり と 進む
+   6 ; <todo>
+   7 ; </type>
+   8 case-p-lex-np-to := case-p-lex-np &
+   9  [SYNSEM.LOCAL.CAT.HEAD.CASE to].
+```
+
+### Case sensitivity
+
+#### Case Sensitive
 
 -   Things inside quotes (NB: strings passed from TFS world into MRS can
     be treated as case insensitive in MRS processing (i.e. as predicate
     symbols, but not CARGs)
 
-### Case Insensitive
+#### Case Insensitive
 
 -   Everything in TDL not inside of quotes.
 -   Lexicon look-up.
@@ -18,7 +269,7 @@ Formalism
 -   .. approach these with token-mapping (preserve the info, and then
     downcase anyway)
 
-### Unknown
+#### Unknown
 
 -   Orthographic subrules (agree: case sensitive, ACE: \[intended\] case
     insensitive)
@@ -27,118 +278,9 @@ Notes: Arguments for case insensitive include shouting (call caps);
 Arguments for case sensitive include the use of upper case vowels in
 vowel harmony languages (linguistic representations, not orthography)
 
-## Doc Strings
+## Notes for implementation
 
-TDL definitions allow documentation strings ("docstrings") before any
-term in the top-level conjunction or before the terminating dot (.)
-character:
-
-    n_-_c_le := n_intr_lex_entry
-    """Intransitive count noun (icn)    
-    <ex>The dog barked.
-    <nex>Much dog bark.""".
-
-## TDL File Syntax
-
-```
-   1 # File Contents
-   2 
-   3 TdlTypeFile  := ( TypeDef | TypeAddendum | Spacing )* EOF
-   4 TdlRuleFile  := ( LexRuleDef | MorphSet | Spacing )* EOF
-   5 
-   6 # Types and Lexical Rules
-   7 
-   8 TypeDef      := Type DefOp TypedDefBody Dot
-   9 Typeddendum  := Type AddOp ( DefBody | DocString ) Dot
-  10 LexRuleDef   := LexRuleId DefOp Affix? TypedDefBody Dot
-  11 LexRuleId    := Identifier Spacing
-  12 
-  13 # Definition Bodies (top-level conjunctions of terms)
-  14 #
-  15 #   The body of a type definition, type addendum, or lexical rule is
-  16 #   essentially a conjunction of Terms, but there are two special features
-  17 #   of top-level conjunctions (i.e., those outside of an AVM):
-  18 #
-  19 #     (1) """DocStrings""" may precede any Term or the final Dot (.)
-  20 #
-  21 #     (2) TypeDef and LexRuleDef require at least one Type (supertype)
-  22 #         somewhere in the conjunction (conventionally the first Term)
-  23 
-  24 TypedDefBody := ( TopLevelConj And )? DocString? Type ( And TopLevelConj )? DocString?
-  25 DefBody      := TopLevelConj DocString?
-  26 TopLevelConj := DocString? Term ( And DocString? Term )*
-  27 DocString    := TQString
-  28 
-  29 # Terms and Conjunctions
-  30 
-  31 Conjunction  := Term ( And Term )*
-  32 Type         := Identifier Spacing
-  33 Term         := ( Type
-  34                 | FeatureTerm
-  35                 | DiffList
-  36                 | ConsList
-  37                 | Coreference
-  38                 | DQString
-  39                 | QSymbol
-  40                 | Regex
-  41                 )
-  42 FeatureTerm  := LBrack AttrVals? RBrack
-  43 AttrVals     := AttrVal ( Comma AttrVal )*
-  44 AttrVal      := Attribute ( Dot Attribute )* Conjunction
-  45 Attribute    := Identifier Spacing
-  46 DiffList     := DLOpen Conjunctions? DLClose
-  47 ConsList     := CLOpen ( Conjunctions ConsEnd? )? CLClose
-  48 ConsEnd      := Comma Ellipsis | Dot Conjunction
-  49 Conjunctions := Conjunction ( Comma Conjunction )*
-  50 Coreference  := "#" Identifier Spacing
-  51 
-  52 # Letter-sets, Wild-cards, and Affixes
-  53 
-  54 MorphSet     := "%" "(" ( LetterSetDef | WildCardDef ) ")"
-  55 LetterSetDef := "letter-set" Space? "(" LetterSetVar Space LetterSet ")"
-  56 WildCardDef  := "wild-card" Space? "(" WildCardVar Space LetterSet ")"
-  57 LetterSetVar := /![^ ]/
-  58 WildCardVar  := /\?[^ ]/
-  59 LetterSet    := /([^)\\]|\\.)+/
-  60 Affix        := AffixClass AffixPattern+ Spacing
-  61 AffixClass   := "%prefix" | "%suffix"
-  62 AffixPattern := Space? "(" ( NullChar | CharList ) Space CharList ")"
-  63 CharList     := ( LetterSetVar | WildCardVar | AffixChar )+
-  64 NullChar     := "*"
-  65 AffixChar    := /([^!?\s*\\]|\\[^ ])+/
-  66 
-  67 # Whitespace and Comments
-  68 
-  69 Spacing      := Space? Comment*
-  70 Space        := /\s+/
-  71 Comment      := ( LineComment | BlockComment ) Space?
-  72 LineComment  := /;.*$/
-  73 BlockComment := "#|" /([^|\\]|\\.|\|(?!#))*/ "|#"
-  74 
-  75 # Literals
-  76 
-  77 DefOp        := ":=" Spacing
-  78 AddOp        := ":+" Spacing
-  79 Identifier   := /[^\s.:<=&,#[]$()>!^\/]+/
-  80 Dot          := "." Spacing
-  81 And          := "&" Spacing
-  82 Comma        := "," Spacing
-  83 LBrack       := "[" Spacing
-  84 RBrack       := "]" Spacing
-  85 DLOpen       := "<!" Spacing
-  86 DLClose      := "!>" Spacing
-  87 CLOpen       := "<" Spacing
-  88 CLClose      := ">" Spacing
-  89 Ellipsis     := "..." Spacing
-  90 DQString     := /"([^"\\]|\\.)*"/ Spacing
-  91 TQString     := /"""([^"\\]|\\.|"(?!")|""(?!"))*"""/ Spacing
-  92 QSymbol      := "'" Identifier Spacing
-  93 Regex        := "^" /([^$\\]|\\.)*/ "$"
-```
-
-### Notes for implementation
-
-#### DocStrings
+### DocStrings
 
 Multiple docstrings may be present on a single definition, but only the
 first one encountered on a definition is considered its primary
@@ -147,7 +289,7 @@ strings as they see fit. Docstrings on type-addenda should be
 concatenated with a newline to the previous docstring(s), or appended to
 a list of docstrings, associated with the type.
 
-#### Comments
+### Comments
 
 The syntax description above allows for comments anywhere that
 separating whitespace is allowed (not including those within strings,
@@ -156,7 +298,7 @@ attribute path (e.g.,
 \[ SYNSEM \#\| comment \|\# . \#\| comment \|\# LOCAL ... \]), although
 grammar developers may want to use this flexibility sparingly.
 
-## Questions
+## Open Questions
 
 1\. The ^ character is used to signal "expanded-syntax" in the LKB, but
 is this only used for regular expressions? Are there other expanded
