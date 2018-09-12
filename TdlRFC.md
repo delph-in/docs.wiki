@@ -190,28 +190,56 @@ included:
 
 The &lt; ... &gt; and &lt;! ... !&gt; shorthand for lists ("cons lists")
 and diff-lists, respectively, correspond to normal attribute-value
-pairs. Regular cons lists may be terminated (fixed-length) or
-unterminated (expandable).
+pairs. The implementation relies on an encoding scheme where the first
+list item (the list's head) is at the feature FIRST while the rest of
+the list (the tail) is defined recursively under the feature REST (e.g.,
+REST.REST.FIRST is the third element). The types associated with open
+and closed lists, and sometimes even the feature names, are configurable
+by the grammar.
+
+|                        |               |                     |                    |
+|------------------------|---------------|---------------------|--------------------|
+| **entity**             | **example**   | **LKB config**      | **ACE config**     |
+| cons-list type         | \*cons\*      | (not configurable)  | cons-type          |
+| open list type         | \*list\*      | \*list-type\*       | list-type          |
+| closed list type       | \*null\*      | \*empty-list-type\* | null-type          |
+| diff-list type         | \*diff-list\* | \*diff-list-type\*  | diff-list-type     |
+| list head feature      | FIRST         | \*list-head\*       | (not configurable) |
+| list tail feature      | REST          | \*list-tail\*       | (not configurable) |
+| diff-list list feature | LIST          | \*diff-list-list\*  | (not configurable) |
+| diff-list last feature | LAST          | \*diff-list-last\*  | (not configurable) |
+
+For the examples below, I use the values defined in the above table,
+which are taken from the ERG.
+
+#### Cons Lists
+
+Regular cons lists may be open (extendable) or closed (fixed-length).
+The type of an open list as interpreted by, e.g., &lt; ... &gt;, is
+\*list\* (rather, the defined open list type), but in hand-written TDL a
+subtype of \*list\* is often used, such as \*cons\*.
 
 ```
    1 ; an empty list is terminated (always empty)
    2 [ ATTR < > ]             =>  [ ATTR *null* ]
    3 ; single item goes on FIRST attribute and REST is terminated
-   4 [ ATTR < a > ]           =>  [ ATTR [ FIRST a,
-   5                                       REST *null* ] ]
+   4 [ ATTR < a > ]           =>  [ ATTR *list* & [ FIRST a,
+   5                                                REST *null* ] ]
    6 ; items after the first go on (REST.)+FIRST
-   7 [ ATTR < a, b > ]        =>  [ ATTR [ FIRST a,
-   8                                       REST [ FIRST b,
-   9                                              REST *null* ] ] ]
+   7 [ ATTR < a, b > ]        =>  [ ATTR *list* & [ FIRST a,
+   8                                                REST [ FIRST b,
+   9                                                       REST *null* ] ] ]
   10 ; an empty list with ... is not terminated
   11 [ ATTR < ... > ]         =>  [ ATTR *list* ]
   12 ; this also works with items on the list
-  13 [ ATTR < a, ... > ]      =>  [ ATTR [ FIRST a,
-  14                                       REST *list* ] ]
+  13 [ ATTR < a, ... > ]      =>  [ ATTR *list* & [ FIRST a,
+  14                                                REST *list* ] ]
   15 ; the . delimiter allows a non-*list*, non-*null* value for the last REST
-  16 [ ATTR < a . #coref > ]  =>  [ ATTR [ FIRST a,
-  17                                       REST #coref ] ]
+  16 [ ATTR < a . #coref > ]  =>  [ ATTR *list* & [ FIRST a,
+  17                                                REST #coref ] ]
 ```
+
+#### Diff Lists
 
 Diff lists are regular lists under a LIST attribute, and LAST points to
 the last item. Diff lists don't support the unterminated-list
@@ -219,11 +247,12 @@ functionality of cons lists, but they allow for appending lists of
 arbitrary size (see [GeFaqDiffList](GeFaqDiffList)).
 
 ```
-   1 [ ATTR <! !> ]           =>  [ ATTR [ LIST #coref,
-   2                                       LAST #coref ] ]
-   3 [ ATTR <! a !> ]         =>  [ ATTR [ LIST [ FIRST a,
-   4                                              REST #coref & *null* ],
-   5                                       LAST #coref ] ]
+   1 [ ATTR <! !> ]           =>  [ ATTR *diff-list* & [ LIST #coref,
+   2                                                     LAST #coref ] ]
+   3 
+   4 [ ATTR <! a !> ]         =>  [ ATTR *diff-list* & [ LIST *list* & [ FIRST a,
+   5                                                                     REST #coref ],
+   6                                                     LAST #coref ] ]
 ```
 
 ### Type documentation
