@@ -79,4 +79,5 @@ results per item.
 ## Misc
 
 There is a macro for writing [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) in the wiki: \[\[itsdb\]\].
+tsdb()\]](http://www.delph-in.net/itsdb) in the wiki:
+&lt;&lt;itsdb&gt;&gt;.
