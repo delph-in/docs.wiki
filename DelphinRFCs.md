@@ -7,8 +7,10 @@ DELPH-IN specifications.
 
 3.  [TDL](TdlRfc)
 
-4.  [Version.lsp](GrammarVersionRfc)
+4.  [TSQL](TsqlRfc)
 
-5.  [Icons](/IconsRfc)
+5.  [Version.lsp](GrammarVersionRfc)
 
-6.  [SEM-I](SemiRfc)
+6.  [Icons](/IconsRfc)
+
+7.  [SEM-I](SemiRfc)
