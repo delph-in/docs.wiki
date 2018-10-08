@@ -33,7 +33,7 @@ description.
    5 #       PET, ACE, and perhaps agree.
    6 
    7 TdlFile      := ( Environment | Statement | Spacing )* EOF
-   8 Environment  := BEGIN TYPE "DOT" TypeEnv END TYPE DOT
+   8 Environment  := BEGIN TYPE DOT TypeEnv END TYPE DOT
    9               | BEGIN INSTANCE Status? DOT InstanceEnv END INSTANCE DOT
   10 TypeEnv      := ( Environment | Statement
   11                 | TypeDef | TypeAddendum | Spacing )*
