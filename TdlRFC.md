@@ -27,137 +27,186 @@ description.
 
 ```
    1 # File Contents
-   2 
-   3 TdlTypeFile  := ( TypeDef | TypeAddendum | Spacing )* EOF
-   4 TdlRuleFile  := ( LexRuleDef | LetterSet | WildCard | Spacing )* EOF
-   5 
-   6 # Types and Lexical Rules
-   7 
-   8 TypeDef      := TypeName DEFOP TypeDefBody DOT
-   9 TypeAddendum := TypeName ADDOP AddendumBody DOT
-  10 TypeName     := Identifier Spacing
-  11 
-  12 LexRuleDef   := LexRuleId DEFOP Affix? TypeDefBody DOT
-  13 LexRuleId    := Identifier Spacing
-  14 
-  15 # Identifiers are used in several patterns
-  16 #
-  17 # Note: For some processors, like the LKB, there may be "break characters"
-  18 #       defined which determine what is allowed within an identifier.
-  19 
-  20 Identifier   := /[^\s.:<=&,#[]$()>!^\/]+/
+   2 #
+   3 # Note: The LKB does not parse environments (:begin ... :end), nor does it
+   4 #       support :include statements, so the following is only applicable for
+   5 #       PET, ACE, and perhaps agree.
+   6 
+   7 TdlFile      := ( Environment | Statement | Spacing )* EOF
+   8 Environment  := BEGIN TYPE "DOT" TypeEnv END TYPE DOT
+   9               | BEGIN INSTANCE Status? DOT InstanceEnv END INSTANCE DOT
+  10 TypeEnv      := ( Environment | Statement
+  11                 | TypeDef | TypeAddendum | Spacing )*
+  12 InstanceEnv  := ( Environment | Statement
+  13                 | InstanceDef | LetterSet | WildCard | Spacing )*
+  14 Status       := STATUS ( "generic-lex-entry"
+  15                        | "lex-entry"
+  16                        | "lexical-filtering-rule"
+  17                        | "lex-rule"
+  18                        | "post-generation-mapping-rule"
+  19                        | "rule"
+  20                        | "token-mapping-rule" ) Spacing
   21 
-  22 # Definition Bodies (top-level conjunctions of terms)
-  23 #
-  24 # Note: Definition bodies are most simply Conjunctions, but several
-  25 #       variations require special productions:
-  26 #
-  27 #       (1) """DocStrings""" may precede any top-level Term or the final DOT
-  28 #       (2) TypeDef and LexRuleDef require at least one TypeName
-  29 #       (3) TypeAddendum may use a DocString in place of a Conjunction
-  30 #           
-  31 
-  32 TypeDefBody  := TypedConj DocString?
-  33 AddendumBody := DocConj DocString? | DocString
-  34 
-  35 # Note: To accommodate TypeDefBody and AddendumBody, three special
-  36 #       conjunctions are added:
-  37 #
-  38 #       (1) TypedConj has an obligatory TypeName term
-  39 #       (2) FeatureConj excludes type terms (including strings, etc.)
-  40 #       (3) DocConj is a regular conjunction with optional DocStrings
-  41 #
-  42 #       Note that FeatureConj is only necessary to reduce ambiguity (e.g.,
-  43 #       for LALR parsing); if ambiguity is allowed, DocConj may be used.
-  44 
-  45 TypedConj    := ( FeatureConj AND )? DocString? TypeName ( AND DocConj )?
-  46 FeatureConj  := DocString? FeatureTerm ( AND DocString? FeatureTerm )*
-  47 DocConj      := DocString? Term ( AND DocString? Term )*
-  48 
-  49 # Note: The DocString pattern may span multiple lines
+  22 # Note: The LKB has several Lisp functions which open files in specified
+  23 #       environments, so the following are parsing targets for those
+  24 #       functions.
+  25 
+  26 TdlTypeFile  := ( TypeDef | TypeAddendum | Spacing )* EOF
+  27 TdlRuleFile  := ( InstanceDef | LetterSet | WildCard | Spacing )* EOF
+  28 
+  29 # Note: Krieger & Schaeffer 1994 define a large number of statements, but
+  30 #       DELPH-IN grammars appear to only use :include.
+  31 # Note: :include's string argument is a path relative to the current file's
+  32 #       directory. If the filename extension is not given, the default ".tdl"
+  33 #       extension is used. The file is opened in the same environment as the
+  34 #       :include statements (e.g., :include in a type environment opens the
+  35 #       file and parses it as TypeEnv)
+  36 
+  37 Statement    := Include
+  38 Include      := INCLUDE Filename DOT
+  39 Filename     := DQString
+  40 
+  41 # Types and Instances
+  42 #
+  43 # Note: Instances may be syntactically identical to type definitions, but they
+  44 #       do not affect the type hierarchy. They may also be lexical rule
+  45 #       definitions that include an affixing pattern to a definition.
+  46 
+  47 TypeDef      := TypeName DEFOP TypeDefBody DOT
+  48 TypeAddendum := TypeName ADDOP AddendumBody DOT
+  49 TypeName     := Identifier Spacing
   50 
-  51 DocString    := /"""([^"\\]|\\.|"(?!")|""(?!"))*"""/ Spacing
-  52 
-  53 # Terms and Conjunctions
+  51 InstanceDef  := TypeDef | LexRuleDef
+  52 LexRuleDef   := LexRuleId DEFOP Affix? TypeDefBody DOT
+  53 LexRuleId    := Identifier Spacing
   54 
-  55 Conjunction  := Term ( AND Term )*
-  56 Term         := TypeTerm | FeatureTerm | Coreference
-  57 TypeTerm     := TypeName
-  58               | DQString
-  59               | Regex
-  60 FeatureTerm  := Avm
-  61               | DiffList
-  62               | ConsList
-  63 
-  64 DQString     := /"([^"\\]|\\.)*"/ Spacing
-  65 Regex        := "^" /([^$\\]|\\.)*/ "$"
-  66 
-  67 Avm          := AVMOPEN AttrVals? AVMCLOSE
-  68 AttrVals     := AttrVal ( COMMA AttrVal )*
-  69 AttrVal      := AttrPath SPACE Conjunction
-  70 AttrPath     := Attribute ( DOT Attribute )*
-  71 Attribute    := Identifier Spacing
-  72 
-  73 DiffList     := DLOPEN Conjunctions? DLCLOSE
-  74 ConsList     := CLOPEN ( Conjunctions ConsEnd? )? CLCLOSE
-  75 ConsEnd      := COMMA ELLIPSIS | DOT Conjunction
-  76 Conjunctions := Conjunction ( COMMA Conjunction )*
-  77 
-  78 Coreference  := "#" Identifier Spacing
-  79 
-  80 # Letter-sets, Wild-cards, and Affixes
+  55 # Identifiers are used in several patterns
+  56 #
+  57 # Note: For some processors, like the LKB, there may be "break characters"
+  58 #       defined which determine what is allowed within an identifier.
+  59 
+  60 Identifier   := /[^\s.:<=&,#[]$()>!^\/]+/
+  61 
+  62 # Definition Bodies (top-level conjunctions of terms)
+  63 #
+  64 # Note: Definition bodies are most simply Conjunctions, but several
+  65 #       variations require special productions:
+  66 #
+  67 #       (1) """DocStrings""" may precede any top-level Term or the final DOT
+  68 #       (2) TypeDef and LexRuleDef require at least one TypeName
+  69 #       (3) TypeAddendum may use a DocString in place of a Conjunction
+  70 #           
+  71 
+  72 TypeDefBody  := TypedConj DocString?
+  73 AddendumBody := DocConj DocString? | DocString
+  74 
+  75 # Note: To accommodate TypeDefBody and AddendumBody, three special
+  76 #       conjunctions are added:
+  77 #
+  78 #       (1) TypedConj has an obligatory TypeName term
+  79 #       (2) FeatureConj excludes type terms (including strings, etc.)
+  80 #       (3) DocConj is a regular conjunction with optional DocStrings
   81 #
-  82 # Note: spacing is sensitive within these patterns, so many non-content
-  83 #       terminals are used directly with an explicit SPACE instead of in
-  84 #       a production with Spacing.
-  85 
-  86 LetterSet    := "%(letter-set" SPACE? LetterSetDef SPACE? ")"
-  87 WildCard     := "%(wild-card" SPACE? WildCardDef SPACE? ")"
-  88 LetterSetDef := "(" LetterSetVar SPACE Characters ")"
-  89 WildCardDef  := "(" WildCardVar SPACE Characters ")"
-  90 LetterSetVar := /![^ ]/
-  91 WildCardVar  := /\?[^ ]/
-  92 Characters   := /([^)\\]|\\.)+/
-  93 
-  94 # Note: When a LetterSetVar is used in an AffixMatch, the same LetterSetVar
-  95 #       in the AffixSub copies the matched character, in order, so there
-  96 #       should be the same number of LetterSetVars in both, but this is not
-  97 #       captured in the syntax.
-  98 
-  99 Affix        := AffixClass AffixPattern+ Spacing
- 100 AffixClass   := "%prefix" | "%suffix"
- 101 AffixPattern := SPACE? "(" AffixMatch SPACE AffixSub ")"
- 102 AffixMatch   := NullChar | CharList
- 103 AffixSub     := CharList
- 104 NullChar     := "*"
- 105 CharList     := ( LetterSetVar | WildCardVar | AffixChar )+
- 106 AffixChar    := /([^!?\s*\\]|\\[^ ])+/
- 107 
- 108 # Whitespace and Comments
- 109 #
- 110 # Note: SPACE and BlockComment may span multiple lines
- 111 
- 112 Spacing      := SPACE? Comment*
- 113 SPACE        := /\s+/
- 114 Comment      := ( LineComment | BlockComment ) SPACE?
- 115 LineComment  := /;.*$/
- 116 BlockComment := "#|" /([^|\\]|\\.|\|(?!#))*/ "|#"
+  82 #       Note that FeatureConj is only necessary to reduce ambiguity (e.g.,
+  83 #       for LALR parsing); if ambiguity is allowed, DocConj may be used.
+  84 
+  85 TypedConj    := ( FeatureConj AND )? DocString? TypeName ( AND DocConj )?
+  86 FeatureConj  := DocString? FeatureTerm ( AND DocString? FeatureTerm )*
+  87 DocConj      := DocString? Term ( AND DocString? Term )*
+  88 
+  89 # Note: The DocString pattern may span multiple lines
+  90 
+  91 DocString    := /"""([^"\\]|\\.|"(?!")|""(?!"))*"""/ Spacing
+  92 
+  93 # Terms and Conjunctions
+  94 
+  95 Conjunction  := Term ( AND Term )*
+  96 Term         := TypeTerm | FeatureTerm | Coreference
+  97 TypeTerm     := TypeName
+  98               | DQString
+  99               | Regex
+ 100 FeatureTerm  := Avm
+ 101               | DiffList
+ 102               | ConsList
+ 103 
+ 104 DQString     := /"([^"\\]|\\.)*"/ Spacing
+ 105 Regex        := "^" /([^$\\]|\\.)*/ "$"
+ 106 
+ 107 Avm          := AVMOPEN AttrVals? AVMCLOSE
+ 108 AttrVals     := AttrVal ( COMMA AttrVal )*
+ 109 AttrVal      := AttrPath SPACE Conjunction
+ 110 AttrPath     := Attribute ( DOT Attribute )*
+ 111 Attribute    := Identifier Spacing
+ 112 
+ 113 DiffList     := DLOPEN Conjunctions? DLCLOSE
+ 114 ConsList     := CLOPEN ( Conjunctions ConsEnd? )? CLCLOSE
+ 115 ConsEnd      := COMMA ELLIPSIS | DOT Conjunction
+ 116 Conjunctions := Conjunction ( COMMA Conjunction )*
  117 
- 118 # Non-content Terminals
+ 118 Coreference  := "#" Identifier Spacing
  119 
- 120 DEFOP        := ":=" Spacing
- 121 ADDOP        := ":+" Spacing
- 122 DOT          := "." Spacing
- 123 AND          := "&" Spacing
- 124 COMMA        := "," Spacing
- 125 AVMOPEN      := "[" Spacing
- 126 AVMCLOSE     := "]" Spacing
- 127 DLOPEN       := "<!" Spacing
- 128 DLCLOSE      := "!>" Spacing
- 129 CLOPEN       := "<" Spacing
- 130 CLCLOSE      := ">" Spacing
- 131 ELLIPSIS     := "..." Spacing
- 132 EOF          := ""  # end-of-file
+ 120 # Letter-sets, Wild-cards, and Affixes
+ 121 #
+ 122 # Note: spacing is sensitive within these patterns, so many non-content
+ 123 #       terminals are used directly with an explicit SPACE instead of in
+ 124 #       a production with Spacing.
+ 125 
+ 126 LetterSet    := "%(letter-set" SPACE? LetterSetDef SPACE? ")"
+ 127 WildCard     := "%(wild-card" SPACE? WildCardDef SPACE? ")"
+ 128 LetterSetDef := "(" LetterSetVar SPACE Characters ")"
+ 129 WildCardDef  := "(" WildCardVar SPACE Characters ")"
+ 130 LetterSetVar := /![^ ]/
+ 131 WildCardVar  := /\?[^ ]/
+ 132 Characters   := /([^)\\]|\\.)+/
+ 133 
+ 134 # Note: When a LetterSetVar is used in an AffixMatch, the same LetterSetVar
+ 135 #       in the AffixSub copies the matched character, in order, so there
+ 136 #       should be the same number of LetterSetVars in both, but this is not
+ 137 #       captured in the syntax.
+ 138 
+ 139 Affix        := AffixClass AffixPattern+ Spacing
+ 140 AffixClass   := "%prefix" | "%suffix"
+ 141 AffixPattern := SPACE? "(" AffixMatch SPACE AffixSub ")"
+ 142 AffixMatch   := NullChar | CharList
+ 143 AffixSub     := CharList
+ 144 NullChar     := "*"
+ 145 CharList     := ( LetterSetVar | WildCardVar | AffixChar )+
+ 146 AffixChar    := /([^!?\s*\\]|\\[^ ])+/
+ 147 
+ 148 # Whitespace and Comments
+ 149 #
+ 150 # Note: SPACE and BlockComment may span multiple lines. Also, while block
+ 151 #       comments in Lisp may be nested (`#| outer #| inner |# outer |#`),
+ 152 #       support for nested comments in TDL is mixed (ACE supports it, the
+ 153 #       LKB does not), so this definition does not nest.
+ 154 
+ 155 Spacing      := SPACE? Comment*
+ 156 SPACE        := /\s+/
+ 157 Comment      := ( LineComment | BlockComment ) SPACE?
+ 158 LineComment  := /;.*$/
+ 159 BlockComment := "#|" /([^|\\]|\\.|\|(?!#))*/ "|#"
+ 160 
+ 161 # Non-content Terminals
+ 162 
+ 163 BEGIN        := ":begin" Spacing
+ 164 TYPE         := ":type" Spacing
+ 165 INSTANCE     := ":instance" Spacing
+ 166 STATUS       := ":status" Spacing
+ 167 INCLUDE      := ":include" Spacing
+ 168 END          := ":end" Spacing
+ 169 DEFOP        := ":=" Spacing
+ 170 ADDOP        := ":+" Spacing
+ 171 DOT          := "." Spacing
+ 172 AND          := "&" Spacing
+ 173 COMMA        := "," Spacing
+ 174 AVMOPEN      := "[" Spacing
+ 175 AVMCLOSE     := "]" Spacing
+ 176 DLOPEN       := "<!" Spacing
+ 177 DLCLOSE      := "!>" Spacing
+ 178 CLOPEN       := "<" Spacing
+ 179 CLCLOSE      := ">" Spacing
+ 180 ELLIPSIS     := "..." Spacing
+ 181 EOF          := ""  # end-of-file
 ```
 
 ## TDL File Interpretation and Conventions
