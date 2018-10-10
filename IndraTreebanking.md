@@ -74,7 +74,12 @@ Check by parsing sentences
 2\. Step-by-step command line to FFTB
 
     ~/grammar/ind$ mkprof -s tsdb/skeletons/(name of testsuite) /tmp/(name of testsuite)-demo
+
     ~/grammar/ind$ art -f -a 'ace --disable-generalization -g ind.dat -O' /tmp/(name of testsuite)-demo/
+
+with YY mode:
+
+    ~/grammar/ind$ art -f -Ya './yy.sh | ace --disable-generalization -g ind.dat -O -y' /tmp/(name of testsuite)-demo/
 
 \~/grammar/ind$ vi /tmp/(name of testsuite)-demo/edge
 
