@@ -71,11 +71,15 @@ Check by parsing sentences
 
     ~/grammar/ind$ ace -g ind.dat -l
 
-2\. Step-by-step command line to FFTB (1)
+2\. Step-by-step command line to FFTB
+
+\(1\)
 
     ~/grammar/ind$ mkprof -s tsdb/skeletons/(name of testsuite) /tmp/(name of testsuite)-demo
 
-\(2\) without YY mode (for unknown word handling):
+\(2\)
+
+without YY mode (for unknown word handling):
 
     ~/grammar/ind$ art -f -a 'ace --disable-generalization -g ind.dat -O' /tmp/(name of testsuite)-demo/
 
