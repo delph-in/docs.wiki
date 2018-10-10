@@ -71,17 +71,21 @@ Check by parsing sentences
 
     ~/grammar/ind$ ace -g ind.dat -l
 
-2\. Step-by-step command line to FFTB
+2\. Step-by-step command line to FFTB (1)
 
     ~/grammar/ind$ mkprof -s tsdb/skeletons/(name of testsuite) /tmp/(name of testsuite)-demo
 
+\(2\) without YY mode (for unknown word handling):
+
     ~/grammar/ind$ art -f -a 'ace --disable-generalization -g ind.dat -O' /tmp/(name of testsuite)-demo/
 
-with YY mode:
+with YY mode (for unknown word handling):
 
     ~/grammar/ind$ art -f -Ya './yy.sh | ace --disable-generalization -g ind.dat -O -y' /tmp/(name of testsuite)-demo/
 
 \~/grammar/ind$ vi /tmp/(name of testsuite)-demo/edge
+
+\(3\)
 
     ~/grammar/ind$ fftb -g ind.dat --browser --webdir=$LOGONROOT/lingo/answer/fftb /tmp/(name of testsuite)-demo/
 
