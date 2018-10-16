@@ -85,7 +85,7 @@ description.
   57 # Note: For some processors, like the LKB, there may be "break characters"
   58 #       defined which determine what is allowed within an identifier.
   59 
-  60 Identifier   := /[^\s.:<=&,#[]$()>!^\/]+/
+  60 Identifier   := /[^\s.:;<=&,#[\]$()>!^\/|]+/
   61 
   62 # Definition Bodies (top-level conjunctions of terms)
   63 #
@@ -129,8 +129,8 @@ description.
  101               | DiffList
  102               | ConsList
  103 
- 104 DQString     := /"([^"\\]|\\.)*"/ Spacing
- 105 Regex        := "^" /([^$\\]|\\.)*/ "$"
+ 104 DQString     := ( /""(?!")/ | /"([^"\\]|\\.)+"/ ) Spacing
+ 105 Regex        := "^" /([^$\\]|\\.)*/ "$" Spacing
  106 
  107 Avm          := AVMOPEN AttrVals? AVMCLOSE
  108 AttrVals     := AttrVal ( COMMA AttrVal )*
