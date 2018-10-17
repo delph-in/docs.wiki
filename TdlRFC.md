@@ -82,10 +82,10 @@ description.
   54 
   55 # Identifiers are used in several patterns
   56 #
-  57 # Note: For some processors, like the LKB, there may be "break characters"
-  58 #       defined which determine what is allowed within an identifier.
+  57 # Note: The characters disallowed in Identifiers are chosen to avoid ambiguity
+  58 #       with other parts of the TDL syntax.
   59 
-  60 Identifier   := /[^\s.:;<=&,#[\]$()>!^\/|]+/
+  60 Identifier   := /[^\s!"#$%&'(),.\/:;<=>[\]^|]+/
   61 
   62 # Definition Bodies (top-level conjunctions of terms)
   63 #
