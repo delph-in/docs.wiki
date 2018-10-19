@@ -315,25 +315,54 @@ pride.</span>
 correlates of morpho-syntactic markings of tense and aspect, recording
 these contributions as properties on eventualities, with the TENSE
 attribute on an *e* variable taking as its value one of the types *past,
-present, future* or *untensed*. The aspectual properties are similarly
-recorded as plus-or-minus values of the features PERF (for *perfect*)
-and PROG (for *progressive*). Thus the ERS for *Kim has been sleeping*
-will include the following ERS, where the intrinsic variable (ARG0) for
-the present perfect progressive of *sleep* has the expected values for
-the three tense/aspect attributes:
+present, future,* or *untensed*. The aspectual properties are similarly
+recorded as plus-or-minus (*boolean*) values of the features PERF (for
+*perfect*) and PROG (for *progressive*). Thus the ERS for *Kim has been
+sleeping* will include the following predication, where the intrinsic
+variable (ARG0) for the present perfect progressive of *sleep* has the
+expected values for the three tense/aspect attributes:
 
       h:_sleep_v_1[ARG0 e(TENSE pres, PERF +, PROG +), ARG1 x1]
 
 We have in the past experimented in the ERG with a less superficial
 representation of tense and aspect, implementing an adaptation of
 Reichenbach's (1947) account using binary ordered relations among an
-*event* time, a *reference* time, and a *speech* time (cf. [the
+*event* time, a *reference* time, and a *speech* time (cf. [this
 Encyclopedia of Philosophy
 article)](https://plato.stanford.edu/entries/tense-aspect), but the
 current ERG confines itself to a relatively direct projection of the
 morpho-syntactic distinctions English employs for tense and aspect.
 
--   Plurality, generics, partitives
+*Plurality, generics, partitives*: The semantic singular/plural number
+distinction is recorded on instance (*x*) variables with the feature NUM
+taking as its value either *sg* (singular) or *pl* (plural). Instance
+variables also record two other semantic properties: the feature PERS
+takes values *1,2,3* for first-person (speaker) *I/we*, second-person
+(hearer) *you*, and third-person otherwise, respectively; and IND
+distinguishes individuated entities introduced by count nouns such as
+*cat* or *cats* from non-individuated referents for mass nouns such as
+*rice*. So the ERS for *Flowers arrived* will include the following
+predication with the expected values for the three attributes on the
+intrinsic variable for the plural of *flower*:
+
+      h:_flower_n_1[ARG0 x(NUM pl, PERS 3, IND +)]
+
+Generics are not currently given any distinctive semantics in ERS, so
+the predication for *lion* is the same for *the lion has been in Africa
+for millions of years* as for *the lion is behind that tree*. \\
+
+Partitives such as in the nominal phrases *half of the cookies* or *the
+oldest of the children*, on the other hand, are explicitly represented
+in ERS, using the two-place predication *part\_of*. For example, the ERS
+for *the oldest of the children are asked to help the younger ones*
+includes the following predications, where the intrinsic variable for
+*part\_of* refers to the subset of children who are the oldest ones, and
+the ARG1 variable is for the set of all contextually relevant children:
+
+      h1:part_of[ARG0 x, ARG1 y]
+      h2:_old_a_1[ARG0 e, ARG1 x]
+      h3:_child_n_1[ARG0 y]
+
 -   Names
 -   Information structure
 
