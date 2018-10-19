@@ -239,8 +239,8 @@ scope relative to each other (and to the main predication with which
 they co-occur) is fixed by their position in the syntax, and this is
 recorded in the ERS via the =q handle constraints highlighted in the
 figure below. These constraints say that \_probable\_a\_1 will be within
-the scope of \_say\_v\_to (with perhaps a quantifier taking scope
-inbetween), and likewise for neg and \_probable\_a\_1, and \_rain\_v\_1
+the scope of \_say\_v\_to (with perhaps a quantifier taking scope in
+between), and likewise for neg and \_probable\_a\_1, and \_rain\_v\_1
 and neg, respectively.
 
       (1) The meteorologist says it probably won't rain.
@@ -311,7 +311,43 @@ quick pointers to what the ERS has to say about these aspects of
 meaning, but in less detail, since perhaps here we aren't gloating with
 pride.</span>
 
--   Tense, aspect
+*Tense and aspect*: ERS includes information about the semantic
+correlates of morpho-syntactic markings of tense and aspect, recording
+these contributions as properties on eventualities, with the TENSE
+attribute on an *e* variable taking as its value one of the types in the
+following small hierarchy distinguishing three tenses *past, present,*
+and *future*.
+
+-   tense
+    -   / \\
+
+<!-- -->
+
+-   untensed tensed
+    -   / \| \\
+
+    <!-- -->
+
+    -   past pres fut
+
+The aspectual properties are similarly recorded as plus-or-minus values
+of the features PERF (for *perfect*) and PROG (for *progressive*). Thus
+the ERS for *Kim has been sleeping* will include the following ERS,
+where the intrinsic variable (ARG0) for the present perfect progressive
+of *sleep* has the expected values for the three tense/aspect
+attributes:
+
+      h:_sleep_v_1[ARG0 e(TENSE pres, PERF +, PROG +), ARG1 x1]
+
+We have in the past experimented in the ERG with a less superficial
+representation of tense and aspect, implementing an adaptation of
+Reichenbach's (1947) account using binary ordered relations among an
+*event* time, a *reference* time, and a *speech* time (cf. [the
+Encyclopedia of Philosophy
+article)](https://plato.stanford.edu/entries/tense-aspect), but the
+current ERG confines itself to a relatively direct projection of the
+morpho-syntactic distinctions English employs for tense and aspect.
+
 -   Plurality, generics, partitives
 -   Names
 -   Information structure
@@ -405,6 +441,9 @@ Hawaii at Manoa.
 
 Quine, W. V. O. (1960). *Word and Object*. Cambridge, MA, USA: MIT
 Press.
+
+Reichenbach, H., 1947, Elements of Symbolic Logic, New York: Dover
+Publications, Inc.
 
 Steedman, Mark. 2012. *Taking scope: The natural semantics of
 quantifiers.* MIT Press.
