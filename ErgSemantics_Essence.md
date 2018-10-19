@@ -406,11 +406,15 @@ makes the passivized nominal the topic of that clause:
 
 Similarly, the ERS for the sentence *those bananas, we thought you
 liked* will contain an ICONS of the form *e focus y* where *y* is the
-intrinsic variable for *bananas* and *e* is the one for *liked*. These
-ICONS elements do not change the truth conditions of an utterance, but
-make available in the ERS some of the relevant contrasts, which can be
-useful, among others, in controlling the form of sentences generated
-from an ERS.
+intrinsic variable for *bananas* and *e* is the one for *liked*, to
+indicate that the so-called *topicalization* construction in English
+makes the fronted element the focus of the relevant clause. Another
+phenomenon affecting information structure is the *it-cleft*
+construction, as in *it was you that we talked to* where the instance
+for *you* is the topic of the clause. These ICONS elements do not change
+the truth conditions of an utterance, but make available in the ERS some
+of the relevant contrasts, which can be useful, among others, in
+controlling the form of sentences generated from an ERS.
 
 # Future Work
 
