@@ -320,17 +320,14 @@ and *future*.
 
 -   untensed
 
+tense
+
+-   past
+
 <!-- -->
 
--   /
-
-<!-- -->
-
--   tense past
-    -   \\ /
-        -   tensed - pres
-            -   \\
-                -   fut
+-   tensed -- pres
+    -   fut
 
 The aspectual properties are similarly recorded as plus-or-minus values
 of the features PERF (for *perfect*) and PROG (for *progressive*). Thus
