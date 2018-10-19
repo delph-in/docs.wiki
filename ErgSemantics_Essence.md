@@ -393,7 +393,7 @@ structure, making use of a small inventory of binary relations on
 individuals to record the semantic correlates of lexically and
 syntactically expressed constraints on topic and focus. In particular,
 ERS uses two kinds of ICONS relations, one called *topic* and one called
-*focus*, following the work of Song (2013), where each relation takes as
+*focus*, following the work of Song (2014), where each relation takes as
 one argument the relevant eventuality and the other the instance which
 is marked as either topic or focus. For example, the ERS for *Kim was
 admired by Smith* will contain the following predications and a set with
@@ -508,7 +508,7 @@ Quine, W. V. O. 1960. *Word and Object*. Cambridge, MA, USA: MIT Press.
 Reichenbach, H. 1947. Elements of Symbolic Logic, New York: Dover
 Publications, Inc.
 
-Song, Sanghoun. 2013. A Grammar Library for Information Structure. Ph.D.
+Song, Sanghoun. 2014. A Grammar Library for Information Structure. Ph.D.
 thesis, University of Washington.
 
 Steedman, Mark. 2012. *Taking scope: The natural semantics of
