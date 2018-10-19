@@ -318,17 +318,19 @@ attribute on an *e* variable taking as its value one of the types in the
 following small hierarchy distinguishing three tenses *past, present,*
 and *future*.
 
--   tense
-    -   / \\
+-   untensed
 
 <!-- -->
 
--   untensed tensed
-    -   / \| \\
+-   /
 
-    <!-- -->
+<!-- -->
 
-    -   past pres fut
+-   tense past
+    -   \\ /
+        -   tensed - pres
+            -   \\
+                -   fut
 
 The aspectual properties are similarly recorded as plus-or-minus values
 of the features PERF (for *perfect*) and PROG (for *progressive*). Thus
