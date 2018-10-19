@@ -347,24 +347,70 @@ intrinsic variable for the plural of *flower*:
 
       h:_flower_n_1[ARG0 x(NUM pl, PERS 3, IND +)]
 
-Generics are not currently given any distinctive semantics in ERS, so
-the predication for *lion* is the same for *the lion has been in Africa
-for millions of years* as for *the lion is behind that tree*. \\
-
-Partitives such as in the nominal phrases *half of the cookies* or *the
-oldest of the children*, on the other hand, are explicitly represented
-in ERS, using the two-place predication *part\_of*. For example, the ERS
-for *the oldest of the children are asked to help the younger ones*
-includes the following predications, where the intrinsic variable for
-*part\_of* refers to the subset of children who are the oldest ones, and
-the ARG1 variable is for the set of all contextually relevant children:
+Partitives, as in the nominal phrases *half of the cookies* or *the
+oldest of the children,* are explicitly represented in ERS, using the
+two-place predication *part\_of*. For example, the ERS for *the oldest
+of the children are asked to help the younger ones* includes the
+following predications, where the intrinsic variable for *part\_of*
+refers to the subset of children who are the oldest ones, and the ARG1
+variable is for the set of all contextually relevant children:
 
       h1:part_of[ARG0 x, ARG1 y]
       h2:_old_a_1[ARG0 e, ARG1 x]
       h3:_child_n_1[ARG0 y]
 
--   Names
--   Information structure
+Generics are not currently given any distinctive semantics in ERS, so
+the predication for *lion* is the same for *the lion has been in Africa
+for millions of years* as for *the lion is behind that tree*.
+
+*Names*: ERS normally provides a decomposed semantics for names,
+typically with one predication for each token, plus one or more
+compounding relations that link up the intrinsic variables of each of
+these predications, two at a time. Each of the *named* predications
+contains both an ARG0 variable and a CARG (*constant-argument*)
+attribute whose value is the surface form for the corresponding token.
+In addition, each of these named instances is bound by a distinct
+quantifier (*proper\_q*). For example, the ERS for *Mary Ellen Smith*
+will include the following predications:
+
+      h1:named[ARG0 x, CARG "Mary"]
+      h2:named[ARG0 y, CARG "Ellen"]
+      h3:named[ARG0 z, CARG "Smith"]
+      h4:compound[ARG0 e1, ARG1 y, ARG2 x]
+      h5:compound[ARG0 e2, ARG1 z, ARG2 y]
+
+Named entities, of course, come in a wide variety of forms, and some of
+these differences are reflected in the corresponding ERSs, so *the
+University of Oslo* may introduce an *\_of\_p* predication, while
+*President Smith* may introduce a *\_president\_n\_of* predication
+rather than a second *named* one. We view a comprehensive and consistent
+treatment of named entities to be an open and challenging research
+topic, meriting a detailed discussion outside the scope of this
+overview.
+
+*Information structure*: ERS includes some representation of information
+structure, making use of a small inventory of binary relations on
+individuals to record the semantic correlates of lexically and
+syntactically expressed constraints on topic and focus. In particular,
+ERS uses two kinds of ICONS relations, one called *topic* and one called
+*focus*, following the work of Song (2013), where each relation takes as
+one argument the relevant eventuality and the other the instance which
+is marked as either topic or focus. For example, the ERS for *Kim was
+admired by Smith* will contain the following predications and ICONS to
+indicate that the passive construction in English makes the passivized
+nominal the topic of that clause:
+
+    h1:_admire_v_1[ARG0 e, ARG1 x, ARG2 y]
+    h2:named[ARG0 y, CARG "Kim"]
+    {e ''topic'' y} 
+
+Similarly, the ERS for the sentence *those bananas, we thought you
+liked* will contain an ICONS of the form *e focus y* where *y* is the
+intrinsic variable for *bananas* and *e* is the one for *liked*. These
+ICONS elements do not change the truth conditions of an utterance, but
+make available in the ERS some of the relevant contrasts, which can be
+useful, among others, in controlling the form of sentences generated
+from an ERS.
 
 # Future Work
 
@@ -446,18 +492,20 @@ Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard, and
 Ann A. Copestake. 2015. Layers of Interpretation: On Grammar and
 Compositionality. In *IWCS,* pp. 239-249.
 
-Grice, H. P. (1968). Utterer’s meaning, sentence-meaning, and
+Grice, H. P. 1968. Utterer’s meaning, sentence-meaning, and
 word-meaning. Foundations of Language 4(3), 225 – 242.
 
 Lee, Sunyoung. 2009. *Interpreting scope ambiguity in first and second
 language processing: Universal quantifiers and negation.* University of
 Hawaii at Manoa.
 
-Quine, W. V. O. (1960). *Word and Object*. Cambridge, MA, USA: MIT
-Press.
+Quine, W. V. O. 1960. *Word and Object*. Cambridge, MA, USA: MIT Press.
 
-Reichenbach, H., 1947, Elements of Symbolic Logic, New York: Dover
+Reichenbach, H. 1947. Elements of Symbolic Logic, New York: Dover
 Publications, Inc.
+
+Song, Sanghoun. 2013. A Grammar Library for Information Structure. Ph.D.
+thesis, University of Washington.
 
 Steedman, Mark. 2012. *Taking scope: The natural semantics of
 quantifiers.* MIT Press.
