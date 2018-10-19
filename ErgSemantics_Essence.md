@@ -396,13 +396,13 @@ ERS uses two kinds of ICONS relations, one called *topic* and one called
 *focus*, following the work of Song (2013), where each relation takes as
 one argument the relevant eventuality and the other the instance which
 is marked as either topic or focus. For example, the ERS for *Kim was
-admired by Smith* will contain the following predications and ICONS to
-indicate that the passive construction in English makes the passivized
-nominal the topic of that clause:
+admired by Smith* will contain the following predications and a set with
+a single ICONS to indicate that the passive construction in English
+makes the passivized nominal the topic of that clause:
 
     h1:_admire_v_1[ARG0 e, ARG1 x, ARG2 y]
     h2:named[ARG0 y, CARG "Kim"]
-    {e ''topic'' y} 
+    {e topic y} 
 
 Similarly, the ERS for the sentence *those bananas, we thought you
 liked* will contain an ICONS of the form *e focus y* where *y* is the
