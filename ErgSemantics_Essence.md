@@ -314,27 +314,13 @@ pride.</span>
 *Tense and aspect*: ERS includes information about the semantic
 correlates of morpho-syntactic markings of tense and aspect, recording
 these contributions as properties on eventualities, with the TENSE
-attribute on an *e* variable taking as its value one of the types in the
-following small hierarchy distinguishing three tenses *past, present,*
-and *future*.
-
--   untensed
-
-tense
-
--   past
-
-<!-- -->
-
--   tensed -- pres
-    -   fut
-
-The aspectual properties are similarly recorded as plus-or-minus values
-of the features PERF (for *perfect*) and PROG (for *progressive*). Thus
-the ERS for *Kim has been sleeping* will include the following ERS,
-where the intrinsic variable (ARG0) for the present perfect progressive
-of *sleep* has the expected values for the three tense/aspect
-attributes:
+attribute on an *e* variable taking as its value one of the types *past,
+present, future* or *untensed*. The aspectual properties are similarly
+recorded as plus-or-minus values of the features PERF (for *perfect*)
+and PROG (for *progressive*). Thus the ERS for *Kim has been sleeping*
+will include the following ERS, where the intrinsic variable (ARG0) for
+the present perfect progressive of *sleep* has the expected values for
+the three tense/aspect attributes:
 
       h:_sleep_v_1[ARG0 e(TENSE pres, PERF +, PROG +), ARG1 x1]
 
