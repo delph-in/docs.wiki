@@ -33,7 +33,7 @@ following reference:
 -   author = {Flickinger, Dan and Bender, Emily M. and Oepen,
     Stephan},  
     title = {{ERG} Semantic Documentation},  
-    date = 2014,  
+    year = 2014,  
     url = {<http://www.delph-in.net/esd>},  
     note = {Accessed on 2021-05-10}  
 
