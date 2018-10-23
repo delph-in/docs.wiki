@@ -30,7 +30,7 @@ following reference:
 
 @misc{Fli:Ben:Oep:14,  
 
--   authors = {Flickinger, Dan and Bender, Emily M. and Oepen,
+-   author = {Flickinger, Dan and Bender, Emily M. and Oepen,
     Stephan},  
     title = {{ERG} Semantic Documentation},  
     date = 2014,  
