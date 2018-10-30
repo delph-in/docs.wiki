@@ -1,15 +1,16 @@
 # The Fully Open Source version of the LKB
 
 A new, fully open source version of the LKB ('LKB-FOS' for short) is
-currently under development. This is based on the version of the LKB
-that has been developed over the past several years in Franz Allegro CL,
-but with the major difference that it is not dependent on any
-proprietary compilers, runtime environments or code libraries. At
+currently under development. This is based on the 'classic' version of
+the LKB that has been developed over the past several years in Franz
+Allegro CL, but with the major difference that it is not dependent on
+any proprietary compilers, runtime environments or code libraries. At
 present, the code is very fluid, so the changes to the source code
 required for this version have not yet been committed to the main
 DELPH-IN code repository. Until that happens, pre-built binaries for
 macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz).
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[62.1
+MB\].
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
 *McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI). See the
@@ -28,10 +29,11 @@ LKB-FOS, you do not need to install SBCL, McCLIM or SLIME.
 
 On macOS, LKB-FOS requires the open source application *XQuartz*. If you
 don't already have *XQuartz*, download it from <https://www.xquartz.org>
-and install it. The LKB-FOS binary for macOS is lkb.command. You can run
-this binary by typing its name in the *Terminal* application or in an
-*xterm* hosted by *XQuartz*. Alternatively, you can just double-click
-the file. *Aquamacs* <http://aquamacs.org> works well for running
+and install it. The LKB-FOS binary for macOS is lkb.darwin\_x86\_64. You
+can run this binary by typing its name in the *Terminal* application or
+in an *xterm* hosted by *XQuartz*. To start the LKB without going
+through the Unix command line, just double click the LKB.app
+application. *Aquamacs* <http://aquamacs.org> works well for running
 LKB-FOS as a process inside *emacs*.
 
 On Linux, LKB-FOS requires the Unix application *xclip*, which is not
@@ -93,12 +95,14 @@ Experienced LKB users might notice further refinements:
 
 -   Much faster GLB computation for large type hierarchies.
 
--   The type hierarchy processing bug described in [LkbBugs](LkbBugs) is
-    fixed.
-
 -   Major speed improvements across the whole interface.
 
-LKB-FOS contains all functionality of the established version of the LKB
+-   Fixes the type hierarchy processing bug in [LkbBugs](LkbBugs), and
+    incorporates some of the suggestions in [LkbWishlist](LkbWishlist).
+
+-   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
+
+LKB-FOS contains all functionality of the classic version of the LKB
 except for [\[incr tsdb()\]](http://www.delph-in.net/itsdb) integration
 and the language model package. Refer to the README file for a more
 detailed, up-to-date list of bug fixes and new features.
@@ -111,8 +115,8 @@ keys, backspace key and standard *emacs* key bindings. Useful commands
 for text fields are:
 
     Ctrl-space: set mark
-    Meta-B / Meta-F: go backwards / forwards one word
-    Meta-Backspace / Meta-D: delete previous / next word
+    Esc-B / Esc-F: go backwards / forwards one word
+    Esc-Backspace / Esc-D: delete previous / next word
 
 In addition, the following commands access the OS clipboard:
 
