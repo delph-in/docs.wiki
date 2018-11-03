@@ -30,6 +30,12 @@ interface to it for parsing or generation:
 -   [The Redwoods Treebank](RedwoodsTop) Many sentences parsed with the
     ERG.
 
+-   The latest ERG grammar files can be obtained via SVN:
+
+<!-- -->
+
+    $ svn checkout http://svn.delph-in.net/erg/trunk
+
 # Sample Applications
 
 With high parsing accuracy with rich semantic representations, English
