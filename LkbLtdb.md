@@ -3,9 +3,6 @@ make online documentation for grammars made with the [LKB](LkbTop).
 
 The code can be found on github: <https://github.com/fcbond/ltdb>
 
-This page is a very rough initial introduction and is somewhat out of
-date, github may be more up to date.
-
 The **Linguistic Type Database** (LTDB, née Lextype DB), describes types
 and rules of the grammar with frequency information from the treebank.
 Currently, we have applied the LTDB to grammars and treebanks of
@@ -16,7 +13,7 @@ The minimal Linguistic Type Database offers the following:
 -   a web interface to types and rules in a DELPH-IN grammar, including
     examples from the lexicon.
 
--   in-line documentation from the tdl file (if given) :
+-   in-line documentation from the tdl file (if any):
     -   human readable name
     -   description (in Restructured text)
     -   example sentences
@@ -50,63 +47,81 @@ stage.
 
 ### Sample In Line Documentation
 
-    ; <type val="n_-_c_le">
-    ; <description>Intransitive count noun (icn)    
-    ; <ex>The dog barked.
-    ; <nex>
-    ; <todo>
-    ; </type>
-    n_-_c_le := n_intr_lex_entry.
+    n_-_c_le := n_intr_lex_entry
+    """
+    Intransitive count noun (icn)
+    <ex>The dog barked.
+    """.
 
-    ; <type val="case-p-lex-np-kara">
-    ; <name-ja>承名詞受身主格助詞
-    ; <description>名詞の直後について、受身文の主格（実際にその行為を行うもの）を表す助詞「から」。
-    ; <ex>子供 が 親 から たしなめ られる
-    ; <nex>友人 から 自転車 を 買う
-    ; <todo>(07-03-30)間接受身でも使えるようにすべき。(lkb::do-parse-tty "親戚 から 怒ら れる")
-    ; (07-03-30)「〜」はこのtypeでよいのか？（格として取ることがないため）
-    ; (07-03-30)postp-lexの後につくtypeも必要。(lkb::do-parse-tty "子供 が 親 とか から たしなめ られる")
-    ; </type>
     case-p-lex-np-kara := case-p-lex-np &
+    """
+    <name lang='ja'>承名詞受身主格助詞</name>
+    名詞の直後について、受身文の主格（実際にその行為を行うもの）を表す助詞「から」。
+    <ex>子供 が 親 から たしなめ られる
+    <ex>親戚 から 怒ら れる
+    <nex>友人 から 自転車 を 買う
+    (07-03-30)間接受身でも使えるようにすべき。(lkb::do-parse-tty "親戚 から 怒ら れる")
+    (07-03-30)「〜」はこのtypeでよいのか？（格として取ることがないため）
+    (07-03-30) postp-lexの後につくtypeも必要。(lkb::do-parse-tty "子供 が 親 とか から たしなめ られる")
+    """
                             [SYNSEM.LOCAL.CAT.HEAD.CASE kara-case].
+
+Comments should appear inside the [TDL doc-strings](TdlRfc). They should
+be written in
+[reStructuredText](http://docutils.sourceforge.net/rst.html). There are
+two special things recognized.
+
+==== Examples =====
+
+    <ex>A good example
+    <nex>A bad example
+
+Ideally parses of positive examples should contain the type in question,
+while parses of negative examples should not (although they may be
+grammatical under other circumstances). It is assumed the the example is
+finished by a newline.
+
+==== Names =====
+
+    case-p-lex-np-ga := case-p-lex-np &
+    """<name lang='ja'>承名詞主格助詞
+    名詞の直後について、主格を表す助詞「が」。このtypeによってその名詞は各種用言・助動詞
+    の主語(ARG1)となることができる。受動態・可能態では、見た目は主格だが、
+    実際の行為の目的格(ARG2)となる。
+    <ex>犬 が 走る
+    <ex>バナナ が 猿 に 食べ られる
+    <ex>犬 に 芸 が できる か
+    <nex>彼 は 帰っ た が
+    """
+                            [SYNSEM.LOCAL.CAT.HEAD.CASE ga].
+
+It is assumed that the name is finished by a newline.
 
 ## Installation
 
-Currently the Lexical Type Database is distributed with the
-[LKB](LkbTop), in lkb/src/ltdb. There is a README file that describes
-how to build the database. In summary:
+The code can be found on github: <https://github.com/fcbond/ltdb>
 
-    ./make-ltdb.bash --grm GRAMMAR
+There is a README file that describes how to build the database. In
+summary:
+
+    ./make-ltdb.bash --grmdir /path/to/grammar
 
 E.g.
 
-    ./make-ltdb.bash --grm jacy
+    ./make-ltdb.bash --grmdir ~/git/jacy
 
-If you have any gold treebanks
+The code makes certain assumptions:
 
-    ./make-trees.bash --grm GRAMMAR
+-   there is an lkb/script file
 
-(slow if you have a lot of trees, needs a fair bit of memory)
+-   gold trees are under tsdb/gold
 
-**Note:** if the current grammar version is very different to that used
-to make the treebanks, many trees will not be exported.
+    -   if multiple items have the same item i-id the first one found
+        will be used
 
-Everything is installed to \~/public\_html/GRAMMAR\_VERSION
+-   currently all tdl files are read
 
-### Dependencies
-
--   LKB (to dump the lexicon and type files)
--   Perl
-    -   DBD::SQLite
-    -   XML::DOM
--   SQLite3
--   Apache (for the web server)
--   nsgmls for validation (package sp)
-
-In ubuntu you can satisfy the dependencies by installing
-[LOGON](LogonInstallation) and the following packages:
-
-    sudo apt-get install libdbd-sqlite3-perl sp libxml-dom-perl apache2
+For the dependencies, please see the github page.
 
 To enable CGI in user directories, add the following lines to the
 appropriate Apache configuration file. That could be
@@ -117,6 +132,16 @@ appropriate Apache configuration file. That could be
        Options ExecCGI
        SetHandler cgi-script
     </Directory>
+
+### Tool Support
+
+As of 2018-11-4, docstrings are supported by the latest
+\[[LkbFos](LkbFos)\|LKB-FOS\] and [PyDelphin](PyDelphin), PET and ACE,
+with support in the LOGON LKB promised soon.
+
+Currently, the LKB does NOT support doc-strings in instances (such as
+rules, roots and lexical entries) only in types. LTDB and ACE supports
+these, but recommends you wait for the LKB to support them.
 
 ## References
 
@@ -151,6 +176,3 @@ appropriate Apache configuration file. That could be
         [this](http://wiki.delph-in.net/moin/JacyLexTypes))
 
     -   include the [FieldMappings](FieldMappings) page?
--   index all rules not just lexical rules, and allow them to be looked
-    up.
--   warn if grammar version and treebank version differ
