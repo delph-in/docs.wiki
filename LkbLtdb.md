@@ -1,54 +1,46 @@
-The ***Linguistic Type Database*** provides some documentation for
-grammars made with the [LKB](LkbTop).
+The ***Linguistic Type Database*** processes grammars and treebanks to
+make online documentation for grammars made with the [LKB](LkbTop).
 
 The code can be found on github: <https://github.com/fcbond/ltdb>
 
 This page is a very rough initial introduction and is somewhat out of
-date, the github is more up to date.
+date, github may be more up to date.
 
 The **Linguistic Type Database** (LTDB, née Lextype DB), describes types
 and rules of the grammar with frequency information from the treebank.
-Lexical types can be seen as detailed parts-of-speech and are the
-essence for the two important points just mentioned. Information about a
-lexical type that the LTDB provides includes its linguistic
-characteristics; examples of usage from a treebank; the way it is
-implemented in a grammar; and correspon- dences to major computational
-dictionaries. It consists of a database management system and a
-web-based interface, and is constructed semi- automatically. Currently,
-we have applied the LTDB to grammars and treebanks of English, Japanese
-and Spanish.
-
-The software was written by [ChikaraHashimoto](ChikaraHashimoto) and
-[FrancisBond](FrancisBond), and uses the html output provided by
-[StephanOepen](StephanOepen).
+Currently, we have applied the LTDB to grammars and treebanks of
+Chinese, English, Japanese and Spanish.
 
 The minimal Linguistic Type Database offers the following:
 
 -   a web interace to types and rules in a DELPH-IN grammar, including
     examples from the lexicon.
--   in-line documentation from the tdl file:
+
+-   in-line documentation from the tdl file (if given) :
     -   human readable name
-    -   description
+    -   description (in Restructured text)
     -   example sentences
-    -   todo
+
 -   links to treebanks
     -   words, rules and lexical types in context
 
-New in 2014 (coming soon):
+    -   grammar rules (including number of children (**arity**) and
+        position of head (**head**))
 
--   grammar rules (including number of children (**arity**) and position
-    of head (**head**))
-
--   adds the information from the [grammar
-    catalogue](/GrammarCatalogue#GeneratingMetadata)
-
--   \* you have to have installed the Grammar Catalogue
+    -   adds the information from the [Grammar Catalogue
+        Metadata](/GrammarCatalogue#GeneratingMetadata)
 
 -   faster cleaner python
 
 -   dependency on [PyDelphin](https://github.com/goodmami/pydelphin)
 
 -   approximate match for type lookup
+
+The LTDB has been updated by Francis Bond and Luis Morgado da Costa,
+using [PyDelphin](PyDelphin) and visualization from demo-viz. The
+software was originally written by [ChikaraHashimoto](ChikaraHashimoto)
+and [FrancisBond](FrancisBond) in perl, and used the html output
+provided by [StephanOepen](StephanOepen).
 
 Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
