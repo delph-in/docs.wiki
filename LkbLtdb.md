@@ -13,7 +13,7 @@ Chinese, English, Japanese and Spanish.
 
 The minimal Linguistic Type Database offers the following:
 
--   a web interace to types and rules in a DELPH-IN grammar, including
+-   a web interface to types and rules in a DELPH-IN grammar, including
     examples from the lexicon.
 
 -   in-line documentation from the tdl file (if given) :
@@ -32,15 +32,17 @@ The minimal Linguistic Type Database offers the following:
 
 -   faster cleaner python
 
--   dependency on [PyDelphin](https://github.com/goodmami/pydelphin)
+-   dependency on [PyDelphin](https://github.com/delph-in/pydelphin)
 
 -   approximate match for type lookup
 
 The LTDB has been updated by Francis Bond and Luis Morgado da Costa,
-using [PyDelphin](PyDelphin) and visualization from demo-viz. The
-software was originally written by [ChikaraHashimoto](ChikaraHashimoto)
-and [FrancisBond](FrancisBond) in perl, and used the html output
-provided by [StephanOepen](StephanOepen).
+using [PyDelphin](https://github.com/delph-in/pydelphin) and
+visualization from
+[delphin-viz](https://github.com/delph-in/delphin-viz). The software was
+originally written by [ChikaraHashimoto](ChikaraHashimoto) and
+[FrancisBond](FrancisBond) in perl, and used the html output provided by
+[StephanOepen](StephanOepen).
 
 Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
