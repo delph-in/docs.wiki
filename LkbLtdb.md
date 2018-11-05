@@ -45,7 +45,7 @@ Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
 stage.
 
-### Sample In Line Documentation
+## Sample In Line Documentation
 
     n_-_c_le := n_intr_lex_entry
     """
@@ -71,7 +71,7 @@ be written in
 [reStructuredText](http://docutils.sourceforge.net/rst.html). There are
 two special things recognized.
 
-==== Examples =====
+### Examples
 
     <ex>A good example
     <nex>A bad example
@@ -81,7 +81,7 @@ while parses of negative examples should not (although they may be
 grammatical under other circumstances). It is assumed the the example is
 finished by a newline.
 
-==== Names =====
+### Names
 
     case-p-lex-np-ga := case-p-lex-np &
     """<name lang='ja'>承名詞主格助詞
