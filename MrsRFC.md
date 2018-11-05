@@ -166,32 +166,32 @@ output. More information is available at [PredicateRfc](PredicateRfc).
 This is a BNF for the commonly used v1.0 form of SimpleMRS:
 
 ```
-MRS := "[" Top Index Rels Hcons "]"
-Top := "LTOP" ":" Handle
-Index := "INDEX" ":" Var
-Handle := Variable
-Var := Variable VarProps?
-Variable := /[A-Za-z][-A-Za-z]*\d+/
-VarProps := "[" VarSort ExtraPair* "]"
-VarSort := /[A-Za-z][-A-Za-z]*/
-ExtraPair := Path ":" Value
-Path := /[A-Za-z]\w+/
-Value := Token | QuotedString
-Token := /[^:\]>\s]+/
+MRS          := "[" Top Index Rels Hcons "]"
+Top          := "LTOP" ":" Handle
+Index        := "INDEX" ":" Var
+Handle       := Variable
+Var          := Variable VarProps?
+Variable     := /[A-Za-z][-A-Za-z]*\d+/
+VarProps     := "[" VarSort ExtraPair* "]"
+VarSort      := /[A-Za-z][-A-Za-z]*/
+ExtraPair    := Path ":" Value
+Path         := /[A-Za-z]\w+/
+Value        := Token | QuotedString
+Token        := /[^:\]>\s]+/
 QuotedString := /"[^"\\]*(?:\\.[^"\\]*)*"/
-Rels := "RELS" ":" "<" EP* ">"
-EP := "[" Pred Lnk? Label Rarg* Carg? "]"
-Pred := StringPred | TypePred
-StringPred := QuotedString
-TypePred := /_?([^_\s]+_)*(_rel)?/
-Lnk := "<" /-?\d+/ ":" /-?\d+/ ">"
-Label := "LBL" ":" Handle
-Rarg := RargName ":" Var
-RargName := Token
-Carg := "CARG" ":" Value
-Hcons := "HCONS" ":" "<" Hcon* ">"
-Hcon := Var HconReln Handle
-HconReln := "qeq" | "lheq" | "outscopes"
+Rels         := "RELS" ":" "<" EP* ">"
+EP           := "[" Pred Lnk? Label Rarg* Carg? "]"
+Pred         := StringPred | TypePred
+StringPred   := QuotedString
+TypePred     := /_?([^_\s]+_)*(_rel)?/
+Lnk          := "<" /-?\d+/ ":" /-?\d+/ ">"
+Label        := "LBL" ":" Handle
+Rarg         := RargName ":" Var
+RargName     := Token
+Carg         := "CARG" ":" Value
+Hcons        := "HCONS" ":" "<" Hcon* ">"
+Hcon         := Var HconReln Handle
+HconReln     := "qeq" | "lheq" | "outscopes"
 ```
 
 The newer v1.1 format redefines some symbols to allow SimpleMRS to
@@ -201,13 +201,13 @@ MRS-level Lnk values and surface strings. It also changes "LTOP" to
 additional symbols from the v1.0 BNF.
 
 ```
-MRS := "[" Lnk? Surface? Top Index Rels Hcons Icons? "]"
-Top := "TOP" ":" Handle
-EP := "[" Pred Lnk? Surface? Label Rarg* Carg? "]"
-Surface := QuotedString
-Icons := "ICONS" ":" "<" Icon ">"
-Icon := Var IconReln Var
-IconReln := Token
+MRS          := "[" Lnk? Surface? Top Index Rels Hcons Icons? "]"
+Top          := "TOP" ":" Handle
+EP           := "[" Pred Lnk? Surface? Label Rarg* Carg? "]"
+Surface      := QuotedString
+Icons        := "ICONS" ":" "<" Icon ">"
+Icon         := Var IconReln Var
+IconReln     := Token
 ```
 
 ##### Other notes
@@ -502,22 +502,37 @@ can be used to validate documents with JSON Schema).
 
 ### Indexed
 
-Mostly for historical interest, here is an incompete BNF for the Indexed
-MRS format, adapted from comments in the [LKB
-source](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/basemrs.lisp):
+Mostly for historical interest, here is an example of the Indexed MRS
+format for the sentence "Abrams barked.":
+
+    < h1,e3:PROP:PAST:INDICATIVE:-:-,
+     {h4:proper_q<0:6>(x6:3:SG:+, h5, h7),
+      h8:named<0:6>(x6, "Abrams"),
+      h2:_bark_v_1<7:14>(e3, x6)},
+     {h1 qeq h2,
+      h5 qeq h8} >
+
+It is one of the most compact formats because it omits role and property
+names. This means, however, that it is necessary to use a
+[SEM-I](SemiRfc) for serialization and deserialization in order to map
+argument/property indices to role/property names. A BNF, adapted from
+comments in the [LKB
+source](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/basemrs.lisp), is
+as follows (with some productions borrowed from the SimpleMRS BNF):
 
 ```
-MRS := "<" Ltop "," Index "," Rels "," Hcons ">"
-Ltop := Var
-Index := Var
-Rels := "{" ( Rel ( "," Rel )* )? "}"
-Hcons := "{" ( Qeq ( "," Qeq )* )? "}"
-Rel := VarName ":" PredName "(" Arg ( "," Arg )* ")"
-Arg := Var | QuotedString | ConstName
-Var := VarName (":" ConstName)*
-Qeq := VarName RelnName VarName
+MRS    := "<" Ltop "," Index "," Rels "," Hcons ( "," Icons )? ">"
+Ltop   := Variable
+Index  := Var
+Rels   := "{" ( EP ( "," EP )* )? "}"
+Hcons  := "{" ( HC ( "," HC )* )? "}"
+Icons  := "{" ( IC ( "," IC )* )? "}"
+EP     := Variable ":" PredName Lnk? "(" Arg ( "," Arg )* ")"
+Arg    := Var | QuotedString | ConstName
+Var    := Variable (":" ConstName)*
+HC     := Variable HCReln Variable
+HCReln := "qeq" | "lheq" | "outscopes"
+IC     := Variable ICReln Variable
+ICReln := ConstName
+ConstName := Token
 ```
-
-------------------------------------------------------------------------
-
-[CategoryInformalism](CategoryInformalism)
