@@ -31,10 +31,16 @@ strategy.
 
 Grammar Matrix customization system offers three options for strategies
 employed to form matrix yes/no questions, described in more detail
-below. You can select any number of these options. Please note that
-forming matrix yes/no questions strategy using intonation is not covered
-yet.  
-  
+below. You can select any number of these options.
+
+**Intonation**
+
+Forming matrix yes/no questions strategy using intonation is not a
+separate option because intonation is not typically represented in the
+orthography (and we do not having a library for punctuation yet). So
+intonation questions are “modeled” in the sense that in fact anything
+not marked specifically as a question is \[ SF prop-or-ques \], i.e.
+underspecified.
 
 **A separate question particle**
 
