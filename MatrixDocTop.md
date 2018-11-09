@@ -69,6 +69,8 @@ including an access date:
 
 -   [Tense Aspect and Mood](MatrixDoc_TenseAspectMood)
 
+-   [Evidentials](MatrixDoc_Evidentials)
+
 -   [Other Features](MatrixDoc_OtherFeatures)
 
 -   [Sentential Negation](MatrixDoc_SententialNegation)
