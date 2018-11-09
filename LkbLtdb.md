@@ -80,8 +80,8 @@ two special things recognized.
 Ideally parses of positive examples should contain the type in question,
 while parses of negative examples should not (although they may be
 grammatical under other circumstances). It is assumed the the example is
-finished by a newline. We show both &lt;nex&gt; with an asterisk (\*)
-and &lt;mex&gt; with a circled asterisk (⊛) in the human readable
+finished by a newline. We show both &lt;nex&gt; with an asterisk (∗) and
+&lt;mex&gt; with a circled asterisk (⊛) in the human readable
 documentation. Neither is accompanied by an Obelisk.
 
 ### Names
