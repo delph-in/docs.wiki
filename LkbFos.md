@@ -190,3 +190,11 @@ thread. The interface should then start responding again.
 
 If you encounter problems using LKB-FOS, please email the support
 address for the LKB (and other LinGO resources): lingo@delph-in.net.
+
+If you get an error like the following
+
+    error finding frame source: Bogus form-number: the source file has probably changed too much to cope with.
+
+then it probably means it has had issues reading a docstring, for
+example you had a single quoted docstring when it is expecting three
+quotes.
