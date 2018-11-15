@@ -139,8 +139,8 @@ appropriate Apache configuration file. That could be
 ### Tool Support
 
 As of 2018-11-4, docstrings are supported by the latest
-\[[LkbFos](LkbFos)\|LKB-FOS\] and [PyDelphin](PyDelphin), PET and ACE,
-with support in the LOGON LKB promised soon.
+[LKB-FOS](LkbFos) and [PyDelphin](PyDelphin), PET and ACE, with support
+in the LOGON LKB promised soon.
 
 Currently, the LKB does NOT support doc-strings in instances (such as
 rules, roots and lexical entries) only in types. LTDB and ACE supports
