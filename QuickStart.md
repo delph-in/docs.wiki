@@ -40,7 +40,8 @@ A pre-compiled grammar file for the ERG is available at ACE's website:
 ~$ wget http://sweaglesw.org/linguistics/ace/download/erg-1214-x86-64-0.9.24.dat.bz2 -q -O - | bunzip2 > ~/grammars/erg-1214-x86-64-0.9.24.dat
 ```
 
-Confirm the grammar works with ACE:
+Confirm the grammar works with ACE (for fine tuning, see
+[AceErgTuning](AceErgTuning)):
 
 ```
 ~$ ace -g ~/grammars/erg-1214-x86-64-0.9.24.dat -Tq <<< "Dogs sleep."
