@@ -37,6 +37,12 @@ parentheses).
     you have a lexical gap, say where it was and what was gapped
     (2018-11-29: FCB&LMC)
 
+-   Art/Ace are not producing the correct values for start :date and
+    end :date of a run. In fact it seems that the same wrong date is
+    used for both values instead. For example:
+    (1@@art -- arbiter/tsdb recorder@-1@@answer@@"Zhong-zhs (2018-03-30@2845@-1@-1@38251@4@55@@@@23-6-2013 14:28:24@23-6-2013 14:28:24@1523@)
+    This was run on 29-Nov-2018. (29-Nov-2018: LMC&FCB)
+
 ### Done
 
 -   Support for TDL doc-strings
