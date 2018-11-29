@@ -10,20 +10,32 @@ parentheses).
 -   Easier access to ACE's quickcheck skeleton generator (low --- is
     this the same as quickcheck file generation? (for me, the ability to
     generate a quickcheck file from ACE is sufficient -MWG))
+
 -   Time profiling for generation -- rule by rule? (low)
+
 -   YY mode: support multiple POS tags, with probabilities (requested by
     ???)
+
 -   Easy generation of quickcheck files without recompilation
     (2017-01-10: FCB, ZZF, DVM)
+
 -   Unknown word handling with lemmatization (2017-01-10: FCB, ZZF, DVM,
     DPF, MWG)
+
 -   Unknown word generation (2017-01-10: FCB, ZZF, DVM, DPF, MWG)
+
 -   Documentation on how to train a parsing/realization model
     (2017-01-10: FCB, ZZF, DVM, MWG)
+
 -   Unicode support for 2016-style SEM-Is (2017-05-02: MWG)
+
 -   Handling () inside of lexical items: e.g., I have lexical items with
     disappearing segments, traditionally marked in ()s: -(y)a, -(č)iił,
     etc. (2017-08-02: DAI)
+
+-   More informative errors stored in profiles with art, for example, if
+    you have a lexical gap, say where it was and what was gapped
+    (2018-11-29: FCB&LMC)
 
 ### Done
 
