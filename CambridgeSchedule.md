@@ -1,4 +1,4 @@
-The schedule for the [2019 DELPH-IN Summit](/CambridgTop) will be given
+The schedule for the [2019 DELPH-IN Summit](CambridgeTop) will be given
 here.
 
 Monday to Wednesday morning will be plenary sessions. Wednesday
