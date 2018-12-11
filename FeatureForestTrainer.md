@@ -40,9 +40,15 @@ To build a model, you need (at least) three things: an ACE grammar
 image, a TSDB profile with gold annotations, and a TSDB profile
 containing the complete parse forest. These can be the same profile, but
 usually aren't. Usage is best demonstrated by an example. You'll need
-two separate terminals open: {{{terminal-one$ ./ffmaster 1 mrs.mem
-waiting for 1 workers to connect on port 2577...}} And then:
-terminal-two$ ./ffworker my-grammar/grammar.dat my-grammar/tsdb/forests/mrs my-grammar/tsdb/gold/mrs localhost
+two separate terminals open:
+
+    terminal-one$ ./ffmaster 1 mrs.mem
+    waiting for 1 workers to connect on port 2577...
+
+And then:
+
+    terminal-two$ ./ffworker my-grammar/grammar.dat my-grammar/tsdb/forests/mrs my-grammar/tsdb/gold/mrs localhost
+
 You should see some output from *ffworker* for each item in the profile
 as the forests are loaded, and then output from both programs as they
 cooperate to perform the numerical optimization. If all goes well, both
