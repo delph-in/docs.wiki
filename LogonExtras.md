@@ -109,20 +109,12 @@ dowload a recent ERG version as follows:
 
       cd $LOGONROOT/lingo/terg
       svn switch $LOGONSVN/erg/trunk .
-      flop -t english
+      flop english
 
-Note that this version of the ERG requires the so-called chart mapping
-functionality of PET (see the [PetInput](PetInput) page for background),
-which in the LOGON tree is available through pre-compiled 'test'
-binaries of PET, activated by the '-t' option in the final command
-above. Some of the LOGON scripts (mostly for parsing, as of January
-2009) include support for this *test* version of the ERG, but note that
-such support is only available in recent copies of the development
-*trunk* or the *Barcelona* release (or newer). Please see the
-[LogonSvn](LogonSvn) page for instructions on switching between a tagged
-release and the current development head revision. With the right
-versions of everything in place, the following should work (and use the
-grammar in lingo/terg/):
+Please see the [LogonSvn](LogonSvn) page for instructions on switching
+between a tagged release and the current development head revision. With
+the right versions of everything in place, the following should work
+(and use the grammar in lingo/terg/):
 
       cd $LOGONROOT
       ./parse --binary --terg+tnt --best 1 --count 2 cb
