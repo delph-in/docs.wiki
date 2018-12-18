@@ -7,17 +7,10 @@ improvements, so please add comments if you have an interest in seeing
 some particular feature supported in ACE (estimated priorities are in
 parentheses).
 
--   Easier access to ACE's quickcheck skeleton generator (low --- is
-    this the same as quickcheck file generation? (for me, the ability to
-    generate a quickcheck file from ACE is sufficient -MWG))
-
 -   Time profiling for generation -- rule by rule? (low)
 
 -   YY mode: support multiple POS tags, with probabilities (requested by
     ???)
-
--   Easy generation of quickcheck files without recompilation
-    (2017-01-10: FCB, ZZF, DVM)
 
 -   Unknown word handling with lemmatization (2017-01-10: FCB, ZZF, DVM,
     DPF, MWG)
