@@ -194,6 +194,12 @@ state-of-the-art results (as of the time of writing).
     [Paper (pdf)](http://aclweb.org/anthology/P/P14/P14-1007.pdf) and
     [Website](http://www.delph-in.net/crawler/).
 
+-   Olga Zamaraeva, Kristen Howell, and Adam Rhine. 2018. Improving
+    Feature Extraction for Pathology Reports with Precise Negation Scope
+    Detection. In Proceedings of the 27th International Conference on
+    Computational Linguistics (COLING). [Paper
+    (pdf)](http://www.aclweb.org/anthology/C18-1302)
+
 ## Semantic Parsing
 
 -   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Dan
