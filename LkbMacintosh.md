@@ -32,3 +32,7 @@ you want to re-create the image yourself), the script to launch the VM,
 and a README explaining it all. Although this approach works quite well,
 note that the VM session often does not survive if the machine running
 it goes to sleep.
+
+An updated version of the Docker-based approach created by Lluís Padró
+is available [here](https://github.com/arademaker/docker-logon), this
+version is maintained by [AlexandreRademaker](AlexandreRademaker).
