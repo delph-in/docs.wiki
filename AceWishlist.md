@@ -36,6 +36,9 @@ parentheses).
     (1@@art -- arbiter/tsdb recorder@-1@@answer@@"Zhong-zhs (2018-03-30@2845@-1@-1@38251@4@55@@@@23-6-2013 14:28:24@23-6-2013 14:28:24@1523@)
     This was run on 29-Nov-2018. (29-Nov-2018: LMC&FCB)
 
+-   Timeout NOTE message can interrupt other printing, causing
+    formatting troubles; fix!
+
 ### Done
 
 -   Support for TDL doc-strings
