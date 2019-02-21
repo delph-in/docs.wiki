@@ -18,8 +18,11 @@ some, it is also known as *The Fine System*, although this nicknaming is
 discouraged by the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 developers.
 
-There is a [mailing list](http://lists.delph-in.net/archive/itsdb/) and
-a [wish list](ItsdbWishlist).
+The DELPH-IN ‘developers’ [mailing
+list](http://lists.delph-in.net/mailman/listinfo/developers) is a good
+forum for [\[incr tsdb()\]](http://www.delph-in.net/itsdb)-related
+discussion; additionally, there is a user-contributed [wish
+list](ItsdbWishlist).
 
 The current best citation for this is:
 
