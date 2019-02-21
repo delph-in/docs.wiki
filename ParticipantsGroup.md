@@ -6,6 +6,8 @@ asterisk), so as to not interfere with access control.
 
 -   [EliasAamodt](/EliasAamodt)
 
+-   [GabrielAguilaMultner](/GabrielAguilaMultner)
+
 -   [TaliAradGreshler](TaliAradGreshler)
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
