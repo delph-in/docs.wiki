@@ -63,8 +63,9 @@ Copestake, A., Flickinger, D., Pollard, C., & Sag, I. A. (2005). Minimal
 Recursion Semantics. An introduction. Research on Language and
 Computation, 3(4), 281-332.
 
-Flickinger, D. (2000). On building a more efficient grammar by
-exploiting types. Natural Language Engineering, 6 (1), 15-28.
+Flickinger, D. (2000). [On building a more efficient grammar by
+exploiting types.](http://lingo.stanford.edu/danf/flickinger2000.pdf)
+Natural Language Engineering, 6 (1), 15-28.
 
 Flickinger, D. (2011). Accuracy vs. robustness in grammar engineering.
 In E. M. Bender & J. E. Arnold (Eds.), Language from a cognitive
