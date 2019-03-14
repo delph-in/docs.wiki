@@ -32,9 +32,6 @@ mailing list (e.g., non-ASCII encodings).
 -   **Linear precedence constraints**: see
     [LkbLpconstraints](LkbLpconstraints) for a discussion document.
 
--   **Control over font size in show-gen-output windows** (for demo
-    purposes).
-
 -   **Filter in the generator that blocks application of lex rules**
     which add constraints to e.g., PNG which are incompatible with the
     input. (This should keep edges corresponding to verbs inflection for
@@ -49,6 +46,11 @@ mailing list (e.g., non-ASCII encodings).
     rules.
 
 ### In Progress / Done
+
+-   **Control over font size in show-gen-output windows**: in
+    [LkbFos](LkbFos), these and other list-like windows (such as the
+    'Apply all lex rules' window) obey the \*parse-tree-font-size\* user
+    parameter.
 
 -   **Comments in TDL**: although the [TdlRfc](TdlRfc) specification
     does not provide a way to comment out a section of TDL by wrapping
