@@ -52,6 +52,12 @@ mailing list (e.g., non-ASCII encodings).
     'Apply all lex rules' window) obey the \*parse-tree-font-size\* user
     parameter.
 
+-   **Comments in TDL**: although the [TdlRfc](TdlRfc) specification
+    does not provide a way to comment out a section of TDL by wrapping
+    it in a definition, [LkbFos](LkbFos) fully implements the
+    BlockComment facility. There is partial support for block comments
+    in the 'classic' LKB, but they are only allowed between definitions.
+
 -   **Support for multibyte encodings in the error messages**: for TDL
     reading errors, the classic version of the LKB (unhelpfully) reports
     byte positions --- [LkbFos](LkbFos) reports line numbers and
