@@ -316,20 +316,21 @@ should still work. The current LKB user interface is built atop CLIM
 and visualization will only be available with Allegro CLIM; there is
 partial support for [LispWorks](http://www.lispworks.com) CLIM.
 
-A fully open source version of the LKB is also available, using
-[McCLIM](https://common-lisp.net/project/mcclim/), an open source
-implementation of CLIM. The core of the LKB is ANSI Common Lisp and is
-known to compile in a variety of free Lisp implementations, including
+A fully open source version of the LKB is also available, which is not
+dependent on any proprietary software; see [LkbFos](LkbFos) for details.
+The core of the LKB is ANSI Common Lisp and is known to compile in a
+variety of free Lisp implementations, including
 
--   [Steel Bank Common Lisp](http://sbcl.sourceforge.net/) on Linux (x86
-    and PPC) and macOS (x86);
+-   [Steel Bank Common Lisp](http://www.sbcl.org/) on Linux (x86 and
+    others) and macOS (x86);
 
 -   [Clozure CL](https://ccl.clozure.com/) on macOS (x86);
 
 -   [CMUCL](http://www.cons.org/cmucl/) on Linux (x86) and Solaris
     (sparc), possibly others;
 
--   [CLISP](http://clisp.cons.org/) on Linux (x86) and probably others.
+-   [CLISP](https://clisp.sourceforge.io/) on Linux (x86) and probably
+    others.
 
 The above list is ordered according to recent experience of LKB
 developers. These free, open source Lisp implementations typically vary
