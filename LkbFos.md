@@ -6,8 +6,8 @@ the LKB that has been developed over the past several years in Franz
 Allegro CL, but with the major difference that it is not dependent on
 any proprietary compilers, runtime environments or code libraries. The
 source code is in the DELPH-IN public repository
-<http://svn.delph-in.net/lkb/branches/fos/>. For convenience, pre-built
-binaries for macOS and Linux can be downloaded from
+<http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
+precompiled binaries for macOS and Linux can be downloaded from
 [lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.6
 MB\].
 
@@ -23,7 +23,7 @@ inside your directory $DELPHINHOME, which will create a new directory
 $DELPHINHOME/lkb\_fos. Note that on macOS, for the environment variable
 DELPHINHOME to be correctly set when you start *emacs* or the LKB by
 double clicking, you should set this variable in your \~/.bash\_profile
-file, not in \~/.bashrc. If you use the pre-built binary version of
+file, not in \~/.bashrc. If you use the precompiled binary version of
 LKB-FOS, you do not need to install SBCL, McCLIM or SLIME.
 
 On macOS, LKB-FOS requires the open source application *XQuartz*. If you
@@ -200,7 +200,7 @@ If you see a message like the following
 
 this means that there was a previous error, and the error handler was
 not able to locate the LKB source code file containing the function that
-signalled that error (perhaps because you are running a pre-built
+signalled that error (perhaps because you are running a precompiled
 binary). Ignore this error and look back in the system output for the
 original error message, e.g.
 
