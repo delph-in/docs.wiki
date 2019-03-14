@@ -4,12 +4,11 @@ A new, fully open source version of the LKB ('LKB-FOS' for short) is
 currently under development. This is based on the 'classic' version of
 the LKB that has been developed over the past several years in Franz
 Allegro CL, but with the major difference that it is not dependent on
-any proprietary compilers, runtime environments or code libraries. At
-present, the code is very fluid, so the changes to the source code
-required for this version have not yet been committed to the main
-DELPH-IN code repository. Until that happens, pre-built binaries for
-macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[62.1
+any proprietary compilers, runtime environments or code libraries. The
+source code is in the DELPH-IN public repository
+<http://svn.delph-in.net/lkb/branches/fos/>. For convenience, pre-built
+binaries for macOS and Linux can be downloaded from
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.6
 MB\].
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
@@ -95,7 +94,8 @@ Experienced LKB users might notice further refinements:
 
 -   Much faster GLB computation for large type hierarchies.
 
--   Major speed improvements across the whole interface.
+-   Major speed improvements in the user interface, and also in parsing
+    and generation.
 
 -   Fixes the type hierarchy processing bug in [LkbBugs](LkbBugs), and
     incorporates some of the suggestions in [LkbWishlist](LkbWishlist).
@@ -103,9 +103,10 @@ Experienced LKB users might notice further refinements:
 -   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
 
 LKB-FOS contains all functionality of the classic version of the LKB
-except for [\[incr tsdb()\]](http://www.delph-in.net/itsdb) integration
-and the language model package. Refer to the README file for a more
-detailed, up-to-date list of bug fixes and new features.
+except for token mapping rules, [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) integration, and the language
+model package. Refer to the README file for a more detailed, up-to-date
+list of bug fixes and new features.
 
 ### Practical Hints and Tips
 
@@ -179,6 +180,11 @@ you are using a Unicode *locale* such as en\_US.UTF-8.
 
 ### Problems
 
+The macOS 'App Translocation' security feature can prevent LKB.app from
+working properly the first time it is launched. To fix this, drag
+LKB.app to the Desktop and then back again. This should be enough to get
+it working.
+
 Unanticipated errors may cause the LKB graphical interface to become
 unresponsive. This is because the underlying Lisp system is expecting
 the user to enter the debugger for that thread. If you are running the
@@ -194,9 +200,9 @@ If you see a message like the following
 
 this means that there was a previous error, and the error handler was
 not able to locate the LKB source code file containing the function that
-signalled that error (perhaps because you do not have the source code on
-your machine). Ignore this error and look back in the system output for
-the original error message, e.g.
+signalled that error (perhaps because you are running a pre-built
+binary). Ignore this error and look back in the system output for the
+original error message, e.g.
 
     Syntax error at line 25204, character 2: In X_-_BRIDGE_LE, expected a documentation string after double quote character, but did not find two further double quotes
     Ignoring (part of) entry for X_-_BRIDGE_LE
