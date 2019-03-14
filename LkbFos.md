@@ -103,10 +103,9 @@ Experienced LKB users might notice further refinements:
 -   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
 
 LKB-FOS contains all functionality of the classic version of the LKB
-except for token mapping rules, [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) integration, and the language
-model package. Refer to the README file for a more detailed, up-to-date
-list of bug fixes and new features.
+except for [\[incr tsdb()\]](http://www.delph-in.net/itsdb) integration
+and the language model package. Refer to the README file for a more
+detailed, up-to-date list of bug fixes and new features.
 
 ### Practical Hints and Tips
 
