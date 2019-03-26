@@ -47,6 +47,11 @@ The above should result in an on-line web demo at port 8888 of your web
 server. Note, however, that many firewalls block access to user ports,
 so at least for external access you may have to talk to the IT crowd.
 
+The main web demo page is at the /logon subpath, so if you ran the above
+command on your local machine, the demo would be at
+<http://127.0.0.1:8888/logon> and the [web API](ErgApi) would be at
+<http://127.0.0.1:8888/rest/0.9/parse>
+
 # Adding a Grammar
 
 Assuming you want to create an on-line web demo for a grammar for which
@@ -118,6 +123,18 @@ A few other quirks we noted setting this up at UW:
 -   The PVM daemon pvmd3 has to be running (I would expect the [\[incr
     tsdb()\]](http://www.delph-in.net/itsdb) machinery to take care of
     starting PVM, if necessary. *oe*, 08/11/30)
+
+Some other tips for troubleshooting:
+
+-   If you get an error about an undefined function
+    WITH-COMPILATION-UNIT, make sure you use the --binary option
+
+-   If the grammar loads but the server fails to receive requests, you
+    might try stopping the server and restarting before digging deeper
+
+-   If you do not provide the --port option, the default port depends on
+    the grammar used; read the $LOGONROOT/www script to find out which
+    is used by your selected grammar
 
 # LaTeX Style Files
 
