@@ -83,15 +83,52 @@ of information:
 # Usage Example in Python
 
 The following code snippets exemplify how to connect to the RESTful
-parsing service using Python 2.6 or upwards.
+parsing service with Python and using only the standard library:
 
-    import urllib, json
-    base = "http://erg.delph-in.net/rest/0.9/parse"
-    input = urllib.quote("Have her report on my desk!")
-    fd = urllib.urlopen("%s?nresults=2&input=%s" % (base, input))
-    item = json.load(fd)
-    eds = item["results"][0]["eds"]
-    eds["nodes"][eds["top"]]["label"]
+```
+   1 >>> from urllib.parse import quote
+   2 >>> from urllib.request import urlopen
+   3 >>> # for Python 2.6--2.7 replace the above with: from urllib import quote, urlopen
+   4 >>> import json
+   5 >>> base = "http://erg.delph-in.net/rest/0.9/parse"
+   6 >>> input = quote("Have her report on my desk!")
+   7 >>> fd = urlopen("%s?nresults=2&input=%s" % (base, input))
+   8 >>> item = json.load(fd)
+   9 >>> eds = item["results"][0]["eds"]
+  10 >>> eds["nodes"][eds["top"]]["label"]
+  11 '_have_v_cause'
+```
+
+[PyDelphin](PyDelphin) provides a slightly smoother experience for
+Python:
+
+```
+   1 >>> from delphin.interfaces import rest
+   2 >>> response = rest.parse('Have her report on my desk!', params={'eds':'json'})
+   3 >>> item = response.result(0)
+   4 >>> # you may access the JSON structure directly, as above
+   5 >>> eds = item["eds"]
+   6 >>> eds["nodes"][eds["top"]]["label"]
+   7 '_have_v_cause'
+   8 >>> # or you may have PyDelphin interpret the structure
+   9 >>> eds = item.eds()
+  10 >>> str(eds.node(eds.top).pred)
+  11 '_have_v_cause'
+```
+
+# Implementations
+
+-   The server based on the LKB and [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) is in the [LOGON](LogonTop)
+    tree. See [LogonOnline](LogonOnline) for more information.
+
+-   [Bottlenose](https://github.com/delph-in/bottlenose) is a WSGI
+    application based on [PyDelphin](PyDelphin) and [ACE](AceTop).
+
+-   [PyDelphin](PyDelphin) includes a client compatible with either of
+    the above servers. See the
+    [documentation](https://pydelphin.readthedocs.io/en/latest/api/delphin.interfaces.rest.html)
+    for more information.
 
 # Known Limitations
 
