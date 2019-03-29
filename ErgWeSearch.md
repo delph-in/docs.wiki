@@ -17,3 +17,4 @@ instance of the WSI on-line search interface.
 -   in-line DM in export files and update index creation accordingly
 -   end-to-end ICONS support: code import from LKB-FOS, EDS and DM, RDF
     and WQL extensions, visualization
+-   investigate hosting 2018 indices at UW
