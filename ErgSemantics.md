@@ -21,8 +21,8 @@ Treebank](RedwoodsTop); Oepen, et al., 2004; Flickinger, et al., 2012)
 or by [processing new text](ErgProcessing) with the ERG and its
 associated parsing and parse selection algorithms.
 
-As an example, below is the ‘Simple MRS’ view of the ERS for the
-sentence *The garden dog tried not to bark.*
+As an example, below is the ERS for the sentence *The garden dog tried
+not to bark.*
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/the-garden-dog-tried-not-to-bark.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/the-garden-dog-tried-not-to-bark.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/the-garden-dog-tried-not-to-bark.png" />
 
