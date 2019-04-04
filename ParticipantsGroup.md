@@ -132,6 +132,8 @@ asterisk), so as to not interfere with access control.
 
 -   [PetyaOsenova](PetyaOsenova)
 
+-   [RomanPearah](/RomanPearah)
+
 -   [WoodleyPackard](/WoodleyPackard)
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
