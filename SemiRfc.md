@@ -13,8 +13,7 @@ Contents
 2.  [Implementation](#Implementation)
     1.  [Redefined Predicate
         Hierarchies](#Redefined_Predicate_Hierarchies)
-3.  [Proposal based on discussion at the Abbey on
-    2013-08-28](#Proposal_based_on_discussion_at_the_Abbey_on_2013-08-28)
+3.  [Proposals](#Proposals)
 
 A SEM-I, or SEMantic-Interface, is a description of the semantic
 structures output by the grammar, and may include entries for variables,
@@ -217,11 +216,26 @@ follows:
 Here, def\_udef\_a\_q is the supertype that will generate those 4
 sentences.
 
-# Proposal based on discussion at the Abbey on 2013-08-28
+# Proposals
 
-\* <span class="strike">Predicate hierarchies</span> done
+1.  Linking preds that differ by sense (e.g. number of arguments, like
+    "he ate" vs "he ate a banana"), or mass/count distinctions ("every
+    paper" vs "all the paper"). This is not trying to recreate something
+    like [WordNet](/WordNet).
 
-\* Linking preds that differ by sense (e.g. number of arguments, like
-"he ate" vs "he ate a banana"), or mass/count distinctions ("every
-paper" vs "all the paper"). This is not trying to recreate something
-like [WordNet](/WordNet).
+2.  Making the semantics of the computed hierarchy visible
+    (<http://lists.delph-in.net/archives/developers/2016/002294.html>)
+
+3.  Improve or remove argument optionality marking
+    (<http://lists.delph-in.net/archives/developers/2018/002858.html>
+    and
+    <http://lists.delph-in.net/archives/developers/2018/002861.html>)
+
+4.  Use the relevant sections of the SEM-I to encode the preferred
+    serialization order of roles (currently done by
+    \*feat-priority-list\* in mrsglobals.lsp) and properties (currently
+    done by the VPM).
+
+5.  Encode the semantic effects of phenomena like control. E.g.,
+    -       _try_v_1 : ARG0 e, ARG1 i:INDEX #1, ARG2 h:XARG #1.            ; subject control
+                _force_v_1 : ARG0 e, ARG1 i, ARG2 i:INDEX #1, ARG3 h:XARG #1.  ; object control
