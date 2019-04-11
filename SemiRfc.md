@@ -9,6 +9,7 @@ Contents
         3.  [roles](#roles)
         4.  [predicates](#predicates)
     2.  [.smi file syntax](#A.smi_file_syntax)
+        1.  1.  1.  [Notes](#Notes)
     3.  [Including Files](#Including_Files)
 2.  [Implementation](#Implementation)
     1.  [Redefined Predicate
@@ -46,7 +47,7 @@ properties. E.g.:
 ```
    1 u.
    2 i < u.
-   3 e < i : PERF bool, PROGR bool, MOOD bool, TENSE tense, SF sf.
+   3 e < i : PERF bool, PROG bool, MOOD mood, TENSE tense, SF sf.
 ```
 
 ### properties
@@ -106,7 +107,7 @@ predicate). Here is a descriptive example:
    8   ; inheritance is specified by < with supertypes delimited by &
    9   i < u.
   10   ; features/properties follow : and are delimited by ,
-  11   x < i & p : DIV bool, IND bool, GEND gender, PERS person, NUM number, PT pt.
+  11   x < i & p : PERS person, NUM number, GEND gender, IND bool, PT pt.
   12 
   13 predicates:
   14   ; variable property constraints are bound by { and }, and are delimited by ,
@@ -123,36 +124,66 @@ This BNF describes the general syntax (whitespace is allowed around
 tokens):
 
 ```
-   1 SEMI        := (Comment | Section | Include)*
+   1 SEMI        := (Section | Include | EOL)*
    2 
-   3 Comment     := /;.*/ EOL
-   4 Section     := ("variables" | "properties" | "roles" | "predicates") ":" EOL Contents
-   5 Include     := "include" ":" Filename EOL
-   6 
-   7 Contents    := (Comment | Entry)*
-   8 Entry       := Identifier Parents? Features? "." EOL
+   3 Section     := "variables"  ":" EOL (Variable | EOL)*
+   4              | "properties" ":" EOL (Property | EOL)*
+   5              | "roles"      ":" EOL (Role | EOL)*
+   6              | "predicates" ":" EOL (Predicate | EOL)*
+   7 
+   8 Include     := "include"    ":" Filename EOL
    9 
-  10 Parents     := "<" Identifier ("&" Identifier)*
-  11 
-  12 Features    := ":" (ReqFeats OptFeatures? | OptFeatures)
-  13 ReqFeatures := Feature ("," Feature)*
-  14 OptFeatures := "[" Feature "]" ("," "[" Feature "]")*
-  15 Feature     := Identifier Value
-  16 Value       := Identifier Constraints?
-  17 Constraints := "{" Identifier Identifier ("," Identifier Identifier)* "}"
+  10 Variable    := VarType  VarParents? VarProps?  "." EOL
+  11 Property    := PropType PropParents?           "." EOL
+  12 Role        := RoleName ":" VarType            "." EOL
+  13 Predicate   := PredType PredParents? Arguments "." EOL
+  14 
+  15 VarParents  := "<" VarType  ("&" VarType)*
+  16 PropParents := "<" PropType ("&" PropType)*
+  17 PredParents := "<" PredType ("&" PredType)*
   18 
-  19 Identifier  := /[^ ]+/
-  20 EOL         := "\n"
+  19 VarProps    := ":" PropVal  ("," PropVal)*
+  20 Arguments   := ":" Argument ("," Argument)*
+  21 
+  22 PropVal     := PropName PropType
+  23 Argument    := RoleVal | "[" RoleVal "]"
+  24 RoleVal     := RoleName ArgValue Constraints?
+  25 ArgValue    := VarType | "string"
+  26 Constraints := "{" PropVal ("," PropVal)* "}"
+  27 
+  28 VarType     := Identifier  # e.g., x, h
+  29 PropType    := Identifier  # e.g., +, subjunctive
+  30 PredType    := Identifier  # e.g., _dog_n_1, mofy
+  31 
+  32 RoleName    := Identifier  # e.g., ARG1, RSTR
+  33 PropName    := Identifier  # e.g., TENSE, PT
+  34 
+  35 Identifier  := /[^ ]+/
+  36 Comment     := /;.*/
+  37 EOL         := Comment? "\n"
 ```
 
-To keep the BNF simple, I didn't specialize the sections, but some
-paths, such as OptFeatures and Constraints are only valid on entries in
-the "predicates" section, and the values of features on variables must
-be properties, whereas on predicates they are variables, etc.
+##### Notes
 
-Also, we can assume that entries that don't specify a list of parents
-inherit from some top symbol (like \*top\*). And string is another
-available symbol that can be used without being defined.
+-   Filename is not defined above; it is an unquoted path on your
+    filesystem. Unlike regular entries, :include statements do not end
+    in a dot (.).
+
+-   VarType, PropType, and PredType could be more restrictive than
+    Identifier but I do not do this. Generally these strings are all
+    lowercase.
+
+-   RoleName and PropName, similarly, could be more restrictive than
+    Identifier but I do not do this. Generally these strings are all
+    uppercase.
+
+-   When VarParents, PropParents, or PredParents is empty, it may be
+    assumed that the entries inherit from a top symbol, like \*top\*.
+
+-   VarType, PropType, and PredType define hierarches through their
+    \*Parents production, but these exist in their own hierarchies (so,
+    for instance, there may be a property person and a predicate person
+    but these do not collide).
 
 ## Including Files
 
