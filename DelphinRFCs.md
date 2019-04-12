@@ -1,16 +1,20 @@
 This page is an index of the Request For Comments (RFC) pages for
 DELPH-IN specifications.
 
-1.  [MRS](MrsRfc)
+See the following for motivation:
+<http://moin.delph-in.net/FormatSpecifications>
 
-2.  [Semantic Predicates](PredicateRfc)
+1.  [MrsRfc](MrsRfc) (MRS; Minimal Recursion Semantics)
 
-3.  [TDL](TdlRfc)
+2.  [PredicateRfc](PredicateRfc) (Semantic Predicates)
 
-4.  [TSQL](TsqlRfc)
+3.  [TdlRfc](TdlRfc) (TDL; Type Description Language)
 
-5.  [Version.lsp](GrammarVersionRfc)
+4.  [TsqlRfc](TsqlRfc) (TSQL; Test Suite Query Language)
 
-6.  [Icons](/IconsRfc)
+5.  [GrammarVersionRfc](GrammarVersionRfc) (i.e., Version.lsp)
 
-7.  [SEM-I](SemiRfc)
+6.  [SemiRfc](SemiRfc) (SEM-I; Semantic Interface)
+
+7.  [GrammarConfigurationRfc](GrammarConfigurationRfc) (unified grammar
+    configuration)
