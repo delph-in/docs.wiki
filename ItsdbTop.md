@@ -52,6 +52,8 @@ this way:
 
 \* [ItsdbProfileManipulation](ItsdbProfileManipulation)
 
+\* [ItsdbProfile](ItsdbProfile) - brief introduction to the profiles
+
 \* [ItsdbProfiling](ItsdbProfiling)
 
 -   \- [ItsdbDistributedProcessing](ItsdbDistributedProcessing)
