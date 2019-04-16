@@ -270,3 +270,16 @@ sentences.
 5.  Encode the semantic effects of phenomena like control. E.g.,
     -       _try_v_1 : ARG0 e, ARG1 i:INDEX #1, ARG2 h:XARG #1.            ; subject control
                 _force_v_1 : ARG0 e, ARG1 i, ARG2 i:INDEX #1, ARG3 h:XARG #1.  ; object control
+
+6.  Encode constraints relations (HCONS and ICONS) somewhere? E.g.,
+    -       constraints:
+
+                  hcons.
+                  qeq < hcons.
+
+                  icons.
+                  info-str < icons.
+                  non-topic < info-str.
+                  non-focus < info-str.
+                  focus < non-topic.
+                  topic < non-focus.
