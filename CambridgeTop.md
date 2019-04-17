@@ -11,7 +11,10 @@ Please register your intention to participate on the
 
 # Programme
 
-[CambridgeSchedule](CambridgeSchedule)
+[CambridgeSchedule](CambridgeSchedule) (coming soon)
+
+[AnnCopestake](AnnCopestake) and [JohnCarroll](JohnCarroll) serve as
+program chairs.
 
 # Travel
 
