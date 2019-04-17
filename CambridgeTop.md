@@ -6,6 +6,9 @@ week of 15-19 July, 2019. The summit will be held at the [Department of
 Computer Science and Technology](https://www.cl.cam.ac.uk/) (formerly
 and informally known as the Computer Lab).
 
+Please register your intention to participate on the
+[CambridgeParticipants](CambridgeParticipants) page.
+
 # Programme
 
 [CambridgeSchedule](CambridgeSchedule)
