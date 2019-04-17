@@ -27,7 +27,7 @@ Summit](CambridgeTop)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (Mon-Fri)
 
 -   [CleoCondoravdi](/CleoCondoravdi)
 
