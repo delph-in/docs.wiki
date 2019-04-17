@@ -4,7 +4,8 @@ The 15th DELPH-IN summit will be hosted by [GuyEmerson](GuyEmerson) and
 [AnnCopestake](AnnCopestake) at the University of Cambridge, during the
 week of 15-19 July, 2019. The summit will be held at the [Department of
 Computer Science and Technology](https://www.cl.cam.ac.uk/) (formerly
-and informally known as the Computer Lab).
+and informally known as the Computer Lab), [on the West Cambridge
+Site](https://map.cam.ac.uk/Computer+Laboratory).
 
 Please register your intention to participate on the
 [CambridgeParticipants](CambridgeParticipants) page.
@@ -76,7 +77,8 @@ those on tighter budgets.
 
 # Getting Around
 
-It's about a 25-minute walk from the summit venue to the centre of town.
+It's about a 25-minute walk from [the summit
+venue](https://map.cam.ac.uk/Computer+Laboratory) to the centre of town.
 There is a limited bus network, with bus routes
 [U(niversal)](http://www.travelineeastanglia.org.uk/ea/XSLT_GEOOBJECT_REQUEST?language=en&command=bothDirections&line=ea:2000U:%20:H:y08:1&hideBannerInfo=1)
 and
