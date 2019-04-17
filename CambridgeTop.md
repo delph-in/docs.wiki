@@ -18,6 +18,8 @@ Please register your intention to participate on the
 Cambridge is not far from London (50 minutes from Kings Cross station).
 The closest airport is London Stansted (STN). The other London airports
 are Heathrow (LHR), Gatwick (LGW), Luton (LTN), and London City (LCY).
+Trains from mainland Europe arrive at St Pancras station, which is right
+next to Kings Cross station.
 
 Links for public transport are given below. It is possible but not
 necessary to buy train tickets in advance. It is not possible to buy
