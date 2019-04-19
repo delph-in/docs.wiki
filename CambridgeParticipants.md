@@ -93,7 +93,7 @@ Summit](CambridgeTop)
 
 -   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
--   [AlexanderKuhnle](/AlexanderKuhnle)
+-   [AlexanderKuhnle](/AlexanderKuhnle) (around for some days)
 
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
