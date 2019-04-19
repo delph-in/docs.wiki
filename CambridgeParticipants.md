@@ -137,7 +137,7 @@ Summit](CambridgeTop)
 
 -   [ZinaPozen](ZinaPozen)
 
--   [AlexandreRademaker](AlexandreRademaker)
+-   [AlexandreRademaker](AlexandreRademaker) (15-19 July, 2019)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
