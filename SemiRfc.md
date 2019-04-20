@@ -283,3 +283,11 @@ sentences.
                   non-focus < info-str.
                   focus < non-topic.
                   topic < non-focus.
+
+7.  Specify which predicates can take a constant argument. The SEM-I
+    specifies CARG as a role that takes a string, but this never shows
+    up in any predicates, and those that can take a CARG (like named in
+    the ERG) do not otherwise indicate that they can. The simplest
+    proposal is to just put CARG in the synopses:
+
+    -       named : ARG0 x { IND + }, CARG string.
