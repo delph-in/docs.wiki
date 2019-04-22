@@ -291,3 +291,44 @@ sentences.
     proposal is to just put CARG in the synopses:
 
     -       named : ARG0 x { IND + }, CARG string.
+
+8.  In a more radical departure from the current spec, could we consider
+    swapping the ordering of predicates and synopses such that
+    predicates with the same synopsis get grouped together? Below I've
+    called the section "frames" because "synopses" sounds odd outside of
+    a "predicates" section. There are some benefits to doing it this
+    way: (1) semantically-similar predicates are logically grouped so
+    you can see how many follow a pattern, (2) it's easier to insert
+    comments for documentation about semantic patterns, (3) it makes it
+    easier to have a SEM-I be a curated resource rather than a generated
+    one (which may be beneficial if, as we've seen for indicating
+    argument optionality and enumerating property constraints, the
+    auto-generation of synopses can be inaccurate), and (4) reduced file
+    size (synopses are not repeated). A downside might be that you no
+    longer see related predicates together (such as \_canadian\_a\_1 and
+    \_canadian\_n\_1), or multiple synopses for the same predicate (but
+    we shouldn't expect that, right?).
+
+    -       frames:
+                  ARG0 e, ARG1 p:
+                    _a+few_a_1.
+                    _a+good+many_a_1.
+                    _agree_v_on.
+                    _apologize_v_1.
+                    _apply_v_to.
+                    _babble_v_about.
+                    _chat_v_1.
+                    _complain_v_to-about.
+                    _consult_v_about.
+                    _converse_v_about.
+                    _disagree_v_1.
+                    _lie_v_1.
+                    _many+such_a.
+                    _range_v_1.
+                    _several_a_1.
+                    _some_a_1.
+                    _speak_v_to.
+                    _talk_v_about.
+                    _write_v_to.
+                  ARG0 e, ARG1 x:
+                    ...
