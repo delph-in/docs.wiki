@@ -37,7 +37,7 @@ Summit](CambridgeTop)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ChrisCurtis](ChrisCurtis)
+-   [ChrisCurtis](ChrisCurtis) (hopefully Mon-Fri)
 
 -   [PaulaCzarnowska](/PaulaCzarnowska)
 
