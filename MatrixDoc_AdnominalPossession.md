@@ -197,17 +197,20 @@ Hungarian, volume 27 of Syntax and semantics. Academic Press, San Diego,
 the place that one would expect a specifier (such as a determiner) to
 take. English is a good example of this phenomenon:
 
-Pat's book \*the Pat's book
+Pat's book
+
+\*the Pat's book
 
 The possessum, *book,* cannot take a determiner, because the specifier
 role is being filled by the possessor *Pat's.*
 
-Specifier-like possessors are also characterize by a word order wherein
+Specifier-like possessors are also characterized by a word order wherein
 modifiers of the possessum appear between the possessor and the
 possessum:
 
-Pat's blue book \*blue Pat's book (where the book is the thing that is
-blue)
+Pat's blue book
+
+\*blue Pat's book (where the book is the thing that is blue)
 
 **Modifier-like possessors.** In some strategies the possessor functions
 more like a modifier of the possessum. Ancient Greek (grc) is an example
