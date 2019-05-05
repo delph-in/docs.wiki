@@ -49,7 +49,7 @@ Summit](CambridgeTop)
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (Mon-Fri)
 
 -   [AntskeFokkens](AntskeFokkens)
 
