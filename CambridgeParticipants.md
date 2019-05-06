@@ -79,7 +79,7 @@ Summit](CambridgeTop)
 
 -   [KristenHowell](/KristenHowell)
 
--   [DavidInman](/DavidInman)
+-   [DavidInman](/DavidInman) (Mon-Fri)
 
 -   [MartinKay](/MartinKay)
 
@@ -180,5 +180,3 @@ Summit](CambridgeTop)
 -   [YiZhang](YiZhang)
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
-
--   [DavidInman](/DavidInman)
