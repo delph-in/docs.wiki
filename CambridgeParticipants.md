@@ -169,6 +169,8 @@ Summit](CambridgeTop)
 
 -   [TomWasow](/TomWasow)
 
+-   Huiyuan Xie
+
 -   [FeiyuXu](FeiyuXu)
 
 -   [PingXue](/PingXue)
