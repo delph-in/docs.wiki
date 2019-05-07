@@ -172,6 +172,8 @@ asterisk), so as to not interfere with access control.
 
 -   [TomWasow](/TomWasow)
 
+-   [HuiyuanXie](/HuiyuanXie)
+
 -   [FeiyuXu](FeiyuXu)
 
 -   [PingXue](/PingXue)
