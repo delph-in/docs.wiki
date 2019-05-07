@@ -38,16 +38,14 @@ The most common patter of use so far appears to check out the LTG BibTeX
 database as a sub-directory called ltg with each writing project. Then,
 folks often use a Makefile as follows:
 
-    .PHONY: cat
-
-    submission.pdf: submission.tex cat
+    submission.pdf: submission.tex ltg.bib
             -/bin/rm submission.bbl
             pdflatex submission
             bibtex submission
             pdflatex submission
             pdflatex submission
 
-    cat:
+    ltg.bib:
             cat ./ltg/bib/etc/general.bib ./ltg/bib/etc/conferences.bib \
               ./ltg/bib/etc/journals.bib ./ltg/bib/etc/addresses.bib \
               ./ltg/bib/?/*.bib > ltg.bib
