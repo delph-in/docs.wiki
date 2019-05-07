@@ -17,7 +17,7 @@ BibTeX styles and make sure to operate within their parameters.
 All LTG staff should be able to access an emerging collection of shared
 LaTeX and BibTeX files in SVN:
 
-      svn co http://svn.emmtee.net/ltg/tex
+      svn co http://svn.emmtee.net/ltg/tex ltg
 
 Inside the bib/ sub-directory, there is a hierarchy of folders to hold a
 (future) file-based database of BibTeX entries. The main reason to keep
