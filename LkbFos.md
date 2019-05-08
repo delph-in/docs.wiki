@@ -9,7 +9,7 @@ source code is in the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
 [lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.6
-MB\].
+MB\]. A Windows binary will be available by early summer 2019.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
 *McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI). See the
@@ -135,10 +135,10 @@ fonts.
 Suitable Unicode fonts are DejaVu Sans (attractive, and covering many
 language scripts), Code2000 (less attractive, but with even better
 coverage), or WenQuanYi Zen Hei (reasonably attractive, with full CJK
-coverage). These are not standard macOS fonts, so you will have to
-download them yourself and install them - a suitable location on your
-machine is /opt/X11/share/fonts/TTF/. Once installed, you can use the
-following Unix command to select DejaVu Sans:
+coverage). (On macOS, these are not standard fonts so you will have to
+download them yourself - put them in /opt/X11/share/fonts/TTF/ - having
+first installed *XQuartz*). To select DejaVu Sans, use the following
+Unix command:
 
     cat > ~/.fonts.conf <<!
     <?xml version="1.0"?>
@@ -179,10 +179,10 @@ you are using a Unicode *locale* such as en\_US.UTF-8.
 
 ### Problems
 
-The macOS 'App Translocation' security feature can prevent LKB.app from
-working properly the first time it is launched. To fix this, drag
-LKB.app to the Desktop and then back again. This should be enough to get
-it working.
+In macOS 10.12 and upwards, the 'App Translocation' security feature
+prevents LKB.app from working properly the first time it is launched. To
+fix this, drag LKB.app to the Desktop and then back again. This is
+enough to get it working.
 
 Unanticipated errors may cause the LKB graphical interface to become
 unresponsive. This is because the underlying Lisp system is expecting
