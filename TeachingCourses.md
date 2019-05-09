@@ -69,6 +69,10 @@
 
 ## Other courses using DELPH-IN technology
 
+-   [Topics in Computational Linguistics: Parsing and
+    Generation](http://lingo.stanford.edu/courses/03/pg/), Stephan Oepen
+    and Dan Flickinger, Stanford, 2003
+
 -   [MRS in
     Applications](http://faculty.washington.edu/ebender/2014_575/),
     Emily Bender, UW, 2014
