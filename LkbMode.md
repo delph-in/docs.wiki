@@ -14,7 +14,7 @@ highlighting and lines up elements in the tdl expressions.
 Install with:
 
     ;;; load them
-    (load-file "/path/to/lkb/lkb.el")
+    (load-file "/path/to/lkb.el")
     (load-file "/path/to/tdl-mode.el")
     ;;; use it for .tdl and .mtr files
     (add-to-list 'auto-mode-alist '("\\.tdl\\'" . tdl-mode))
@@ -23,6 +23,8 @@ Install with:
     (add-hook 'tdl-mode-hook
               (function (lambda ()
                           (imenu-add-to-menubar "Types"))))
+
+They are both installed as part of [Logon](LogonTop).
 
 ## Key Bindings
 
