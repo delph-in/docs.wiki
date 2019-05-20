@@ -64,8 +64,8 @@ unable to use this, or if something doesn't work, here are instructions:
 -   load [lkb.el](LkbMode) (dot.emacs may do it for you) or some user
     friendly menus and shortcuts.
 
--   load TDL mode for syntax coloring and useful keybindings when
-    dealing with TDL files.
+-   load [tdl-mode.el](LkbMode) for syntax coloring and useful
+    keybindings when dealing with TDL files.
 
 # Simple way to load a grammar
 
