@@ -1,10 +1,20 @@
 There are some emacs lisp extensions to make life easier when you are
-running the [LKB](LkbTop) from within [emacs](LkbEmacs) in the file
-lkb.el.
+running the [LKB](LkbTop) from within [emacs](LkbEmacs),
+
+lkb.el (available
+[here](http://svn.emmtee.net/trunk/lingo/lkb/src/lkb.el)) adds an LKB
+menu to the emacs menu bar and provides some useful keybinds (see
+below).
+
+tdl-mode.el (available
+[here](http://svn.emmtee.net/trunk/lingo/lkb/src/tdl-mode.el)) creates a
+mode for editing [TDL](TdlRfc) called tdl-mode that provides syntax
+highlighting and lines up elements in the tdl expressions.
 
 Install with:
 
-    ;;; load it
+    ;;; load them
+    (load-file "/path/to/lkb/lkb.el")
     (load-file "/path/to/tdl-mode.el")
     ;;; use it for .tdl and .mtr files
     (add-to-list 'auto-mode-alist '("\\.tdl\\'" . tdl-mode))
@@ -14,10 +24,10 @@ Install with:
               (function (lambda ()
                           (imenu-add-to-menubar "Types"))))
 
-It sets up a menu, which is fairly self explanatory, and some
-keybindings to save precious key strokes.
-
 ## Key Bindings
+
+There are also some general key bindings for controlling the lkb when
+using [LkbEmacs](LkbEmacs).
 
 The "⁁" shows where the cursor is placed at the end of the command.
 
@@ -61,3 +71,9 @@ extremely useful:
     **C-c C-n**: find the next command in the ring
 
     -   fi:push-input
+
+#### Troubleshooting
+
+Older versions of emacs use insert-string(), while newer versions use
+insert(). The newest version of lkb.el can handle both (thanks to
+Stephan Oepen and Joshua Crowgey).
