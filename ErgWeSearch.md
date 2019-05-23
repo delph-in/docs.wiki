@@ -75,4 +75,3 @@ Finally, index the exports:
 -   update MRS visualization to
 -   end-to-end ICONS support: code import from LKB-FOS, EDS and DM, RDF
     and WQL extensions, visualization
--   investigate hosting 2018 indices at UW
