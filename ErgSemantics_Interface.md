@@ -47,7 +47,7 @@ aims to balance readability for both humans and machines.
 
       u.
       i < u.
-      e < i : PERF bool, PROGR bool, MOOD bool, TENSE tense, SF sf.
+      e < i : PERF bool, PROG bool, MOOD bool, TENSE tense, SF sf.
 
     properties:
 
