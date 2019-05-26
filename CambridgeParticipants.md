@@ -151,7 +151,7 @@ Summit](CambridgeTop)
 
 -   [GlennSlayden](GlennSlayden) (regrets)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) (Mon-Fri)
 
 -   [WeiweiSun](WeiweiSun)
 
