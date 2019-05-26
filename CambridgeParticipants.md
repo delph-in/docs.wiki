@@ -69,7 +69,7 @@ Summit](CambridgeTop)
 
 -   [PetterHaugereid](PetterHaugereid)
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (Mon-Thur)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
