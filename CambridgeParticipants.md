@@ -59,7 +59,7 @@ Summit](CambridgeTop)
 
 -   [AjdaGokcen](/AjdaGokcen)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (Mon-Fri morning)
 
 -   [BrandonGraves](/BrandonGraves)
 
