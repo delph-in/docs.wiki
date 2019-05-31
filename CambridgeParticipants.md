@@ -97,7 +97,7 @@ Summit](CambridgeTop)
 
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
--   [AlexLascarides](AlexLascarides)
+-   [AlexLascarides](AlexLascarides) (perhaps on 15th)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
 
