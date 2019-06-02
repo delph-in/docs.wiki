@@ -15,7 +15,7 @@ Summit](CambridgeTop)
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (Mon-Fri)
+-   [EmilyBender](EmilyBender) (Tue-Fri; Rafe will be with me!)
 
 -   [FrancisBond](FrancisBond)
 
