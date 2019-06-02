@@ -31,7 +31,7 @@ Summit](CambridgeTop)
 
 -   [CleoCondoravdi](/CleoCondoravdi)
 
--   [AnnCopestake](AnnCopestake)
+-   [AnnCopestake](AnnCopestake) (Mon-Fri)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
