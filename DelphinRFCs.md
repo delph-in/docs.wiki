@@ -18,3 +18,5 @@ See the following for motivation:
 
 7.  [GrammarConfigurationRfc](GrammarConfigurationRfc) (unified grammar
     configuration)
+
+8.  [TsdbSchemaRfc](TsdbSchemaRfc) ("relations files")
