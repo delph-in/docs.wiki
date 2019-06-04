@@ -97,7 +97,9 @@ databases, I propose the following variations:
 -   restrict table and column names to be /\[a-zA-Z-\]/; specifically I
     want to rule out dot (.), colon (:), and spaces in the names so it
     doesn't interfere with other parts of the syntax (such as
-    [TSQL](TsqlRfc))
+    [TSQL](TsqlRfc)), and to prevent a source of SQL injection when
+    dynamically creating an SQL database (since table and column names
+    cannot be parameterized, only literal values)
 
 -   fix the position of the datatype to be immediately after the column
     name and make it required; this is just following convention
