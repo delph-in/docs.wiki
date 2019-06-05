@@ -68,6 +68,10 @@ Finally, index the exports:
 
 # Deployment
 
+To use the new index in [WeSearch](WeSearch), follow the steps for
+configuration of the web application interface
+([WeSearch/Interface](http://moin.delph-in.net/WeSearch/Interface)).
+
 # Loose Ends
 
 -   quality-control export (including DM creation) for 2019
