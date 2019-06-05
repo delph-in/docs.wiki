@@ -85,3 +85,10 @@ and
 [Citi4](http://www.travelineeastanglia.org.uk/ea/XSLT_GEOOBJECT_REQUEST?language=en&command=bothDirections&line=ea:20004:%20::y08&hideBannerInfo=1)
 stopping near the venue. Several places [rent
 bikes](https://www.visitcambridge.org/things-to-do/on-your-bike/cycle-hire).
+
+# Registration Fee
+
+The fee for the summit is still to be confirmed, but is likely to be
+around £80 per person, including the conference dinner, and lunch on
+four days (which excludes Wednesday, when we will go to
+[foodPark](http://www.foodparkcam.com/about.html)).
