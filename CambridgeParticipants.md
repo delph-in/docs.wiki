@@ -43,7 +43,7 @@ Summit](CambridgeTop)
 
 -   [LaurieDermer](/LaurieDermer)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) (probably Wed-Fri)
 
 -   [GuyEmerson](GuyEmerson) (Mon-Fri)
 
