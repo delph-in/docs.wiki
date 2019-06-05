@@ -39,7 +39,7 @@ Summit](CambridgeTop)
 
 -   [ChrisCurtis](ChrisCurtis) (hopefully Mon-Fri)
 
--   [PaulaCzarnowska](/PaulaCzarnowska)
+-   [PaulaCzarnowska](/PaulaCzarnowska) (Mon-Fri)
 
 -   [LaurieDermer](/LaurieDermer)
 
