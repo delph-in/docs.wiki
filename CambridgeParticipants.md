@@ -131,7 +131,7 @@ Summit](CambridgeTop)
 
 -   [RomanPearah](/RomanPearah)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (Monday-Friday)
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
