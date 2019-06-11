@@ -113,7 +113,7 @@ without --browser.
 
        include mime.types;
 
-       upstream backend {
+       upstream fftb9080 {
            server 127.0.0.1:9080;
        }
 
@@ -123,7 +123,10 @@ without --browser.
            charset     utf-8;
            
            location / {
-               proxy_pass http://backend;
+               proxy_pass http://fftb9080;
+               ## for password protection
+               #auth_basic "Private Forest";
+               #auth_basic_user_file /etc/nginx/.htpasswd;
            }
        }
     }
