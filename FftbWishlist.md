@@ -8,4 +8,7 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 -   Show the input sentence when you show the MRS (LM)
 -   Read the location of the ltdb from the METADATA file (FCB)
     -   (I need to add it to the METADATA FCB todo)
--   Treebank remotely (FCB)
+-   Treebank remotely (FCB), sort of solved with nginx
+-   Include the port as a command line argument (FCB)
+-   Include the ltdb url as a command line argument (FCB)
+-   Use ltdb for all types (FCB)
