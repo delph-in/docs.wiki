@@ -7,6 +7,15 @@ integrated with \[incr tsdb()\] and the LOGON tree; for details on using
 FFTB through that toolchain, please see [LogonAnswer](LogonAnswer).
 There is a [wishlist](FftbWishlist).
 
+Contents
+
+1.  [FFTB: the full forest
+    treebanker](#FFTB:_the_full_forest_treebanker)
+2.  [FFTB on OSX](#FFTB_on_OSX)
+3.  [FFTB for bridging analyses (self-help robust
+    treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
+4.  [FFTB on remote machine](#FFTB_on_remote_machine)
+
 # FFTB on OSX
 
 It is possible to use FFTB independently of the LOGON tree, either on
@@ -57,3 +66,64 @@ bridging rules had not been enabled in parsing the new profile. After
 updating, you can rerun without that option (and also without the --gold
 ... option), or you can manually disable that discriminant each time you
 visit a rejected item that you want to reclaim.
+
+# FFTB on remote machine
+
+You can wrap a proxy server round fftb and treebank remotely.
+
+Here is the configuration for [nginx](https://www.nginx.com/), thanks to
+[AlexandreRademaker](AlexandreRademaker). with minor tweaks to get it
+running on Ubuntu. This serves it at localhost:8080/private/. Call fftb
+without --browser.
+
+    ### our changes
+    user www-data;
+    include /etc/nginx/modules-enabled/*.conf;
+    # daemon on
+
+    worker_processes  1;
+
+    error_log  /var/log/nginx/error.log;
+    pid        /var/run/nginx.pid;
+
+    events {
+       worker_connections  1024;
+    }
+
+    http {
+       merge_slashes off;
+
+       default_type  application/octet-stream; 
+       charset   utf-8;
+       keepalive_timeout  65;
+       server_tokens       off;
+       tcp_nopush          off;
+       tcp_nodelay         on;
+
+       gzip              on;
+       gzip_http_version 1.0;
+       gzip_proxied      any;
+       gzip_min_length   500;
+       gzip_disable      "MSIE [1-6]\.";
+       gzip_types        text/plain text/xml text/css
+                         text/comma-separated-values
+                         text/javascript
+                         application/x-javascript
+                         application/atom+xml;
+
+       include mime.types;
+
+       upstream backend {
+           server 127.0.0.1:9080;
+       }
+
+       server {
+           listen      8080;
+           server_name localhost;
+           charset     utf-8;
+           
+           location / {
+               proxy_pass http://backend;
+           }
+       }
+    }
