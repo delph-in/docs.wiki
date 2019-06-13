@@ -17,7 +17,7 @@ Summit](CambridgeTop)
 
 -   [EmilyBender](EmilyBender) (Tue-Fri; Rafe will be with me!)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (Mon-Fri)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -43,7 +43,7 @@ Summit](CambridgeTop)
 
 -   [LaurieDermer](/LaurieDermer)
 
--   [RebeccaDridan](RebeccaDridan) (probably Wed-Fri)
+-   [RebeccaDridan](RebeccaDridan) (probably Wed-Fri) FCB: Woot!
 
 -   [GuyEmerson](GuyEmerson) (Mon-Fri)
 
