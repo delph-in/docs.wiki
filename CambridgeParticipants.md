@@ -163,6 +163,8 @@ Summit](CambridgeTop)
 
 -   [HansUszkoreit](HansUszkoreit)
 
+-   [AntoineVenant](/AntoineVenant)
+
 -   [RuiWang](/RuiWang)
 
 -   [WenjieWang](WenjieWang)
