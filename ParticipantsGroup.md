@@ -166,6 +166,8 @@ asterisk), so as to not interfere with access control.
 
 -   [HansUszkoreit](HansUszkoreit)
 
+-   [AntoineVenant](/AntoineVenant)
+
 -   [RuiWang](/RuiWang)
 
 -   [WenjieWang](WenjieWang)
