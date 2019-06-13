@@ -77,7 +77,7 @@ Summit](CambridgeTop)
 
 -   [MaticHorvat](/MaticHorvat)
 
--   [KristenHowell](/KristenHowell)
+-   [KristenHowell](/KristenHowell) (Mon-Fri)
 
 -   [DavidInman](/DavidInman) (Mon-Fri)
 
