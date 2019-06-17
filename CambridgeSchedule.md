@@ -21,6 +21,9 @@ banquet at Trinity College.
 -   Blitz: A high throughput cloud computation architecture for 'deep'
     parsing (Alexandre Rademaker)
 
+-   Blitz: Handling cross-cutting properties in automatic inference of
+    lexical classes: a case study of Chintang (Kristen Howell)
+
 -   Blitz/10 minutes: PyDelphin 1.0 (Michael Goodman)
 
 -   Short: Unbound reflexives (Sanghoun Song)
@@ -49,6 +52,9 @@ banquet at Trinity College.
 
 -   Discussion: Elements of a matrix grammar for Niger-Congo - some
     salient construction types in Kwa and Bantu (Lars Hellan)
+
+-   Discussion: Leveraging DELPH-IN grammars to develop educational
+    materials (Kristen Howell)
 
 -   Session: DELPH-IN tools and deep learning (chaired by Ann Copestake
     and Guy Emerson)
