@@ -14,7 +14,8 @@ banquet at Trinity College.
 -   Stanford
 -   Sussex (John Carroll)
 -   Trondheim (Lars Hellan)
--   Washington
+-   Washington (Emily Bender, unless this needs to be Day 1, at which
+    point I'll nominate a proxy presenter!)
 
 # Suggestions for Plenary Slots
 
