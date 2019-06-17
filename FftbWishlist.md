@@ -12,3 +12,4 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 -   Include the port as a command line argument (FCB)
 -   Include the ltdb url as a command line argument (FCB)
 -   Use ltdb for all types (FCB)
+-   fix the 'Is A Constituent' method or remove it from the tool (FCB)
