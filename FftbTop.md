@@ -15,6 +15,8 @@ Contents
 3.  [FFTB for bridging analyses (self-help robust
     treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
 4.  [FFTB on remote machine](#FFTB_on_remote_machine)
+5.  [Trouble Shooting](#Trouble_Shooting)
+    1.  [Span](#Span)
 
 # FFTB on OSX
 
@@ -130,3 +132,11 @@ without --browser.
            }
        }
     }
+
+# Trouble Shooting
+
+## Span
+
+The tool offers you the chance to select select spans with "Is A
+Constituent" but this causes the system to crash (very often) when you
+try to save the tree (from at least 0.9.23). So don't do this.
