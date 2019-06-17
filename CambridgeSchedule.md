@@ -5,3 +5,70 @@ Monday to Wednesday morning will be plenary sessions. Wednesday
 afternoon to Friday will be Special Interest Groups (SIGs). The
 excursion will be on Thurday afternoon, followed by the conference
 banquet at Trinity College.
+
+# Site Updates
+
+-   Cambridge
+-   Korea (Sanghoun Song)
+-   Singapore
+-   Stanford
+-   Sussex (John Carroll)
+-   Trondheim (Lars Hellan)
+-   Washington
+
+# Suggestions for Plenary Slots
+
+-   Blitz: A high throughput cloud computation architecture for 'deep'
+    parsing (Alexandre Rademaker)
+
+-   Blitz/10 minutes: PyDelphin 1.0 (Michael Goodman)
+
+-   Short: Unbound reflexives (Sanghoun Song)
+
+-   Short/Long: Towards creating a valence-enriched verb-wordnet for
+    Norwegian, and a counterpart for German (Lars Hellan)
+
+-   Short/Long: LKB: porting, algorithm and feature updates (John
+    Carroll)
+
+-   Long: Computational support for the constructivist approach (WeiWei
+    Sun)
+
+-   Long: ERS as a cross-lingual semantic representation for Mandarin
+    Chinese (WeiWei Sun)
+
+-   Long: A pseudo object control construction in Korean (Sanghoun Song)
+
+-   Long: Grammar Matrix library for wh-questions (Olga Zamaraeva)
+
+-   Discussion: SEM-I useful models; or, do we even care about fixed
+    arity anymore? (Michael Goodman)
+
+-   Discussion: Modeling free pragmatically determined word order /
+    partitive case (Olga Zamaraeva)
+
+-   Discussion: Elements of a matrix grammar for Niger-Congo - some
+    salient construction types in Kwa and Bantu (Lars Hellan)
+
+-   Session: DELPH-IN tools and deep learning (chaired by Ann Copestake
+    and Guy Emerson)
+
+# Suggestions for Subgroup Activities
+
+-   Tutorial request: Treebanking using ERG, in both FFTB and \[incr
+    tsdb()\] (Alexandre Rademaker)
+
+-   Tutorial request: Lisp codes available in the LOGON / LKB / LKB-FOS
+    source trees, and development plans (Alexandre Rademaker)
+
+-   Tutorial request: PyDelphin for developers and possible contributors
+    (Alexandre Rademaker)
+
+-   Mini-tutorial offer: Parsing text in a Kubernetes cluster on the IBM
+    Cloud (Alexandre Rademaker)
+
+-   SIG/Tutorial offer: PyDelphin 1.0 migration workshop - migrating
+    code to new version / usage tutorial (Michael Goodman)
+
+-   SIG: How to teach grammar engineering with deep learning techniques
+    (Sanghoun Song)
