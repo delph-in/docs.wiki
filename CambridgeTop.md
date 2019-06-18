@@ -68,12 +68,9 @@ rooms offered by several of the Colleges.
 
 -   [SpeedyBooker](https://www.speedybooker.com/en-GB/search/accommodation/in/Cambridge)
 
-I have reserved the Institute of Astronomy's "[Gardener's
+(I reserved the Institute of Astronomy's "[Gardener's
 Cottage](https://www.accommodation.cam.ac.uk/VisitingCambridge/Enquire.aspx?listing_id=399)",
-which has two single rooms at £36/night and two twin rooms at £60/night.
-It is a few minutes' walk from the venue. Please contact me
-(<gete2@cam.ac.uk>) if you are interested. Priority will be given to
-those on tighter budgets.
+but these rooms are no longer available -- see email dated 31 May.)
 
 # Getting Around
 
