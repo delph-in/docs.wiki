@@ -67,7 +67,7 @@ Summit](CambridgeTop)
 
 -   [DagHaug](/DagHaug)
 
--   [PetterHaugereid](PetterHaugereid)
+-   [PetterHaugereid](PetterHaugereid) (Mon-Thur)
 
 -   [LarsHellan](/LarsHellan) (Mon-Thur)
 
