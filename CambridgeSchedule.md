@@ -10,7 +10,7 @@ banquet at Trinity College.
 
 -   Cambridge
 -   Korea (Sanghoun Song)
--   Singapore
+-   Singapore (Francis Bond)
 -   Stanford
 -   Sussex (John Carroll)
 -   Trondheim (Lars Hellan)
@@ -74,8 +74,13 @@ banquet at Trinity College.
 -   Mini-tutorial offer: Parsing text in a Kubernetes cluster on the IBM
     Cloud (Alexandre Rademaker)
 
+-   Tutorial offer: The linguistic type database (ltdb) (Francis Bond)
+
 -   SIG/Tutorial offer: PyDelphin 1.0 migration workshop - migrating
     code to new version / usage tutorial (Michael Goodman)
 
 -   SIG: How to teach grammar engineering with deep learning techniques
     (Sanghoun Song)
+
+-   SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
+    Bond)
