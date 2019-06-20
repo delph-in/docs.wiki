@@ -29,14 +29,14 @@ banquet at Trinity College.
 
 -   Short: Unbound reflexives (Sanghoun Song)
 
+-   Short: Null morphemes as overwritten elements and problems in LKB
+    parsing (David Inman)
+
 -   Short/Long: Towards creating a valence-enriched verb-wordnet for
     Norwegian, and a counterpart for German (Lars Hellan)
 
 -   Short/Long: LKB: porting, algorithm and feature updates (John
     Carroll)
-
--   Short/Long: Null morphemes as overwritten elements and problems in
-    LKB parsing (David Inman)
 
 -   Long: Computational support for the constructivist approach (WeiWei
     Sun)
