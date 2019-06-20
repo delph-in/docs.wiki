@@ -35,6 +35,9 @@ banquet at Trinity College.
 -   Short/Long: LKB: porting, algorithm and feature updates (John
     Carroll)
 
+-   Short/Long: Null morphemes as overwritten elements and problems in
+    LKB parsing (David Inman)
+
 -   Long: Computational support for the constructivist approach (WeiWei
     Sun)
 
@@ -44,6 +47,9 @@ banquet at Trinity College.
 -   Long: A pseudo object control construction in Korean (Sanghoun Song)
 
 -   Long: Grammar Matrix library for wh-questions (Olga Zamaraeva)
+
+-   Long/Discussion: Incorporation strategies, lack of sufficient
+    valence lists and "scratch" elements (David Inman)
 
 -   Discussion: SEM-I useful models; or, do we even care about fixed
     arity anymore? (Michael Goodman)
