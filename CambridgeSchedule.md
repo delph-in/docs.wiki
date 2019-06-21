@@ -95,3 +95,18 @@ banquet at Trinity College.
 
 -   SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
     Bond)
+
+-   SIG/Discussion: The interaction of Information structure and
+    wh-questions (in the context of the Grammar Matrix) (Olga Zamaraeva)
+
+-   SIG/Discussion: Wh-extraction from embedded clauses; pied piping
+    etc. (tensions between limitations on extraction in particular
+    languages and the need to allow flexible modeling in the Grammar
+    Matrix) (Olga Zamaraeva)
+
+-   SIG/Discussion: Linking wh-words to a specific event in the MRS
+    (where there is more than one clause; in the context of the Grammar
+    Matrix) (Olga Zamaraeva)
+
+-   SIG/Discussion: Difference lists and Emerson lists (in the context
+    of the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
