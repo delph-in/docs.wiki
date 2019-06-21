@@ -32,6 +32,8 @@ banquet at Trinity College.
 -   Short: Null morphemes as overwritten elements and problems in LKB
     parsing (David Inman)
 
+-   Short: List appends in TDL revisited (Guy Emerson)
+
 -   Short/Long: Towards creating a valence-enriched verb-wordnet for
     Norwegian, and a counterpart for German (Lars Hellan)
 
@@ -47,6 +49,9 @@ banquet at Trinity College.
 -   Long: A pseudo object control construction in Korean (Sanghoun Song)
 
 -   Long: Grammar Matrix library for wh-questions (Olga Zamaraeva)
+
+-   Long: The goals of computational semantics: DELPH-IN and deep
+    learning (Guy Emerson)
 
 -   Long/Discussion: Incorporation strategies, lack of sufficient
     valence lists and "scratch" elements (David Inman)
