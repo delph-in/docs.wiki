@@ -3,7 +3,7 @@ here.
 
 Monday to Wednesday morning will be plenary sessions. Wednesday
 afternoon to Friday will be Special Interest Groups (SIGs). The
-excursion will be on Thurday afternoon, followed by the conference
+excursion will be on Thursday afternoon, followed by the conference
 banquet at Trinity College.
 
 # Site Updates
@@ -110,3 +110,5 @@ banquet at Trinity College.
 
 -   SIG/Discussion: Difference lists and Emerson lists (in the context
     of the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
+
+-   SIG/Discussion: Semantics of nominalization (Emily Bender)
