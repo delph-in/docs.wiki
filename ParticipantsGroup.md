@@ -42,6 +42,8 @@ asterisk), so as to not interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
+-   [BrunoCuconato](/BrunoCuconato)
+
 -   [ChrisCurtis](ChrisCurtis)
 
 -   [PaulaCzarnowska](/PaulaCzarnowska)
