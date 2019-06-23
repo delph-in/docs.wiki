@@ -68,6 +68,9 @@ banquet at Trinity College.
 -   Discussion: Leveraging DELPH-IN grammars to develop educational
     materials (Kristen Howell)
 
+-   Discussion: Difference lists and Emerson lists (in the context of
+    the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
+
 -   Session: DELPH-IN tools and deep learning (chaired by Ann Copestake
     and Guy Emerson)
 
@@ -107,8 +110,5 @@ banquet at Trinity College.
 -   SIG/Discussion: Linking wh-words to a specific event in the MRS
     (where there is more than one clause; in the context of the Grammar
     Matrix) (Olga Zamaraeva)
-
--   SIG/Discussion: Difference lists and Emerson lists (in the context
-    of the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
 
 -   SIG/Discussion: Semantics of nominalization (Emily Bender)
