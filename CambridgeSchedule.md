@@ -59,14 +59,20 @@ banquet at Trinity College.
 -   Discussion: SEM-I useful models; or, do we even care about fixed
     arity anymore? (Michael Goodman)
 
--   Discussion: Modeling free pragmatically determined word order /
-    partitive case (Olga Zamaraeva)
-
 -   Discussion: Elements of a matrix grammar for Niger-Congo - some
     salient construction types in Kwa and Bantu (Lars Hellan)
 
 -   Discussion: Leveraging DELPH-IN grammars to develop educational
     materials (Kristen Howell)
+
+-   Discussion: Wh-extraction from embedded clauses; pied piping etc.
+    (tensions between limitations on extraction in particular languages
+    and the need to allow flexible modeling in the Grammar Matrix) (Olga
+    Zamaraeva)
+
+-   Discussion: Linking wh-words to a specific event in the MRS (where
+    there is more than one clause; in the context of the Grammar Matrix)
+    (Olga Zamaraeva)
 
 -   Discussion: Difference lists and Emerson lists (in the context of
     the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
@@ -99,16 +105,10 @@ banquet at Trinity College.
 -   SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
     Bond)
 
--   SIG/Discussion: The interaction of Information structure and
-    wh-questions (in the context of the Grammar Matrix) (Olga Zamaraeva)
+-   SIG: The interaction of information structure and wh-questions (in
+    the context of the Grammar Matrix) (Olga Zamaraeva)
 
--   SIG/Discussion: Wh-extraction from embedded clauses; pied piping
-    etc. (tensions between limitations on extraction in particular
-    languages and the need to allow flexible modeling in the Grammar
-    Matrix) (Olga Zamaraeva)
-
--   SIG/Discussion: Linking wh-words to a specific event in the MRS
-    (where there is more than one clause; in the context of the Grammar
-    Matrix) (Olga Zamaraeva)
+-   SIG: Modeling free pragmatically determined word order / partitive
+    case (Olga Zamaraeva)
 
 -   SIG/Discussion: Semantics of nominalization (Emily Bender)
