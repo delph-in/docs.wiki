@@ -9,6 +9,7 @@ banquet at Trinity College.
 # Site Updates
 
 -   Cambridge
+-   Bergen HVL (Petter Haugereid)
 -   Korea (Sanghoun Song)
 -   Singapore (Francis Bond)
 -   Stanford
@@ -33,6 +34,8 @@ banquet at Trinity College.
     parsing (David Inman)
 
 -   Short: List appends in TDL revisited (Guy Emerson)
+
+-   Short: Generation with Norsyg (Petter Haugereid)
 
 -   Short/Long: Towards creating a valence-enriched verb-wordnet for
     Norwegian, and a counterpart for German (Lars Hellan)
