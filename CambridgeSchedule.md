@@ -115,3 +115,5 @@ banquet at Trinity College.
     case (Olga Zamaraeva)
 
 -   SIG/Discussion: Semantics of nominalization (Emily Bender)
+
+-   SIG: Neural Methods for HPSG (Woodley Packard)
