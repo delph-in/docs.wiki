@@ -56,6 +56,8 @@ banquet at Trinity College.
 -   Long: The goals of computational semantics: DELPH-IN and deep
     learning (Guy Emerson)
 
+-   Long: French clitic climbing as periphrasis (Berthold Crysmann)
+
 -   Long/Discussion: Incorporation strategies, lack of sufficient
     valence lists and "scratch" elements (David Inman)
 
