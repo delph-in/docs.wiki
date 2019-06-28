@@ -12,7 +12,7 @@ banquet at Trinity College.
 -   Bergen HVL (Petter Haugereid)
 -   Korea (Sanghoun Song)
 -   Singapore (Francis Bond)
--   Stanford
+-   Stanford (Dan Flickinger)
 -   Sussex (John Carroll)
 -   Trondheim (Lars Hellan)
 -   Washington (Emily Bender, unless this needs to be Day 1, at which
@@ -42,6 +42,9 @@ banquet at Trinity College.
 
 -   Short/Long: LKB: porting, algorithm and feature updates (John
     Carroll)
+
+-   Short/Long: ERG adaptation for grammar-checking with ESL learners
+    (Dan Flickinger)
 
 -   Long: Computational support for the constructivist approach (WeiWei
     Sun)
@@ -81,6 +84,9 @@ banquet at Trinity College.
 
 -   Discussion: Difference lists and Emerson lists (in the context of
     the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
+
+-   Discussion: Providing better control for
+    efficiency/robustness/precision (Dan Flickinger)
 
 -   Session: DELPH-IN tools and deep learning (chaired by Ann Copestake
     and Guy Emerson)
