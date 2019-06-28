@@ -37,7 +37,7 @@ Summit](CambridgeTop)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   [BertholdCrysmann](BertholdCrysmann) (Mon-Fri)
 
 -   [BrunoCuconato](/BrunoCuconato)
 
