@@ -46,6 +46,9 @@ banquet at Trinity College.
 -   Short/Long: ERG adaptation for grammar-checking with ESL learners
     (Dan Flickinger)
 
+-   Short/Long: Expressive semantic capacity with bounded memory
+    (Antoine Venant & Alexander Koller)
+
 -   Long: Computational support for the constructivist approach (WeiWei
     Sun)
 
