@@ -41,7 +41,7 @@ Summit](CambridgeTop)
 
 -   [BrunoCuconato](/BrunoCuconato)
 
--   [ChrisCurtis](ChrisCurtis) (hopefully Mon-Fri)
+-   [ChrisCurtis](ChrisCurtis) (Mon-Fri morning)
 
 -   [PaulaCzarnowska](/PaulaCzarnowska) (Mon-Fri)
 
