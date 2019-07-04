@@ -167,7 +167,7 @@ Summit](CambridgeTop)
 
 -   [HansUszkoreit](HansUszkoreit)
 
--   [AntoineVenant](/AntoineVenant)
+-   [AntoineVenant](/AntoineVenant) (Mon-Thur, leaving Fri Morning)
 
 -   [RuiWang](/RuiWang)
 
