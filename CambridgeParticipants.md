@@ -47,7 +47,7 @@ Summit](CambridgeTop)
 
 -   [LaurieDermer](/LaurieDermer)
 
--   [RebeccaDridan](RebeccaDridan) (probably Wed-Fri) FCB: Woot!
+-   [RebeccaDridan](RebeccaDridan) (Wed-Fri) FCB: Woot!
 
 -   [GuyEmerson](GuyEmerson) (Mon-Fri)
 
