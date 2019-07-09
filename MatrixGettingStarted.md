@@ -5,12 +5,9 @@ customization system.
 
 ## Where is the Matrix?
 
-The customization system can be accessed from the following web page,
-now with minimal password protection because of spammers:
+The customization system can be accessed from the following web page:
 
-    http://www.delph-in.net/matrix/customize/matrix.cgi
-    username: matrix
-    password: delphin
+    http://matrix.delph-in.net/customize/matrix.cgi
 
 ## Where can I find instructions on filling out the questionnaire?
 
