@@ -79,6 +79,5 @@ The feature geometry cheat sheets at the bottom of
 
 ## Where can I send questions?
 
-Please join the [matrix mailing
-list](http://lists.delph-in.net/mailman/listinfo/matrix) and post
-questions there.
+Please check out the [DELPH-IN QA Discourse
+site](https://delphinqa.ling.washington.edu/) and post questions there.
