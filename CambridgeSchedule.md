@@ -51,9 +51,9 @@ banquet at Trinity College.
 |                                    11:30                                     |       The goals of computational semantics: DELPH-IN and deep learning (Guy Emerson: 10+10)       |
 |                                                                              |             Computational support for the constructivist approach (WeiWei Sun: 20+10)             |
 |                                                                              | Neural text generation from rich semantic representations (Michael Goodman & Emily Bender: 10+5)  |
-|                                                                              |                Deep learning evaluation using ShapeWorld (Alexander Kuhnle) - TBC                 |
+|                                                                              |                Deep learning evaluation using ShapeWorld (Alexander Kuhnle: 10+5)                 |
 |                                                                              |                           Captioning in ShapeWorld (Huiyuan Xie: 10+5)                            |
-|                             13:00-14:00 *Lunch*                              |                                                                                                   |
+|                             13:05-14:00 *Lunch*                              |                                                                                                   |
 |                14:00-15:30 *Plenary Session 7 -- Chair: TBA*                 |                                                                                                   |
 |                                    14:00                                     |      ERS as a cross-lingual semantic representation for Mandarin Chinese (WeiWei Sun: 20+10)      |
 |                                                                              | Discussion: SEM-I useful models; or, do we even care about fixed arity anymore? (Michael Goodman) |
