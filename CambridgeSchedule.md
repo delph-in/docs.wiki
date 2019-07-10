@@ -82,16 +82,16 @@ banquet at Trinity College.
 
 This is the current list of suggestions.
 
--   SIG/Discussion: Wh-extraction from embedded clauses; pied piping
-    etc. (tensions between limitations on extraction in particular
-    languages and the need to allow flexible modeling in the Grammar
-    Matrix) (Olga Zamaraeva)
+-   SIG: Wh-extraction from embedded clauses; pied piping etc. (tensions
+    between limitations on extraction in particular languages and the
+    need to allow flexible modeling in the Grammar Matrix) (Olga
+    Zamaraeva)
 
--   SIG/Discussion: Difference lists and Emerson lists (in the context
-    of the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
+-   SIG: Difference lists and Emerson lists (in the context of the
+    Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
 
--   SIG/Discussion: Providing better control for
-    efficiency/robustness/precision (Dan Flickinger)
+-   SIG: Providing better control for efficiency/robustness/precision
+    (Dan Flickinger)
 
 -   Tutorial request: Treebanking using ERG, in both FFTB and \[incr
     tsdb()\] (Alexandre Rademaker)
@@ -122,6 +122,6 @@ This is the current list of suggestions.
 -   SIG: Modeling free pragmatically determined word order / partitive
     case (Olga Zamaraeva)
 
--   SIG/Discussion: Semantics of nominalization (Emily Bender)
+-   SIG: Semantics of nominalization (Emily Bender)
 
 -   SIG: Neural Methods for HPSG (Woodley Packard)
