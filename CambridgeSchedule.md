@@ -1,100 +1,97 @@
-The schedule for the [2019 DELPH-IN Summit](CambridgeTop) will be given
-here.
+This is the (evolving) schedule for the [2019 DELPH-IN
+Summit](CambridgeTop).
 
 Monday to Wednesday morning will be plenary sessions. Wednesday
 afternoon to Friday will be Special Interest Groups (SIGs). The
 excursion will be on Thursday afternoon, followed by the conference
 banquet at Trinity College.
 
-# Site Updates
+# Monday to Wednesday morning: Plenary
 
--   Cambridge
--   Bergen HVL (Petter Haugereid)
--   Korea (Sanghoun Song)
--   Singapore (Francis Bond)
--   Stanford (Dan Flickinger)
--   Sussex (John Carroll)
--   Trondheim (Lars Hellan)
--   Washington (Emily Bender, unless this needs to be Day 1, at which
-    point I'll nominate a proxy presenter!)
+|                                               |                                                                                                                           |
+|:---------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------:|
+|              **Monday, 15 July**              |                                                                                                                           |
+| 9:30-11:00 *Plenary Session 1 -- Chair: John* |                                                                                                                           |
+|                   9:30-9:50                   |                                                     **Introductions**                                                     |
+|                  9:50-11:30                   |                                             **Site Updates** (8 minutes each)                                             |
+|                                               |                                                 Cambridge (Ann Copestake)                                                 |
+|                                               |                                               Bergen HVL (Petter Haugereid)                                               |
+|                                               |                                                   Korea (Sanghoun Song)                                                   |
+|                                               |                                                 Singapore (Francis Bond)                                                  |
+|                                               |                                                 Stanford (Dan Flickinger)                                                 |
+|                                               |                                                   Sussex (John Carroll)                                                   |
+|                                               |                                                  Trondheim (Lars Hellan)                                                  |
+|                                               |                                                     Washington (TBA)                                                      |
+|          11:00-11:30 *Coffee Break*           |                                                                                                                           |
+| 11:30-13:00 *Plenary Session 2 -- Chair: TBA* |                                                                                                                           |
+|                     11:30                     |              A high throughput cloud computation architecture for 'deep' parsing (Alexandre Rademaker: 5+5)               |
+|                                               |                                           PyDelphin 1.0 (Michael Goodman: 5+5)                                            |
+|                                               |                                    List appends in TDL revisited (Guy Emerson: 10+10)                                     |
+|                                               |                             LKB: porting, algorithm and feature updates (John Carroll: 20+10)                             |
+|              13:00-14:00 *Lunch*              |                                                                                                                           |
+| 14:00-15:30 *Plenary Session 3 -- Chair: TBA* |                                                                                                                           |
+|                     14:00                     |                              Grammar Matrix library for wh-questions (Olga Zamaraeva: 20+10)                              |
+|                                               | Discussion: Elements of a matrix grammar for Niger-Congo - some salient construction types in Kwa and Bantu (Lars Hellan) |
+|          15:30-16:00 *Coffee Break*           |                                                                                                                           |
+| 16:00-17:30 *Plenary Session 4 -- Chair: TBA* |                                                                                                                           |
+|                     16:00                     |                       ERG adaptation for grammar-checking with ESL learners (Dan Flickinger: 10+10)                       |
+|                                               |                Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell)                 |
+|                                               |                                                                                                                           |
 
-# Suggestions for Plenary Slots
+|                                                                              |                                                                                                   |
+|:----------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------:|
+|                             **Tuesday, 16 July**                             |                                                                                                   |
+|                 9:30-11:00 *Plenary Session 5 -- Chair: TBA*                 |                                                                                                   |
+|                                     9:30                                     |                             Unbound reflexives (Sanghoun Song: 10+10)                             |
+|                                                                              |                         Generation with Norsyg (Petter Haugereid: 10+10)                          |
+|                                                                              |      Null morphemes as overwritten elements and problems in LKB parsing (David Inman: 10+10)      |
+|                                                                              |               A pseudo object control construction in Korean (Sanghoun Song: 20+10)               |
+|                          11:00-11:30 *Coffee Break*                          |                                                                                                   |
+| 11:30-13:00 *Open Session on DELPH-IN Tools and Deep Learning -- Chair: Ann* |                                                                                                   |
+|                                    11:30                                     |       The goals of computational semantics: DELPH-IN and deep learning (Guy Emerson: 10+10)       |
+|                                                                              |             Computational support for the constructivist approach (WeiWei Sun: 20+10)             |
+|                                                                              | Neural text generation from rich semantic representations (Michael Goodman & Emily Bender: 10+5)  |
+|                                                                              |                Deep learning evaluation using ShapeWorld (Alexander Kuhnle) - TBC                 |
+|                                                                              |                           Captioning in ShapeWorld (Huiyuan Xie: 10+5)                            |
+|                             13:00-14:00 *Lunch*                              |                                                                                                   |
+|                14:00-15:30 *Plenary Session 7 -- Chair: TBA*                 |                                                                                                   |
+|                                    14:00                                     |      ERS as a cross-lingual semantic representation for Mandarin Chinese (WeiWei Sun: 20+10)      |
+|                                                                              | Discussion: SEM-I useful models; or, do we even care about fixed arity anymore? (Michael Goodman) |
+|                          15:30-16:00 *Coffee Break*                          |                                                                                                   |
+|                16:00-17:30 *Plenary Session 8 -- Chair: TBA*                 |                                                                                                   |
+|                                    16:00                                     |             Semantic expressive capacity with bounded memory (Antoine Venant: 20+10)              |
+|                                                                              |           Discussion: Linking wh-words to a specific event in the MRS (Olga Zamaraeva)            |
+|                                                                              |                                                                                                   |
 
--   Blitz: A high throughput cloud computation architecture for 'deep'
-    parsing (Alexandre Rademaker)
+|                                                 |                                                                                                                             |
+|:-----------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|
+|             **Wednesday, 17 July**              |                                                                                                                             |
+|  9:30-11:00 *Plenary Session 9 -- Chair: TBA*   |                                                                                                                             |
+|                      9:30                       | Handling cross-cutting properties in automatic inference of lexical classes: a case study of Chintang (Kristen Howell: 5+5) |
+|                                                 |      Towards creating a valence-enriched verb-wordnet for Norwegian, and a counterpart for German (Lars Hellan: 10+10)      |
+|                                                 |           Incorporation strategies, lack of sufficient valence lists and "scratch" elements (David Inman: 20+10)            |
+|                                                 |                                               **Business Meeting** (All: 30)                                                |
+|           11:00-11:30 *Coffee Break*            |                                                                                                                             |
+| 11:30-12:30 *Plenary Session 10 -- Chair: John* |                                                                                                                             |
+|                      11:30                      |                              French clitic climbing as periphrasis (Berthold Crysmann: 20+10)                               |
+|                                                 |                                       **Planning Special Interest Groups** (All: 30)                                        |
+|               12:30-14:00 *Lunch*               |                                                                                                                             |
+|                                                 |                                                                                                                             |
 
--   Blitz: Handling cross-cutting properties in automatic inference of
-    lexical classes: a case study of Chintang (Kristen Howell)
+# Wednesday afternoon, Thursday and Friday: Sub-Group Meetings
 
--   Blitz/10 minutes: PyDelphin 1.0 (Michael Goodman)
+This is the current list of suggestions.
 
--   Short: Unbound reflexives (Sanghoun Song)
+-   SIG/Discussion: Wh-extraction from embedded clauses; pied piping
+    etc. (tensions between limitations on extraction in particular
+    languages and the need to allow flexible modeling in the Grammar
+    Matrix) (Olga Zamaraeva)
 
--   Short: Null morphemes as overwritten elements and problems in LKB
-    parsing (David Inman)
+-   SIG/Discussion: Difference lists and Emerson lists (in the context
+    of the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
 
--   Short: List appends in TDL revisited (Guy Emerson)
-
--   Short: Generation with Norsyg (Petter Haugereid)
-
--   Short/Long: Towards creating a valence-enriched verb-wordnet for
-    Norwegian, and a counterpart for German (Lars Hellan)
-
--   Short/Long: LKB: porting, algorithm and feature updates (John
-    Carroll)
-
--   Short/Long: ERG adaptation for grammar-checking with ESL learners
-    (Dan Flickinger)
-
--   Short/Long: Semantic expressive capacity with bounded memory
-    (Antoine Venant & Alexander Koller)
-
--   Long: Computational support for the constructivist approach (WeiWei
-    Sun)
-
--   Long: ERS as a cross-lingual semantic representation for Mandarin
-    Chinese (WeiWei Sun)
-
--   Long: A pseudo object control construction in Korean (Sanghoun Song)
-
--   Long: Grammar Matrix library for wh-questions (Olga Zamaraeva)
-
--   Long: The goals of computational semantics: DELPH-IN and deep
-    learning (Guy Emerson)
-
--   Long: French clitic climbing as periphrasis (Berthold Crysmann)
-
--   Long/Discussion: Incorporation strategies, lack of sufficient
-    valence lists and "scratch" elements (David Inman)
-
--   Discussion: SEM-I useful models; or, do we even care about fixed
-    arity anymore? (Michael Goodman)
-
--   Discussion: Elements of a matrix grammar for Niger-Congo - some
-    salient construction types in Kwa and Bantu (Lars Hellan)
-
--   Discussion: Leveraging DELPH-IN grammars to develop educational
-    materials (Kristen Howell)
-
--   Discussion: Wh-extraction from embedded clauses; pied piping etc.
-    (tensions between limitations on extraction in particular languages
-    and the need to allow flexible modeling in the Grammar Matrix) (Olga
-    Zamaraeva)
-
--   Discussion: Linking wh-words to a specific event in the MRS (where
-    there is more than one clause; in the context of the Grammar Matrix)
-    (Olga Zamaraeva)
-
--   Discussion: Difference lists and Emerson lists (in the context of
-    the Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
-
--   Discussion: Providing better control for
+-   SIG/Discussion: Providing better control for
     efficiency/robustness/precision (Dan Flickinger)
-
--   Session: DELPH-IN tools and deep learning (chaired by Ann Copestake
-    and Guy Emerson)
-
-# Suggestions for Subgroup Activities
 
 -   Tutorial request: Treebanking using ERG, in both FFTB and \[incr
     tsdb()\] (Alexandre Rademaker)
