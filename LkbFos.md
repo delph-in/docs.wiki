@@ -8,12 +8,13 @@ any proprietary compilers, runtime environments or code libraries. The
 source code is in the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.6
-MB\]. A Windows binary will be available by early summer 2019.
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.1
+MB\]. A Windows binary should be available later in 2019.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
-*McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI). See the
-following sections for installation and usage instructions.
+*McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI
+respectively). See the following sections for installation and usage
+instructions.
 
 # LKB-FOS on macOS and Linux
 
