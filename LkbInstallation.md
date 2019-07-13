@@ -298,7 +298,7 @@ definition to a file that you use to load the LKB.
 
 # Virtual Machine Image
 
-There is a !Virtualbox virtual machine image built by researchers at the
+There is a VirtualBox virtual machine image built by researchers at the
 University of Washington, which boots you into Linux with the LKB:
 [Ubuntu+LKB](https://wiki.ling.washington.edu/bin/view.cgi/Main/KnoppixLKB);
 this may be useful for Windows and macOS users.
