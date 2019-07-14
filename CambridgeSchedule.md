@@ -13,7 +13,7 @@ banquet at Trinity College.
 |                **Monday, 15 July**                 |                                                                                                                           |
 |   9:30-11:00 *Plenary Session 1 -- Chair: John*    |                                                                                                                           |
 |                     9:30-9:50                      |                                                     **Introductions**                                                     |
-|                     9:50-11:30                     |                                            **Site Updates** (10 minutes each)                                             |
+|                     9:50-11:00                     |                                             **Site Updates** (8 minutes each)                                             |
 |                                                    |                                                 Cambridge (Ann Copestake)                                                 |
 |                                                    |                                               Bergen HVL (Petter Haugereid)                                               |
 |                                                    |                                                   Korea (Sanghoun Song)                                                   |
