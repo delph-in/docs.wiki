@@ -6,6 +6,9 @@ afternoon to Friday will be Special Interest Groups (SIGs). The
 excursion will be on Thursday afternoon, followed by the conference
 banquet at Trinity College.
 
+Plenary sessions will be in room FW11. For SIGs, we will also have room
+FW26.
+
 # Monday to Wednesday morning: Plenary
 
 |                                                    |                                                                                                                           |
