@@ -13,10 +13,10 @@ Please register your intention to participate on the
 
 # Programme
 
-[CambridgeSchedule](CambridgeSchedule) (coming soon)
+See [CambridgeSchedule](CambridgeSchedule).
 
 [AnnCopestake](AnnCopestake) and [JohnCarroll](JohnCarroll) serve as
-program chairs.
+programme chairs.
 
 # Travel
 
@@ -86,7 +86,7 @@ bikes](https://www.visitcambridge.org/things-to-do/on-your-bike/cycle-hire).
 
 # Registration Fee
 
-The fee for the summit is still to be confirmed, but is likely to be
-around £80 per person, including the conference dinner, and lunch on
-four days (which excludes Wednesday, when we will go to
-[foodPark](http://www.foodparkcam.com/about.html)).
+The fee for the summit is £80 per person, including the conference
+dinner, and lunch on four days (which excludes Wednesday, when we will
+go to [foodPark](http://www.foodparkcam.com/about.html)). This has been
+graciously subsidised by a research grant from Ann Copestake.
