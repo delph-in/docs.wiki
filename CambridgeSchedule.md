@@ -60,7 +60,7 @@ banquet at Trinity College.
 |                          15:30-16:00 *Coffee Break*                          |                                                                                                   |
 |                16:00-17:30 *Plenary Session 8 -- Chair: Guy*                 |                                                                                                   |
 |                                    16:00                                     |             Semantic expressive capacity with bounded memory (Antoine Venant: 20+10)              |
-|                                                                              | Discussion: TBC -- Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell) |
+|                                                                              |    Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell)     |
 |                                                                              |                                                                                                   |
 
 |                                                   |                                                                                                                             |
@@ -68,9 +68,10 @@ banquet at Trinity College.
 |              **Wednesday, 17 July**               |                                                                                                                             |
 | 9:30-11:00 *Plenary Session 9 -- Chair: Sanghoun* |                                                                                                                             |
 |                       9:30                        | Handling cross-cutting properties in automatic inference of lexical classes: a case study of Chintang (Kristen Howell: 5+5) |
+|                                                   |                            The Matrix valence-change library: current status (Chris Curtis: 5+5)                            |
 |                                                   |      Towards creating a valence-enriched verb-wordnet for Norwegian, and a counterpart for German (Lars Hellan: 10+10)      |
 |                                                   |           Incorporation strategies, lack of sufficient valence lists and "scratch" elements (David Inman: 20+10)            |
-|                                                   |                                               **Business Meeting** (All: 30)                                                |
+|                                                   |                                               **Business Meeting** (All: 20)                                                |
 |            11:00-11:30 *Coffee Break*             |                                                                                                                             |
 |  11:30-12:30 *Plenary Session 10 -- Chair: John*  |                                                                                                                             |
 |                       11:30                       |                              French clitic climbing as periphrasis (Berthold Crysmann: 20+10)                               |
