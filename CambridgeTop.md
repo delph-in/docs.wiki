@@ -5,7 +5,8 @@ The 15th DELPH-IN summit will be hosted by [GuyEmerson](GuyEmerson) and
 week of 15-19 July, 2019. The summit will be held at the [Department of
 Computer Science and Technology](https://www.cl.cam.ac.uk/) (formerly
 and informally known as the Computer Lab), [on the West Cambridge
-Site](https://map.cam.ac.uk/Computer+Laboratory).
+Site](https://map.cam.ac.uk/Computer+Laboratory). Plenary sessions will
+be in room FW11.
 
 Please register your intention to participate on the
 [CambridgeParticipants](CambridgeParticipants) page.
