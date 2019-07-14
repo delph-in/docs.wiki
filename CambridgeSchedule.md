@@ -13,7 +13,7 @@ banquet at Trinity College.
 |                **Monday, 15 July**                 |                                                                                                                           |
 |   9:30-11:00 *Plenary Session 1 -- Chair: John*    |                                                                                                                           |
 |                     9:30-9:50                      |                                                     **Introductions**                                                     |
-|                     9:50-11:30                     |                                             **Site Updates** (8 minutes each)                                             |
+|                     9:50-11:30                     |                                            **Site Updates** (10 minutes each)                                             |
 |                                                    |                                                 Cambridge (Ann Copestake)                                                 |
 |                                                    |                                               Bergen HVL (Petter Haugereid)                                               |
 |                                                    |                                                   Korea (Sanghoun Song)                                                   |
@@ -26,7 +26,7 @@ banquet at Trinity College.
 | 11:30-13:00 *Plenary Session 2 -- Chair: Francis*  |                                                                                                                           |
 |                       11:30                        |              A high throughput cloud computation architecture for 'deep' parsing (Alexandre Rademaker: 5+5)               |
 |                                                    |                                           PyDelphin 1.0 (Michael Goodman: 5+5)                                            |
-|                                                    |                                    List appends in TDL revisited (Guy Emerson: 10+10)                                     |
+|                                                    |                 Wrapper types: relational constraints without relational constraints (Guy Emerson: 20+10)                 |
 |                                                    |                             LKB: porting, algorithm and feature updates (John Carroll: 20+10)                             |
 |                13:00-14:00 *Lunch*                 |                                                                                                                           |
 | 14:00-15:30 *Plenary Session 3 -- Chair: Berthold* |                                                                                                                           |
@@ -35,7 +35,7 @@ banquet at Trinity College.
 |             15:30-16:00 *Coffee Break*             |                                                                                                                           |
 |  16:00-17:30 *Plenary Session 4 -- Chair: Petter*  |                                                                                                                           |
 |                       16:00                        |                       ERG adaptation for grammar-checking with ESL learners (Dan Flickinger: 10+10)                       |
-|                                                    |                Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell)                 |
+|                                                    |                       Discussion: Linking wh-words to a specific event in the MRS (Olga Zamaraeva)                        |
 |                                                    |                                                                                                                           |
 
 |                                                                              |                                                                                                   |
@@ -60,7 +60,7 @@ banquet at Trinity College.
 |                          15:30-16:00 *Coffee Break*                          |                                                                                                   |
 |                16:00-17:30 *Plenary Session 8 -- Chair: Guy*                 |                                                                                                   |
 |                                    16:00                                     |             Semantic expressive capacity with bounded memory (Antoine Venant: 20+10)              |
-|                                                                              |           Discussion: Linking wh-words to a specific event in the MRS (Olga Zamaraeva)            |
+|                                                                              | Discussion: TBC -- Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell) |
 |                                                                              |                                                                                                   |
 
 |                                                   |                                                                                                                             |
