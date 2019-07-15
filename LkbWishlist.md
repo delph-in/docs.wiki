@@ -45,6 +45,9 @@ mailing list (e.g., non-ASCII encodings).
     unusable for grammars with a substantial number of orthographemic
     rules.
 
+-   **treebanking support**: provide ACE-like tsdb output? add support
+    for connection to \[incr() tsdb\] and FFTB?
+
 ### In Progress / Done
 
 -   **Control over font size in show-gen-output windows**: in
