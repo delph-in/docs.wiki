@@ -17,6 +17,7 @@ Contents
 4.  [FFTB on remote machine](#FFTB_on_remote_machine)
 5.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Span](#Span)
+    2.  [LOGNAME](#LOGNAME)
 
 # FFTB on OSX
 
@@ -140,3 +141,10 @@ without --browser.
 The tool offers you the chance to select select spans with "Is A
 Constituent" but this causes the system to crash (very often) when you
 try to save the tree (from at least 0.9.23). So don't do this.
+
+## LOGNAME
+
+At least when running inside a docker container, fftb crackes if it
+can't find the environment variable LOGNAME. To set it use
+
+    export LOGNAME=myuser
