@@ -1,4 +1,3 @@
--   Assistant Professor (Dept. of English Language & Literature, Incheon
-    National University)
+-   Assistant Professor (Dept. of Linguistics, Korea University)
 
 -   <http://corpus.mireene.com>
