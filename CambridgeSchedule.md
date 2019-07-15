@@ -11,60 +11,60 @@ FW26.
 
 # Monday to Wednesday morning: Plenary
 
-|                                                    |                                                                                                                           |
-|:--------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------:|
-|                **Monday, 15 July**                 |                                                                                                                           |
-|   9:30-11:00 *Plenary Session 1 -- Chair: John*    |                                                                                                                           |
-|                     9:30-9:50                      |                                                     **Introductions**                                                     |
-|                     9:50-11:00                     |                                             **Site Updates** (8 minutes each)                                             |
-|                                                    |                                                 Cambridge (Ann Copestake)                                                 |
-|                                                    |                                               Bergen HVL (Petter Haugereid)                                               |
-|                                                    |                                                   Korea (Sanghoun Song)                                                   |
-|                                                    |                                                 Singapore (Francis Bond)                                                  |
-|                                                    |                                                 Stanford (Dan Flickinger)                                                 |
-|                                                    |                                                   Sussex (John Carroll)                                                   |
-|                                                    |                                                  Trondheim (Lars Hellan)                                                  |
-|                                                    |                                                     Washington (TBA)                                                      |
-|             11:00-11:30 *Coffee Break*             |                                                                                                                           |
-| 11:30-13:00 *Plenary Session 2 -- Chair: Francis*  |                                                                                                                           |
-|                       11:30                        |              A high throughput cloud computation architecture for 'deep' parsing (Alexandre Rademaker: 5+5)               |
-|                                                    |                                           PyDelphin 1.0 (Michael Goodman: 5+5)                                            |
-|                                                    |                 Wrapper types: relational constraints without relational constraints (Guy Emerson: 20+10)                 |
-|                                                    |                             LKB: porting, algorithm and feature updates (John Carroll: 20+10)                             |
-|                13:00-14:00 *Lunch*                 |                                                                                                                           |
-| 14:00-15:30 *Plenary Session 3 -- Chair: Berthold* |                                                                                                                           |
-|                       14:00                        |                              Grammar Matrix library for wh-questions (Olga Zamaraeva: 20+10)                              |
-|                                                    | Discussion: Elements of a matrix grammar for Niger-Congo - some salient construction types in Kwa and Bantu (Lars Hellan) |
-|             15:30-16:00 *Coffee Break*             |                                                                                                                           |
-|  16:00-17:30 *Plenary Session 4 -- Chair: Petter*  |                                                                                                                           |
-|                       16:00                        |                       ERG adaptation for grammar-checking with ESL learners (Dan Flickinger: 10+10)                       |
-|                                                    |                       Discussion: Linking wh-words to a specific event in the MRS (Olga Zamaraeva)                        |
-|                                                    |                                                                                                                           |
+|                                                    |                                                                                                                                                               |
+|:--------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|                **Monday, 15 July**                 |                                                                                                                                                               |
+|   9:30-11:00 *Plenary Session 1 -- Chair: John*    |                                                                                                                                                               |
+|                     9:30-9:50                      |                                                                       **Introductions**                                                                       |
+|                     9:50-11:00                     |                                                               **Site Updates** (8 minutes each)                                                               |
+|                                                    |                                   [Cambridge](http://users.sussex.ac.uk/~johnca/summit-2019/cambridge.pdf) (Ann Copestake)                                    |
+|                                                    |                                   [Bergen HVL](http://users.sussex.ac.uk/~johnca/summit-2019/bergen.pdf) (Petter Haugereid)                                   |
+|                                                    |                                       [Korea](http://users.sussex.ac.uk/~johnca/summit-2019/korea.pdf) (Sanghoun Song)                                        |
+|                                                    |                                                                   Singapore (Francis Bond)                                                                    |
+|                                                    |                                                                   Stanford (Dan Flickinger)                                                                   |
+|                                                    |                                       [Sussex](http://users.sussex.ac.uk/~johnca/summit-2019/sussex.pdf) (John Carroll)                                       |
+|                                                    |                                                                    Trondheim (Lars Hellan)                                                                    |
+|                                                    |                                      [Washington](http://users.sussex.ac.uk/~johnca/summit-2019/uw.pdf) (Olga Zamaraeva)                                      |
+|             11:00-11:30 *Coffee Break*             |                                                                                                                                                               |
+| 11:30-13:00 *Plenary Session 2 -- Chair: Francis*  |                                                                                                                                                               |
+|                       11:30                        | [A high throughput cloud computation architecture for 'deep' parsing](http://users.sussex.ac.uk/~johnca/summit-2019/ibm-cloud.pdf) (Alexandre Rademaker: 5+5) |
+|                                                    |                                                             PyDelphin 1.0 (Michael Goodman: 5+5)                                                              |
+|                                                    | [Wrapper types: relational constraints without relational constraints](http://users.sussex.ac.uk/~johnca/summit-2019/wrapper-types.pdf) (Guy Emerson: 20+10)  |
+|                                                    |                                               LKB: porting, algorithm and feature updates (John Carroll: 20+10)                                               |
+|                13:00-14:00 *Lunch*                 |                                                                                                                                                               |
+| 14:00-15:30 *Plenary Session 3 -- Chair: Berthold* |                                                                                                                                                               |
+|                       14:00                        |            [Grammar Matrix library for wh-questions](http://users.sussex.ac.uk/~johnca/summit-2019/wh_library_slides.pdf) (Olga Zamaraeva: 20+10)             |
+|                                                    |                   Discussion: Elements of a matrix grammar for Niger-Congo - some salient construction types in Kwa and Bantu (Lars Hellan)                   |
+|             15:30-16:00 *Coffee Break*             |                                                                                                                                                               |
+|  16:00-17:30 *Plenary Session 4 -- Chair: Petter*  |                                                                                                                                                               |
+|                       16:00                        |                                         ERG adaptation for grammar-checking with ESL learners (Dan Flickinger: 10+10)                                         |
+|                                                    |                                         Discussion: Linking wh-words to a specific event in the MRS (Olga Zamaraeva)                                          |
+|                                                    |                                                                                                                                                               |
 
-|                                                                              |                                                                                                   |
-|:----------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------:|
-|                             **Tuesday, 16 July**                             |                                                                                                   |
-|                 9:30-11:00 *Plenary Session 5 -- Chair: Dan*                 |                                                                                                   |
-|                                     9:30                                     |                             Unbound reflexives (Sanghoun Song: 10+10)                             |
-|                                                                              |                         Generation with Norsyg (Petter Haugereid: 10+10)                          |
-|                                                                              |      Null morphemes as overwritten elements and problems in LKB parsing (David Inman: 10+10)      |
-|                                                                              |               A pseudo object control construction in Korean (Sanghoun Song: 20+10)               |
-|                          11:00-11:30 *Coffee Break*                          |                                                                                                   |
-| 11:30-13:00 *Open Session on DELPH-IN Tools and Deep Learning -- Chair: Ann* |                                                                                                   |
-|                                    11:30                                     |       The goals of computational semantics: DELPH-IN and deep learning (Guy Emerson: 10+10)       |
-|                                                                              |             Computational support for the constructivist approach (WeiWei Sun: 20+10)             |
-|                                                                              | Neural text generation from rich semantic representations (Michael Goodman & Emily Bender: 10+5)  |
-|                                                                              |                Deep learning evaluation using ShapeWorld (Alexander Kuhnle: 10+5)                 |
-|                                                                              |                           Captioning in ShapeWorld (Huiyuan Xie: 10+5)                            |
-|                             13:05-14:00 *Lunch*                              |                                                                                                   |
-|              14:00-15:30 *Plenary Session 7 -- Chair: Woodley*               |                                                                                                   |
-|                                    14:00                                     |      ERS as a cross-lingual semantic representation for Mandarin Chinese (WeiWei Sun: 20+10)      |
-|                                                                              | Discussion: SEM-I useful models; or, do we even care about fixed arity anymore? (Michael Goodman) |
-|                          15:30-16:00 *Coffee Break*                          |                                                                                                   |
-|                16:00-17:30 *Plenary Session 8 -- Chair: Guy*                 |                                                                                                   |
-|                                    16:00                                     |             Semantic expressive capacity with bounded memory (Antoine Venant: 20+10)              |
-|                                                                              |    Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell)     |
-|                                                                              |                                                                                                   |
+|                                                                              |                                                                                                                   |
+|:----------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------:|
+|                             **Tuesday, 16 July**                             |                                                                                                                   |
+|                 9:30-11:00 *Plenary Session 5 -- Chair: Dan*                 |                                                                                                                   |
+|                                     9:30                                     | [Unbound reflexives](http://users.sussex.ac.uk/~johnca/summit-2019/unbound_reflexives.pdf) (Sanghoun Song: 10+10) |
+|                                                                              |                                 Generation with Norsyg (Petter Haugereid: 10+10)                                  |
+|                                                                              |              Null morphemes as overwritten elements and problems in LKB parsing (David Inman: 10+10)              |
+|                                                                              |                       A pseudo object control construction in Korean (Sanghoun Song: 20+10)                       |
+|                          11:00-11:30 *Coffee Break*                          |                                                                                                                   |
+| 11:30-13:00 *Open Session on DELPH-IN Tools and Deep Learning -- Chair: Ann* |                                                                                                                   |
+|                                    11:30                                     |               The goals of computational semantics: DELPH-IN and deep learning (Guy Emerson: 10+10)               |
+|                                                                              |                     Computational support for the constructivist approach (WeiWei Sun: 20+10)                     |
+|                                                                              |         Neural text generation from rich semantic representations (Michael Goodman & Emily Bender: 10+5)          |
+|                                                                              |                        Deep learning evaluation using ShapeWorld (Alexander Kuhnle: 10+5)                         |
+|                                                                              |                                   Captioning in ShapeWorld (Huiyuan Xie: 10+5)                                    |
+|                             13:05-14:00 *Lunch*                              |                                                                                                                   |
+|              14:00-15:30 *Plenary Session 7 -- Chair: Woodley*               |                                                                                                                   |
+|                                    14:00                                     |              ERS as a cross-lingual semantic representation for Mandarin Chinese (WeiWei Sun: 20+10)              |
+|                                                                              |         Discussion: SEM-I useful models; or, do we even care about fixed arity anymore? (Michael Goodman)         |
+|                          15:30-16:00 *Coffee Break*                          |                                                                                                                   |
+|                16:00-17:30 *Plenary Session 8 -- Chair: Guy*                 |                                                                                                                   |
+|                                    16:00                                     |                     Semantic expressive capacity with bounded memory (Antoine Venant: 20+10)                      |
+|                                                                              |            Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell)             |
+|                                                                              |                                                                                                                   |
 
 |                                                   |                                                                                                                             |
 |:-------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|
