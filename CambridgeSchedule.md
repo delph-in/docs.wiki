@@ -20,7 +20,7 @@ FW26.
 |                                                    |                                   [Cambridge](http://users.sussex.ac.uk/~johnca/summit-2019/cambridge.pdf) (Ann Copestake)                                    |
 |                                                    |                                   [Bergen HVL](http://users.sussex.ac.uk/~johnca/summit-2019/bergen.pdf) (Petter Haugereid)                                   |
 |                                                    |                                       [Korea](http://users.sussex.ac.uk/~johnca/summit-2019/korea.pdf) (Sanghoun Song)                                        |
-|                                                    |                                                                   Singapore (Francis Bond)                                                                    |
+|                                                    |                                       [Singapore](http://users.sussex.ac.uk/~johnca/summit-2019/ntu.pdf) (Francis Bond)                                       |
 |                                                    |                                                                   Stanford (Dan Flickinger)                                                                   |
 |                                                    |                                       [Sussex](http://users.sussex.ac.uk/~johnca/summit-2019/sussex.pdf) (John Carroll)                                       |
 |                                                    |                                                                    Trondheim (Lars Hellan)                                                                    |
