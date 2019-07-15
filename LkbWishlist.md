@@ -48,6 +48,12 @@ mailing list (e.g., non-ASCII encodings).
 -   **treebanking support**: provide ACE-like tsdb output? add support
     for connection to \[incr() tsdb\] and FFTB?
 
+-   **alternative web interface**: would it be possible to have an
+    alternative UI to the McCLIM? A web interface like what Babel2 (FCG
+    implementation, one demo at
+    <https://www.fcg-net.org/demos/planning/>) does would be nice and
+    may solve some problems with the fonts?!
+
 ### In Progress / Done
 
 -   **Control over font size in show-gen-output windows**: in
