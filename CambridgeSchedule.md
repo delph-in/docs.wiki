@@ -63,7 +63,7 @@ FW26.
 |                          15:30-16:00 *Coffee Break*                          |                                                                                                                   |
 |                16:00-17:30 *Plenary Session 8 -- Chair: Guy*                 |                                                                                                                   |
 |                                    16:00                                     |                     Semantic expressive capacity with bounded memory (Antoine Venant: 20+10)                      |
-|                                                                              |            Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell)             |
+|                                                                              |    Discussion: Leveraging DELPH-IN grammars to develop educational materials (Kristen Howell; scribe Francis)     |
 |                                                                              |                                                                                                                   |
 
 |                                                   |                                                                                                                             |
