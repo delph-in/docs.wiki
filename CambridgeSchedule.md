@@ -28,7 +28,7 @@ FW26.
 |             11:00-11:30 *Coffee Break*             |                                                                                                                                                               |
 | 11:30-13:00 *Plenary Session 2 -- Chair: Francis*  |                                                                                                                                                               |
 |                       11:30                        | [A high throughput cloud computation architecture for 'deep' parsing](http://users.sussex.ac.uk/~johnca/summit-2019/ibm-cloud.pdf) (Alexandre Rademaker: 5+5) |
-|                                                    |                                                             PyDelphin 1.0 (Michael Goodman: 5+5)                                                              |
+|                                                    |                            [PyDelphin 1.0](http://users.sussex.ac.uk/~johnca/summit-2019/pydelphin-1.0.pdf) (Michael Goodman: 5+5)                            |
 |                                                    | [Wrapper types: relational constraints without relational constraints](http://users.sussex.ac.uk/~johnca/summit-2019/wrapper-types.pdf) (Guy Emerson: 20+10)  |
 |                                                    |              [LKB: porting, algorithm and feature updates](http://users.sussex.ac.uk/~johnca/summit-2019/lkb-updates.pdf) (John Carroll: 20+10)               |
 |                13:00-14:00 *Lunch*                 |                                                                                                                                                               |
