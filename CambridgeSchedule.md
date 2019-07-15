@@ -77,7 +77,7 @@ FW26.
 |                                                   |                                               **Business Meeting** (All: 20)                                                |
 |            11:00-11:30 *Coffee Break*             |                                                                                                                             |
 |  11:30-12:30 *Plenary Session 10 -- Chair: John*  |                                                                                                                             |
-|                       11:30                       |                              French clitic climbing as periphrasis (Berthold Crysmann: 20+10)                               |
+|                       11:30                       |                  French clitic climbing as periphrasis (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                  |
 |                                                   |                                       **Planning Special Interest Groups** (All: 30)                                        |
 |                12:30-14:00 *Lunch*                |                                                                                                                             |
 |                                                   |                                                                                                                             |
