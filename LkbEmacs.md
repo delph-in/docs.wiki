@@ -198,8 +198,10 @@ of the temporary lexicon files is problematic). We are investigating.
 
 ### Working with Japanese (EUC)
 
-The setting are similar for Japanese, although we typically do them
-slightly differently. OUTDATED
+The Japanese grammar now uses UTF-8, and we recommend everyone else
+does.
+
+This is left for historical interest.
 
 Define a function to set a buffer's encoding japanify.
 
