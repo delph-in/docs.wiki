@@ -122,3 +122,10 @@ weirdly marked.
 John: we also look at the top 500 or so parses to try to find the weight
 of errors. If you find mal-rules in most of the top parses then maybe it
 is mal.
+
+Emily: how much work is it to set up a small translation grammar.
+
+David: it depends on how different the languages are.
+
+Francis: we had an issue with ungrammaticality which we needed to do
+something about.
