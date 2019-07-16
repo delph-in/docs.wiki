@@ -57,3 +57,29 @@ and we reject it otherwise
 
 Emily: picture and words can connect also to the cultural background,
 ...
+
+One issue can be that different dialects exist and you may have to
+specify one.
+
+John: lexical collocations are an important problem you have not
+mentioned here. You can, for example, say this n-gram has not been seen
+before.
+
+Dan: you may not be able to say what the error was but you can suggest
+it is strange.
+
+Francis: we would like to use this to keep things in genre
+
+John: keeping people on topic is also difficult --- they may write
+something good but not relevant
+<https://www.youtube.com/watch?v=tTv5ckMe_2M>
+
+Francis: we could also try to do vocabulary games, although the
+literature suggests that this can backfire if you group things by
+semantic field.
+
+Dan: if you can generate, then you can produce the correct sentence, and
+this may be useful. The grammar sparrer does this a lot.
+
+Francis: I would think you need a good statistical model or you could
+end up being very confusing.
