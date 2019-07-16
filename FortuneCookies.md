@@ -150,3 +150,5 @@
 -   "Keep the haplology to yourself!" --- Dan
 
 -   "Kim saw who who saw Kim?" --- Woodley
+
+-   "That’s a level of kludge I don’t want to go to." -- David I.
