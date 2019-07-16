@@ -37,7 +37,7 @@ parse it we just give a vague warning.
 Emily: what if you don't have much information about the errors you
 expect?
 
-David: For Lushotseed I have a fair idea of the errors but am not sure
+David: For my grammar I have a fair idea of the errors but am not sure
 how to write mal-rules.
 
 -   e.g. for clitics in the worng place or weird reduplication.
@@ -83,3 +83,42 @@ this may be useful. The grammar sparrer does this a lot.
 
 Francis: I would think you need a good statistical model or you could
 end up being very confusing.
+
+Francis: I think a small grammar of beginners' sentences is going to be
+very useful for almost everything.
+
+Emily: Having a way to find examples of grammatical phenomena can also
+be very useful. Like the ERS (or the ltdb: Francis).
+
+John: my daughter teaches English and being able to find examples can be
+useful.
+
+Dan: we can do this with the ltdb
+
+Emily: an even more friendly interface would be good here
+
+Dan: I looked with Ned at allowing people to enter a sentence and then
+use it to identify interesting phenomena.
+
+David: what treebanker do you use?
+
+Dan: The fully supported FFTB.
+
+Emily: if you are not treebanking then you are not grammar engineering
+\[quotes self\]
+
+John: we train a grammar with rare constructions (typically
+mal-constructions). This is trained on annotated text from the Cambridge
+assessment corpus.
+
+Dan: we are not sure what to train on, but hope to start treebanking
+soon.
+
+Francis: we have treebanked 1,000 sentences with mal-rules
+
+David: we have an issue with rare-constructions you can go SVO but it is
+weirdly marked.
+
+John: we also look at the top 500 or so parses to try to find the weight
+of errors. If you find mal-rules in most of the top parses then maybe it
+is mal.
