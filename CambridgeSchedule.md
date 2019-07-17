@@ -92,10 +92,10 @@ spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCT
 |:---------------------------:|:-----------------------------------------------------------------------------------:|
 |   **Wednesday, 17 July**    |                                                                                     |
 | 14:00-15:30 *SIG Session 1* |                                                                                     |
-|            14:00            |                      Neural Methods for HPSG (Woodley Packard)                      |
+|            14:00            |                      Neural methods for HPSG (Woodley Packard)                      |
 | 15:30-16:00 *Coffee Break*  |                                                                                     |
 | 16:00-17:30 *SIG Session 2* |                                                                                     |
-|        16:00 in FW11        |    Providing better control for efficiency/robustness/precision (Dan Flickinger)    |
+|        16:00 in FW11        |       Efficiency, robustness, precision: balance and control (Dan Flickinger)       |
 |        16:00 in FW09        | Modeling free pragmatically determined word order / partitive case (Olga Zamaraeva) |
 |                             |                                                                                     |
 
