@@ -60,7 +60,7 @@ Dan: That would be nice. But it may be in the way of my problems. I
 can't study Alexandre's text without solving this.
 
 Alex: We could replace the citations with some kind of markup. Some
-cases can be removed, some are subjects...
+cases can be removed, but some are subjects, part of the syntax...
 
 Ann: We had similar problems with chemical names, e.g. can interact with
 grammar through coordination. People have studied citations in
@@ -70,13 +70,14 @@ Dan: It was clearly the right move for chemistry texts. Probably the
 right move here.
 
 Francis: If one of the things we do is produce more training data, one
-approach is process other people's markup. e.g. in
+approach is to process other people's markup. e.g. in
 [WikiWoods](WikiWoods), use wikilinks to produce Dan's special
 constituent brackets.
 
 Ann: Basically treat as named entities.
 
-Francis: Other work has found improvements by doing this.
+Francis: Other work has found improvements by doing this (AR: Francis is
+talking about <https://nlp.stanford.edu/pubs/markup.pdf>?).
 
 Ann: Also, mine e.g. Wikipedia titles for named entities.
 
@@ -84,6 +85,8 @@ Dan: Currently not used in [WikiWoods](WikiWoods). We know we're
 throwing away possibly useful information.
 
 Woodley: But you use italics.
+
+Alex: How is that related to <http://moin.delph-in.net/ErgGml>?
 
 Dan: I could adapt analysis of quotes to italics in wikitext.
 
