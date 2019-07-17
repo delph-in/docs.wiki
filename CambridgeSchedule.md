@@ -88,16 +88,16 @@ should be able to use FW09 as well (with FW26 as backup).
 Preferences at [this
 spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCTR2pKS18kDyDRjtVE/edit?usp=sharing)
 
-|                             |                                                                                                               |
-|:---------------------------:|:-------------------------------------------------------------------------------------------------------------:|
-|   **Wednesday, 17 July**    |                                                                                                               |
-| 14:00-15:30 *SIG Session 1* |                                                                                                               |
-|            14:00            |                                   Neural methods for HPSG (Woodley Packard)                                   |
-| 15:30-16:00 *Coffee Break*  |                                                                                                               |
-| 16:00-17:30 *SIG Session 2* |                                                                                                               |
-|        16:00 in FW11        |                    Efficiency, robustness, precision: balance and control (Dan Flickinger)                    |
-|        16:00 in FW09        | [Modeling free pragmatically determined word order / partitive case (Olga Zamaraeva)](CambridgePartitiveCase) |
-|                             |                                                                                                               |
+|                             |                                                                                                                   |
+|:---------------------------:|:-----------------------------------------------------------------------------------------------------------------:|
+|   **Wednesday, 17 July**    |                                                                                                                   |
+| 14:00-15:30 *SIG Session 1* |                                                                                                                   |
+|            14:00            |                                     Neural methods for HPSG (Woodley Packard)                                     |
+| 15:30-16:00 *Coffee Break*  |                                                                                                                   |
+| 16:00-17:30 *SIG Session 2* |                                                                                                                   |
+|        16:00 in FW11        | [Efficiency, robustness, precision: balance and control](CambridgeEfficiencyRobustnessPrecision) (Dan Flickinger) |
+|        16:00 in FW09        |   [Modeling free pragmatically determined word order / partitive case (Olga Zamaraeva)](CambridgePartitiveCase)   |
+|                             |                                                                                                                   |
 
 |                                                                       |                                                                                                      |
 |:---------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|
