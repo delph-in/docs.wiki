@@ -110,18 +110,15 @@ This is the current list of suggestions, numbered and minimally merged.
     new version and/or usage tutorial / PyDelphin for developers and
     possible contributors (Michael Goodman / Alexandre Rademaker)
 
-8.  SIG: How to teach grammar engineering with deep learning techniques
-    (Sanghoun Song)
+8.  SIG: Neural Methods for HPSG (Woodley Packard)
 
-9.  SIG: Neural Methods for HPSG (Woodley Packard)
-
-10. SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
+9.  SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
     Bond)
 
-11. SIG: The interaction of information structure and wh-questions (in
+10. SIG: The interaction of information structure and wh-questions (in
     the context of the Grammar Matrix) (Olga Zamaraeva)
 
-12. SIG: Modeling free pragmatically determined word order / partitive
+11. SIG: Modeling free pragmatically determined word order / partitive
     case (Olga Zamaraeva)
 
-13. SIG: Semantics of nominalization (Emily Bender)
+12. SIG: Semantics of nominalization (Emily Bender)
