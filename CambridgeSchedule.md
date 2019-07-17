@@ -85,48 +85,46 @@ FW26.
 
 # Wednesday afternoon, Thursday and Friday: Sub-Group Meetings
 
-This is the current list of suggestions.
+This is the current list of suggestions, numbered and minimally merged.
 
--   SIG: Wh-extraction from embedded clauses; pied piping etc. (tensions
-    between limitations on extraction in particular languages and the
-    need to allow flexible modeling in the Grammar Matrix) (Olga
+-   1 SIG: Wh-extraction from embedded clauses; pied piping etc.
+    (tensions between limitations on extraction in particular languages
+    and the need to allow flexible modeling in the Grammar Matrix) (Olga
     Zamaraeva)
 
--   SIG: Difference lists and Emerson lists (in the context of the
+-   2 SIG: Difference lists and Emerson lists (in the context of the
     Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
 
--   SIG: Providing better control for efficiency/robustness/precision
+-   3 SIG: Providing better control for efficiency/robustness/precision
     (Dan Flickinger)
 
--   Tutorial request: Treebanking using ERG, in both FFTB and \[incr
+-   4 Tutorial request: Treebanking using ERG, in both FFTB and \[incr
     tsdb()\] (Alexandre Rademaker)
 
--   Tutorial request: Lisp codes available in the LOGON / LKB / LKB-FOS
-    source trees, and development plans (Alexandre Rademaker)
+-   5 Tutorial request: Lisp codes available in the LOGON / LKB /
+    LKB-FOS source trees, and development plans (Alexandre Rademaker)
 
--   Tutorial request: PyDelphin for developers and possible contributors
-    (Alexandre Rademaker)
-
--   Mini-tutorial offer: Parsing text in a Kubernetes cluster on the IBM
+-   6 Mini-tutorial: Parsing text in a Kubernetes cluster on the IBM
     Cloud (Alexandre Rademaker)
 
--   Tutorial offer: The linguistic type database (ltdb) (Francis Bond)
+-   7 Tutorial: The linguistic type database (ltdb) (Francis Bond)
 
--   SIG/Tutorial offer: PyDelphin 1.0 migration workshop - migrating
-    code to new version / usage tutorial (Michael Goodman)
+-   8 SIG/Tutorial: PyDelphin 1.0 migration workshop - migrating code to
+    new version and/or usage tutorial / PyDelphin for developers and
+    possible contributors (Michael Goodman / Alexandre Rademaker)
 
--   SIG: How to teach grammar engineering with deep learning techniques
-    (Sanghoun Song)
+-   9 SIG: How to teach grammar engineering with deep learning
+    techniques (Sanghoun Song)
 
--   SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
+-   10 SIG: Neural Methods for HPSG (Woodley Packard)
+
+-   11 SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
     Bond)
 
--   SIG: The interaction of information structure and wh-questions (in
-    the context of the Grammar Matrix) (Olga Zamaraeva)
+-   12 SIG: The interaction of information structure and wh-questions
+    (in the context of the Grammar Matrix) (Olga Zamaraeva)
 
--   SIG: Modeling free pragmatically determined word order / partitive
-    case (Olga Zamaraeva)
+-   13 SIG: Modeling free pragmatically determined word order /
+    partitive case (Olga Zamaraeva)
 
--   SIG: Semantics of nominalization (Emily Bender)
-
--   SIG: Neural Methods for HPSG (Woodley Packard)
+-   14 SIG: Semantics of nominalization (Emily Bender)
