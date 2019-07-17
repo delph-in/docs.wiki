@@ -240,3 +240,15 @@ Ann: The more you think about them, the easier it is to accept them!
 Woodley: Didn't Shakespeare use this?
 
 Dan: It's not a new feature of English.
+
+== Comments and questions from Alex Rademaker ==
+
+\- Where can I learn how to add/use the brackets to mark the
+constituents? Ace accepted those brackets, right? Links? - The
+discussion about Ace options ended up talking about the page
+[AceErgTuning](AceErgTuning). - Dan presented the mapping of the pos
+tagger tags to lexical entries (file gle.tdl I believe) but this is not
+the token-mapping (preprocessing) rules, right? - blaze tool ? a tool
+that Francis mentioned that were implemented/use to pre-processing
+treebanks? Link? - error mining project 1997-1998? (mentioned by Ann)
+Link?
