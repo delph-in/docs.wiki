@@ -6,8 +6,8 @@ afternoon to Friday will be Special Interest Groups (SIGs). The
 excursion will be on Thursday afternoon, followed by the conference
 banquet at Trinity College.
 
-Plenary sessions will be in room FW11. For SIGs, we will also have room
-FW26.
+Plenary sessions will be in room FW11. For SIGs running in parallel we
+should be able to use FW09 as well (with FW26 as backup).
 
 # Monday to Wednesday morning: Plenary
 
@@ -85,54 +85,44 @@ FW26.
 
 # Wednesday afternoon, Thursday and Friday: Sub-Group Meetings
 
-This is the current list of suggestions, numbered and minimally merged.
-Please register your preferences at [this
+Preferences at [this
 spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCTR2pKS18kDyDRjtVE/edit?usp=sharing)
 
-Wednesday afternoon:
+|                             |                                                                                     |
+|:---------------------------:|:-----------------------------------------------------------------------------------:|
+|   **Wednesday, 17 July**    |                                                                                     |
+| 14:00-15:30 *SIG Session 1* |                                                                                     |
+|            14:00            |                      Neural Methods for HPSG (Woodley Packard)                      |
+| 15:30-16:00 *Coffee Break*  |                                                                                     |
+| 16:00-17:30 *SIG Session 2* |                                                                                     |
+|        16:00 in FW11        |    Providing better control for efficiency/robustness/precision (Dan Flickinger)    |
+|        16:00 in FW09        | Modeling free pragmatically determined word order / partitive case (Olga Zamaraeva) |
+|                             |                                                                                     |
 
--   8 (plenary) SIG: Neural Methods for HPSG (Woodley Packard)
+|                                                                       |                                                                                                      |
+|:---------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|
+|                         **Thursday, 18 July**                         |                                                                                                      |
+|                      9:30-11:00 *SIG Session 3*                       |                                                                                                      |
+|                             9:30 in FW11                              |                Wh-extraction from embedded clauses, pied piping etc. (Olga Zamaraeva)                |
+|                             9:30 in FW09                              |                   The Integrated Semantic Framework (DMRS+wordnets) (Francis Bond)                   |
+|                      11:00-11:30 *Coffee Break*                       |                                                                                                      |
+|                      11:30-13:00 *SIG Session 4*                      |                                                                                                      |
+|                             11:30 in FW11                             | Tutorial: Treebanking using ERG, in both FFTB and \[incr tsdb()\] (requested by Alexandre Rademaker) |
+|                             11:30 in FW09                             |              The interaction of information structure and wh-questions (Olga Zamaraeva)              |
+| 13:00- *Lunch, followed by afternoon excursion, then evening banquet* |                                                                                                      |
+|                                                                       |                                                                                                      |
 
-Then:
-
--   3 SIG: Providing better control for efficiency/robustness/precision
-    (Dan Flickinger), and 11 SIG: Modeling free pragmatically determined
-    word order / partitive case (Olga Zamaraeva)
-
-Full list:
-
-1.  SIG: Wh-extraction from embedded clauses; pied piping etc. (tensions
-    between limitations on extraction in particular languages and the
-    need to allow flexible modeling in the Grammar Matrix) (Olga
-    Zamaraeva)
-
-2.  SIG: Difference lists and Emerson lists (in the context of the
-    Grammar Matrix and multiple wh-extraction) (Olga Zamaraeva)
-
-3.  SIG: Providing better control for efficiency/robustness/precision
-    (Dan Flickinger)
-
-4.  Tutorial request: Treebanking using ERG, in both FFTB and \[incr
-    tsdb()\] (Alexandre Rademaker)
-
-5.  Tutorial request: Lisp codes available in the LOGON / LKB / LKB-FOS
-    source trees, and development plans (Alexandre Rademaker)
-
-6.  Tutorial: The linguistic type database (ltdb) (Francis Bond)
-
-7.  SIG/Tutorial: PyDelphin 1.0 migration workshop - migrating code to
-    new version and/or usage tutorial / PyDelphin for developers and
-    possible contributors (Michael Goodman / Alexandre Rademaker)
-
-8.  SIG: Neural Methods for HPSG (Woodley Packard)
-
-9.  SIG: The Integrated Semantic Framework (DMRS+wordnets) (Francis
-    Bond)
-
-10. SIG: The interaction of information structure and wh-questions (in
-    the context of the Grammar Matrix) (Olga Zamaraeva)
-
-11. SIG: Modeling free pragmatically determined word order / partitive
-    case (Olga Zamaraeva)
-
-12. SIG: Semantics of nominalization (Emily Bender)
+|                             |                                                                                                                                    |
+|:---------------------------:|:----------------------------------------------------------------------------------------------------------------------------------:|
+|     **Friday, 19 July**     |                                                                                                                                    |
+| 9:30-11:00 *SIG Session 5*  |                                                                                                                                    |
+|        9:30 in FW11         |                            Difference lists, Emerson lists and multiple wh-extraction (Olga Zamaraeva)                             |
+|        9:30 in FW09         |                                PyDelphin 1.0 workshop - for users and developers (Michael Goodman)                                 |
+| 11:00-11:30 *Coffee Break*  |                                                                                                                                    |
+| 11:30-13:00 *SIG Session 6* |                                                                                                                                    |
+|        11:30 in FW11        | Tutorial: Lisp codes available in the LOGON / LKB / LKB-FOS source trees, and development plans (requested by Alexandre Rademaker) |
+|        11:30 in FW09        |                                    Tutorial: The linguistic type database (ltdb) (Francis Bond)                                    |
+|     13:00-14:00 *Lunch*     |                                                                                                                                    |
+| 14:00-15:30 *SIG Session 7* |                                                                                                                                    |
+|            14:00            |                                             Semantics of nominalization (Emily Bender)                                             |
+|                             |                                                                                                                                    |
