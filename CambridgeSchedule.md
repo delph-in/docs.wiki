@@ -104,9 +104,6 @@ This is the current list of suggestions, numbered and minimally merged.
 -   5 Tutorial request: Lisp codes available in the LOGON / LKB /
     LKB-FOS source trees, and development plans (Alexandre Rademaker)
 
--   6 Mini-tutorial: Parsing text in a Kubernetes cluster on the IBM
-    Cloud (Alexandre Rademaker)
-
 -   7 Tutorial: The linguistic type database (ltdb) (Francis Bond)
 
 -   8 SIG/Tutorial: PyDelphin 1.0 migration workshop - migrating code to
