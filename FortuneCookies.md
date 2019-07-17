@@ -151,4 +151,7 @@
 
 -   "Kim saw who who saw Kim?" --- Woodley
 
--   "That’s a level of kludge I don’t want to go to." -- David I.
+-   "That’s a level of kludge I don’t want to go to." --- David I.
+
+-   "A lexical entry with a valence frame is like a snail with a house
+    on its back." --- Lars
