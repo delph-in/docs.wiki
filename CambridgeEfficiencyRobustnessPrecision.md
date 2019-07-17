@@ -1,3 +1,8 @@
+# Efficiency, robustness, precision: balance and control
+
+Discussion at the [Cambridge Summit](CambridgeTop) led by Dan
+Flickinger; scribed by Guy Emerson (2019).
+
 Bec: Angelina's work?
 
 Dan: She made our work more palatable/consumable.
