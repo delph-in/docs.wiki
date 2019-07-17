@@ -89,6 +89,18 @@ This is the current list of suggestions, numbered and minimally merged.
 Please register your preferences at [this
 spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCTR2pKS18kDyDRjtVE/edit?usp=sharing)
 
+Wednesday afternoon:
+
+-   8 (plenary) SIG: Neural Methods for HPSG (Woodley Packard)
+
+Then:
+
+-   3 SIG: Providing better control for efficiency/robustness/precision
+    (Dan Flickinger), and 11 SIG: Modeling free pragmatically determined
+    word order / partitive case (Olga Zamaraeva)
+
+Full list:
+
 1.  SIG: Wh-extraction from embedded clauses; pied piping etc. (tensions
     between limitations on extraction in particular languages and the
     need to allow flexible modeling in the Grammar Matrix) (Olga
