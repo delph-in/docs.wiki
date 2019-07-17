@@ -54,6 +54,10 @@ mailing list (e.g., non-ASCII encodings).
     <https://www.fcg-net.org/demos/planning/>) does would be nice and
     may solve some problems with the fonts?!
 
+-   **shared configuration files**: would it be possible for the LKB and
+    ACE/PET to share some or all of their configuration files? For
+    example, if the LKB could read the english.tdl file, ...
+
 ### In Progress / Done
 
 -   **Control over font size in show-gen-output windows**: in
