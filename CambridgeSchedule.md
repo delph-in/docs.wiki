@@ -86,6 +86,8 @@ FW26.
 # Wednesday afternoon, Thursday and Friday: Sub-Group Meetings
 
 This is the current list of suggestions, numbered and minimally merged.
+Please register your preferences at [this
+spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCTR2pKS18kDyDRjtVE/edit?usp=sharing)
 
 1.  SIG: Wh-extraction from embedded clauses; pied piping etc. (tensions
     between limitations on extraction in particular languages and the
