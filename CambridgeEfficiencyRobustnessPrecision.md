@@ -246,7 +246,7 @@ Woodley: Didn't Shakespeare use this?
 
 Dan: It's not a new feature of English.
 
-## Comments and questions from Alex Rademaker
+### Comments and questions from AlexandreRademaker
 
 -   Where can I learn how to add/use the brackets to mark the
     constituents? Ace accepted those brackets, right? Links?
