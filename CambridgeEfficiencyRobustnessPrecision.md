@@ -8,7 +8,7 @@ could we take a statistical dependency parser, and constrain our parser?
 Ann: Why not use a neural parser to produce ERSs, and concentrate on
 improving the training data for those things (by treebanking and so on)?
 
-Alex: This is what the AMR people do.
+Alex: This is what some groups involved in the UD project do.
 
 Ann: Could focus on linguistically interesting things. Maybe you're
 trying to solve too many problems with this engine!
