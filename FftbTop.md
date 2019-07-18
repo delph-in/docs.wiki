@@ -11,14 +11,21 @@ Contents
 
 1.  [FFTB: the full forest
     treebanker](#FFTB:_the_full_forest_treebanker)
-2.  [Upgrade the treebank](#Upgrade_the_treebank)
-3.  [FFTB on OSX](#FFTB_on_OSX)
-4.  [FFTB for bridging analyses (self-help robust
+2.  [Obtaining it](#Obtaining_it)
+3.  [Upgrade the treebank](#Upgrade_the_treebank)
+4.  [FFTB on OSX](#FFTB_on_OSX)
+5.  [FFTB for bridging analyses (self-help robust
     treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
-5.  [FFTB on remote machine](#FFTB_on_remote_machine)
-6.  [Trouble Shooting](#Trouble_Shooting)
+6.  [FFTB on remote machine](#FFTB_on_remote_machine)
+7.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Span](#Span)
     2.  [LOGNAME](#LOGNAME)
+
+# Obtaining it
+
+The last binary versions of all ACE-dependent tools are here:
+
+<http://sweaglesw.org/linguistics/acetools/>
 
 # Upgrade the treebank
 
