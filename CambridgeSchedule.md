@@ -110,12 +110,12 @@ spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCT
 |                             11:30 in FW11                             | Tutorial: Treebanking using ERG, in both FFTB and \[incr tsdb()\] (requested by Alexandre Rademaker) |
 |                             11:30 in FW09                             |              The interaction of information structure and wh-questions (Olga Zamaraeva)              |
 | 13:00- *Lunch, followed by afternoon excursion, then evening banquet* |                                                                                                      |
-|                                                                       |                                                                                                      |
 |                                 13:00                                 |                    walk to Gonville & Caius Fellows' Garden (on Ridley Hall Road)                    |
 |                                 13:30                                 |                                        lunch and garden games                                        |
 |                               14:30 ish                               |                   walk through Cambridge (museums for those who would like to go)                    |
 |                               16:45 ish                               |                   punting (for those who would like to punt) from Trinity College                    |
 |                                 19:00                                 |                                      dinner at Trinity College                                       |
+|                                                                       |                                                                                                      |
 
 |                             |                                                                                                                                    |
 |:---------------------------:|:----------------------------------------------------------------------------------------------------------------------------------:|
