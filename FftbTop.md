@@ -11,13 +11,24 @@ Contents
 
 1.  [FFTB: the full forest
     treebanker](#FFTB:_the_full_forest_treebanker)
-2.  [FFTB on OSX](#FFTB_on_OSX)
-3.  [FFTB for bridging analyses (self-help robust
+2.  [Upgrade the treebank](#Upgrade_the_treebank)
+3.  [FFTB on OSX](#FFTB_on_OSX)
+4.  [FFTB for bridging analyses (self-help robust
     treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
-4.  [FFTB on remote machine](#FFTB_on_remote_machine)
-5.  [Trouble Shooting](#Trouble_Shooting)
+5.  [FFTB on remote machine](#FFTB_on_remote_machine)
+6.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Span](#Span)
     2.  [LOGNAME](#LOGNAME)
+
+# Upgrade the treebank
+
+For updating your treebank from one grammar version to another, you
+would use fftb, e.g.:
+
+    fftb -g indra-new.dat profile-parsed-with-new --gold indra-old/tsdb/gold/profile --auto 
+
+according to [this
+message](https://delphinqa.ling.washington.edu/t/ace-version-mismatch-when-running-feature-forest-based-maximum-entropy-model-trainer/260/2).
 
 # FFTB on OSX
 
