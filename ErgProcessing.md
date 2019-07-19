@@ -175,6 +175,9 @@ command-line and programmatic interface.
 For instructions on how to obtain and run ACE, including pre-compiled
 snapshots of recent ERG releases, please see the [AceTop](AceTop) page.
 
+For some advice on using options to improve the utility of the ERG with
+ACE, please see the [AceErgTuning](AceErgTuning) page.
+
 # (C) RESTful Interactions with the On-Line ERG Service
 
 As of mid-2016, a programmatic RESTful on-line interface to ERG parsing
