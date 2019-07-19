@@ -7,6 +7,18 @@ normalized logical-form representations of meaning.
 
 An on-line demo of the ERG is available [here](http://erg.delph-in.net).
 
+-   The most recent stable version of the ERG can be obtained via SVN:
+
+<!-- -->
+
+    $ svn checkout http://svn.delph-in.net/erg/tags/2018
+
+-   The latest ERG grammar files can be obtained via SVN:
+
+<!-- -->
+
+    $ svn checkout http://svn.delph-in.net/erg/trunk
+
 Following are pointers to existing documentation on how to use the ERG,
 make sense of the syntactic and semantic analyses it provides, and
 interface to it for parsing or generation:
@@ -29,18 +41,6 @@ interface to it for parsing or generation:
 
 -   [The Redwoods Treebank](RedwoodsTop) Many sentences parsed with the
     ERG.
-
--   The most recent stable version of the ERG can be obtained via SVN:
-
-<!-- -->
-
-    $ svn checkout http://svn.delph-in.net/erg/tags/2018
-
--   The latest ERG grammar files can be obtained via SVN:
-
-<!-- -->
-
-    $ svn checkout http://svn.delph-in.net/erg/trunk
 
 # Sample Applications
 
