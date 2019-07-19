@@ -118,17 +118,17 @@ spreadsheet](https://docs.google.com/spreadsheets/d/1uME2uyl9OpqUzvcXczKb4wiNCCT
 |                     19:00                      |                                                            Dinner at Trinity College, Allhusen Room                                                             |
 |                                                |                                                                                                                                                                 |
 
-|                             |                                                                                                                                    |
-|:---------------------------:|:----------------------------------------------------------------------------------------------------------------------------------:|
-|     **Friday, 19 July**     |                                                                                                                                    |
-| 9:30-11:00 *SIG Session 5*  |                                                                                                                                    |
-|        9:30 in FW11         |                            Difference lists, Emerson lists and multiple wh-extraction (Olga Zamaraeva)                             |
-|        9:30 in FW09         |                                PyDelphin 1.0 workshop - for users and developers (Michael Goodman)                                 |
-| 11:00-11:30 *Coffee Break*  |                                                                                                                                    |
-| 11:30-13:00 *SIG Session 6* |                                                                                                                                    |
-|        11:30 in FW11        | Tutorial: Lisp codes available in the LOGON / LKB / LKB-FOS source trees, and development plans (requested by Alexandre Rademaker) |
-|        11:30 in FW09        |                                    Tutorial: The linguistic type database (ltdb) (Francis Bond)                                    |
-|     13:00-14:00 *Lunch*     |                                                                                                                                    |
-| 14:00-15:30 *SIG Session 7* |                                                                                                                                    |
-|            14:00            |                                             Semantics of nominalization (Emily Bender)                                             |
-|                             |                                                                                                                                    |
+|                             |                                                                                                                                                                                        |
+|:---------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|     **Friday, 19 July**     |                                                                                                                                                                                        |
+| 9:30-11:00 *SIG Session 5*  |                                                                                                                                                                                        |
+|        9:30 in FW11         |                                                      Difference lists, Emerson lists and multiple wh-extraction (Olga Zamaraeva)                                                       |
+|        9:30 in FW09         |                                                          PyDelphin 1.0 workshop - for users and developers (Michael Goodman)                                                           |
+| 11:00-11:30 *Coffee Break*  |                                                                                                                                                                                        |
+| 11:30-13:00 *SIG Session 6* |                                                                                                                                                                                        |
+|        11:30 in FW11        | [Tutorial: Lisp code in LOGON / LKB / LKB-FOS, and development plans](http://users.sussex.ac.uk/~johnca/summit-2019/lkb-logon-lisp-development.pdf) (requested by Alexandre Rademaker) |
+|        11:30 in FW09        |                                                              Tutorial: The linguistic type database (ltdb) (Francis Bond)                                                              |
+|     13:00-14:00 *Lunch*     |                                                                                                                                                                                        |
+| 14:00-15:30 *SIG Session 7* |                                                                                                                                                                                        |
+|            14:00            |                                                                       Semantics of nominalization (Emily Bender)                                                                       |
+|                             |                                                                                                                                                                                        |
