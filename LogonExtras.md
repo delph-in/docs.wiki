@@ -79,7 +79,7 @@ not the treebanks or corresponding version of the ERG. To download the
 complete data, execute the following:
 
       cd $LOGONROOT/lingo/redwoods
-      svn switch $LOGONSVN/extras/trunk/lingo/redwoods
+      svn switch --ignore-ancestry $LOGONSVN/extras/trunk/lingo/redwoods
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
@@ -108,7 +108,7 @@ repository that is accessible through several URLs, it is possible to
 dowload a recent ERG version as follows:
 
       cd $LOGONROOT/lingo/terg
-      svn switch $LOGONSVN/erg/trunk .
+      svn switch --ignore-ancestry $LOGONSVN/erg/trunk .
       flop english
 
 Please see the [LogonSvn](LogonSvn) page for instructions on switching
@@ -147,7 +147,7 @@ valid ACL 8.1 license. Use the following command to download the Lisp
 compiler:
 
       cd $LOGONROOT/franz
-      svn switch $LOGONSVN/extras/trunk/franz
+      svn switch --ignore-ancestry $LOGONSVN/extras/trunk/franz
 
 However, even though we provide the base Lisp files (including all
 software updates provided by the original vendor) and customized Lisp
@@ -178,7 +178,7 @@ maximum of 500 items; these skeletons are called wsj00a, wsj00b, and so
 forth. To install the WSJ skeleton add-on, use the following command:
 
       cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
-      svn switch $LOGONSVN/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
+      svn switch --ignore-ancestry $LOGONSVN/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
 
 Only SVN users whose home sites hold a PTB license can be granted read
 access to this add-on component.
