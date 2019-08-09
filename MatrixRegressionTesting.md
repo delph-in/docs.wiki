@@ -1,13 +1,91 @@
-## Regression Testing
+# Regression Testing
 
 Before any changes are committed to trunk or vivified to the live site,
 developers must verify the correctness of the system by running
 regression tests. These tests are a series of saved choices files, test
-suites, and gold-standard parsing profiles. The testing framework uses
-the customization system to create a grammar from the choices file, then
-uses \[incr tsdb()\] and ACE to parse the test suite with the grammar
-and verify the results are the same as those in the gold-standard
-profile.
+suites, and gold-standard parsing profiles.
+
+## Regression Testing with pydelphin
+
+The most modern framework for regression testing is with
+[pydelphin](PyDelphinTop). It works on Linux and Mac OSX, and only
+requires that you check out the Matrix code and install pydelphin and
+[ACE](AceTop). Pydelphin allows you to:
+
+-   [Create](/MatrixRegressionTesting#create) and
+    [update](/MatrixRegressionTesting#newupdate) regression tests
+
+-   [Run](/MatrixRegressionTesting#newrun) all or some of the regression
+    tests listed in the regression\_test\_index file
+
+Note that you should refer to the official [pydelphin
+docs](https://pydelphin.readthedocs.io/en/latest/) for the information
+on how to use it, though this wiki will summarize the basic usage as it
+relates to Matrix regression testing.
+
+Also note that you should not forget to manually add new tests to SVN.
+This might be for the better as it encourages extra care.
+
+Last but not least, note that, while pydelphin allows you to inspect the
+MRS and compare two profiles, it has no GUI and will not allow you to
+click around the MRS, highlight variables, click on results to see trees
+and feature structures etc. Therefore, it is recommended that you still
+use \[incr tsdb()\] to inspect the gold profiles before adding new
+tests.
+
+[Click here](/MatrixRegressionTesting#original) to see the information
+on the original regression testing framework.
+
+### Running regression tests
+
+After you have checked out the matrix code, check out pydelphin v. 1.0
+(NB: for now, this is different from the pip distribution) in the
+directory in which your matrix folder is located:
+
+    [~]$ git clone https://github.com/delph-in/pydelphin.git
+    [~]$ cd matrix/trunk
+
+After you have descended into the matrix/trunk directory (or to your
+branch), create and activate a virtual environment:
+
+    [~/matrix/trunk]$ virtualenv -p python3 py3env
+    [~/matrix/trunk]$ source py3env/bin/activate
+
+Now install pydelphin v. 1.0 that you downloaded earlier into this
+virtual environment.
+
+    (py3env) [~/matrix/trunk]$ pip install ~/pydelphin/
+
+Now, assuming you have got ACE added to your PATH, you can simply run
+all the regression tests which are listed in your
+regression\_test\_index:
+
+    (py3env) [~/matrix/trunk] ./rtest.py
+
+Or, you can run a specific test:
+
+    (py3env) [~/matrix/trunk] ./rtest.py Cree
+
+Or, a number of tests starting with some string:
+
+    (py3env) [~/matrix/trunk] ./rtest.py adj*
+
+### Creating a new regression test
+
+To add a new regression test:
+
+1.  Come up with a meaningful name for the test, e.g.
+    wh3-svo-sg-oblig-det for "wh-questions library, test number 3, a
+    pseudolanguage which has SVO word order, obligatory single fronting,
+    and determiners".
+2.  To be continued...
+
+## Classical (LOGON-dependent) system for regression testing
+
+This older testing framework uses the customization system to create a
+grammar from the choices file, then uses \[incr tsdb()\] and ACE to
+parse the test suite with the grammar and verify the results are the
+same as those in the gold-standard profile.
 
 See below for information on how to [run](/MatrixRegressionTesting#run),
 [update](/MatrixRegressionTesting#update),
