@@ -43,8 +43,9 @@ NB: Below, it is assumed that your matrix/trunk and any matrix/branches
 are located right in your home directory. Please adjust according to
 your actual directory structure.
 
-After you have checked out the matrix code, check out pydelphin v. 1.0
-(NB: for now, this is different from the pip distribution):
+After you have [checked out the matrix code](/MatrixDevTop#repository),
+check out pydelphin v. 1.0 (NB: for now, this is different from the pip
+distribution):
 
     [~]$ git clone https://github.com/delph-in/pydelphin.git
 
