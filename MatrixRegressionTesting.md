@@ -40,8 +40,7 @@ on the original regression testing framework.
 ### Running regression tests
 
 After you have checked out the matrix code, check out pydelphin v. 1.0
-(NB: for now, this is different from the pip distribution) in the
-directory in which your matrix folder is located:
+(NB: for now, this is different from the pip distribution):
 
     [~]$ git clone https://github.com/delph-in/pydelphin.git
     [~]$ cd matrix/trunk
