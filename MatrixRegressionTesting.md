@@ -5,7 +5,7 @@ developers must verify the correctness of the system by running
 regression tests. These tests are a series of saved choices files, test
 suites, and gold-standard parsing profiles.
 
-## Regression Testing with pydelphin
+## Regression Testing with Pydelphin
 
 The most modern framework for regression testing is with
 [pydelphin](PyDelphinTop). It works on Linux and Mac OSX, and only
@@ -16,7 +16,8 @@ requires that you check out the Matrix code and install pydelphin and
     [update](/MatrixRegressionTesting#newupdate) regression tests
 
 -   [Run](/MatrixRegressionTesting#newrun) all or some of the regression
-    tests listed in the regression\_test\_index file
+    tests listed in the regression-test-index file (located in
+    gmcs/regression\_tests/)
 
 Note that you should refer to the official [pydelphin
 docs](https://pydelphin.readthedocs.io/en/latest/) for the information
