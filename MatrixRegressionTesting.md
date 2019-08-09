@@ -57,8 +57,8 @@ virtual environment.
     (py3env) [~/matrix/trunk]$ pip install ~/pydelphin/
 
 Now, assuming you have got ACE added to your PATH, you can simply run
-all the regression tests which are listed in your
-regression\_test\_index:
+all the regression tests which are listed in
+gmcs/regression\_tests/regression-test-index:
 
     (py3env) [~/matrix/trunk] ./rtest.py
 
