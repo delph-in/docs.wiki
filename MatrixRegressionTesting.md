@@ -39,15 +39,19 @@ on the original regression testing framework.
 
 ### Running regression tests
 
+NB: Below, it is assumed that your matrix/trunk and any matrix/branches
+are located right in your home directory. Please adjust according to
+your actual directory structure.
+
 After you have checked out the matrix code, check out pydelphin v. 1.0
 (NB: for now, this is different from the pip distribution):
 
     [~]$ git clone https://github.com/delph-in/pydelphin.git
-    [~]$ cd matrix/trunk
 
 After you have descended into the matrix/trunk directory (or to your
 branch), create and activate a virtual environment:
 
+    [~]$ cd matrix/trunk
     [~/matrix/trunk]$ virtualenv -p python3 py3env
     [~/matrix/trunk]$ source py3env/bin/activate
 
