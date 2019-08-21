@@ -123,7 +123,20 @@ as the [ErgProcessing](ErgProcessing) page.
 A suggestion for a training–development–test split can be found in the
 detailed ‘[table of
 contents](http://svn.delph-in.net/erg/tags/1212/etc/redwoods.xls)’
-(redwoods.xls) distributed with each release of the grammar.
+(redwoods.xls) distributed with each release of the grammar. In this
+file, each test suite is color-coded to indicate the suggested split as
+follows:
+
+-   |                 |
+    |-----------------|
+    | **test**        |
+    | **also test**   |
+    | **development** |
+    | **training**    |
+    | **ignored**     |
+
+(Source:
+<http://lists.delph-in.net/archives/developers/2017/002491.html>)
 
 # History
 
