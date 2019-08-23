@@ -83,7 +83,31 @@ To add a new regression test:
     wh3-svo-sg-oblig-det for "wh-questions library, test number 3, a
     pseudolanguage which has SVO word order, obligatory single fronting,
     and determiners".
-2.  To be continued...
+2.  You probably have a grammar corresponding to this new test which you
+    created with the Grammar Matrix system. Take a note of the location
+    of the choices file and the test\_sentences file, or put them
+    somewhere convenient, such as gmcs/regression\_tests/scratch/.
+3.  Run rtest.py with the --add command:
+
+<!-- -->
+
+    (py3env) [~/matrix/trunk] ./rtest.py --add gmcs/regression_tests/scratch/choices gmcs/regression_tests/scratch/test_sentences myNewTestName
+
+### Removing a regression test
+
+If something is not right, you can always remove a fully or partially
+created test by running:
+
+    (py3env) [~/matrix/trunk] ./rtest.py --remove myOldTestName
+
+### Updating a regression test
+
+Sometimes gold profiles contain mistakes or at any rate, the current
+profile is preferable over the gold one. In this case, the gold profile
+should simply be replaced by the current one. You can do this by
+running:
+
+    (py3env) [~/matrix/trunk] ./rtest.py --update TestName
 
 ## Classical (LOGON-dependent) system for regression testing
 
