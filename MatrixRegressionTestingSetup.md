@@ -1,5 +1,11 @@
 # Matrix Regression Testing Setup
 
+NB: This set up is needed to run the classic regression testing system.
+Consider using the newer, pydelphin-based regression testing script
+which does not require you to set up a VM (you can just run tests
+locally on your Linux or Mac). [Read this](MatrixRegressionTesting)
+before proceeding with the below setup.
+
 This page describes setting up a fresh [VirtualBox](/VirtualBox) virtual
 machine to do Grammar Matrix Regression Testing (See
 [MatrixDevTop](MatrixDevTop),
