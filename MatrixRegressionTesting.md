@@ -21,8 +21,7 @@ requires that you check out the Matrix code and install pydelphin and
 
 Note that you should refer to the official [pydelphin
 docs](https://pydelphin.readthedocs.io/en/latest/) for the information
-on how to use it, though this wiki will summarize the basic usage as it
-relates to Matrix regression testing.
+on how to use it in general.
 
 Also note that you should not forget to manually add new tests to SVN.
 This might be for the better as it encourages extra care.
