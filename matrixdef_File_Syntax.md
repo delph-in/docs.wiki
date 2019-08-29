@@ -323,7 +323,18 @@ page).
 
 ### Common mistakes
 
-Using the same loop name for [BeginInter/EndIter](/BeginInter/EndIter)
-will lead to an error. If you see an internal server error message when
-switching between subpages after adding a new loop, check that you used
-a unique name.
+-   Using the same loop name for
+    [BeginInter/EndIter](/BeginInter/EndIter) will lead to an error. If
+    you see an internal server error message when switching between
+    subpages after adding a new loop, check that you used a unique name.
+
+-   Blank lines are meaningful; they separate statements from each
+    other. Thus, something like this won't work (note the blank line):
+
+<!-- -->
+
+        Radio neg-infl-type "Negative inflection type" "On: " ""
+
+        . aux "Auxiliaries only" "" "auxiliaries only "
+        . main "Main verbs only" "" "main verbs only "
+        . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x
