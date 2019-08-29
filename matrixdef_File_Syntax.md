@@ -338,3 +338,12 @@ page).
         . aux "Auxiliaries only" "" "auxiliaries only "
         . main "Main verbs only" "" "main verbs only "
         . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x
+
+-   It is easy to forget empty "HTML before/after" fields, for example,
+    the below will lead to a non-loading web page because the "HTML
+    after" field, which in this case might be just empty ("") is missing
+    at the end:
+
+<!-- -->
+
+        Radio neg-infl-type "Negative inflection type" "On: "
