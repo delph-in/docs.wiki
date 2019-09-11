@@ -42,23 +42,18 @@ NB: Below, it is assumed that your matrix/trunk and any matrix/branches
 are located right in your home directory. Please adjust according to
 your actual directory structure.
 
-After you have [checked out the matrix code](/MatrixDevTop#repository),
-check out pydelphin v. 1.0 (NB: for now, this is different from the pip
-distribution):
-
-    [~]$ git clone https://github.com/delph-in/pydelphin.git
-
-After you have descended into the matrix/trunk directory (or to your
-branch), create and activate a virtual environment:
+After you have [checked out the matrix code](/MatrixDevTop#repository)
+and have descended into the matrix/trunk directory (or to your branch),
+create and activate a virtual environment (not necessary but strongly
+recommended):
 
     [~]$ cd matrix/trunk
     [~/matrix/trunk]$ virtualenv -p python3 py3env
     [~/matrix/trunk]$ source py3env/bin/activate
 
-Now install pydelphin v. 1.0 that you downloaded earlier into this
-virtual environment.
+Now install pydelphin v. 1.0:
 
-    (py3env) [~/matrix/trunk]$ pip install ~/pydelphin/
+    (py3env) [~/matrix/trunk]$ pip install pydelphin
 
 Now, assuming you have got ACE added to your PATH, you can simply run
 all the regression tests which are listed in
@@ -107,6 +102,39 @@ should simply be replaced by the current one. You can do this by
 running:
 
     (py3env) [~/matrix/trunk] ./rtest.py --update TestName
+
+### Debugging regression diffs
+
+If some of the tests fail, look in the corresponding log file. For
+example, you might see there:
+
+      Current profile: MyBranch/gmcs/regression_tests/home/current/testname
+      Gold profile: MyBranch/gmcs/regression_tests/home/gold/testname
+      1                                        <0,1,0>
+      3                                        <0,1,0>
+      5                                        <0,1,0>
+      7                                        <0,1,0>
+      10                                       <0,1,0>
+      11                                       <1,0,1>
+      15                                       <0,1,0>
+      16                                       <0,1,0>
+    Result: FAIL
+
+The above log is telling you that item whose ID is 11 is different in
+the current and the gold profiles. You can tell because it has 0 results
+in the middle column which is the shared column. Both current and gold
+profiles have 1 MRS for this item but these MRS are different from each
+other.
+
+To inspect, you can either use \[incr tsdb()\] or pydelphin, as below:
+
+         (py3env) [~/matrix/trunk] delphin select 'mrs where i-id = 11' gmcs/regression_tests/home/gold/testname/ | delphin convert --indent
+         (py3env) [~/matrix/trunk] delphin select 'mrs where i-id = 11' gmcs/regression_tests/home/current/testname/ | delphin convert --indent
+
+That will nicely display the two MRS in your terminal (you may need to
+install delphin highlight plugin:
+
+        pip install delphin.highlight
 
 ## Classical (LOGON-dependent) system for regression testing
 
