@@ -120,11 +120,11 @@ example, you might see there:
       16                                       <0,1,0>
     Result: FAIL
 
-The above log is telling you that item whose ID is 11 is different in
-the current and the gold profiles. You can tell because it has 0 results
-in the middle column which is the shared column. Both current and gold
-profiles have 1 MRS for this item but these MRS are different from each
-other.
+The above log is telling you that item whose ID is 11 is parsed
+differently in the current and the gold profiles. You can tell because
+it has 0 results in the middle column which is the shared results
+column. The other columns are for unique results in current and gold, so
+for a test to pass, those columns should have zeros.
 
 To inspect, you can either use \[incr tsdb()\] or pydelphin, as below:
 
