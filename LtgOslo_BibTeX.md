@@ -87,14 +87,14 @@ pre-defined strings in the etc/ sub-directory, e.g. for the names of
 conferences and institutions. Where applicable, please make good use of
 these or add additional ones, for example:
 
-      @string{C:MONS:04 = {Rapport fra det 10. møte om norsk språk}}
-      @string{A:MONS:04 = {Kristiansand, Norway}}
+      @string{MONS:04 = {Rapport fra det 10. møte om norsk språk}}
+      @string{L:MONS:04 = {Kristiansand, Norway}}
 
       @inproceedings{Joh:Nyg:04b,
         author = {Johannessen, Janne Bondi and Nygaard, Lars},
         title = {Oslo-skogen. {E}n trebank for norsk},
-        booktitle = C:MONS:04,
-        address = A:MONS:04,
+        booktitle = MONS:04,
+        address = L:MONS:04,
         pages = {},
         year = 2004
       }
