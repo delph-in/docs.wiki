@@ -34,9 +34,9 @@ concatenating all entries into a single file (for inclusion in a
 specific writing project), or using entries directly from the SVN
 database. Over time, we will have more to say an possible use cases.
 
-The most common patter of use so far appears to check out the LTG BibTeX
-database as a sub-directory called ltg with each writing project. Then,
-folks often use a Makefile as follows:
+The most common pattern of use so far appears to check out the LTG
+BibTeX database as a sub-directory called ltg with each writing project.
+Then, folks often use a Makefile as follows:
 
     submission.pdf: submission.tex ltg.bib
             -/bin/rm submission.bbl
