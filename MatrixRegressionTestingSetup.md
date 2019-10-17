@@ -59,12 +59,13 @@ instructions](http://www.tuaw.com/2013/09/06/running-linux-on-your-mac-2013-edit
 5\) Restart you Virtual Machine.
 
 6\) Get necessary additions for the LOGON tree (including 32-bit
-compatibility modules):
+compatibility modules). (libpng12-0 can be downloaded here:
+<https://packages.ubuntu.com/xenial/i386/libpng12-0/download>):
 
     sudo dpkg --add-architecture i386
     sudo apt-get update
     sudo apt-get install libjpeg62 libx11-6:i386 libxext6:i386 libfontconfig1:i386
-    sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
+    sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0 # This may not work anymore. Try downloading and installing libpng12-0 from the above link.
     sudo apt-get install subversion
     sudo apt-get install emacs
     sudo apt-get install gcc
