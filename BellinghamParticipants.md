@@ -144,7 +144,7 @@ your regrets
 
 -   [ZinaPozen](ZinaPozen)
 
--   [AlexandreRademaker](AlexandreRademaker)
+-   [AlexandreRademaker](AlexandreRademaker) (Monday to Friday)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
