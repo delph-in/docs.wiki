@@ -1,7 +1,7 @@
-The following is a list of people invited to the
-\[[BellinghamTop](BellinghamTop)\|2020 Summit\]. Please indicate your
-planned participation by editing this file to indicate which dates
-you'll be attending or to send your regrets
+The following is a list of people invited to the [2020
+Summit](BellinghamTop). Please indicate your planned participation by
+editing this file to indicate which dates you'll be attending or to send
+your regrets
 
 -   [EliasAamodt](/EliasAamodt)
 
