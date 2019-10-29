@@ -103,7 +103,8 @@ your regrets
 
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
--   [AlexLascarides](AlexLascarides)
+-   [AlexLascarides](AlexLascarides) (sorry I can't come, but have a
+    great meeting)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
 
