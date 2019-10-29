@@ -186,7 +186,7 @@ your regrets
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva)
+-   [OlgaZamaraeva](OlgaZamaraeva) (Mon-Fri, most likely)
 
 -   [YiZhang](YiZhang)
 
