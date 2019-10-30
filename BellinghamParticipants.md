@@ -19,7 +19,7 @@ your regrets
 
 -   [EmilyBender](EmilyBender) (Monday to Friday)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (Monday to Friday if all goes well)
 
 -   [AntonioBranco](AntonioBranco)
 
