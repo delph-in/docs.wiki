@@ -63,3 +63,7 @@ accessible, e.g. LKB\\View\\Type Hierarchy
 
     [changing package from "COMMON-LISP-USER" to "TSDB"]
     [Current process: start-lkb-frame]
+
+# Fedora 31 (64-Bit)
+
+      dnf install -y libnsl
