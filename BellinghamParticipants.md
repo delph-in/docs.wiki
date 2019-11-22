@@ -138,7 +138,7 @@ your regrets
 
 -   [RomanPearah](/RomanPearah)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (Monday to Friday and then some)
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
