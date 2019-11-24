@@ -66,4 +66,4 @@ accessible, e.g. LKB\\View\\Type Hierarchy
 
 # Fedora 31 (64-Bit)
 
-      dnf install -y libnsl
+      dnf install -y libnsl motif
