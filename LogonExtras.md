@@ -75,11 +75,12 @@ ranking and MRS re-ranking) experiments, using treebanked versions of
 the LOGON tourism and the [WeScience](http://www.delph-in.net/wescience)
 corpora. In the *core* installation, this directory only contains the
 scripts and various configuration files for such experimentation, but
-not the treebanks or corresponding version of the ERG. To download the
-complete data, execute the following:
+not the actual treebanks or corresponding version of the ERG. To
+download the complete data, for example for the 1214 release of the ERG,
+execute the following:
 
       cd $LOGONROOT/lingo/redwoods
-      svn switch --ignore-ancestry $LOGONSVN/extras/trunk/lingo/redwoods
+      svn switch --ignore-ancestry $LOGONSVN/extras/1214/lingo/redwoods
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
