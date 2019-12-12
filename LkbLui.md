@@ -69,6 +69,12 @@ e.g. (a) manually within a running LKB session, (b) from within the
 shell environment variable. You can customize LUI by means of a per-user
 .luirc file ([LuiRc](LuiRc)).
 
+The yzlui source code is publicly available at:
+
+<http://svn.delph-in.net/lui/>
+
+It depends on the YZ framework as said above.
+
 ### Activating (or Deactivating) LUI Support
 
 To enable LUI during an LKB session, at the Common-Lisp prompt evaluate
