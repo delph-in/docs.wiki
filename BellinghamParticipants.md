@@ -43,7 +43,7 @@ your regrets
 
 -   [BrunoCuconato](/BrunoCuconato)
 
--   [ChrisCurtis](ChrisCurtis)
+-   [ChrisCurtis](ChrisCurtis) (Monday to Friday, tentatively)
 
 -   [PaulaCzarnowska](/PaulaCzarnowska)
 
