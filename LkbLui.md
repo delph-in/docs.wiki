@@ -58,7 +58,7 @@ shortcut list.
 
 Recent LUI binaries for [Linux(x86 64-bit
 mode)](http://sweaglesw.org/linguistics/yzlui.x86-64) and [Mac OS
-X](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz) are available.
+X](http://sweaglesw.org/linguistics/yzlui-for-osx.tar.gz) are available.
 
 You can also get binaries through a full release such as
 [LOGON](LogonTop) or the [LinGO LKB CVS repository](LkbInstallation)
