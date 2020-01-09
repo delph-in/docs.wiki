@@ -18,12 +18,12 @@ adjunct. Can you do when and how, both unambiguously adjuncts?
 OZ: How and when did you do it? Judgments are the same: with over
 coordinator, it’s fine, but without it’s iffy.
 
-DP: Okay, but the ones with the overt coordinators aren’t relevant for
+DF: Okay, but the ones with the overt coordinators aren’t relevant for
 this discussion, because they’re single extraction, right?
 
 OZ: Right. Just trying to get a sense of what we might need to handle.
 
-DP: Need multiple extraction in English too: “That’s a problem that I
+DF: Need multiple extraction in English too: “That’s a problem that I
 don’t know how to solve.” Solve is missing both manner adverbial (how)
 and its complement (problem). Top of the LDDs is different, not two wh
 words in a row, but still need a SLASH list with two things on it.
@@ -99,7 +99,7 @@ WP: How?
 
 EB: typed list, can ensure exactly one adjunct extraction
 
-DP: Let’s say I never want to extract both arguments of give, I don’t
+DF: Let’s say I never want to extract both arguments of give, I don’t
 want the edge in the chart that pretends that I can.
 
 BC: Hausa resumption can easily have several long distance dependencies,
@@ -114,13 +114,13 @@ things together in various ways that I don’t understand. And when I try
 to loosen them, things get to underconstrained. This is why I thought
 Emerson lists might help.
 
-DP: In those days, I felt like I was keeping a monster under control,
+DF: In those days, I felt like I was keeping a monster under control,
 with tweaks like one order of the append arguments working when the
 other didn’t. The base from which the Matrix was launched wasn’t such
 solid engineering in this respect. Share the intuition that the Emerson
 lists might help.
 
-DP: If I take off the global 0-1-dlist constraint, how could I say at
+DF: If I take off the global 0-1-dlist constraint, how could I say at
 most complement of give can be extracted, if I wanted to?
 
 EB: Because of lexical threading, couldn’t you say that the SLASH of
@@ -135,11 +135,11 @@ diff-list above.
 
 EB: So this sounds like the point where the Emerson lists might help.
 
-GE: Biking in, I thought there wouldn’t be anything you could do with
-diff-lists that you can do with Emerson lists, but it seems like this is
-one.
+GE: Biking in, I thought there wouldn’t be anything you \*couldn't\* do
+with diff-lists that you \*can\* do with append-lists, but it seems like
+this is one.
 
-DP: Also need to be able to ask: “are you empty?”. 0-1-dlist typing
+DF: Also need to be able to ask: “are you empty?”. 0-1-dlist typing
 helps with requiring subtype 0-dlist. So even if we go for a bigger max
 length, still need types, but a bigger subhierarchy.
 
@@ -158,7 +158,7 @@ EB: To summarize: the big win with the Emerson lists here is that at any
 point you can look at the length, know what it is, and still do further
 append with them up the tree.
 
-DP: Can I still check for e.g. olist?
+DF: Can I still check for e.g. olist?
 
 GE: Could make yet another subtype cons-of-alists-that-are-olists…
 
@@ -166,7 +166,7 @@ EB: If you’re just checking for a property on a list, then you can just
 use the type on the checking and don’t have to keep transmitting that
 property up.
 
-DP: Right—if the things like olist are only used for checking for
+DF: Right—if the things like olist are only used for checking for
 something and not for publishing properties, then it’s easy. Otherwise,
 I need to make new varieties of Emerson lists, and I think I see how to
 play that game.
@@ -187,12 +187,12 @@ GE: If you were trying append underspecified lists that would happen…
 
 EB: That’s exactly what lexical threading does.
 
-DP: The mother’s SLASH is always only the head’s, but that’s built up
+DF: The mother’s SLASH is always only the head’s, but that’s built up
 from the arguments.
 
 GE: I can see how that might be a problem then.
 
-DP: So we might not be able to prune it.
+DF: So we might not be able to prune it.
 
 WP: If you were going to use it for RELS then that could get
 inefficient….
@@ -200,7 +200,7 @@ inefficient….
 EB: But with RELS we’re already ignoring RELS, so we don’t have to
 ignore APPEND in general to not get the RELS appends.
 
-DP: It would be luxurious if the only problem was an efficiency one.
+DF: It would be luxurious if the only problem was an efficiency one.
 
 GE: Might need to add mutual subtypes for olist (and other parameterized
 lists) and the append types so that they unify, in case you are checking
