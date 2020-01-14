@@ -12,4 +12,11 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 -   Include the port as a command line argument (FCB)
 -   Include the ltdb url as a command line argument (FCB)
 -   Use ltdb for all types (FCB)
--   fix the 'Is A Constituent' method or remove it from the tool (FCB)
+-   Fix the 'Is A Constituent' method or remove it from the tool (FCB)
+-   Better handling for items with no parse (some subset of the
+    following):
+    -   Show which items have parses in the list
+    -   Include a next/prev button on the error page for items with no
+        parse.
+    -   Skip to the next item with a parse when accept or reject is
+        selected.
