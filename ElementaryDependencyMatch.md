@@ -1,8 +1,9 @@
-Elementary Dependency Match ([EDM](http://dridan.com/software.html#EDM))
-is a granular evaluation metric based on the so-called 'ltriples' format
-that can be exported from a \[incr tsdb()\] profile. These triples are
-derived from the variable-free reduction of MRSs known as *Elementary
-Dependencies*, described by [Oepen & Lønning,
+Elementary Dependency Match (EDM; see [Dridan & Oepen,
+2011](https://www.aclweb.org/anthology/W11-2927/)) is a granular
+evaluation metric based on the so-called 'ltriples' format that can be
+exported from a \[incr tsdb()\] profile. These triples are derived from
+the variable-free reduction of MRSs known as *Elementary Dependencies*,
+described by [Oepen & Lønning,
 2006](http://www.emmtee.net/bib/Oep:Lon:06.pdf). Elementary Dependencies
 describe almost all the semantics contained in an MRS (excepting scopal
 information), and can be divided into three types:
@@ -41,6 +42,10 @@ The links (eg. &lt;10:17&gt;) are necessary to the evaluation, and if
 your output doesn't have them, ask [StephanOepen](StephanOepen) why.
 
 ### Evaluate
+
+The Perl implementation is available in SVN:
+
+    svn co http://svn.delph-in.net/mu/evaluation/EDM/trunk
 
 Usage: cat &lt;goldfilelist&gt;\|./edm\_eval.pl \[-i\] \[-v\] \[-p
 &lt;num&gt;\] \[-s\] &lt;export directory&gt;
