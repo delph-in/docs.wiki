@@ -2,11 +2,11 @@ Elementary Dependency Match (EDM; see [Dridan & Oepen,
 2011](https://www.aclweb.org/anthology/W11-2927/)) is a granular
 evaluation metric based on the so-called 'ltriples' format that can be
 exported from a \[incr tsdb()\] profile. These triples are derived from
-the variable-free reduction of MRSs known as *Elementary Dependencies*,
-described by [Oepen & Lønning,
-2006](http://www.emmtee.net/bib/Oep:Lon:06.pdf). Elementary Dependencies
-describe almost all the semantics contained in an MRS (excepting scopal
-information), and can be divided into three types:
+the variable-free reduction of MRSs known as *Elementary Dependency
+Structures* (EDS), described by [Oepen & Lønning,
+2006](http://www.emmtee.net/bib/Oep:Lon:06.pdf). EDS describes almost
+all the semantics contained in an MRS (excepting scopal information),
+and can be divided into three types of semantic information:
 
 -   NAMES: predicate name to char span ARGS: ARG-type relations between
     char spans PROPS: features of predicates, such as TENSE and GENDER
@@ -18,8 +18,11 @@ etc. The default ouput for the evaluation script shows precision, recall
 and f-score over each relation separately, as well as typical
 aggregations.
 
-To use this evaluation, you first need to set the data up as described
-below.
+To use this evaluation (following the original procedure of Dridan,
+2007), you first need to set the data up as described below.
+Alternatively, there is a more recent reference implementation of EDM
+available as part of [mtool](https://github.com/cfmrp/mtool), the Swiss
+Army Knife of Meaning Representation.
 
 ### Set up
 
