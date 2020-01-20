@@ -159,8 +159,8 @@ clauses. It differs from the LOGON tsdb -query utility in some ways:
 PyDelphin also adds a couple features:
 
 -   Attributes in the projection (column list) and where clause of the
-    query may optionally be PyDelphin's so-called "data specifiers" that
-    can specify both a table and a column (e.g., item:i-input)
+    query may optionally use qualified names to specify both the table
+    and column (e.g., result.parse-id)
 
 -   Multiple where clauses may be used which act as a conjunction scoped
     over disjunctions. Thus, the following is the same as the
