@@ -5,8 +5,16 @@ API](ErgApi).
 PyDelphin can be installed from the [Python Package
 index](https://pypi.python.org/pypi) as follows:
 
-    $ pip install pydelphin  # python 2.7
-    $ pip3 install pydelphin  # python 3.3+
+    $ pip3 install pydelphin
 
-The source code, documentation, and issue tracker are available on
-[GitHub](https://github.com): <https://github.com/delph-in/pydelphin>
+But it is recommended to install in a virtual environment for your
+application. For example:
+
+```
+   1 $ python3 -m venv env      # create a virtual environment
+   2 $ source env/bin/activate  # activate the environment
+   3 $ pip install pydelphin    # install to the environment
+   4 
+```
+
+:warning:
