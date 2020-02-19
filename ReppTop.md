@@ -359,7 +359,7 @@ latter tool, please try the following:
       svn co http://svn.delph-in.net/repp/trunk repp
       cd repp
       autoreconf -i
-      ./configure
+      CXXFLAGS="-DU_USING_ICU_NAMESPACE=1" ./configure
       make
 
 Note: if configure fails with
