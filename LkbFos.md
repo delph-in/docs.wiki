@@ -73,7 +73,8 @@ Improved features include:
     default, resulting in even moderately long or ambiguous sentences
     over-running the chart edge limit. A couple of minor
     packing/unpacking issues have been resolved and packing is now
-    turned on by default.
+    turned on by default. To revert to the previous behaviour, execute
+    (setq \*chart-packing-p\* nil)
 -   Multilingual support: SBCL has excellent support for Unicode and
     McCLIM works well for Unicode output, so LKB-FOS can work with
     grammars using any language script.
@@ -118,6 +119,7 @@ for text fields are:
     Ctrl-space: set mark
     Esc-B / Esc-F: go backwards / forwards one word
     Esc-Backspace / Esc-D: delete previous / next word
+    Ctrl-A Ctrl-K: a quick two-command combination to clear the text field
 
 In addition, the following commands access the OS clipboard:
 
