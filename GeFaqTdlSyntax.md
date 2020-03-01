@@ -8,6 +8,9 @@ accepted syntax, you'll either get an error as the LKB tries to load
 your grammar, or the LKB will interpret what you wrote differently from
 how you intended.
 
+A fuller, more formal description of TDL syntax can be found
+[here](TdlRfc)
+
 Typical type definitions looks like this:
 
     type-name := supertype1 & supertype2 &
@@ -107,13 +110,10 @@ variations:
       [ FOO.BAR.BAZ [ QUUX quux,
                       ZPC zpc ]].
 
--   Strings are indicated by double quotes ("). There are two places
-    where strings show up: as the value of certain features (notably,
-    the elements on the difference-list which is the value of STEM and
-    the value of PRED inside a relation), and as documentation strings.
-    Documentation strings can occur immediately after the list of parent
-    types (including the final &) in a type definition or addendum, or
-    after the :+ in a type addendum, if there are no parent types.
+-   Strings are indicated by double quotes ("). Strings show up as the
+    value of certain features (notably, the elements on the
+    difference-list which is the value of STEM and the value of PRED
+    inside a relation).
 
 <!-- -->
 
@@ -121,8 +121,13 @@ variations:
       [ STEM <! "chocolate" !>, 
         SYNSEM.LKEYS.KEYREL.PRED "_chocolate_n_rel" ].
 
+[Documentation strings](/TdlRfc%3F#Type_documentation) are marked with
+three double quotes (""") can occur immediately after the list of parent
+types (including the final &) in a type definition or addendum, or after
+the :+ in a type addendum, if there are no parent types.
+
     typo := parent-type &
-    "I think there's something wrong with this type".
+    """I think there's something wrong with this type""".
 
 -   [Type addendum statements](GeFaqTypeAddendum) allow you to add
     information to types that are already defined in the Matrix. They
