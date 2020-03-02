@@ -9,7 +9,7 @@ your grammar, or the LKB will interpret what you wrote differently from
 how you intended.
 
 A fuller, more formal description of TDL syntax can be found
-[here](TdlRfc)
+[here](TdlRfc).
 
 Typical type definitions looks like this:
 
@@ -35,7 +35,7 @@ Some things to note:
     & sign. There may be as many parent types as you like, each followed
     by their own & sign.
 
--   Next comes the constraints between square brackets.
+-   Next comes the constraints between square brackets (\[ and \]).
 
 -   The square brackets must be "balanced" (as many right brackets as
     left ones).
@@ -50,17 +50,17 @@ Some things to note:
     \[ FEATURE3 value2 \].
 
 -   If there are multiple feature-value pairs in the same feature
-    structure, all but the last are followed by a comma.
+    structure, all but the last are followed by a comma (,).
 
--   The end of a type definition is signalled by a period.
+-   The end of a type definition is signalled by a period (.).
 
 -   The pound sign (\#) is used to indicate that the values of two
     features (which could be at different levels of embedding in the
-    feature structure) must be the same. \# is followed by some string
-    (in the example 'coref') that must be the same in both places. The
-    same type definition can have three or more features that all have
-    the same value, too, or two different sets of features with
-    identified values. In the latter case, you'll need to make up
+    feature structure) must be the same. \# is followed by some
+    identifier (coref in the example) that must be the same in both
+    places. The same type definition can have three or more features
+    that all have the same value, too, or two different sets of features
+    with identified values. In the latter case, you'll need to make up
     different strings after the \#. You can reuse those strings in other
     type definitions without trouble, however.
 
@@ -73,76 +73,75 @@ In addition to the basic syntax above, there are some further
 variations:
 
 -   If the type definition consists only of a declaration of parent
-    types, the final & is replaced with a period:
+    types, the final & is replaced with a period (.):
 
-<!-- -->
-
-    type-name := supertype1 & supertype2 & supertype3.
+    -      type-name := supertype1 & supertype2 & supertype3.
 
 -   The comment character is ';'. That is, the LKB will ignore any line
-    starting with a semicolon. At present, you cannot, however, have
-    comment lines in the middle of a type definition, only before or
-    after.
+    starting with a semicolon. At present (March 2020), the LKB does not
+    support comments in the middle of a type definition, only before or
+    after. Some other implementations, such as [ACE](AceTop) and
+    [LkbFos](LkbFos), allow comments nearly anywhere.
+
 -   If the feature you want to talk about is buried deep inside several
-    nested feature structures, you can use the '.' path notation instead
-    of lots of square brackets. In other words, the following are
-    equivalent:
+    nested feature structures, you can use the dotted (.) path notation
+    instead of lots of square brackets. In other words, the following
+    are equivalent:
 
-<!-- -->
+    -      type := parent &
+                 [ FOO [ BAR [ BAZ [ QUUX quux ]]]].
 
-    type := parent &
-      [ FOO [ BAR [ BAZ [ QUUX quux ]]]].
-
-    type := parent & 
-      [ FOO.BAR.BAZ.QUUX quux ].
+               type := parent & 
+                 [ FOO.BAR.BAZ.QUUX quux ].
 
 -   While you can repeat the same path (or partially similar paths) for
     different features, it's generally better style not to. That is, the
     second of these two is preferred:
+    -      type := parent &
+                 [ FOO.BAR.BAZ.QUUX quux,
+                   FOO.BAR.BAZ.ZPC zpc ].
 
-<!-- -->
-
-    type := parent &
-      [ FOO.BAR.BAZ.QUUX quux,
-        FOO.BAR.BAZ.ZPC zpc ].
-
-    type := parent & 
-      [ FOO.BAR.BAZ [ QUUX quux,
-                      ZPC zpc ]].
+               type := parent & 
+                 [ FOO.BAR.BAZ [ QUUX quux,
+                                 ZPC zpc ]].
 
 -   Strings are indicated by double quotes ("). Strings show up as the
     value of certain features (notably, the elements on the
     difference-list which is the value of STEM and the value of PRED
     inside a relation).
 
-<!-- -->
+    -      chocolate := lex-type &
+                 [ STEM <! "chocolate" !>, 
+                   SYNSEM.LKEYS.KEYREL.PRED "_chocolate_n_rel" ].
 
-    chocolate := lex-type &
-      [ STEM <! "chocolate" !>, 
-        SYNSEM.LKEYS.KEYREL.PRED "_chocolate_n_rel" ].
+-   [Documentation strings](/TdlRfc%3F#Type_documentation) are marked
+    with three double quotes (""") conventionally occur immediately
+    after the list of parent types (including the final &, i.e., just
+    before the AVM, if present, or the final .) in a type definition or
+    addendum, or after the :+ in a type addendum, if there are no parent
+    types.
 
-[Documentation strings](/TdlRfc%3F#Type_documentation) are marked with
-three double quotes (""") can occur immediately after the list of parent
-types (including the final &) in a type definition or addendum, or after
-the :+ in a type addendum, if there are no parent types.
+    -      type := parent1 & parent2 &
+               """
+               Docstring for type.
+               """
+                 [ FOO.BAR.BAZ.QUUX quux ].
 
-    typo := parent-type &
-    """I think there's something wrong with this type""".
+               typo := parent-type &
+               """I think there's something wrong with this type""".
 
 -   [Type addendum statements](GeFaqTypeAddendum) allow you to add
     information to types that are already defined in the Matrix. They
     are written with :+ instead of :=, and don't require the presence of
     any supertypes. If there are no supertypes in the addendum, a \[ or
-    a " (for a documentation string) immediately follows the :+.
+    a """ (for a documentation string) immediately follows the :+.
 
-<!-- -->
+    -      old-type :+ another-supertype &
+                 [ FEATURE7 quux ].
 
-    old-type :+ another-supertype &
-      [ FEATURE7 quux ].
+               old-type :+ [ FEATURE quux ].
 
-    old-type :+ [ FEATURE quux ].
-
-    old-type :+ "I had to add some documentation here".
+               old-type :+ """I had to add some documentation here""".
 
 -   The LKB provides abbreviations for lists and [difference
     lists](GeFaqDiffList):
