@@ -85,11 +85,11 @@ variations:
     after.
 -   If the feature you want to talk about is buried deep inside several
     nested feature structures, you can use the '.' path notation instead
-    of lots of square brackets. In other words, the
+    of lots of square brackets. In other words, the following are
+    equivalent:
 
 <!-- -->
 
-    following are equivalent:
     type := parent &
       [ FOO [ BAR [ BAZ [ QUUX quux ]]]].
 
