@@ -39,6 +39,13 @@ parentheses).
 -   Timeout NOTE message can interrupt other printing, causing
     formatting troubles; fix!
 
+-   ace (or art)does not store the potential number of parses in
+    parse/readings, but the actual number stored. This means if we put a
+    limit on the number stored, we cannot easily check changes in
+    ambiguity for the grammar. I think you can calculate the number
+    without unpacking everything (I seem to recall PET stores it). (FCB
+    & LMC 2020-03-17).
+
 ### Done
 
 -   Support for TDL doc-strings
