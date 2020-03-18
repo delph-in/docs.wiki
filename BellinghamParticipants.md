@@ -65,7 +65,8 @@ your regrets
 
 -   [AjdaGokcen](/AjdaGokcen)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (Unfortunately not, given the
+    current travel restrictions)
 
 -   [BrandonGraves](/BrandonGraves)
 
