@@ -6,7 +6,7 @@ license](http://opensource.org/licenses/MIT/)). The following licence
 applies to the LKB code. Grammars may have different copyright
 conditions --- please see the individual files.
 
-Copyright (c) 1991--2004 John Carroll, Ann Copestake, Robert Malouf,
+Copyright (c) 1991--2020 John Carroll, Ann Copestake, Robert Malouf,
 Stephan Oepen
 
 Permission is hereby granted, free of charge, to any person obtaining a
