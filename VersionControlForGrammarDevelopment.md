@@ -12,6 +12,14 @@ repository is usually stored somewhere other than the development
 machines for safety. More information is available at
 <http://en.wikipedia.org/wiki/Revision_control>.
 
+Contents
+
+1.  [Version Control for Grammar
+    Development](#Version_Control_for_Grammar_Development)
+    1.  [Centralized vs. Distributed](#Centralized_vs._Distributed)
+    2.  [Subversion](#Subversion)
+    3.  [Git and Mercurial](#Git_and_Mercurial)
+
 ## Centralized vs. Distributed
 
 Traditionally, version control has been done with centralized systems
