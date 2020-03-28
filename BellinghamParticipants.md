@@ -66,7 +66,9 @@ your regrets
 -   [AjdaGokcen](/AjdaGokcen)
 
 -   [MichaelGoodman](MichaelGoodman) (Unfortunately not, given the
-    current travel restrictions)
+    current [travel
+    restrictions](https://www.ntu.edu.sg/Pages/Novel-Coronavirus-FAQs.aspx),
+    but I'd be happy to participate remotely if possible)
 
 -   [BrandonGraves](/BrandonGraves)
 
