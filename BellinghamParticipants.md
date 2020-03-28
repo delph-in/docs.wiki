@@ -161,7 +161,8 @@ your regrets
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong) (Monday to Friday if I can travel)
+-   [SanghounSong](SanghounSong) (Unfortunately not in-person, but I
+    would like to participate online.)
 
 -   [WeiweiSun](WeiweiSun)
 
