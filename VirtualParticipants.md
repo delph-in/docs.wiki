@@ -4,8 +4,9 @@ participation by editing this file to indicate which dates you'll be
 attending and during which hours GMT on those dates you can attend, or
 to send your regrets.
 
-This link may be helpful (please add your timezone if it's not listed):
-[worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=BR-RJ&Day=13&Mon=7&Y=2020&L1=US-WA&L2=SG&L3=&L4=&L5=&L6=&L7=)
+This link may be helpful (please add your timezone if it's not listed
+but please leave UTC as the first entry):
+[worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=13&Mon=7&Y=2020&L1=US-WA&L2=SG&L3=BR-RJ&L4=&L5=&L6=&L7=)
 
 -   [EliasAamodt](/EliasAamodt)
 
@@ -23,7 +24,7 @@ This link may be helpful (please add your timezone if it's not listed):
 
 -   [EmilyBender](EmilyBender) (Monday-Friday, 13:00-4:00 GMT)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (Monday-Friday, 0:00-15:00 GMT)
 
 -   [AntonioBranco](AntonioBranco)
 
