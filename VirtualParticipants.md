@@ -18,7 +18,7 @@ to send your regrets.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) (Monday-Friday, 13:00-4:00 GMT)
 
 -   [FrancisBond](FrancisBond)
 
