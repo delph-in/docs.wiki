@@ -99,7 +99,7 @@ but please leave UTC as the first entry):
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [AlexanderKoller](AlexanderKoller)
+-   [AlexanderKoller](AlexanderKoller) (Mon-Fri, 6:00-17:00 GMT)
 
 -   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
