@@ -69,7 +69,7 @@ This link may be helpful (please add your timezone if it's not listed):
 
 -   [AjdaGokcen](/AjdaGokcen)
 
--   [MichaelGoodman](MichaelGoodman) (Monday–Friday, 0:00–15:00 GMT)
+-   [MichaelGoodman](MichaelGoodman) (Monday-Friday, 0:00-15:00 GMT)
 
 -   [MichaelHaeger](/MichaelHaeger)
 
@@ -145,7 +145,8 @@ This link may be helpful (please add your timezone if it's not listed):
 
 -   [ZinaPozen](ZinaPozen)
 
--   [AlexandreRademaker](AlexandreRademaker)
+-   [AlexandreRademaker](AlexandreRademaker) (Mon-Wed-Fri, afternoon and
+    Tue-Thu, all day)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
