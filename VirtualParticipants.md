@@ -1,7 +1,8 @@
 The following is a list of people invited to the 2020 Summit, to be held
-online. Please indicate your planned participation by editing this file
-to indicate which dates you'll be attending and during which hours GMT
-on those dates you can attend, or to send your regrets.
+online during the week of July 13-17, 2020. Please indicate your planned
+participation by editing this file to indicate which dates you'll be
+attending and during which hours GMT on those dates you can attend, or
+to send your regrets.
 
 -   [EliasAamodt](/EliasAamodt)
 
