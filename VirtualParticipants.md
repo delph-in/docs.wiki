@@ -1,0 +1,190 @@
+The following is a list of people invited to the 2020 Summit, to be held
+online. Please indicate your planned participation by editing this file
+to indicate which dates you'll be attending and during which hours GMT
+on those dates you can attend, or to send your regrets.
+
+-   [EliasAamodt](/EliasAamodt)
+
+-   [GabrielAguilaMultner](/GabrielAguilaMultner)
+
+-   [TaliAradGreshler](TaliAradGreshler)
+
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
+-   [TimBaldwin](TimBaldwin)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+-   [NuriaBel](/NuriaBel)
+
+-   [EmilyBender](EmilyBender)
+
+-   [FrancisBond](FrancisBond)
+
+-   [AntonioBranco](AntonioBranco)
+
+-   [ToreBruland](/ToreBruland)
+
+-   [JanBuys](JanBuys)
+
+-   [UlrichCallmeier](/UlrichCallmeier)
+
+-   [JohnCarroll](JohnCarroll)
+
+-   [YufeiChen](/YufeiChen)
+
+-   [CleoCondoravdi](/CleoCondoravdi)
+
+-   [AnnCopestake](AnnCopestake)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
+
+-   [BertholdCrysmann](BertholdCrysmann)
+
+-   [BrunoCuconato](/BrunoCuconato)
+
+-   [ChrisCurtis](ChrisCurtis)
+
+-   [PaulaCzarnowska](/PaulaCzarnowska)
+
+-   [LaurieDermer](/LaurieDermer)
+
+-   [RebeccaDridan](RebeccaDridan)
+
+-   [GuyEmerson](GuyEmerson)
+
+-   [ZhenzhenFan](/ZhenzhenFan)
+
+-   [DanFlickinger](DanFlickinger)
+
+-   [AntskeFokkens](AntskeFokkens)
+
+-   [SanaeFujita](/SanaeFujita)
+
+-   [ClaireGardent](/ClaireGardent)
+
+-   [AjdaGokcen](/AjdaGokcen)
+
+-   [MichaelGoodman](MichaelGoodman)
+
+-   [MichaelHaeger](/MichaelHaeger)
+
+-   [DagHaug](/DagHaug)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [FabiolaHenri](/FabiolaHenri)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [MaticHorvat](/MaticHorvat)
+
+-   [KristenHowell](/KristenHowell)
+
+-   [DavidInman](/DavidInman)
+
+-   [MartinKay](/MartinKay)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [AlexanderKoller](AlexanderKoller)
+
+-   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
+
+-   [AlexanderKuhnle](/AlexanderKuhnle)
+
+-   [TakayukiKuribayashi](/TakayukiKuribayashi)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
+
+-   [TuanAnhLe](TuanAnhLe)
+
+-   [NedLetcher](NedLetcher)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
+
+-   [NuritMelnik](NuritMelnik)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [DavidMoeljadi](DavidMoeljadi)
+
+-   [MathieuMorey](/MathieuMorey)
+
+-   [LuisMorgadoCosta](LuisMorgadoCosta)
+
+-   [DavidMott](DavidMott)
+
+-   [EwaMuszynska](/EwaMuszynska)
+
+-   [ElizabethNielsen](/ElizabethNielsen)
+
+-   [StephanOepen](StephanOepen)
+
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [RomanPearah](/RomanPearah)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [AlexandreRademaker](AlexandreRademaker)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KirilSimov](/KirilSimov)
+
+-   [JoannaSio](/JoannaSio)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [SanghounSong](SanghounSong)
+
+-   [WeiweiSun](WeiweiSun)
+
+-   [LilingTan](LilingTan)
+
+-   TJTrimble
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+-   [AntoineVenant](/AntoineVenant)
+
+-   [RuiWang](/RuiWang)
+
+-   [WenjieWang](WenjieWang)
+
+-   [TomWasow](/TomWasow)
+
+-   [HuiyuanXie](/HuiyuanXie)
+
+-   [FeiyuXu](FeiyuXu)
+
+-   [PingXue](/PingXue)
+
+-   [JustinChunleiYang](JustinChunleiYang)
+
+-   [OlgaZamaraeva](OlgaZamaraeva)
+
+-   [YiZhang](YiZhang)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
