@@ -14,7 +14,8 @@ but please leave UTC as the first entry):
 
 -   [TaliAradGreshler](TaliAradGreshler)
 
--   [TaniaAvgustinova](TaniaAvgustinova)
+-   [TaniaAvgustinova](TaniaAvgustinova) (Monday-Friday, 13:00-21:00
+    GMT)
 
 -   [TimBaldwin](TimBaldwin)
 
