@@ -4,6 +4,9 @@ participation by editing this file to indicate which dates you'll be
 attending and during which hours GMT on those dates you can attend, or
 to send your regrets.
 
+This link may be helpful (please add your timezone if it's not listed):
+<https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=13&Mon=7&Y=2020&L1=US-WA&L2=SG&L3=&L4=&L5=&L6=&L7=>
+
 -   [EliasAamodt](/EliasAamodt)
 
 -   [GabrielAguilaMultner](/GabrielAguilaMultner)
@@ -66,7 +69,7 @@ to send your regrets.
 
 -   [AjdaGokcen](/AjdaGokcen)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (Monday–Friday, 0:00–15:00 GMT)
 
 -   [MichaelHaeger](/MichaelHaeger)
 
