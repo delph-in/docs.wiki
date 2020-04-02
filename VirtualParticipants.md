@@ -126,7 +126,7 @@ but please leave UTC as the first entry):
 
 -   [MathieuMorey](/MathieuMorey)
 
--   [LuisMorgadoCosta](LuisMorgadoCosta)
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (Monday-Friday, 1:00-17:00 GMT)
 
 -   [DavidMott](DavidMott)
 
