@@ -160,6 +160,8 @@ asterisk), so as to not interfere with access control.
 
 -   [SanghounSong](SanghounSong)
 
+-   [LonnyStrunk](/LonnyStrunk)
+
 -   [WeiweiSun](WeiweiSun)
 
 -   [LilingTan](LilingTan)
@@ -187,6 +189,8 @@ asterisk), so as to not interfere with access control.
 -   [JustinChunleiYang](JustinChunleiYang)
 
 -   [OlgaZamaraeva](OlgaZamaraeva)
+
+-   [ClaudeZhang](/ClaudeZhang)
 
 -   [YiZhang](YiZhang)
 
