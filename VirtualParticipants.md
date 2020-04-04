@@ -164,6 +164,8 @@ but please leave UTC as the first entry):
 
 -   [SanghounSong](SanghounSong)
 
+-   [LonnyStrunk](/LonnyStrunk)
+
 -   [WeiweiSun](WeiweiSun)
 
 -   [LilingTan](LilingTan)
@@ -191,6 +193,8 @@ but please leave UTC as the first entry):
 -   [JustinChunleiYang](JustinChunleiYang)
 
 -   [OlgaZamaraeva](OlgaZamaraeva)
+
+-   [ClaudeZhang](/ClaudeZhang)
 
 -   [YiZhang](YiZhang)
 
