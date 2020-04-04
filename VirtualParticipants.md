@@ -35,7 +35,7 @@ but please leave UTC as the first entry):
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (Monday-Friday, 07:00-21:00 GMT)
 
 -   [YufeiChen](/YufeiChen)
 
