@@ -147,8 +147,8 @@ but please leave UTC as the first entry):
 
 -   [ZinaPozen](ZinaPozen)
 
--   [AlexandreRademaker](AlexandreRademaker) (Mon-Wed-Fri, afternoon and
-    Tue-Thu, all day)
+-   [AlexandreRademaker](AlexandreRademaker) (Monday-Friday,
+    9:00AM-10:00PM)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
