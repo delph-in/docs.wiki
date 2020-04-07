@@ -31,7 +31,7 @@ but please leave UTC as the first entry):
 
 -   [ToreBruland](/ToreBruland)
 
--   [JanBuys](JanBuys)
+-   [JanBuys](JanBuys) (Monday-Friday, 06:00-21:00 GMT)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
