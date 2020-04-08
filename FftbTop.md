@@ -13,12 +13,13 @@ Contents
     treebanker](#FFTB:_the_full_forest_treebanker)
 2.  [Obtaining it](#Obtaining_it)
 3.  [Treebanking](#Treebanking)
-4.  [Upgrade the treebank](#Upgrade_the_treebank)
-5.  [FFTB on OSX](#FFTB_on_OSX)
-6.  [FFTB for bridging analyses (self-help robust
+4.  [Treebanking with acetools](#Treebanking_with_acetools)
+5.  [Updating the treebank](#Updating_the_treebank)
+6.  [FFTB on OSX](#FFTB_on_OSX)
+7.  [FFTB for bridging analyses (self-help robust
     treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
-7.  [FFTB on remote machine](#FFTB_on_remote_machine)
-8.  [Trouble Shooting](#Trouble_Shooting)
+8.  [FFTB on remote machine](#FFTB_on_remote_machine)
+9.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Span](#Span)
     2.  [LOGNAME](#LOGNAME)
 
@@ -28,6 +29,17 @@ The last binary versions of all ACE-dependent tools are here:
 
 <http://sweaglesw.org/linguistics/acetools/>
 
+You should make sure you get the same version of ace:
+
+<http://sweaglesw.org/linguistics/ace/downloads>
+
+**Notes:**
+
+-   On Ubuntu 18.04 0.09.30 works, but 0.09.31 does not.
+
+-   the **assets** (javascript and css) are only included with fftb
+    0.09.31
+
 # Treebanking
 
 To see rules that can be applied to a span, middle-click on the first
@@ -35,7 +47,25 @@ word of the span and drag it to the last word of the span you want to
 inspect. The span will be marked in red. Only rules that can build that
 span will be shown below.
 
-# Upgrade the treebank
+# Treebanking with acetools
+
+Make a fresh profile
+
+    mkprof -s src/profile new/profile
+
+Fill it with a **packed** parse (this is done with the **-f** and
+**-O**)
+
+    $ art -f -a 'ace --disable-generalization -g grm.dat -O' new/profile
+
+Launch the **fftb**:
+
+    $fftb -g qsg.dat --browser --webdir ~/bin/acetools-x86-0.9.31/assets/ new/profile
+
+A browser window should pop up with a list of sentences, now you can
+treebank!
+
+# Updating the treebank
 
 For updating your treebank from one grammar version to another, you
 would use fftb, e.g.:
@@ -170,7 +200,7 @@ try to save the tree (from at least 0.9.23). So don't do this.
 
 ## LOGNAME
 
-At least when running inside a docker container, fftb crackes if it
+At least when running inside a docker container, fftb crashes if it
 can't find the environment variable LOGNAME. To set it use
 
     export LOGNAME=myuser
