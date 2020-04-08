@@ -7,6 +7,12 @@ integrated with \[incr tsdb()\] and the LOGON tree; for details on using
 FFTB through that toolchain, please see [LogonAnswer](LogonAnswer).
 There is a [wishlist](FftbWishlist).
 
+The canonical citation is:
+
+Woodley Packard (2015) *[Full Forest
+Treebanking](https://digital.lib.washington.edu/researchworks/handle/1773/33194)*,
+MA Thesis, University of Washington
+
 Contents
 
 1.  [FFTB: the full forest
