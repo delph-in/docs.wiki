@@ -39,7 +39,8 @@ The last binary versions of all ACE-dependent tools are here:
 
 You should make sure you get the same version of **ace**:
 
-<http://sweaglesw.org/linguistics/ace/download>
+<http://sweaglesw.org/linguistics/ace/download> (you want the binary:
+ace-0.9.30-x86-64.tar.gz)
 
 You also need **art**:
 
