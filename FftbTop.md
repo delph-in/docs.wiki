@@ -72,20 +72,35 @@ Fill it with a *packed* parse (this is done with the **-f** and **-O**)
 
 Launch the **fftb**:
 
-    $fftb -g qsg.dat --browser --webdir ~/bin/acetools-x86-0.9.31/assets/ new/profile
+    $fftb -g grm.dat --browser --webdir ~/bin/acetools-x86-0.9.31/assets/ new/profile
 
 A browser window should pop up with a list of sentences, now you can
 treebank!
 
 ## Updating the treebank
 
-For updating your treebank from one grammar version to another, you
-would use fftb, e.g.:
+You can do it through the web interface:
 
-    fftb -g indra-new.dat profile-parsed-with-new --gold indra-old/tsdb/gold/profile --auto 
+    fftb -g grm.dat --browser --webdir ~/bin/acetools-x86-0.9.31/assets/ new/profile --gold gold/profile
 
-according to [this
-message](https://delphinqa.ling.washington.edu/t/ace-version-mismatch-when-running-feature-forest-based-maximum-entropy-model-trainer/260/2).
+This will show you, for each parse:
+
+-   This profile has an active tree, not updating
+-   Unexpected error
+-   No parses now, no active gold exists
+-   No parses now, active gold exists
+-   Overconstrained now, active gold exists
+-   Fully disambiguated, identical to stored gold tree
+-   Fully disambiguated, different from stored gold tree
+-   Remaining ambiguity, was resolved in gold
+-   Remaining ambiguity, was unresolved in gold
+
+It allows you to do the automatic update, but shows you more information
+about what has changed. I would recommend this (FCB).
+
+You can also just do it automatically:
+
+    fftb -g grm.dat new/profile --gold gold/profile --auto 
 
 ## Training a ranking model
 
