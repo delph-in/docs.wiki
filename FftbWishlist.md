@@ -20,3 +20,6 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
         parse.
     -   Skip to the next item with a parse when accept or reject is
         selected.
+-   show the well-formedness
+    -   what is the correct thing to do for an ungrammatical sentence
+        with no parse?
