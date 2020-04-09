@@ -104,13 +104,25 @@ You can also just do it automatically:
 
 ## Training a ranking model
 
-    ~/grammar/ind$ mkprof -s tsdb/gold/mrs mrs-ff
-    ~/grammar/ind$ art -a "ace -g ind.dat -O" -f mrs-ff
-    ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffmaster 1 mrs-gp0.mem &
-    ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffworker ind.dat mrs-ff tsdb/gold/mrs localhost
-    Try parsing a sentence:
+**ffmaster** and **ffworker** are in **acetools**. The master can have
+multiple workers working on different profiles.
 
-    ~/grammar/ind$ echo "Kucing mengejar anjing." | ace -g ind.dat -1Tf --maxent=mrs-gp0.mem{
+    usage: ffmaster NUM_WORKERS model.mem [regularization]
+    usage: ffworker grammar.dat forest-profile gold-profile master-host [parallelism]
+
+For example:
+
+    $ mkprof -s gold/profile new/profile
+    $ art -a "ace -g grm.dat -O" -f new/profile
+    $ FFGRANDPARENT=0 ffmaster 1 grm.mem &
+    > waiting for 1 workers to connect on port 2577...
+    $ FFGRANDPARENT=0 ffworker grm.dat new/profile gold/profile localhost
+    > ...
+    > Done
+
+Try parsing a sentence:
+
+    ace -g ind.dat--maxent=grm.mem -l
 
 # Miscellaneous Notes
 
