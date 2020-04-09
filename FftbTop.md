@@ -39,7 +39,7 @@ The last binary versions of all ACE-dependent tools are here:
 
 You should make sure you get the same version of ace:
 
-<http://sweaglesw.org/linguistics/ace/downloads>
+<http://sweaglesw.org/linguistics/ace/download>
 
 **Notes:**
 
