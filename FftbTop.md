@@ -41,6 +41,10 @@ You should make sure you get the same version of ace:
 
 <http://sweaglesw.org/linguistics/ace/download>
 
+You also need **art**:
+
+<http://sweaglesw.org/linguistics/libtsdb/art.html>
+
 **Notes:**
 
 -   On Ubuntu 18.04 0.9.30 works, but 0.9.31 does not.
