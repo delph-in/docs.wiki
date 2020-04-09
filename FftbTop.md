@@ -37,7 +37,7 @@ The last binary versions of all ACE-dependent tools are here:
 
 <http://sweaglesw.org/linguistics/acetools/>
 
-You should make sure you get the same version of ace:
+You should make sure you get the same version of **ace**:
 
 <http://sweaglesw.org/linguistics/ace/download>
 
@@ -47,10 +47,10 @@ You also need **art**:
 
 **Notes:**
 
--   On Ubuntu 18.04 0.9.30 works, but 0.9.31 does not.
+-   On Ubuntu 18.04 **0.9.30** works, but **0.9.31** does not.
 
--   the **assets** (javascript and css) are only included with fftb
-    0.9.31
+-   the **assets** (javascript and css) are only included with **fftb
+    0.9.31**
 
 ## Selecting the trees
 
@@ -65,8 +65,7 @@ Make a fresh profile
 
     mkprof -s src/profile new/profile
 
-Fill it with a **packed** parse (this is done with the **-f** and
-**-O**)
+Fill it with a *packed* parse (this is done with the **-f** and **-O**)
 
     $ art -f -a 'ace --disable-generalization -g grm.dat -O' new/profile
 
