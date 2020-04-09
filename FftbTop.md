@@ -28,8 +28,9 @@ Contents
         treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
     3.  [FFTB on remote machine](#FFTB_on_remote_machine)
 3.  [Trouble Shooting](#Trouble_Shooting)
-    1.  [Span](#Span)
-    2.  [LOGNAME](#LOGNAME)
+    1.  [Error Messages](#Error_Messages)
+    2.  [Span](#Span)
+    3.  [LOGNAME](#LOGNAME)
 
 ## Obtaining it
 
@@ -242,6 +243,22 @@ without --browser.
     }
 
 # Trouble Shooting
+
+## Error Messages
+
+FFTB shows **404 no stored forest found for this item** for multiple
+reasons:
+
+-   The most common of these reasons is that the parameter --webdir is
+    not passed correctly (or points to the wrong place).
+
+-   The same as error message appears if the grammar is missing lexicon
+    entries. This can happen when it lacks a lexicon entry or, in the
+    case your language needs special tokenization, if the sentence is
+    not adequately tokenized.
+
+On the terminal-side, FFTB will say something
+like:  found a stored forest, but couldn't use it.-&gt; no usable stored forest
 
 ## Span
 
