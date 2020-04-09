@@ -17,19 +17,21 @@ Contents
 
 1.  [FFTB: the full forest
     treebanker](#FFTB:_the_full_forest_treebanker)
-2.  [Obtaining it](#Obtaining_it)
-3.  [Treebanking](#Treebanking)
-4.  [Treebanking with acetools](#Treebanking_with_acetools)
-5.  [Updating the treebank](#Updating_the_treebank)
-6.  [FFTB on OSX](#FFTB_on_OSX)
-7.  [FFTB for bridging analyses (self-help robust
-    treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
-8.  [FFTB on remote machine](#FFTB_on_remote_machine)
-9.  [Trouble Shooting](#Trouble_Shooting)
+    1.  [Obtaining it](#Obtaining_it)
+    2.  [Selecting the trees](#Selecting_the_trees)
+    3.  [Using the acetools](#Using_the__acetools)
+    4.  [Updating the treebank](#Updating_the_treebank)
+    5.  [Training a ranking model](#Training_a_ranking_model)
+2.  [Miscellaneous Notes](#Miscellaneous_Notes)
+    1.  [FFTB on OSX](#FFTB_on_OSX)
+    2.  [FFTB for bridging analyses (self-help robust
+        treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
+    3.  [FFTB on remote machine](#FFTB_on_remote_machine)
+3.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Span](#Span)
     2.  [LOGNAME](#LOGNAME)
 
-# Obtaining it
+## Obtaining it
 
 The last binary versions of all ACE-dependent tools are here:
 
@@ -46,14 +48,14 @@ You should make sure you get the same version of ace:
 -   the **assets** (javascript and css) are only included with fftb
     0.09.31
 
-# Treebanking
+## Selecting the trees
 
 To see rules that can be applied to a span, middle-click on the first
 word of the span and drag it to the last word of the span you want to
 inspect. The span will be marked in red. Only rules that can build that
 span will be shown below.
 
-# Treebanking with acetools
+## Using the acetools
 
 Make a fresh profile
 
@@ -71,7 +73,7 @@ Launch the **fftb**:
 A browser window should pop up with a list of sentences, now you can
 treebank!
 
-# Updating the treebank
+## Updating the treebank
 
 For updating your treebank from one grammar version to another, you
 would use fftb, e.g.:
@@ -81,7 +83,19 @@ would use fftb, e.g.:
 according to [this
 message](https://delphinqa.ling.washington.edu/t/ace-version-mismatch-when-running-feature-forest-based-maximum-entropy-model-trainer/260/2).
 
-# FFTB on OSX
+## Training a ranking model
+
+    ~/grammar/ind$ mkprof -s tsdb/gold/mrs mrs-ff
+    ~/grammar/ind$ art -a "ace -g ind.dat -O" -f mrs-ff
+    ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffmaster 1 mrs-gp0.mem &
+    ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffworker ind.dat mrs-ff tsdb/gold/mrs localhost
+    Try parsing a sentence:
+
+    ~/grammar/ind$ echo "Kucing mengejar anjing." | ace -g ind.dat -1Tf --maxent=mrs-gp0.mem{
+
+# Miscellaneous Notes
+
+## FFTB on OSX
 
 It is possible to use FFTB independently of the LOGON tree, either on
 Linux or on Mac OS X. The instructions below explain how to install and
@@ -102,7 +116,7 @@ not used. Such methods are experimental and not (yet) discussed here.
 The adventurous can attempt to compile and run a standalone fftb on
 linux from the SVN repository: <http://sweaglesw.org/svn/treebank/trunk>
 
-# FFTB for bridging analyses (self-help robust treebanking)
+## FFTB for bridging analyses (self-help robust treebanking)
 
 As of 1214, the ERG includes (disabled by default) so-called bridging
 rules which enable a parse to be found for any input string, with
@@ -132,7 +146,7 @@ updating, you can rerun without that option (and also without the --gold
 ... option), or you can manually disable that discriminant each time you
 visit a rejected item that you want to reclaim.
 
-# FFTB on remote machine
+## FFTB on remote machine
 
 You can wrap a proxy server round fftb and treebank remotely.
 
