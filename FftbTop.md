@@ -43,10 +43,10 @@ You should make sure you get the same version of ace:
 
 **Notes:**
 
--   On Ubuntu 18.04 0.09.30 works, but 0.09.31 does not.
+-   On Ubuntu 18.04 0.9.30 works, but 0.9.31 does not.
 
 -   the **assets** (javascript and css) are only included with fftb
-    0.09.31
+    0.9.31
 
 ## Selecting the trees
 
