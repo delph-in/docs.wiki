@@ -58,7 +58,7 @@ but please leave UTC as the first entry):
 
 -   [RebeccaDridan](RebeccaDridan) (Monday-Friday, 22:00-13:00 GMT)
 
--   [GuyEmerson](GuyEmerson)
+-   [GuyEmerson](GuyEmerson) (Monday-Friday, 07:00-23:00 GMT)
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
