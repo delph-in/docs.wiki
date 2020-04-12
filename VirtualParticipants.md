@@ -124,7 +124,7 @@ but please leave UTC as the first entry):
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMoeljadi](DavidMoeljadi)
+-   [DavidMoeljadi](DavidMoeljadi) (Monday-Friday, 7:00-17:00 GMT)
 
 -   [MathieuMorey](/MathieuMorey)
 
