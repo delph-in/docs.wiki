@@ -96,12 +96,25 @@ state-of-the-art results (as of the time of writing).
     years of discoveries (pp. 55–65). Jeju Island, Korea. [Paper
     (pdf)](http://aclweb.org/anthology/W12-3206.pdf)
 
-## Grammar Tutoring
+## Grammar Tutoring / Computer Assisted Language Learning
+
+-   Suppes, Patrick, Dan Flickinger, Elizabeth Macken, Jeanette Cook,
+    and Tie Liang (2012) Description of the EPGY Stanford University
+    Online Courses for Mathematics and the Language Arts, in Proceedings
+    of the International Society for Technology in Education, San Diego.
 
 -   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
     Sparrer for Norwegian. Proceedings of NoDaLiDa 2013. [Paper
     (pdf)](http://stp.lingfil.uu.se/nodalida/2013/pdf/NODALIDA40.pdf)
     and [Web app](http://regdili.hf.ntnu.no:8081/studentAce/parse)
+
+-   Morgado da Costa, Luis and Winder, Roger V P and Li, Shu Yun and
+    Liang, Benedict Christopher Lin Tzer and Mackinnon, Joseph and Bond,
+    Francis (2020)
+
+Automated Writing Support Using Deep Linguistic Parsers (in print).
+Proceedings of the 12th Conference on Language Resources and Evaluation.
+European Language Resources Association (ELRA). Marseille, France.
 
 ## Linguistic Exploration and Discovery
 
