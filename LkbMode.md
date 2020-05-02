@@ -1,3 +1,5 @@
+(comment: Why not merge this page with [LkbEmacs](LkbEmacs)?)
+
 There are some emacs lisp extensions to make life easier when you are
 running the [LKB](LkbTop) from within [emacs](LkbEmacs),
 
