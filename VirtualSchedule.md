@@ -24,8 +24,9 @@ slots; short SIG introductions on first plenary day; SIG scheduling by
 
 optional repeat SIGs, running twice, once before
 
-three two-hour SIG slots per day (on days two to five)
+three two-hour SIG slots per day (counting days of the week in UTC):
 
--   01:00-03:00 (convenient for the americas and asia)
--   17:30-19:30 (convenient for the americas and europe)
--   11:30-13:20 (convenient for europe and asia)
+-   01:00-03:00 (convenient for the americas and asia; days one to four)
+-   11:30-13:20 (convenient for europe and asia; days two to five)
+-   17:30-19:30 (convenient for the americas and europe; days two to
+    five)
