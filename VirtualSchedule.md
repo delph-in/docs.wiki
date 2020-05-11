@@ -22,7 +22,8 @@ small-group activities (SIGs) scheduled on both sides of the plenary
 slots; short SIG introductions on first plenary day; SIG scheduling by
 19:00 UTC same day
 
-optional repeat SIGs, running twice, once before
+optional repeat SIGs, running twice, in slots of different convenience
+(as determined by SIG host)
 
 three two-hour SIG slots per day (counting days of the week in UTC):
 
