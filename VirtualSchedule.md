@@ -3,4 +3,29 @@
 emerging planning notes for the first (and final) virtual DELPH-IN
 Summit
 
-three core plenary hours each day: 14:00-17:00 UTC
+three core plenary hours for five days: 14:00-17:00 UTC
+
+discussion-rich, limit presentation length (aggressively) during
+plenaries;
+
+for more in-depth presentations, option of pre-recorded videos (or maybe
+paper preprints)
+
+for video sharing, recommend third-party services; for people who don't
+want to share the links publicly, separate wiki page read-limited to
+[ParticipantsGroup](ParticipantsGroup)
+
+still looking for infrastructure that would facilitate social
+interactions, e.g. a 'virtual town' (or cafe)
+
+small-group activities (SIGs) scheduled on both sides of the plenary
+slots; short SIG introductions on first plenary day; SIG scheduling by
+19:00 UTC same day
+
+optional repeat SIGs, running twice, once before
+
+three two-hour SIG slots per day (on days two to five)
+
+-   01:00-03:00 (convenient for the americas and asia)
+-   17:30-19:30 (convenient for the americas and europe)
+-   11:30-13:20 (convenient for europe and asia)
