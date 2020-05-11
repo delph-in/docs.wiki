@@ -52,3 +52,5 @@ invite nominations for:
 -   general feedback on the format
 
 -   suggestions for strengthening social interactions
+
+-   gossip
