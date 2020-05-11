@@ -44,3 +44,11 @@ invite nominations for:
 -   interactive q&a for long presentations (pre-recorded) \[20-30
     minutes\], looking for one to two discussants per presentation, to
     initiate questions
+
+-   SIG topics (and hosts)
+
+-   offers or requests of tutorials
+
+-   general feedback on the format
+
+-   suggestions for strengthening social interactions
