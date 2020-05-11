@@ -1,7 +1,7 @@
 The following is a list of people invited to the 2020 Summit, to be held
 online during the week of July 13-17, 2020. Please indicate your planned
 participation by editing this file to indicate which dates you'll be
-attending and during which hours GMT on those dates you can attend, or
+attending and during which hours UTC on those dates you can attend, or
 to send your regrets.
 
 This link may be helpful (please add your timezone if it's not listed
@@ -15,7 +15,7 @@ but please leave UTC as the first entry):
 -   [TaliAradGreshler](TaliAradGreshler)
 
 -   [TaniaAvgustinova](TaniaAvgustinova) (Monday-Friday, 13:00-21:00
-    GMT)
+    UTC)
 
 -   [TimBaldwin](TimBaldwin)
 
@@ -23,19 +23,19 @@ but please leave UTC as the first entry):
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (Monday-Friday, 13:00-4:00 GMT)
+-   [EmilyBender](EmilyBender) (Monday-Friday, 13:00-4:00 UTC)
 
--   [FrancisBond](FrancisBond) (Monday-Friday, 0:00-15:00 GMT)
+-   [FrancisBond](FrancisBond) (Monday-Friday, 0:00-15:00 UTC)
 
 -   [AntonioBranco](AntonioBranco)
 
 -   [ToreBruland](/ToreBruland)
 
--   [JanBuys](JanBuys) (Monday-Friday, 06:00-21:00 GMT)
+-   [JanBuys](JanBuys) (Monday-Friday, 06:00-21:00 UTC)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll) (Monday-Friday, 07:00-21:00 GMT)
+-   [JohnCarroll](JohnCarroll) (Monday-Friday, 07:00-21:00 UTC)
 
 -   [YufeiChen](/YufeiChen)
 
@@ -56,9 +56,9 @@ but please leave UTC as the first entry):
 
 -   [LaurieDermer](/LaurieDermer)
 
--   [RebeccaDridan](RebeccaDridan) (Monday-Friday, 22:00-13:00 GMT)
+-   [RebeccaDridan](RebeccaDridan) (Monday-Friday, 22:00-13:00 UTC)
 
--   [GuyEmerson](GuyEmerson) (Monday-Friday, 07:00-23:00 GMT)
+-   [GuyEmerson](GuyEmerson) (Monday-Friday, 07:00-23:00 UTC)
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
@@ -72,7 +72,7 @@ but please leave UTC as the first entry):
 
 -   [AjdaGokcen](/AjdaGokcen)
 
--   [MichaelGoodman](MichaelGoodman) (Monday-Friday, 0:00-15:00 GMT)
+-   [MichaelGoodman](MichaelGoodman) (Monday-Friday, 0:00-15:00 UTC)
 
 -   [MichaelHaeger](/MichaelHaeger)
 
@@ -100,7 +100,7 @@ but please leave UTC as the first entry):
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [AlexanderKoller](AlexanderKoller) (Mon-Fri, 6:00-17:00 GMT)
+-   [AlexanderKoller](AlexanderKoller) (Mon-Fri, 6:00-17:00 UTC)
 
 -   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
@@ -124,11 +124,11 @@ but please leave UTC as the first entry):
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMoeljadi](DavidMoeljadi) (Monday-Friday, 7:00-17:00 GMT)
+-   [DavidMoeljadi](DavidMoeljadi) (Monday-Friday, 7:00-17:00 UTC)
 
 -   [MathieuMorey](/MathieuMorey)
 
--   [LuisMorgadoCosta](LuisMorgadoCosta) (Monday-Friday, 1:00-17:00 GMT)
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (Monday-Friday, 1:00-17:00 UTC)
 
 -   [DavidMott](DavidMott)
 
