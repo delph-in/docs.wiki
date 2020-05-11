@@ -8,12 +8,11 @@ three core plenary hours for five days: 14:00-17:00 UTC
 discussion-rich, limit presentation length (aggressively) during
 plenaries;
 
-for more in-depth presentations, option of pre-recorded videos (or maybe
-paper preprints)
-
-for video sharing, recommend third-party services; for people who don't
-want to share the links publicly, separate wiki page read-limited to
-[ParticipantsGroup](ParticipantsGroup)
+for more in-depth presentations, option of pre-recorded videos \[not
+exceeding 30 minutes, available at least 24 hours before scheduled
+slot\] for video sharing, recommend third-party services; for people who
+don't want to share the links publicly, separate wiki page read-limited
+to [ParticipantsGroup](ParticipantsGroup)
 
 still looking for infrastructure that would facilitate social
 interactions, e.g. a 'virtual town' (or cafe)
@@ -32,14 +31,15 @@ three two-hour SIG slots per day (counting days of the week in UTC):
 -   17:30-19:30 (convenient for the americas and europe; days two to
     five)
 
-invite nominations for
+invite nominations for:
 
 -   site updates (five to ten minutes, including questions)
 
 -   plenary discussions (introductory problem statement by moderator)
     \[typically up to 10+50\]
 
--   short, problem-oriented presentations \[10+20\]
+-   short, problem-oriented presentations (possibly backed up by shared
+    paper pre-print) \[10+20\]
 
 -   interactive q&a for long presentations (pre-recorded) \[20-30
     minutes\], looking for one to two discussants per presentation, to
