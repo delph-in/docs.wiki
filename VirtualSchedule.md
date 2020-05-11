@@ -54,3 +54,8 @@ invite nominations for:
 -   suggestions for strengthening social interactions
 
 -   gossip
+
+open questions:
+
+-   record some or all sessions?
+-   after-plenary drinks?
