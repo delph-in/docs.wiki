@@ -31,3 +31,16 @@ three two-hour SIG slots per day (counting days of the week in UTC):
 -   11:30-13:20 (convenient for europe and asia; days two to five)
 -   17:30-19:30 (convenient for the americas and europe; days two to
     five)
+
+invite nominations for
+
+-   site updates (five to ten minutes, including questions)
+
+-   plenary discussions (introductory problem statement by moderator)
+    \[typically up to 10+50\]
+
+-   short, problem-oriented presentations \[10+20\]
+
+-   interactive q&a for long presentations (pre-recorded) \[20-30
+    minutes\], looking for one to two discussants per presentation, to
+    initiate questions
