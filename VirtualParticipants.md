@@ -149,7 +149,7 @@ but please leave UTC as the first entry):
 -   [ZinaPozen](ZinaPozen)
 
 -   [AlexandreRademaker](AlexandreRademaker) (Monday-Friday,
-    9:00AM-10:00PM)
+    9:00AM-10:00PM UTC)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
