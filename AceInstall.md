@@ -47,7 +47,7 @@ These are instructions on how to configure a build environment for
 compiling the ACE software from source. For using ACE to compile grammar
 images, see [AceUse](AceUse).
 
-#### Dependencies
+### Dependencies
 
 Before you can compile ACE, you will need to satisfy some dependencies.
 Some of these should be available from your package manager. E.g., on
@@ -71,7 +71,7 @@ tsdb()\]](http://www.delph-in.net/itsdb) support, inspect ACE's Makefile
 (after checkout out the code; see below) and comment out the lines it
 says to comment out.
 
-#### Building ace
+### Building ace
 
 With the dependencies satisfied you can now build ACE. First check out
 the repository. Read-only access is available via SVN:
@@ -95,7 +95,44 @@ you forget which version is being used (note that the version given by
 ace -V won't change until a new release is generated, but the
 compilation timestamp will).
 
-#### Troubleshooting
+### Troubleshooting
+
+#### Missing itsdb.h
+
+You might see the following:
+
+    itsdb.c:10:10: fatal error: itsdb.h: No such file or directory
+       10 | #include <itsdb.h>
+          |          ^~~~~~~~~
+    compilation terminated.
+    make: *** [<builtin>: itsdb.o] Error 1
+
+You have a few choices here. First, you comment out the following two
+lines from ACE's Makefile:
+
+    DELPHIN_CFLAGS=-isystem ${LOGONROOT}/lingo/lkb/include -DTSDB
+    DELPHIN_LIBS=-L ${LOGONROOT}/lingo/lkb/lib/linux.x86.64 -Wl,-Bstatic -litsdb -lpvm3 -Wl,-Bdynamic
+
+Doing so, however, means you lose [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) support with ACE. Second, you
+can ensure you have the Logon distribution checked out (see
+[LogonInstallation](LogonInstallation)) and the LOGONROOT environment
+variable appropriately set. If you don't already have the whole LOGON
+tree on your computer, this may be too much for just some library files.
+The third option is to only download those files and copy them to the
+appropriate directories:
+
+```
+   1 $ mkdir itsdb_libraries
+   2 $ pushd itsdb_libraries
+   3 $ wget http://lingo.delph-in.net/latest/itsdb_libraries.tgz
+   4 $ tar xf itsdb_libraries.tgz
+   5 $ sudo cp include/* /usr/local/include/
+   6 $ sudo cp lib/linux.x86.64/* /usr/local/lib/
+   7 $ popd
+```
+
+#### libutil.a not compiled with -fPIC
 
 You may see an error like the following at the linking stage of
 compilation:
