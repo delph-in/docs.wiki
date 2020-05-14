@@ -51,8 +51,8 @@ You also need **art**:
 
 -   On Ubuntu 18.04 **0.9.30** works, but **0.9.31** does not.
 
--   the **assets** (javascript and css) are only included with **fftb
-    0.9.31**
+-   the webdir (with the javascript and css) is only included with
+    **fftb 0.9.31**, in the directory assets
 
 ## Selecting the trees
 
@@ -77,6 +77,10 @@ Launch the **fftb**:
 
 A browser window should pop up with a list of sentences, now you can
 treebank!
+
+Note the **webdir** is the one with the files control.js, index.html and
+render.js in it. We found it in ace-tools-x86.0.9.31/assets, it can also
+be found in logon/lingo/answer/fftb.
 
 ## Updating the treebank
 
