@@ -14,6 +14,8 @@ Below is the variation as played in DELPH-IN circles.
         letter by letter until someone guesses the full word.
     -   This is done by providing clues to other words ("candidate
         words") consistent with the known target word prefix.
+    -   There is no turn rotation: Players provide clues as they think
+        of them.
     -   It can defend against such clues by saying "No it's not X" where
         X is a word that is consistent with both the clue and the known
         prefix.
@@ -35,6 +37,34 @@ Below is the variation as played in DELPH-IN circles.
     the candidate word is the next It.
 
 ## Examples
+
+It: My word starts with *m*.
+
+A: Is it supernatural?
+
+It: Not it is not *magic*.
+
+B: Is it useful for measuring?
+
+It: Not it is not the *metric system*.
+
+B \[refining their clue\]: Is it useful for measuring temperature?
+
+C: Got it! \[Holds up hands and starts counting down from 10\]
+
+C \[Having gotten to 0\]: *Mercury*?
+
+B: Yes, that was my word!
+
+It: The next letter is *a*.
+
+C: Is it a bland condiment?
+
+It: It might be...
+
+A: Got it! \[After counting down\] *Mayonnaise*.
+
+It: Yep, that's it. \[At this point, C or A is the next It.\]
 
 ## Side cases, further notes
 
