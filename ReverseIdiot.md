@@ -29,6 +29,10 @@ Below is the variation as played in DELPH-IN circles.
         in mind.
         -   If so, then It has to divulge one more letter.
         -   If not, then the clue is still live (but can be abandoned).
+-   A round ends when all the letters are divulged or (more commonly) a
+    player proposes a candidate word that matches the target word.
+    Either the player who proposed the clue or the player who guesses
+    the candidate word is the next It.
 
 ## Examples
 
@@ -42,3 +46,5 @@ Below is the variation as played in DELPH-IN circles.
     words given the known prefix) it is customary to come up with clues
     of the form "Is it how Francis would spell..." but generally
     additional letters are not earned via such clues.
+-   If someone ends up being It again before everyone has had a turn,
+    they can arrow someone else to do it in their stead.
