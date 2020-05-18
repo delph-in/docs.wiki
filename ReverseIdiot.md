@@ -1,4 +1,4 @@
-# Reservse Idiot, As Played by DELPH-INites
+# Reverse Idiot, as played by DELPH-INites
 
 This game is also known as "Contact" and played with slight variations.
 Below is the variation as played in DELPH-IN circles.
