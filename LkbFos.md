@@ -185,8 +185,9 @@ you are using a Unicode *locale* such as en\_US.UTF-8.
 
 In macOS 10.12 and upwards, the 'App Translocation' security feature
 prevents LKB.app from working properly the first time it is launched. To
-fix this, drag LKB.app to the Desktop and then back again. This is
-enough to get it working.
+fix this, drag LKB.app to the Desktop and then back again. You may also
+need to authorise it in the General tab of Security and Privacy in
+System Preferences. These two steps should be enough to allow it to run.
 
 Unanticipated errors may cause the LKB graphical interface to become
 unresponsive. This is because the underlying Lisp system is expecting
