@@ -8,8 +8,8 @@ any proprietary compilers, runtime environments or code libraries. The
 source code is in the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.1
-MB\]. A Windows binary should be available later in 2019.
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.4
+MB\]. A Windows binary should be available in late 2020.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
 *McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI
@@ -104,10 +104,11 @@ Experienced LKB users might notice further refinements:
 
 -   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
 
-LKB-FOS contains all functionality of the classic version of the LKB
-except for [\[incr tsdb()\]](http://www.delph-in.net/itsdb) integration
-and the language model package. Refer to the README file for a more
-detailed, up-to-date list of bug fixes and new features.
+LKB-FOS contains all functionality of the classic version of the LKB,
+including [\[incr tsdb()\]](http://www.delph-in.net/itsdb). To open the
+'podium' window, execute the Lisp expression (tsdb:tsdb :podium). Refer
+to the README file for a detailed, up-to-date list of bug fixes and new
+features.
 
 ### Practical Hints and Tips
 
