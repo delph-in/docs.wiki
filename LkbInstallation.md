@@ -223,9 +223,9 @@ Windows), e.g.
       gunzip -c lkb_data.tgz | tar xvf -
 
 If doing a binary install, at this point, you should be able to locate
-the LKB precompiled binary (lkb.exe in Windows and lkb.command on macOS;
-also see the automated install section above) and just execute it.
-Confirm that the *LKB Top* window pops up and is functional and then
+the LKB precompiled binary (lkb.exe in Windows and lkb.darwin\_x86\_64
+on macOS; also see the automated install section above) and just execute
+it. Confirm that the *LKB Top* window pops up and is functional and then
 proceed to adding settings to your .emacs and .bashrc (or .tcshrc)
 files; see above. Should you need or want to compile the LKB source
 code, please consult the instructions on the
