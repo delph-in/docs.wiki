@@ -34,6 +34,8 @@ Issues that came up when putting MRS test suite sentences into Tatoeba
 of the MRS sentences)
 
 1.  **@possible copyright violation**: How are MRS test suites licensed?
+    The same as the grammar they were part of, which is almost always
+    MIT (at least ERG and Jacy are)
 
 2.  **This is not a good translation**: Some supposedly grammatical
     sentences were deemed as unnatural by Tatoeba's user, should these
