@@ -60,5 +60,4 @@ invite nominations for:
 
 open questions:
 
--   record some or all sessions?
 -   after-plenary drinks?
