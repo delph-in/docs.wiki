@@ -14,6 +14,8 @@ slot\] for video sharing, recommend third-party services; for people who
 don't want to share the links publicly, separate wiki page read-limited
 to [ParticipantsGroup](ParticipantsGroup)
 
+zoom for interactive sessions, no recording.
+
 still looking for infrastructure that would facilitate social
 interactions, e.g. a 'virtual town' (or cafe)
 
