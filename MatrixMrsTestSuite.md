@@ -2,16 +2,13 @@
 
 The MatrixMrsTestSuite is a short but representative set of sentences
 designed to show some of the MRS phenomena. Data was originated from
-<https://w3.ual.es/~nperdu/hpsuite.htm>.
-
-The testsuite is under the same licence as the grammar it came from,
-which is \*MIT\*.
+<https://w3.ual.es/~nperdu/hpsuite.htm>. The test suite is under the
+same license as the grammar it came from, which is **MIT**.
 
 The original set of 107 sentences are in
-[English](MatrixMrsTestSuiteEn).
-
-Currently there are test suites for the following languages (included in
-the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) software package):
+[English](MatrixMrsTestSuiteEn). Currently, there are test suites for
+the following languages (included in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
 -   [English](MatrixMrsTestSuiteEn)
 
