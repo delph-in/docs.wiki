@@ -1,11 +1,11 @@
 # The Fully Open Source version of the LKB
 
-A new, fully open source version of the LKB ('LKB-FOS' for short) is
-currently under development. This is based on the 'classic' version of
-the LKB that has been developed over the past several years in Franz
-Allegro CL, but with the major difference that it is not dependent on
-any proprietary compilers, runtime environments or code libraries. The
-source code is in the DELPH-IN public repository
+A new, fully open source version of the LKB ('LKB-FOS' for short) is now
+available. This is based on the 'classic' version of the LKB that has
+been developed over the past several years in Franz Allegro CL, but with
+the major difference that it is not dependent on any proprietary
+compilers, runtime environments or code libraries. The source code is in
+the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
 [lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.4
@@ -16,9 +16,10 @@ LKB-FOS has been developed using the tools and libraries *SBCL*,
 respectively). See the following sections for installation and usage
 instructions.
 
-# LKB-FOS on macOS and Linux
+### Installation
 
-To install LKB-FOS, follow the 'Manual Installation' instructions on the
+To install LKB-FOS, download the binary archive (link above) and follow
+the 'Manual Installation' instructions on the
 [LkbInstallation](LkbInstallation) page. You should unpack the files
 inside your directory $DELPHINHOME, which will create a new directory
 $DELPHINHOME/lkb\_fos. Note that on macOS, for the environment variable
@@ -27,25 +28,31 @@ double clicking, you should set this variable in your \~/.bash\_profile
 file, not in \~/.bashrc. If you use the precompiled binary version of
 LKB-FOS, you do not need to install SBCL, McCLIM or SLIME.
 
+In order to use [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+functionality (only on Linux at present), the environment variable
+LD\_LIBRARY\_PATH must include the LKB-FOS shared library directory
+$DELPHINHOME/lkb\_fos/lib/linux.x86.64, and libtermcap.so.2 also needs
+to be available. The following Unix commands should accomplish this (the
+first only needs to be done once; the second can go in your
+\~/.bash\_profile file).
+
+    ln -s <your system shared library directory>/libncurses.so.5.9 $DELPHINHOME/lkb_fos/lib/linux.x86.64/libtermcap.so.2
+    export LD_LIBRARY_PATH=$DELPHINHOME/lkb_fos/lib/linux.x86.64:$LD_LIBRARY_PATH
+
 On macOS, LKB-FOS requires the open source application *XQuartz*. If you
 don't already have *XQuartz*, download it from <https://www.xquartz.org>
 and install it. The LKB-FOS binary for macOS is lkb.darwin\_x86\_64. You
 can run this binary by typing its name in the *Terminal* application or
-in an *xterm* hosted by *XQuartz*. To start the LKB without going
-through the Unix command line, just double click the LKB.app
-application. *Aquamacs* <http://aquamacs.org> works well for running
-LKB-FOS as a process inside *emacs*.
+in an *xterm* hosted by *XQuartz*. Alternatively, to start the LKB
+without going through the Unix command line, you can just double click
+the LKB.app application -- but see the 'Problems' section below.
+*Aquamacs* <http://aquamacs.org> works well for running LKB-FOS as a
+process inside *emacs*.
 
 On Linux, LKB-FOS requires the Unix application *xclip*, which is not
 installed by default in all Linux distributions. In Ubuntu, to download
 and install it you can run the command sudo apt-get install xclip. The
 LKB-FOS binary for Linux is lkb.linux\_x86\_64.
-
-LKB-FOS supports the Linguistic User Interface (LUI): see the
-[LkbLui](LkbLui) pages for information on installing and using the LUI.
-Type (lui-initialize) and (lui-shutdown) to enable and disable it,
-respectively; alternatively set the environment variable LUI. The LUI
-executable is expected to be on the user's PATH.
 
 To run LKB-FOS inside *emacs*, put the following block of lines in the
 file \~/.emacs in your home directory.
@@ -81,7 +88,7 @@ Improved features include:
 
 Experienced LKB users might notice further refinements:
 
--   Responsive window resizing (file selector dialogs and parse tree
+-   Responsive window resizing (file selector dialogs and parse trees
     windows reformat their contents when they are resized).
 
 -   More informative window titles, able to display any Unicode
@@ -104,11 +111,21 @@ Experienced LKB users might notice further refinements:
 
 -   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
 
-LKB-FOS contains all functionality of the classic version of the LKB,
-including [\[incr tsdb()\]](http://www.delph-in.net/itsdb). To open the
-'podium' window, execute the Lisp expression (tsdb:tsdb :podium). Refer
-to the README file for a detailed, up-to-date list of bug fixes and new
-features.
+-   Adds a handy command 'Evaluate lisp expression...' to the Lkb Top
+    Advanced menu.
+
+LKB-FOS supports the Linguistic User Interface (LUI): see the
+[LkbLui](LkbLui) pages for information on installing and using the LUI.
+Execute the Lisp expressions (lui-initialize) and (lui-shutdown) to
+enable and disable it, respectively; alternatively set the environment
+variable LUI. The LUI executable is expected to be on the user's PATH.
+
+On Linux, LKB-FOS includes [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb). To open the 'podium' window,
+execute the Lisp expression (tsdb:tsdb :podium).
+
+Refer to the README file for a detailed, up-to-date list of bug fixes
+and new features.
 
 ### Practical Hints and Tips
 
