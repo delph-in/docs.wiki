@@ -1,0 +1,11 @@
+# Russian Questions Grammar
+
+The grammar started as a development grammar for the [Grammar
+Matrix](MatrixTop) constituent questions library. It covers simple and
+embedded intransitive and transitive clauses, both propositional and
+interrogative (both polar and constituent). It has a minimal lexicon at
+this point. The [test
+suite](https://students.washington.edu/olzama/rus.txt) consists of 286
+sentences.
+
+[download](https://students.washington.edu/olzama/rqg.zip)
