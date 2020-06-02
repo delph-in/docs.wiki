@@ -5,7 +5,11 @@ Matrix](MatrixTop) constituent questions library. It covers simple and
 embedded intransitive and transitive clauses, both propositional and
 interrogative (both polar and constituent). It has a minimal lexicon at
 this point. The [test
-suite](https://students.washington.edu/olzama/rus.txt) consists of 286
-sentences.
+suite](https://students.washington.edu/olzama/rus.txt) is in Cyrillic
+font and consists of 286 sentences.
 
 [download](https://students.washington.edu/olzama/rqg.zip)
+
+Citation: Zamaraeva, Olga. A cross-linguistic account of constituent
+questions for a grammar endineering resource. Froth. Doctoral
+dissertation. University of Washington.
