@@ -6,7 +6,9 @@ embedded intransitive and transitive clauses, both propositional and
 interrogative (both polar and constituent). It has a minimal lexicon at
 this point. The [test
 suite](https://students.washington.edu/olzama/rus.txt) is in Cyrillic
-font and consists of 286 sentences.
+font and consists of 294 sentences. A version which also covers
+ditransitive clauses exists (please contact
+[OlgaZamaraeva](OlgaZamaraeva)).
 
 [download](https://students.washington.edu/olzama/rqg.zip)
 
