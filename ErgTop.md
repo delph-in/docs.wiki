@@ -42,6 +42,9 @@ interface to it for parsing or generation:
 -   [The Redwoods Treebank](RedwoodsTop) Many sentences parsed with the
     ERG.
 
+-   ERG is released under the [MIT
+    license](http://svn.delph-in.net/erg/trunk/LICENSE)
+
 # Sample Applications
 
 With high parsing accuracy with rich semantic representations, English
