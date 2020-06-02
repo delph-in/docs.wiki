@@ -33,6 +33,7 @@ generating metadata.
 |                                                                          | Georgian                                               | [IrinaBorisova](/IrinaBorisova)              |
 |                                                                          | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)                 |
 | [Vietnamese Resource Grammar Obviously (VIRGO)](/GrammarCatalogue#VIRGO) | Vietnamese                                             | [TuanAnhLe](TuanAnhLe)                       |
+| [RQG](/GrammarCatalogue#RQG)                                             | Russian                                                | [OlgaZamaraeva](OlgaZamaraeva)               |
 
 ## English Resource Grammar (ERG)
 
@@ -204,6 +205,28 @@ generating metadata.
 | grammar type                 | medium-sized linguistic grammar               |
 | required external components | MYSTEM                                        |
 | associated resources         | [SynTagRus](/SynTagRus)                       |
+
+## Russian Questions Grammar
+
+|                              |                                                          |
+|------------------------------|----------------------------------------------------------|
+| maintainer                   | Olga Zamaraeva                                           |
+| contributors                 |                                                          |
+| latest release               | 20200601                                                 |
+| website                      | <https://students.washington.edu/olzama/rqg.zip/>        |
+| vcs                          |                                                          |
+| demo                         |                                                          |
+| documentation                | [RussianQuestionsGrammarTop](RussianQuestionsGrammarTop) |
+| canonical citation           | Zamaraeva (forth.)                                       |
+| license                      | LGPL-LR                                                  |
+| grammar type                 | Matrix-based experimental linguistic grammar             |
+| required external components |                                                          |
+| associated resources         |                                                          |
+| lexical items                | 60                                                       |
+| lexical rules                | 66                                                       |
+| grammar rules                | 39                                                       |
+| features                     | 162                                                      |
+| types (with glb)             | 1732                                                     |
 
 ## Mandarin Grammar Online
 
