@@ -1,8 +1,7 @@
 # The Matrix MRS Test Suite
 
 The MatrixMrsTestSuite is a short but representative set of sentences
-designed to show some of the MRS phenomena. Data was originated from
-<https://w3.ual.es/~nperdu/hpsuite.htm>. The test suite is under the
+designed to show some of the MRS phenomena. The test suite is under the
 same license as the grammar it came from, which is **MIT**.
 
 The original set of 107 sentences are in
