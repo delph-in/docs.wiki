@@ -39,6 +39,8 @@ tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
 -   [Indonesian](MatrixMrsTestSuiteIndonesian)
 
+See also [MatrixMrsTestSuiteTatoeba](MatrixMrsTestSuiteTatoeba).
+
 ## Multilingual Test Suite
 
 |        |                                                     |             |     |
