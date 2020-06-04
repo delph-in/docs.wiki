@@ -91,14 +91,42 @@ other code, and humans to more easily read and write choices files. This
 would also reduce the amount of code in the grammar matrix repo, making
 development easier.
 
+#### Serialization Language
+
 Several candidates were considered for the serialization format: JSON,
 YAML, StrictYAML, and TOML.
 
--   JSON: generally considered hard to read, hard to edit, and hard to
-    create.
--   YAML:
--   StrictYAML:
--   TOML:
+-   [JSON](https://www.json.org/json-en.html): generally considered hard
+    to read, hard to edit, and hard to create.
+
+-   [YAML](https://yaml.org): YAML has several things going for it
+    (widely used, easy to read and write, Python-inspired), however, it
+    also has many problems. It has a lot of unnecessary features (code
+    execution, multi-documents, lists as keys, etc.), problems with
+    ambiguity and typing, and has readability problems with large,
+    highly nested documents.
+
+-   [StrictYAML](https://github.com/crdoconnor/strictyaml): StrictYAML
+    is a subset of YAML that removes many features (e.g. code execution)
+    and fixes many typing and ambiguity problems. However, it is
+    currently only implemented in Python and still has readability
+    problems with large, highly nested documents.
+
+-   [TOML](https://github.com/toml-lang/toml): TOML is a configuration
+    language that represents maps and arrays, has fairly readable
+    syntax, has implementations in many languages
+    ([Python](https://github.com/sdispater/tomlkit),
+    [JavaScript](https://www.npmjs.com/package/@iarna/toml/v/toml-1.0.0-rc.1),
+    etc.) and actually uses some of the same syntax as the existing
+    choices file format (e.g. nested dictionaries via dot notation).
+
+We are recommending TOML in large part due to the lack of problems
+compared to YAML and its readability over JSON.
+
+#### Serialization Specifics
+
+On top of the language, there are decisions about how choices are
+organized into the choices file.
 
 ### Choices Schema
 
