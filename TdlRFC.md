@@ -475,6 +475,26 @@ on the 'developers' mailing list)
 2\. Are instances distinguishable from types? Are they (other other
 entities) restricted to having exactly one supertype?
 
+3\. Can we use 'status' to identify roots and labels (parsenodes)?
+Something like
+
+    ;;
+    ;; parse-tree labels (instances)
+    ;;
+
+    :begin :instance :status label.
+    :include "parse-nodes".
+    :end :instance.
+
+    ;;
+    ;; start symbols of the grammar (instances)
+    ;;
+
+    :begin :instance. :status root.
+    :include "roots".
+    :include "educ/roots-educ".
+    :end :instance.
+
 ## Discussions
 
 -   [ParisDefeasibleConstraints](ParisDefeasibleConstraints)
