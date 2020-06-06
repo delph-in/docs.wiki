@@ -150,3 +150,13 @@ If so, try changing the following line in the Makefile:
 to this:
 
     POST_LIBS=-Wl,-Bdynamic -lutil
+    \
+
+# Installing from Package Managers
+
+## Homebrew on macOS
+
+ACE can be installed via [Homebrew](https://brew.sh) on macOS using the
+following command:
+
+    brew install delphin/delphin/ace
