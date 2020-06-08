@@ -82,3 +82,5 @@ open questions:
     with ERG, would like to fix that) \[Emily\]
 -   SIG/discussion: file formats for grammar specifications (aka choices
     files) \[Emily\]
+-   discussion: modernizing the DELPH-IN collaboration infrastructure
+    \[oe\]
