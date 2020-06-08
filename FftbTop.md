@@ -29,6 +29,10 @@ Contents
     3.  [FFTB on remote machine](#FFTB_on_remote_machine)
 3.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Error Messages](#Error_Messages)
+        1.  [404 no stored forest found for this
+            item](#A404_no_stored_forest_found_for_this_item)
+        2.  [500 unable to read TSDB home
+            directory](#A500_unable_to_read_TSDB_home_directory)
     2.  [Span](#Span)
     3.  [LOGNAME](#LOGNAME)
 
@@ -250,6 +254,8 @@ without --browser.
 
 ## Error Messages
 
+### 404 no stored forest found for this item
+
 FFTB shows **404 no stored forest found for this item** for multiple
 reasons:
 
@@ -263,6 +269,10 @@ reasons:
 
 On the terminal-side, FFTB will say something
 like:  found a stored forest, but couldn't use it.-&gt; no usable stored forest
+
+### 500 unable to read TSDB home directory
+
+The directory should be +wrx.
 
 ## Span
 
