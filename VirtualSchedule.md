@@ -61,3 +61,15 @@ invite nominations for:
 open questions:
 
 -   after-plenary drinks?
+
+# Programme Input
+
+-   UW site update
+-   Short proxy presentation of Kristen Howell's dissertation (completed
+    June 2020; presenter: Emily)
+-   SIG: data statement for Redwoods / any other treebanks people are
+    interested in doing this for
+-   SIG/discussion: semantics of coordination (Matrix is out of sync
+    with ERG, would like to fix that)
+-   SIG/discussion: file formats for grammar specifications (aka choices
+    files)
