@@ -64,12 +64,21 @@ open questions:
 
 # Programme Input
 
--   UW site update
+-   A short presentation on using append lists to model question
+    fronting in Russian by Olga and Guy (to appear in this year HPSG
+    proceedings)
+-   A long presentation on the current state of the constituent
+    questions library in the Grammar Matrix \[Olga\]
+-   A discussion (SIG?) on issues arising with using lexical threading
+    and append lists \[Olga\]
+-   A discussion (SIG?) on HPSG parsing (what are the future
+    directions?) \[Olga\]
+-   UW site update \[Emily\]
 -   Short proxy presentation of Kristen Howell's dissertation (completed
     June 2020; presenter: Emily)
 -   SIG: data statement for Redwoods / any other treebanks people are
-    interested in doing this for
+    interested in doing this for \[Emily\]
 -   SIG/discussion: semantics of coordination (Matrix is out of sync
-    with ERG, would like to fix that)
+    with ERG, would like to fix that) \[Emily\]
 -   SIG/discussion: file formats for grammar specifications (aka choices
-    files)
+    files) \[Emily\]
