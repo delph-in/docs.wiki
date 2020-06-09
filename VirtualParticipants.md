@@ -163,7 +163,7 @@ but please leave UTC as the first entry):
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) (Monday-Friday, 0:00-15:00 UTC)
 
 -   [LonnyStrunk](/LonnyStrunk)
 
