@@ -193,7 +193,8 @@ but please leave UTC as the first entry):
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva)
+-   [OlgaZamaraeva](OlgaZamaraeva) (Mon-Fri 15:00-02:00 UTC; 13:00-5:00
+    if need be)
 
 -   [ClaudeZhang](/ClaudeZhang)
 
