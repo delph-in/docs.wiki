@@ -118,7 +118,8 @@ but please leave UTC as the first entry):
 
 -   [MontserratMarimon](/MontserratMarimon)
 
--   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor) (Monday-Friday,
+    13:00-3:00 UTC)
 
 -   [NuritMelnik](NuritMelnik)
 
