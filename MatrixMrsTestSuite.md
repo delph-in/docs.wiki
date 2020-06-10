@@ -19,7 +19,7 @@ tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
 -   [French](MatrixMrsTestSuiteFr)
 
--   [MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
+-   [Spanish](/MatrixMrsTestSuiteEs)
 
 -   [German](MatrixMrsTestSuiteDe)
 
