@@ -56,4 +56,4 @@ of the MRS sentences)
 
 5.  users can edit a sentence. See
     <https://tatoeba.org/eng/sentences/show/2638181> that was edited to
-    Abrams bet Browne a cigarette that it had rained..
+    'Abrams bet Browne a cigarette that it had rained.'
