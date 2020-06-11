@@ -192,7 +192,8 @@ but please leave UTC as the first entry):
 
 -   [PingXue](/PingXue)
 
--   [JustinChunleiYang](JustinChunleiYang)
+-   [JustinChunleiYang](JustinChunleiYang) (Tuesday, Thursday, Friday,
+    0:00-15:00 UTC)
 
 -   [OlgaZamaraeva](OlgaZamaraeva) (Mon-Fri 15:00-02:00 UTC; 13:00-5:00
     if need be)
