@@ -159,7 +159,8 @@ your regrets
 
 -   [JoannaSio](/JoannaSio)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (All dates on-site, if the local event
+    is still being held?)
 
 -   [SanghounSong](SanghounSong) (Unfortunately not in-person, but I
     would like to participate online.)
