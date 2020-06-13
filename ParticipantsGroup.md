@@ -68,6 +68,8 @@ asterisk), so as to not interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
+-   [CarlosGómez](/CarlosG%C3%B3mez)
+
 -   [BrandonGraves](/BrandonGraves)
 
 -   [MichaelHaeger](/MichaelHaeger)
