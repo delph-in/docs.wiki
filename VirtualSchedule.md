@@ -34,8 +34,9 @@ days two-five:
 -   11:30-13:20 (convenient for europe and asia)
 -   17:30-19:30 (convenient for the americas and europe)
 
-closed [ParticipantsGroup](ParticipantsGroup)-only page, with zoom
-link(s), videos, and gate into the virtual town
+temporarily close this page to
+[ParticipantsGroup](ParticipantsGroup)-only, with zoom link(s), videos,
+and gate into the virtual town
 
 invite nominations for:
 
