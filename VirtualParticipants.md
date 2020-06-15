@@ -50,7 +50,8 @@ but please leave UTC as the first entry):
 
 -   [BrunoCuconato](/BrunoCuconato)
 
--   [ChrisCurtis](ChrisCurtis)
+-   [ChrisCurtis](ChrisCurtis) (Monday-Friday, variable but
+    \~11:00-23:00 UTC with punctures)
 
 -   [PaulaCzarnowska](/PaulaCzarnowska)
 
