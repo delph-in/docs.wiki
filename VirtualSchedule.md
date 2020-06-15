@@ -110,7 +110,8 @@ open questions:
 
 -   Sussex site update \[john\]
 
--   LKB-FOS: Recent improvements and future plans \[john\]
+-   LKB-FOS: Recent improvements and future plans \[10-minute
+    pre-recorded, plus 10-20 minutes of Q&A john\]
 
 -   Updates from MRP (Meaning Representation Parsing) Shared Tasks
     \[short, oe\]
