@@ -71,21 +71,45 @@ open questions:
 -   A short presentation on using append lists to model question
     fronting in Russian by Olga and Guy (to appear in this year HPSG
     proceedings)
+
 -   A long presentation on the current state of the constituent
     questions library in the Grammar Matrix \[Olga\]
+
 -   A discussion (SIG?) on issues arising with using lexical threading
-    and append lists \[Olga\]
+    and append lists \[Olga & Guy\]
+    <https://delphinqa.ling.washington.edu/t/an-unforeseen-conflict-lexical-threading-adjuncts-coordination-and-append-lists/438/8>
+
 -   A discussion (SIG?) on HPSG parsing (what are the future
     directions?) \[Olga\]
+
 -   UW site update \[Emily\]
+
 -   Short proxy presentation of Kristen Howell's dissertation (completed
     June 2020; presenter: Emily)
+
 -   SIG: data statement for Redwoods / any other treebanks people are
     interested in doing this for \[Emily\]
+
 -   SIG/discussion: semantics of coordination (Matrix is out of sync
     with ERG, would like to fix that) \[Emily\]
+
 -   SIG/discussion: file formats for grammar specifications (aka choices
     files) \[Emily\]
+
 -   discussion: modernizing the DELPH-IN collaboration infrastructure
     \[oe\]
+
 -   Cambridge site update \[Ann or Guy\]
+
+-   An update of my own work on Functional Distributional Semantics -
+    probably a long presentation? \[Guy\]
+
+-   DMRS algebra - probably a long presentation? I'm imagining this as a
+    follow-up to the draft DMRS algebra that Ann presented a couple of
+    years ago. \[Guy\]
+
+-   Sussex site update \[john\]
+
+-   LKB-FOS: Recent improvements and future plans \[john\]
+
+-   Updates from Meaning Representation Shared Task \[short, oe\]
