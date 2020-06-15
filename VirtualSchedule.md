@@ -112,4 +112,5 @@ open questions:
 
 -   LKB-FOS: Recent improvements and future plans \[john\]
 
--   Updates from Meaning Representation Shared Task \[short, oe\]
+-   Updates from MRP (Meaning Representation Parsing) Shared Tasks
+    \[short, oe\]
