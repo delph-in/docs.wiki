@@ -14,6 +14,8 @@ asterisk), so as to not interfere with access control.
 
 -   [TimBaldwin](TimBaldwin)
 
+-   [EmmaBateman](EmmaBateman)
+
 -   [DorotheeBeermann](/DorotheeBeermann)
 
 -   [NuriaBel](/NuriaBel)
