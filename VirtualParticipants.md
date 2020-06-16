@@ -55,7 +55,7 @@ but please leave UTC as the first entry):
 -   [ChrisCurtis](ChrisCurtis) (Monday-Friday, variable but
     \~11:00-23:00 UTC, with punctures)
 
--   [PaulaCzarnowska](/PaulaCzarnowska)
+-   [PaulaCzarnowska](/PaulaCzarnowska) (Monday-Friday, 08:00-22:00 UTC)
 
 -   [LaurieDermer](/LaurieDermer)
 
