@@ -19,6 +19,8 @@ but please leave UTC as the first entry):
 
 -   [TimBaldwin](TimBaldwin)
 
+-   [EmmaBateman](EmmaBateman)
+
 -   [DorotheeBeermann](/DorotheeBeermann)
 
 -   [NuriaBel](/NuriaBel)
