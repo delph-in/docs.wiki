@@ -129,9 +129,11 @@ open questions:
 -   Lexical v. morphosyntactic cues to dependencies \[short, Paula\]
 
 -   Tutorial request: HPSG beyond SWB 2003 (SLASH, lexical threading,
-    token mapping...) \[Alexandre\]
+    token mapping...) \[Alexandre\] \[Volunteer: Olga, for SLASH &
+    lexical threading\]
 
--   Tutorial request: The Grammar Matrix \[Alexandre\]
+-   Tutorial request: The Grammar Matrix \[Alexandre\] \[Volunteer:
+    Olga\]
 
 -   Discussion: MWE and NE handling in DELPH-IN \[Alexandre\]
 
