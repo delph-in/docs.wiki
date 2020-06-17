@@ -130,10 +130,10 @@ open questions:
 
 -   Tutorial request: HPSG beyond SWB 2003 (SLASH, lexical threading,
     token mapping...) \[Alexandre\] \[Volunteer: Olga, for SLASH &
-    lexical threading\]
+    lexical threading; co-leader requested\]
 
 -   Tutorial request: The Grammar Matrix \[Alexandre\] \[Volunteer:
-    Olga\]
+    Olga; co-leader requested\]
 
 -   Discussion: MWE and NE handling in DELPH-IN \[Alexandre\]
 
