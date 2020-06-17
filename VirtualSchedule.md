@@ -168,3 +168,12 @@ open questions:
     \[Francis\]
 
 -   Woodley update \[short, Woodley\]
+
+-   [PyDelphin](PyDelphin) updates \[short, Mike\]
+
+-   Tutorial offer: Using [PyDelphin](PyDelphin) and related tools (open
+    to requests; e.g., building web demos, processing test suites,
+    preprocessing data for machine learning, etc.). \[Mike\]
+
+-   SIG: Grammar Matrix maintenance (Git, closing old issues, removing
+    dead code, etc.) \[Mike\]
