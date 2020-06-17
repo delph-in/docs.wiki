@@ -141,3 +141,8 @@ open questions:
     maintenance \[Alexandre\]
 
 -   Tutorial request: Treebanking with ERG & FFTB \[Alexandre\]
+
+-   Korea University site update \[Sanghoun\]
+
+-   Dependency aids natural language generation: Cases from English and
+    Japanese \[short, Gyu-min\]
