@@ -94,7 +94,7 @@ open questions:
     with ERG, would like to fix that) \[Emily\]
 
 -   SIG/discussion: file formats for grammar specifications (aka choices
-    files) \[Emily\]
+    files) \[Chris\]
 
 -   discussion: modernizing the DELPH-IN collaboration infrastructure
     \[oe\]
@@ -115,3 +115,13 @@ open questions:
 
 -   Updates from MRP (Meaning Representation Parsing) Shared Tasks
     \[short, oe\]
+
+-   Stanford site update \[Dan\]
+
+-   The upcoming 2020 release of the ERG \[short, Dan\]
+
+-   Analyzing an English learner corpus and system responses: a
+    half-million sentence/response pairs by Mandarin speakers using the
+    ERG with mal-rules \[long, Dan\]
+
+-   Building a treebank including mal-rules \[short, Dan w/NTU\]
