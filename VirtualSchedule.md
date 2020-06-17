@@ -146,3 +146,23 @@ open questions:
 
 -   Dependency aids natural language generation: Cases from English and
     Japanese \[short, Gyu-min\]
+
+-   NTU site update \[Francis\]
+
+-   Tutorial offer: ltdb \[Francis\]
+
+-   ltdb \[short, Francis\]
+
+-   ntucle \[long, Francis and Luis\]
+
+-   itell \[long, Luis\]
+
+-   HPSG for Spanish \[long, Chow Siew Yong\]
+
+-   SIG: shared config for LKB, ace and more \[Francis, Mike\]
+
+-   SIG: using grammars as components (morphological analyser,
+    lemmatizer etc) \[Francis\]
+
+-   Tutorial request: new (and revived) features in the LKB FOS
+    \[Francis\]
