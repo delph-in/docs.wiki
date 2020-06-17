@@ -125,3 +125,17 @@ open questions:
     ERG with mal-rules \[long, Dan\]
 
 -   Building a treebank including mal-rules \[short, Dan w/NTU\]
+
+-   Lexical v. morphosyntactic cues to dependencies \[short, Paula\]
+
+-   Tutorial request: HPSG beyond SWB 2003 (SLASH, lexical threading,
+    token mapping...) \[Alexandre\]
+
+-   Tutorial request: The Grammar Matrix \[Alexandre\]
+
+-   Discussion: MWE and NE handling in DELPH-IN \[Alexandre\]
+
+-   Discussion/tutorial request: FFTB & how to contribute to its
+    maintenance \[Alexandre\]
+
+-   Tutorial request: Treebanking with ERG & FFTB \[Alexandre\]
