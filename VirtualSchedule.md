@@ -142,6 +142,7 @@ open questions:
     maintenance \[Alexandre\]
 
 -   Tutorial request: Treebanking with ERG & FFTB \[Alexandre\]
+    \[Woodley\]
 
 -   Korea University site update \[Sanghoun\]
 
