@@ -21,7 +21,7 @@ ways to get there from the Seattle, WA and Vancouver, Canada airports
 # Program
 
 The program schedule for the Summit will appear in due course on the
-[BellinghamSchedule](/BellinghamSchedule) page.
+[VirtualSchedule](VirtualSchedule) page.
 
 # How to Get to Bellingham
 
