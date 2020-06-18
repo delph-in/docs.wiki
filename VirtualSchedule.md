@@ -159,7 +159,8 @@ open questions:
 
 -   itell \[long, Luis\]
 
--   HPSG for Spanish \[long, Chow Siew Yong\]
+-   HPSG for Singlish (Colloquial Singapore English) \[long, Chow Siew
+    Yong\]
 
 -   SIG: shared config for LKB, ace and more \[Francis, Mike\]
 
