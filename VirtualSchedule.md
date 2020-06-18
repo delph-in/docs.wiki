@@ -125,7 +125,8 @@ open questions:
     half-million sentence/response pairs by Mandarin speakers using the
     ERG with mal-rules \[long, Dan\]
 
--   Building a treebank including mal-rules \[short, Dan w/NTU\]
+-   Building a treebank including mal-rules \[short, Dan w/NTU\] =
+    ntucle \[long, Francis and Luis\]
 
 -   Lexical v. morphosyntactic cues to dependencies \[short, Paula\]
 
@@ -154,8 +155,6 @@ open questions:
 -   Tutorial offer: ltdb \[Francis\]
 
 -   ltdb \[short, Francis\]
-
--   ntucle \[long, Francis and Luis\]
 
 -   itell \[long, Luis\]
 
