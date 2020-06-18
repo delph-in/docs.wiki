@@ -88,7 +88,7 @@ open questions:
     June 2020; presenter: Emily)
 
 -   SIG: data statement for Redwoods / any other treebanks people are
-    interested in doing this for \[Emily\]
+    interested in doing this for \[Emily, Angie\]
 
 -   SIG/discussion: semantics of coordination (Matrix is out of sync
     with ERG, would like to fix that) \[Emily\]
