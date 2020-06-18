@@ -111,7 +111,8 @@ open questions:
 -   Sussex site update \[john\]
 
 -   LKB-FOS: Recent improvements and future plans \[10-minute
-    pre-recorded, plus 10-20 minutes of Q&A john\]
+    pre-recorded, plus 10-20 minutes of Q&A john\] -- perhaps just 10 in
+    light of tutorial
 
 -   Updates from MRP (Meaning Representation Parsing) Shared Tasks
     \[short, oe\]
@@ -165,7 +166,7 @@ open questions:
     lemmatizer etc) \[Francis\]
 
 -   Tutorial request: new (and revived) features in the LKB FOS
-    \[Francis\]
+    \[Francis\] \[Volunteer: John\]
 
 -   Woodley update \[short, Woodley\]
 
