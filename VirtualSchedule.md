@@ -181,3 +181,5 @@ open questions:
     dead code, etc.) \[Mike\]
 
 -   Neural Span-based \*MRS Parsing \[short, Jan\]
+
+-   Site report: NTNU \[Lars, asynchronous\]
