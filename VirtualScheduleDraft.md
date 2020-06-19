@@ -5,10 +5,9 @@
 -   Plenary and SIGs will take place in this Zoom meeting room \[Link
     TBD\]
 
--   Social space via [VirtualTown](/VirtualTown) here:
+-   Social space via [VirtualTown](/VirtualTown) here (password:
+    slowandsteady):
     <https://theonline.town/D4n5TyNM32iwZw96/DELPH-IN%20town>
-
-password: slowandsteady
 
 ## All times UTC
 
