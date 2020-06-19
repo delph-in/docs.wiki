@@ -74,6 +74,10 @@ DELPH-IN systems and think might be worth sharing, list it here.
         only a part of the linguistic information encoded in the
         fully-fledged hpsg grammatical representation.
 
+-   [DELPH-IN VIZ](https://github.com/delph-in/delphin-viz)
+    ([NedLetcher](NedLetcher)) Nice interface for online access to the
+    grammar [Demo](http://delph-in.github.io/delphin-viz/demo/).
+
 ## Libraries
 
 -   [PyDelphin](https://github.com/goodmami/pydelphin)
