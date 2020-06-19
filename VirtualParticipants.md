@@ -79,6 +79,8 @@ but please leave UTC as the first entry):
 
 -   [CarlosGómez](/CarlosG%C3%B3mez)
 
+-   [JonasGroschwitz](/JonasGroschwitz)
+
 -   [MichaelHaeger](/MichaelHaeger)
 
 -   [DagHaug](/DagHaug)
@@ -122,6 +124,8 @@ but please leave UTC as the first entry):
 -   Gyu-minLee
 
 -   [NedLetcher](NedLetcher)
+
+-   [MatthiasLindemann](/MatthiasLindemann)
 
 -   [MontserratMarimon](/MontserratMarimon)
 
