@@ -166,6 +166,8 @@ asterisk), so as to not interfere with access control.
 
 -   [SanghounSong](SanghounSong)
 
+-   [ShaneSteinertThrelkeld](/ShaneSteinertThrelkeld)
+
 -   [LonnyStrunk](/LonnyStrunk)
 
 -   [WeiweiSun](WeiweiSun)
