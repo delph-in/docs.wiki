@@ -16,9 +16,9 @@ This is probably the closest thing we currently have to a general guide.
 
 And some guides to tools:
 
--   [Modern treebanking with the Full Forest Treebanker](FftbTop)
+-   [Modern Treebanking with the Full Forest Treebanker](FftbTop)
 
     -   [Lexical Type Database](https://github.com/fcbond/ltdb)
         descriptions of rules, lexical types and more can be found here
 
--   [Classic Treebanking with the fine system](ItsdbTreebanking)
+-   [Classic Treebanking with the Fine System](ItsdbTreebanking)
