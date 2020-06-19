@@ -74,6 +74,8 @@ asterisk), so as to not interfere with access control.
 
 -   [BrandonGraves](/BrandonGraves)
 
+-   [JonasGroschwitz](/JonasGroschwitz)
+
 -   [MichaelHaeger](/MichaelHaeger)
 
 -   [DagHaug](/DagHaug)
@@ -109,6 +111,8 @@ asterisk), so as to not interfere with access control.
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
 -   [AlexLascarides](AlexLascarides)
+
+-   [MatthiasLindemann](/MatthiasLindemann)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
 
