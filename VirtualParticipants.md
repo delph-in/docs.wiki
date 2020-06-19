@@ -173,6 +173,8 @@ but please leave UTC as the first entry):
 
 -   [SanghounSong](SanghounSong) (Monday-Friday, 0:00-15:00 UTC)
 
+-   [ShaneSteinertThrelkeld](/ShaneSteinertThrelkeld)
+
 -   [LonnyStrunk](/LonnyStrunk)
 
 -   [WeiweiSun](WeiweiSun)
