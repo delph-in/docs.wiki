@@ -8,6 +8,18 @@ and rules of the grammar with frequency information from the treebank.
 Currently, we have applied the LTDB to grammars and treebanks of
 Chinese, English, Japanese and Spanish.
 
+Contents
+
+1.  [Sample In Line Documentation](#Sample_In_Line_Documentation)
+    1.  [Examples](#Examples)
+    2.  [Names](#Names)
+2.  [Integration with FFTB and
+    delphin-viz](#Integration_with_FFTB_and_delphin-viz)
+3.  [Installation](#Installation)
+    1.  [Tool Support](#Tool_Support)
+4.  [References](#References)
+5.  [To Do](#To_Do)
+
 The minimal Linguistic Type Database offers the following:
 
 -   a web interface to types and rules in a DELPH-IN grammar, including
