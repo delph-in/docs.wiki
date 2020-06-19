@@ -179,3 +179,5 @@ open questions:
 
 -   SIG: Grammar Matrix maintenance (Git, closing old issues, removing
     dead code, etc.) \[Mike\]
+
+-   Neural Span-based \*MRS Parsing \[short, Jan\]
