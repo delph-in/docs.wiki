@@ -1,7 +1,6 @@
-The following is a list of people invited to the [2020
-Summit](BellinghamTop). Please indicate your planned participation by
-editing this file to indicate which dates you'll be attending or to send
-your regrets
+The following was intended as a list of people invited to the [2020
+Summit](BellinghamTop), but is now defunct. Please see
+[VirtualParticipants](VirtualParticipants) instead.
 
 -   [EliasAamodt](/EliasAamodt)
 
@@ -159,8 +158,7 @@ your regrets
 
 -   [JoannaSio](/JoannaSio)
 
--   [GlennSlayden](GlennSlayden) (All dates on-site, if the local event
-    is still being held?)
+-   [GlennSlayden](GlennSlayden)
 
 -   [SanghounSong](SanghounSong) (Unfortunately not in-person, but I
     would like to participate online.)
