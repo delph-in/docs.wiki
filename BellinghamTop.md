@@ -1,3 +1,9 @@
+# Update
+
+Unfortunately, due to COVID-19, the 2020 Summit will be virtual. See
+[VirtualSchedule](VirtualSchedule) for details. We hope to return to
+Bellingham some day soon!
+
 <img src="http://lingo.stanford.edu/danf/chrysalis.jpg" title="http://lingo.stanford.edu/danf/chrysalis.jpg" class="external_image" alt="http://lingo.stanford.edu/danf/chrysalis.jpg" />
 
 # Overview
