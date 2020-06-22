@@ -107,7 +107,8 @@ but please leave UTC as the first entry):
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [AlexanderKoller](AlexanderKoller) (Mon-Fri, 6:00-17:00 UTC)
+-   [AlexanderKoller](AlexanderKoller) (can only attend sporadically,
+    Mon-Fri, 6:00-17:00 UTC)
 
 -   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
