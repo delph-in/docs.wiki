@@ -62,3 +62,14 @@ across grammars, although it is an interesting research question.
     -   Exemplify in the matrix
     -   Document in the wiki
     -   Only support conventional directory structure in scripts
+
+## Version.l(i)sp structure
+
+Try to go for something like "Grammar Variant (date)", where date is
+YYYY-MM-DD
+
+-   e.g. "ERG mal (2020-10-16)"
+
+ERG will probably shorten to just YYYY for stable releases:
+
+-   e.g. "ERG mal (2020)"
