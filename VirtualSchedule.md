@@ -125,3 +125,5 @@ days two-five:
 
 -   SIG/discussion: file formats for grammar specifications (aka choices
     files) \[Chris\]
+
+-   SIG: educational applications \[Olga\]
