@@ -66,10 +66,13 @@
 |                            15:40-16:40                             |                                                         Discussion: Modernizing the DELPH-IN collaboration infrastructure ([StephanOepen](StephanOepen))                                                         |
 |                            16:40-17:00                             |                                                                                             Business meeting/closing                                                                                             |
 
-### Late submissions still to incorporate
+### Submissions still to incorporate
 
--   Clitic Climbing as Periphrasis (short, Berthold, Gabriel)
 -   French infinitival passives (long, Berthold, Gabriel)
+-   Site update: Paris
+-   SIG scheduling
+-   Fast compositional graph parsing with AM dependency trees (long,
+    Matthias)
 
 # SIGs: Tuesday to Friday, July 14-17
 
