@@ -53,8 +53,9 @@
 |                       **Thursday, 16 July**                        |                                                                                                                                                                                                                  |
 |           *14:00-15:20 Plenary Session 7 -- Chair: TBD*            |                                                                                                                                                                                                                  |
 |                            14:00-14:30                             |                           Short presentation: Building a treebank including mal-rules ([DanFlickinger](DanFlickinger),[FrancisBond](FrancisBond),[LuisMorgadoCosta](LuisMorgadoCosta))                           |
-|                            14:30-15:00                             | Long presentation: Analyzing an English learner corpus and system responses: a half-million sentence/response pairs by Mandarin speakers using the ERG with mal-rules ([DanFlickinger](DanFlickinger)) \[video\] |
-|                            15:00-15:30                             |                                                              Constituent questions in the Grammar Matrix ([OlgaZamaraeva](OlgaZamaraeva)) \[video\]                                                              |
+|                            14:20-14:40                             | Long presentation: Analyzing an English learner corpus and system responses: a half-million sentence/response pairs by Mandarin speakers using the ERG with mal-rules ([DanFlickinger](DanFlickinger)) \[video\] |
+|                            14:40-15:05                             |                                                    Long presentation: Constituent questions in the Grammar Matrix ([OlgaZamaraeva](OlgaZamaraeva)) \[video\]                                                     |
+|                            15:05-15:30                             |                                  Long presentation: French infinitival passives ([BertholdCrysmann](BertholdCrysmann), [GabrielAguilaMultner](/GabrielAguilaMultner)) \[video\]                                  |
 |                            15:30-15:40                             |                                                                                                    **Break**                                                                                                     |
 |          **15:40-17:00 Plenary Session 8 -- Chair: TBD**           |                                                                                                                                                                                                                  |
 |                            15:40-16:00                             |                                                          Short presentation: LKB-FOS: Recent improvements and future plans ([JohnCarroll](JohnCarroll))                                                          |
@@ -68,14 +69,6 @@
 |            15:40-17:00 Plenary Session 10 -- Chair: TBD            |                                                                                                                                                                                                                  |
 |                            15:40-16:40                             |                                                         Discussion: Modernizing the DELPH-IN collaboration infrastructure ([StephanOepen](StephanOepen))                                                         |
 |                            16:40-17:00                             |                                                                                             Business meeting/closing                                                                                             |
-
-### Submissions still to incorporate
-
--   French infinitival passives (long, Berthold, Gabriel)
--   Site update: Paris
--   SIG scheduling
--   Fast compositional graph parsing with AM dependency trees (long,
-    Matthias)
 
 # SIGs: Tuesday to Friday, July 14-17
 
