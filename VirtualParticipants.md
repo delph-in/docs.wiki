@@ -79,7 +79,8 @@ but please leave UTC as the first entry):
 
 -   [CarlosGómez](/CarlosG%C3%B3mez)
 
--   [JonasGroschwitz](/JonasGroschwitz)
+-   [JonasGroschwitz](/JonasGroschwitz) (Mon-Fri, available 7:00-17:00
+    UTC, but will mostly join only the plenary, i.e. 14-17)
 
 -   [MichaelHaeger](/MichaelHaeger)
 
