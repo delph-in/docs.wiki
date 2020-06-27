@@ -80,12 +80,12 @@ To add a new regression test:
 2.  You probably have a grammar corresponding to this new test which you
     created with the Grammar Matrix system. Take a note of the location
     of the choices file and the test\_sentences file, or put them
-    somewhere convenient, such as gmcs/regression\_tests/scratch/.
+    somewhere convenient, such as tests/regression/scratch/.
 3.  Run rtest.py with the --add command:
 
 <!-- -->
 
-    (py3env) [~/matrix/trunk] ./rtest.py --add gmcs/regression_tests/scratch/choices gmcs/regression_tests/scratch/test_sentences myNewTestName
+    (py3env) [~/matrix/trunk] ./rtest.py --add tests/regression/scratch/choices tests/regression/scratch/test_sentences myNewTestName
 
 ### Removing a regression test
 
@@ -108,8 +108,8 @@ running:
 If some of the tests fail, look in the corresponding log file. For
 example, you might see there:
 
-      Current profile: MyBranch/gmcs/regression_tests/home/current/testname
-      Gold profile: MyBranch/gmcs/regression_tests/home/gold/testname
+      Current profile: MyBranch/tests/regression/home/current/testname
+      Gold profile:    MyBranch/tests/regression/home/gold/testname
       1                                        <0,1,0>
       3                                        <0,1,0>
       5                                        <0,1,0>
@@ -128,8 +128,8 @@ for a test to pass, those columns should have zeros.
 
 To inspect, you can either use \[incr tsdb()\] or pydelphin, as below:
 
-         (py3env) [~/matrix/trunk] delphin select 'mrs where i-id = 11' gmcs/regression_tests/home/gold/testname/ | delphin convert --indent
-         (py3env) [~/matrix/trunk] delphin select 'mrs where i-id = 11' gmcs/regression_tests/home/current/testname/ | delphin convert --indent
+         (py3env) [~/matrix/trunk] delphin select 'mrs where i-id = 11' tests/regression/home/gold/testname/ | delphin convert --indent
+         (py3env) [~/matrix/trunk] delphin select 'mrs where i-id = 11' tests/regression/home/current/testname/ | delphin convert --indent
 
 That will nicely display the two MRS in your terminal (you may need to
 install delphin highlight plugin:
