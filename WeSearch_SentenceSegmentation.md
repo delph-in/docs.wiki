@@ -13,16 +13,29 @@ important for Lars Jørgen's thesis):
 # Examples of Difficult Cases
 
 -   Sentence-final abbreviation:
-
-*The group included Dr. J. M. Freeman and T. Boon Pickens Jr.*
-
--   Reported speech: *"This issue crosses party lines and crosses
-    philosophical lines!" said Rep. John Rowland (R., Conn.).*
-
--   Mid-sentence abbreivations followed by proper nouns:
+    -   *The group included Dr. J. M. Freeman and T. Boon Pickens Jr.*
+-   Mid-sentence abbreviations followed by proper nouns:
     -   *It was due Friday by 5 p.m. Saturday would be too late* ...
         compare to ... *She has an appointment at 5 p.m. Saturday to get
         her car fixed.*
+-   Reported speech:
+    -   *"This issue crosses party lines and crosses philosophical
+        lines!" said Rep. John Rowland (R., Conn.).*
+-   singles sentence quotes, multi-sentences quotes, nesting of quotes
+    and quotes crossing sentences boundaries and straight vs curly
+    symbols. Example in Portuguese:
+    -   *A política de estabilização teve uma “onda de liquidações de
+        empresas pequenas e médias. Seus efeitos negativos sobre a
+        produção real foram de tal monta que, em 1966, houve um
+        afrouxamento do combate à inflação.” Apesar dos efeitos
+        depressivos da política, o conjunto de reformas seria, segundo
+        Fabrício, importante para a retomada do crescimento econômico:
+        “As mudanças ocorridas nesse período podem ser vistas como a
+        gênese para a retomada. E como ponto de partida para o explosivo
+        crescimento pós-68.” Em avaliação feita posteriormente, Roberto
+        Campos considerou que o principal resultado do PAEG não esteve
+        “na realização de objetivos específicos, mas na importância do
+        esforço dedicado a reformas institucionais e à modernização”.*
 
 # Evaluation Methods
 
