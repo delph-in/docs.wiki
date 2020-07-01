@@ -1,5 +1,33 @@
 # Heuristics for efficient treebanking
 
+Contents
+
+1.  [Heuristics for efficient
+    treebanking](#Heuristics_for_efficient_treebanking)
+    1.  [Top-down](#Top-down)
+    2.  [Bottom-up](#Bottom-up)
+2.  [Technical choices](#Technical_choices)
+    1.  [Complex proper names](#Complex_proper_names)
+        1.  [Titles](#Titles)
+        2.  [Capitalized words in name](#Capitalized_words_in_name)
+        3.  [Profession modifier](#Profession_modifier)
+        4.  [Native names preferred when
+            available](#Native_names_preferred_when_available)
+    2.  [Proper names and punctuation](#Proper_names_and_punctuation)
+    3.  [PP attachment](#PP_attachment)
+    4.  [Temporal modifiers](#Temporal_modifiers)
+    5.  [Complex compound nouns](#Complex_compound_nouns)
+    6.  [Coordination](#Coordination)
+    7.  [Passive verb vs. adjective](#Passive_verb_vs._adjective)
+    8.  [Punctuation](#Punctuation)
+    9.  [Adverbs](#Adverbs)
+    10. [Measure phrases](#Measure_phrases)
+    11. [Quotations with explicit
+        attribution](#Quotations_with_explicit_attribution)
+    12. [Partitive NPs](#Partitive_NPs)
+    13. [Modification in noun phrases](#Modification_in_noun_phrases)
+3.  [Notes from Tomar meeting](#Notes_from_Tomar_meeting)
+
 ## Top-down
 
 -   Choose the construction that spans the whole sentence
@@ -99,9 +127,16 @@
 
 ## Coordination
 
+-   if you have a choice between *XP CCONJ XP*vs *X CCONJ X* choose the
+    XP (or S), that is, the highest constituent
+
+    -   e.g., for *cats and dogs*, prefer NP coordination over N
+        coordination with a bare NP rule on top
+
 -   Nominal phrases
     -   Choose N\_COORD\_TOP\_2, not N\_COORD\_TOP\_3 when given the
         choice
+
 -   Sentence-initial conjunction - treat as incomplete coordination of
     clauses
     -   \|But Abrams arrived early.\|
@@ -171,11 +206,6 @@
     -   any modifiers to the left
     -   \|important changes by the SEC\|
         -   First combine \|changes\| with \|by the SEC\| using NADJ\_RR
-
-## Coordinated Nominals
-
--   something like *cats and dogs*, prefer NP coordination over N
-    coordination with a bare NP rule on top.
 
 # Notes from Tomar meeting
 
