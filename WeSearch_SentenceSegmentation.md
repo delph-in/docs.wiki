@@ -21,9 +21,9 @@ important for Lars Jørgen's thesis):
 -   Reported speech:
     -   *"This issue crosses party lines and crosses philosophical
         lines!" said Rep. John Rowland (R., Conn.).*
--   singles sentence quotes, multi-sentences quotes, nesting of quotes
+-   Singles sentence quotes, multi-sentences quotes, nesting of quotes
     and quotes crossing sentences boundaries, straight vs curly symbols,
-    and period/comma inside/outside the quotation marks,. Example in
+    and period/comma inside/outside the quotation marks. Example in
     Portuguese:
     -   *A política de estabilização teve uma “onda de liquidações de
         empresas pequenas e médias. Seus efeitos negativos sobre a
