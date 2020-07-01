@@ -6,6 +6,7 @@ Contents
     treebanking](#Heuristics_for_efficient_treebanking)
     1.  [Top-down](#Top-down)
     2.  [Bottom-up](#Bottom-up)
+    3.  [Prefer Simpler](#Prefer_Simpler)
 2.  [Technical choices](#Technical_choices)
     1.  [Complex proper names](#Complex_proper_names)
         1.  [Titles](#Titles)
@@ -37,6 +38,12 @@ Contents
 ## Bottom-up
 
 -   Disambiguate lexical entries early, to reduce remaining ambiguity
+
+## Prefer Simpler
+
+-   in general prefer the simpler choice
+    -   e.g. for nominal *seating* prefer NP over intransitive V, rather
+        than NP over transitive V with an optional complement.
 
 # Technical choices
 
