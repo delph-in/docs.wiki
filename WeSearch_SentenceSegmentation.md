@@ -21,22 +21,21 @@ important for Lars Jørgen's thesis):
 -   Reported speech:
     -   *"This issue crosses party lines and crosses philosophical
         lines!" said Rep. John Rowland (R., Conn.).*
--   Singles sentence quotes, multi-sentences quotes, nesting of quotes
+-   Single sentence quotes, multi-sentences quotes, nesting of quotes
     and quotes crossing sentences boundaries, straight vs curly symbols,
     and period/comma inside/outside the quotation marks. Example in
     Portuguese:
     -   *A política de estabilização teve uma “onda de liquidações de
         empresas pequenas e médias. Seus efeitos negativos sobre a
-        produção real foram de tal monta que, em 1966, houve um
-        afrouxamento do combate à inflação.” Apesar dos efeitos
-        depressivos da política, o conjunto de reformas seria, segundo
-        Fabrício, importante para a retomada do crescimento econômico:
-        “As mudanças ocorridas nesse período podem ser vistas como a
-        gênese para a retomada. E como ponto de partida para o explosivo
-        crescimento pós-68.” Em avaliação feita posteriormente, Roberto
-        Campos considerou que o principal resultado do PAEG não esteve
-        “na realização de objetivos específicos, mas na importância do
-        esforço dedicado a reformas institucionais e à modernização”.*
+        produção foram de tal monta que houve um afrouxamento do combate
+        à inflação.” Apesar dos efeitos depressivos da política, o
+        conjunto de reformas seria, segundo Fabrício, importante para o
+        crescimento econômico: “As mudanças ocorridas nesse período
+        podem ser vistas como a gênese para a retomada. E como ponto de
+        partida para o explosivo crescimento pós-68.” Em avaliação feita
+        posteriormente, Roberto considerou que o principal resultado do
+        PAEG não esteve “na realização de objetivos específicos, mas na
+        importância do esforço dedicado a reformas”.*
 
 # Evaluation Methods
 
