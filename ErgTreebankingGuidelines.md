@@ -172,6 +172,11 @@
     -   \|important changes by the SEC\|
         -   First combine \|changes\| with \|by the SEC\| using NADJ\_RR
 
+## Coordinated Nominals
+
+-   something like *cats and dogs*, prefer NP coordination over N
+    coordination with a bare NP rule on top.
+
 # Notes from Tomar meeting
 
 1.  Where lexical ambiguity is hard to decide (e.g. even-deg vs
