@@ -78,6 +78,10 @@ DELPH-IN systems and think might be worth sharing, list it here.
     ([NedLetcher](NedLetcher)) Nice interface for online access to the
     grammar [Demo](http://delph-in.github.io/delphin-viz/demo/).
 
+-   [ReppTop](ReppTop) - a Regular Expression Pre-Processor, a
+    finite-state device used to prepare textual input for 'deep' parsing
+    (using DELPH-IN grammars)
+
 ## Libraries
 
 -   [PyDelphin](https://github.com/goodmami/pydelphin)
