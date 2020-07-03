@@ -78,10 +78,10 @@ To add a new regression test:
 1.  Come up with a meaningful name for the test, e.g.
     wh3-svo-sg-oblig-det for "wh-questions library, test number 3, a
     pseudolanguage which has SVO word order, obligatory single fronting,
-    and determiners". Adding an ordinal number to your test name can be
-    helpful for later debugging; it is easier to grab a profile/log by a
-    number than by a long name among other long names consisting of the
-    same parts (e.g. sov-aux-before-v vs svo-aux-before-v can be easily
+    and determiners". Adding a number to your test name can be helpful
+    for later debugging; it is easier to grab a profile/log by a number
+    than by a long name among other long names consisting of the same
+    parts (e.g. sov-aux-before-v vs svo-aux-before-v can be easily
     confused).
 2.  You probably have a grammar corresponding to this new test which you
     created with the Grammar Matrix system. Take a note of the location
