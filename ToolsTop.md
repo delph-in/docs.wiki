@@ -112,4 +112,5 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
 -   <https://github.com/own-pt/docker-delphin>
 
-    -   A docker installation of LOGON and ACE and its dependents.
+    -   A docker installation of LOGON and ACE and its dependents. Some
+        improvements over the initial [LkbMacintosh](LkbMacintosh).
