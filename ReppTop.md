@@ -450,5 +450,5 @@ bridging solutions.
 -   By Woodley, link at <http://sweaglesw.org/linguistics/ace/> to repp
     version 0.2.2.
 
--   As part of NLTK, see
-    <https://www.nltk.org/api/nltk.tokenize.html?highlight=repp#module-nltk.tokenize.repp>.
+-   As part of
+    [NLTK](https://www.nltk.org/api/nltk.tokenize.html#module-nltk.tokenize.repp)
