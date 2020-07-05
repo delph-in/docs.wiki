@@ -444,7 +444,11 @@ bridging solutions.
 
 # Implementations
 
-\- As part of <http://moin.delph-in.net/PyDelphinTop> library. See
-<https://pydelphin.readthedocs.io/en/latest/api/delphin.repp.html> - By
-Woodley, link at <http://sweaglesw.org/linguistics/ace/> to repp version
-0.2.2.
+-   As part of <http://moin.delph-in.net/PyDelphinTop> library. See
+    <https://pydelphin.readthedocs.io/en/latest/api/delphin.repp.html>
+
+-   By Woodley, link at <http://sweaglesw.org/linguistics/ace/> to repp
+    version 0.2.2.
+
+-   As part of NLTK, see
+    <https://www.nltk.org/api/nltk.tokenize.html?highlight=repp#module-nltk.tokenize.repp>.
