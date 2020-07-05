@@ -104,7 +104,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A [Ruby](http://www.ruby-lang.org) package for working with
         DELPH-IN data and tools
 
-== Others ==
+## Others
 
 -   <http://github.com/delph-in/homebrew-delphin>
 
