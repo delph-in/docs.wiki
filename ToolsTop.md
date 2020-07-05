@@ -103,3 +103,13 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   A [Ruby](http://www.ruby-lang.org) package for working with
         DELPH-IN data and tools
+
+== Others ==
+
+-   <http://github.com/delph-in/homebrew-delphin>
+
+    -   A homebrew distribution of ACE and its dependents.
+
+-   <https://github.com/own-pt/docker-delphin>
+
+    -   A docker installation of LOGON and ACE and its dependents.
