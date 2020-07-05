@@ -441,3 +441,10 @@ possible to obtain similar (or better) behavior regarding token-level
 processing, but at least in early 2009, chart mapping is only available
 in PET. Hence, in some cases it may be necessary to jointly define
 bridging solutions.
+
+# Implementations
+
+\- As part of <http://moin.delph-in.net/PyDelphinTop> library. See
+<https://pydelphin.readthedocs.io/en/latest/api/delphin.repp.html> - By
+Woodley, link at <http://sweaglesw.org/linguistics/ace/> to repp version
+0.2.2.
