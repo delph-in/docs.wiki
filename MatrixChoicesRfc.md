@@ -498,13 +498,13 @@ very helpful for schemas.
 The additional following conventions would be used:
 
 -   Typed lists are stored as single-item lists; empty and single-item
-    lists that are not typed lists are invalid; polymorphic lists are
-    invalid.
+    lists that are not typed lists are invalid; polymorphic lists should
+    either be invalid or interpreted as a literal list.
 
 -   Iterables are defined as single item arrays of tables.
 
 -   The {i} indexing syntax of matrixdef is not friendly with TOML and
-    can easily be replaced by \_i given that \_ was already a reserved
+    can easily be replaced by \_i given that \_ is already a reserved
     character in matrixdef files.
 
 -   References are stored as strings, and subsequently are typed in the
@@ -512,17 +512,17 @@ The additional following conventions would be used:
 
 -   Currently in matrixdef some fields are specified as checkboxes while
     others are specified as radio buttons, but both specify boolean
-    values. In the above example, radio button values are specified as
-    list literals, but checkboxes are specified as booleans. This is
-    probably fine, but we could also allow for boolean radio buttons if
-    that is the desired UI (as it is for the "inflecting" choice), leave
-    it underspecified in the schema, and validate both boolean radio
+    values. In the example, radio button values are specified as list
+    literals, but checkboxes are specified as booleans. This is probably
+    fine, but we could also allow for boolean radio buttons if that is
+    the desired UI (as it is for the "inflecting" choice), leave it
+    underspecified in the schema, and validate both boolean radio
     buttons and checkboxes in matrixdef.
 
 -   Sections are stored in the choices schema.
 
-For instance, the morphology choices as shown in the matrixdef format
-would be stored in the following schema:
+For instance, the morphology choices as shown in the Background section
+on the matrixdef format would be stored in the following schema:
 
     [morphology]
     [[morphology.noun-pc_i]]
