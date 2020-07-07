@@ -339,10 +339,15 @@ Some considered pros and cons of each approach:
 
 -   Lists
     -   Pros
-        -   No worry about key collision
+        -   No worry about indexing collision
+
         -   Storing unordered values as unindexed values seems
             reasonable
+
         -   Closely aligned with the existing format
+
+        -   Better one-to-one mapping of TOML syntax to matrixdef
+            syntax.
     -   Cons
         -   Inserting/deleting entries breaks references
         -   Sorting/changing order of lists is trivial, but will break
@@ -354,9 +359,11 @@ Some considered pros and cons of each approach:
         -   Indexed keys are similar to existing format
         -   Nested maps may be seen as a simpler/more consistent data
             structure
+        -   Arbitrary indexing may make for easier changes and reference
+            updates (e.g. noun5 could be programmatically replaced with
+            noun42)
     -   Cons
         -   Manually editing can cause key collisions
-        -   Indexing is arbitrary and hard to change
 
 As of June 2020, lists of references are stored as comma delimited
 strings. In TOML, they would be stored as lists.
