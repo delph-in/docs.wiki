@@ -8,9 +8,9 @@ standard serialization format, the introduction of a choices schema, and
 the decoupling of choices and questionnaire display (matrixdef). We
 propose using [TOML](https://github.com/toml-lang/toml) as an open
 source, non-proprietary, generally available data storage format. We
-propose providing a schema for choices files. These changes will make
-development easier and help enable connecting the Grammar Matrix to
-other projects, both as a component and a target.
+propose providing a schema for choices files and an associated API.
+These changes will make development easier and help enable connecting
+the Grammar Matrix to other projects, both as a component and a target.
 
 ## Introduction
 
@@ -277,9 +277,23 @@ compared to YAML and its readability over JSON.
 On top of the language, there are decisions about how choices are
 organized into the choices file:
 
-1.  Storing lists of choices
-2.  Nested choices
-3.  Choice references
+1.  Choice references
+2.  Lists of Choices
+3.  Nested Choices
+
+##### Choice references
+
+User input is often referenced in one choice from another. Currently,
+these references are not treated in a special manner. This serialization
+proposal does not make any changes to that, except when multiple
+references are present/available (see Lists of Choices).
+
+    # June 2020
+    noun-pc1_inputs=noun1
+
+    # TOML
+    [[morphology.noun-pc]]
+    inputs = "noun1"
 
 ##### Lists of Choices
 
@@ -298,6 +312,33 @@ BeginIter noun, which also contains the nested definition BeginIter stem
 leading to the object noun1\_stem1, which has two choices: orth and
 pred.
 
+In TOML, these would be represented without the explicit indexing. This
+improves editability and writability:
+
+    [[lexicon.noun]]
+    det = "imp"
+
+      [[lexicon.noun.stem]]
+      orth = "n1"
+      pred = "_n1_n_rel"
+
+    [[lexicon.noun]]
+    det = "imp"
+
+      [[lexicon.noun.stem]]
+      orth = "n2"
+      pred = "_n2_n_rel"
+
+As of June 2020, lists of references are stored as comma delimited
+strings. In TOML, they would be stored as lists.
+
+    # June 2020
+    noun-pc1_inputs=noun1,noun2
+
+    # TOML
+    [[morphology.noun-pc]]
+    inputs = ["noun1", "noun2"]
+
 ##### Nested choices
 
 As of writing, choices are nested using chained keys with \_ delimiters,
@@ -305,15 +346,257 @@ e.g. noun1\_stem1\_orth is the value for orth of the first stem of the
 first noun.
 
 In TOML, these nested choices would be explicitly nested as nested
-dictionaries/maps.
+dictionaries/maps, which uses a similar notation:
+
+    # June 2020
+    section=lexicon
+      noun1_det=imp
+        noun1_stem1_orth=n1
+        noun1_stem1_pred=_n1_n_rel
+
+    # TOML
+    [[lexicon.noun]]
+    det = "imp"
+
+      [[lexicon.noun.stem]]
+      orth = "n1"
+      pred = "_n1_n_rel"
 
 #### Serialized Example
 
+The following is an example TOML serialization of the example choices
+from the background section above, mostly programmatically generated
+using the existing gmcs.choices.ChoicesFile and
+\[tomlkit\](<https://github.com/sdispater/tomlkit>)
+
+    [morphology]
+    case-marking = "none"
+    has-aux = "no"
+    person = "none"
+
+    [[morphology.noun-pc]]
+    inputs = "noun1"
+    name = "num"
+    obligatory = "on"
+    order = "suffix"
+
+      [[morphology.noun-pc.lrt]]
+      name = "singular"
+        [[morphology.noun-pc.lrt.feat]]
+        name = "number"
+        value = "sg"
+
+        [[morphology.noun-pc.lrt.lri]]
+        inflecting = "no"
+
+      [[morphology.noun-pc.lrt]]
+      name = "plural"
+        [[morphology.noun-pc.lrt.feat]]
+        name = "number"
+        value = "pl"
+
+        [[morphology.noun-pc.lrt.lri]]
+        inflecting = "yes"
+        orth = "s"
+
+    [[morphology.verb-pc]]
+    inputs = "verb"
+    name = "pernum"
+    obligatory = "on"
+    order = "suffix"
+
+      [[morphology.verb-pc.lrt]]
+      name = "3sg"
+        [[morphology.verb-pc.lrt.feat]]
+        head = "subj"
+        name = "person"
+        value = "3rd"
+
+        [[morphology.verb-pc.lrt.feat]]
+        head = "subj"
+        name = "number"
+        value = "sg"
+
+        [[morphology.verb-pc.lrt.lri]]
+        inflecting = "yes"
+        orth = "s"
+
+      [[morphology.verb-pc.lrt]]
+      name = "pl"
+        [[morphology.verb-pc.lrt.feat]]
+        head = "subj"
+        name = "number"
+        value = "pl"
+
+        [[morphology.verb-pc.lrt.lri]]
+        inflecting = "no"
+
+      [[morphology.verb-pc.lrt]]
+      name = "non-3rd"
+        [[morphology.verb-pc.lrt.feat]]
+        head = "subj"
+        name = "person"
+        value = ["1st", "2nd"]
+
+        [[morphology.verb-pc.lrt.lri]]
+        inflecting = "no"
+
 ### Choices Schema
 
-#### Decoupling Choices and Definitions
+Currently, a schema for choices is defined in matrixdef. Separating this
+schema away from the questionnaire information of matrixdef allows the
+Grammar Matrix code, other code, and humans to more easily read and
+write choices files. It also better enables other systems to target the
+Grammar Matrix.
+
+This proposal has two parts:
+
+1.  Decoupling Choices and Questionnaire Content
+2.  An API for validating schemas, matrixdef files, and choices files.
+
+Currently, reading and writing choices files has these dependencies:
+
+    matrix.cgi (used choices, serialization code)
+    ├── deffile.py (deserialization code)
+    │   └── matrixdef (section definitions, choice definitions)
+    └── choices.py (data structures)
+
+A choices schema would store all of the required information about a
+given choices version in one place such that the choices code
+dependencies would be much simpler:
+
+    choices.py (data structures, serialization code, deserialization code)
+    ├── TOML dependency
+    └── choices_schema.toml (section definitions, choice definitions)
+
+#### Decoupling Choices and Questionnaire Content
+
+Introducing a schema definition means that the matrixdef file is no
+longer the source of truth for the choice definitions, but this is okay
+as much of the content of the matrixdef file is actually view definition
+that is interpreted into HTML and [JavaScript](/JavaScript) for
+producing the questionnaire. New choices could be added to the schema
+and then automatically imported into the questionnaire. Doing this
+allows other programs to read the choices schema without a dependency on
+matrixdef or its custom syntax, making the goal of targeting the Matrix
+much easier. This also eases later modularization of the choices
+component of the Grammar Matrix project, leaving the Definition File
+logic in place.
+
+#### Schema Definition
+
+The schema definition is similar to the existing matrixdef file, but
+would not not store view information, but only name and type
+information. There are several valid types: lists, maps, strings,
+booleans, and integers. In addition, selects and radios are specified
+with list literals. To ease development, choices schemas would be stored
+in TOML files in a very similar format to the choices themselves, and
+would potentially help with the goal of readability of choices files,
+especially for newcomers. Using TOML also allows for comments, which is
+very helpful for schemas.
+
+The additional following conventions would be used:
+
+-   Typed lists are stored as single-item lists; empty and single-item
+    lists that are not typed lists are invalid; polymorphic lists are
+    invalid.
+
+-   Iterables are defined as single item arrays of tables.
+
+-   The {i} indexing syntax of matrixdef is not friendly with TOML and
+    can easily be replaced by \_i given that \_ was already a reserved
+    character in matrixdef files.
+
+-   References are stored as strings, and subsequently are typed in the
+    schema as strings.
+
+-   Currently in matrixdef some fields are specified as checkboxes while
+    others are specified as radio buttons, but both specify boolean
+    values. In the above example, radio button values are specified as
+    list literals, but checkboxes are specified as booleans. This is
+    probably fine, but we could also allow for boolean radio buttons if
+    that is the desired UI (as it is for the "inflecting" choice), leave
+    it underspecified in the schema, and validate both boolean radio
+    buttons and checkboxes in matrixdef.
+
+-   Sections are stored in the choices schema.
+
+For instance, the morphology choices as shown in the matrixdef format
+would be stored in the following schema:
+
+    [morphology]
+    [[morphology.noun-pc_i]]
+    name = "str"
+    obligatory = "bool"
+    order = ["prefix", "suffix"]
+    inputs = ["str"] # References to nominal lexical types or lexical rules
+      [[morphology.noun-pc_i.lrt_j]]
+      name = "str"
+        [[morphology.noun-pc_i.lrt_j.feat_k]]
+        name = "str"
+        value = ["str"]
+        [[morphology.noun-pc_i.lrt_j.lri_k]]
+        inflecting = ["no", "yes"]
+        orth = "str"
+    [[morphology.verb-pc_i]]
+    name = "str"
+    obligatory = "bool"
+    order = ["prefix", "suffix"]
+      [[morphology.verb-pc_i.lrt_j]]
+      name = "str"
+        [[morphology.verb-pc_i.lrt_j.feat_k]]
+        name = "str"
+        value = ["str"]
+        # the 'head' choice specifies where the feat's value should be constrained
+        head = ["verb", "subj", "obj"]
+        [[morphology.verb-pc_i.lrt_j.lri_k]]
+        inflecting = ["no", "yes"]
+        orth = "str"
+
+The types generally map to types in matrixdef:
+
+    [name] => Section
+    [[name.thing_i]] => (Begin|End)Iter
+    "str" => Text|TextArea
+    "bool" => Check
+    ["str"] => MultiSelect
+    ["a", "b"] => Select|Radio
+
+#### An Choices Schema API
+
+Given a choices schema, one would want to do several things with it.
+This is a preliminary list:
+
+-   Validate the schema is valid (valid syntax, no repeat names, valid
+    indexing, valid types)
+
+-   Validate a given choices file (or ChoicesFile object)
+
+-   Validate a given matrixdef file (or MatrixDefFile object)
+
+-   Generate an "empty" choices file
+
+-   Generate an "empty" matrixdef file
+
+-   Add new choices to an existing matrixdef file
+
+-   Coerce/sort a given choices file
+
+-   Coerce/sort a given matrixdef file
+
+## Questions
+
+-   Should references and keys work differently? Removing indexing from
+    lists is convenient but makes referencing harder to read (as a
+    human) and more brittle to edit (as a human). For instance, we could
+    not use TOML lists at all and store everything in
+    tables/maps/dictionaries with the existing indexed key.
+-   Should values be strongly typed in a choices file? e.g. should an
+    iterable always be stored as a list even if it is a single or empty
+    value?
+-   Handling boolean types as checkboxes and radio buttons.
 
 # Meta
 
-Date: June 2020 Contributers: T.J. Trimble, Michael Goodman, Olga
+Date: July 2020 Contributers: T.J. Trimble, Michael Goodman, Olga
 Zamaraeva, Chris Curtis
