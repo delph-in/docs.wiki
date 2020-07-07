@@ -367,7 +367,7 @@ dictionaries/maps, which uses a similar notation:
 The following is an example TOML serialization of the example choices
 from the background section above, mostly programmatically generated
 using the existing gmcs.choices.ChoicesFile and
-\[tomlkit\](<https://github.com/sdispater/tomlkit>)
+[tomlkit](https://github.com/sdispater/tomlkit)
 
     [morphology]
     case-marking = "none"
