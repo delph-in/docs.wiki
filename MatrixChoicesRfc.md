@@ -598,5 +598,5 @@ This is a preliminary list:
 
 # Meta
 
-Date: July 2020 Contributers: T.J. Trimble, Michael Goodman, Olga
-Zamaraeva, Chris Curtis
+Date: July 2020 Contributers: T.J. Trimble, Chris Curtis, Michael
+Goodman, Olga Zamaraeva
