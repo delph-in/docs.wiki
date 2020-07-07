@@ -277,23 +277,8 @@ compared to YAML and its readability over JSON.
 On top of the language, there are decisions about how choices are
 organized into the choices file:
 
-1.  Choice references
-2.  Lists of Choices
-3.  Nested Choices
-
-##### Choice references
-
-User input is often referenced in one choice from another. Currently,
-these references are not treated in a special manner. This serialization
-proposal does not make any changes to that, except when multiple
-references are present/available (see Lists of Choices).
-
-    # June 2020
-    noun-pc1_inputs=noun1
-
-    # TOML
-    [[morphology.noun-pc]]
-    inputs = "noun1"
+1.  Lists of Choices
+2.  Nested Choices
 
 ##### Lists of Choices
 
@@ -312,22 +297,66 @@ BeginIter noun, which also contains the nested definition BeginIter stem
 leading to the object noun1\_stem1, which has two choices: orth and
 pred.
 
-In TOML, these would be represented without the explicit indexing. This
-improves editability and writability:
+In TOML, these could be represented in a couple different ways.
 
-    [[lexicon.noun]]
-    det = "imp"
+The first way would be without explicit indexing, using the existing
+mixed map and list nesting:
 
-      [[lexicon.noun.stem]]
-      orth = "n1"
-      pred = "_n1_n_rel"
+    [lexicon]
+      [[lexicon.noun]]
+      det = "imp"
 
-    [[lexicon.noun]]
-    det = "imp"
+        [[lexicon.noun.stem]]
+        orth = "n1"
+        pred = "_n1_n_rel"
 
-      [[lexicon.noun.stem]]
-      orth = "n2"
-      pred = "_n2_n_rel"
+      [[lexicon.noun]]
+      det = "imp"
+
+        [[lexicon.noun.stem]]
+        orth = "n2"
+        pred = "_n2_n_rel"
+
+Another proposal is to keep the indexing and store everything in
+maps/dictionaries:
+
+    [lexicon]
+      [lexicon.noun1]
+      det = "imp"
+
+        [lexicon.noun1.stem]
+        orth = "n1"
+        pred = "_n1_n_rel"
+
+      [lexicon.noun2]
+      det = "imp"
+
+        [lexicon.noun2.stem]
+        orth = "n1"
+        pred = "_n2_n_rel"
+
+Some considered pros and cons of each approach:
+
+-   Lists
+    -   Pros
+        -   No worry about key collision
+        -   Storing unordered values as unindexed values seems
+            reasonable
+        -   Closely aligned with the existing format
+    -   Cons
+        -   Inserting/deleting entries breaks references
+        -   Sorting/changing order of lists is trivial, but will break
+            references
+-   Maps
+    -   Pros
+        -   Inserting/deleting entries is easy (if skipping indices
+            continues to be acceptable)
+        -   Indexed keys are similar to existing format
+        -   Nested maps may be seen as a simpler/more consistent data
+            structure
+    -   Cons
+        -   Manually editing can cause key collisions
+        -   Indexing is arbitrary and hard to change
 
 As of June 2020, lists of references are stored as comma delimited
 strings. In TOML, they would be stored as lists.
@@ -367,7 +396,8 @@ dictionaries/maps, which uses a similar notation:
 The following is an example TOML serialization of the example choices
 from the background section above, mostly programmatically generated
 using the existing gmcs.choices.ChoicesFile and
-[tomlkit](https://github.com/sdispater/tomlkit)
+[tomlkit](https://github.com/sdispater/tomlkit) using the *Lists*
+proposal above.
 
     [morphology]
     case-marking = "none"
