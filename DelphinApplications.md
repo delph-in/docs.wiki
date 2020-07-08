@@ -7,6 +7,15 @@ code, where available, but not limited to work that has been published.
 Papers marked with an asterisk at the end of the title describe
 state-of-the-art results (as of the time of writing).
 
+Some of this work is surveyed in section 4 of:
+
+-   Emily M. Bender and Guy Emerson. 2020. [Computational linguistics
+    and grammar
+    engineering](https://hpsg.hu-berlin.de/Projects/HPSG-handbook/PDFs/cl.pdf).
+    In Stefan Müller, Anne Abeillé, Robert D. Borsley, and Jean-Pierre
+    Koenig (eds.), *Head-Driven Phrase Structure Grammar: The handbook*.
+    Language Science Press.
+
 # Applications
 
 ## ACL Anthology Searchbench
@@ -52,6 +61,18 @@ state-of-the-art results (as of the time of writing).
     Probabilistic Model Theory.\* In Proceedings of the 12th
     International Conference on Computational Semantics (IWCS). [Paper
     (pdf)](http://aclweb.org/anthology/W17-6806)
+
+-   Guy Emerson. 2018. [Functional Distributional Semantics: Learning
+    Linguistically Informed Representations from a Precisely Annotated
+    Corpus](https://www.repository.cam.ac.uk/bitstream/handle/1810/284882/thesis.pdf).
+    PhD Thesis, University of Cambridge.
+
+-   Guy Emerson. 2020. Autoencoding Pixies: Amortised Variational
+    Inference with Graph Convolutions for Functional Distributional
+    Semantics. In Proceedings of the 58th Annual Meeting of the
+    Association for Computational Linguistics.\* [Paper
+    (pdf)](https://www.aclweb.org/anthology/2020.acl-main.367.pdf)
+    [GitLab repository](https://gitlab.com/guyemerson/pixie/)
 
 ## Evaluating the Grammaticality of Social Media Text
 
