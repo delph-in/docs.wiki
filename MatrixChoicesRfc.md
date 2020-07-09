@@ -98,7 +98,7 @@ types:
 3.  Strings / References
 4.  Integers
 
-Below is an example snippet of the existing choices format as of June
+Below is an example snippet of the existing choices format as of July
 2020 from the mini English choices file:
 
     section=morphology
@@ -140,7 +140,7 @@ Below is an example snippet of the existing choices format as of June
           verb-pc1_lrt3_lri1_inflecting=no
 
 These choices are aligned with the matrixdef section named morphology,
-and the following matrixdef snippet as of June 2020 (trimmed for
+and the following matrixdef snippet as of July 2020 (trimmed for
 brevity, only including items relevant to choices snippet above):
 
     Section morphology "Morphology"
@@ -365,10 +365,10 @@ Some considered pros and cons of each approach:
     -   Cons
         -   Manually editing can cause key collisions
 
-As of June 2020, lists of references are stored as comma delimited
+As of July 2020, lists of references are stored as comma delimited
 strings. In TOML, they would be stored as lists.
 
-    # June 2020
+    # July 2020
     noun-pc1_inputs=noun1,noun2
 
     # TOML
@@ -384,7 +384,7 @@ first noun.
 In TOML, these nested choices would be explicitly nested as nested
 dictionaries/maps, which uses a similar notation:
 
-    # June 2020
+    # July 2020
     section=lexicon
       noun1_det=imp
         noun1_stem1_orth=n1
@@ -401,81 +401,73 @@ dictionaries/maps, which uses a similar notation:
 #### Serialized Example
 
 The following is an example TOML serialization of the example choices
-from the background section above, mostly programmatically generated
-using the existing gmcs.choices.ChoicesFile and
-[tomlkit](https://github.com/sdispater/tomlkit) using the *Lists*
-proposal above.
+from the background section above, following the *Maps* proposal above.
 
-    [morphology]
-    case-marking = "none"
-    has-aux = "no"
-    person = "none"
-
-    [[morphology.noun-pc]]
-    inputs = "noun1"
+    [morphology.noun-pc1]
+    inputs = ["noun1"]
     name = "num"
     obligatory = "on"
     order = "suffix"
 
-      [[morphology.noun-pc.lrt]]
+      [morphology.noun-pc1.lrt1]
       name = "singular"
-        [[morphology.noun-pc.lrt.feat]]
+        [morphology.noun-pc1.lrt1.feat1]
         name = "number"
-        value = "sg"
+        value = ["sg"]
 
-        [[morphology.noun-pc.lrt.lri]]
+        [morphology.noun-pc1.lrt1.lri1]
         inflecting = "no"
 
-      [[morphology.noun-pc.lrt]]
+      [morphology.noun-pc1.lrt2]
       name = "plural"
-        [[morphology.noun-pc.lrt.feat]]
+        [morphology.noun-pc1.lrt2.feat1]
         name = "number"
-        value = "pl"
+        value = ["pl"]
 
-        [[morphology.noun-pc.lrt.lri]]
+        [morphology.noun-pc1.lrt2.lri1]
         inflecting = "yes"
         orth = "s"
 
-    [[morphology.verb-pc]]
-    inputs = "verb"
+    [morphology.verb-pc1]
+    inputs = ["verb"]
     name = "pernum"
     obligatory = "on"
     order = "suffix"
 
-      [[morphology.verb-pc.lrt]]
+      [morphology.verb-pc1.lrt1]
       name = "3sg"
-        [[morphology.verb-pc.lrt.feat]]
+        [morphology.verb-pc1.lrt1.feat1]
         head = "subj"
         name = "person"
-        value = "3rd"
+        value = ["3rd"]
 
-        [[morphology.verb-pc.lrt.feat]]
+        [morphology.verb-pc1.lrt1.feat2]
         head = "subj"
         name = "number"
-        value = "sg"
+        value = ["sg"]
 
-        [[morphology.verb-pc.lrt.lri]]
+        [morphology.verb-pc1.lrt1.lri1]
         inflecting = "yes"
         orth = "s"
 
-      [[morphology.verb-pc.lrt]]
+      [morphology.verb-pc1.lrt2]
       name = "pl"
-        [[morphology.verb-pc.lrt.feat]]
+        [morphology.verb-pc1.lrt2.feat1]
         head = "subj"
         name = "number"
-        value = "pl"
+        value = ["pl"]
 
-        [[morphology.verb-pc.lrt.lri]]
+        [morphology.verb-pc1.lrt2.lri1]
         inflecting = "no"
 
-      [[morphology.verb-pc.lrt]]
+      [morphology.verb-pc1.lrt3]
       name = "non-3rd"
-        [[morphology.verb-pc.lrt.feat]]
+        [morphology.verb-pc1.lrt3.feat1]
         head = "subj"
         name = "person"
         value = ["1st", "2nd"]
 
-        [[morphology.verb-pc.lrt.lri]]
+        [morphology.verb-pc1.lrt3.lri1]
         inflecting = "no"
 
 ### Choices Schema
@@ -488,7 +480,7 @@ Grammar Matrix.
 
 This proposal has two parts:
 
-1.  Decoupling Choices and Questionnaire Content
+1.  Decoupling choices and questionnaire content
 2.  An API for validating schemas, matrixdef files, and choices files.
 
 Currently, reading and writing choices files has these dependencies:
@@ -503,7 +495,8 @@ given choices version in one place such that the choices code
 dependencies would be much simpler:
 
     choices.py (data structures, serialization code, deserialization code)
-    ├── TOML dependency
+    ├── tomlkit 3rd party dependency
+    ├── schema 3rd party dependency
     └── choices_schema.toml (section definitions, choice definitions)
 
 #### Decoupling Choices and Questionnaire Content
@@ -520,84 +513,80 @@ much easier. This also eases later modularization of the choices
 component of the Grammar Matrix project, leaving the Definition File
 logic in place.
 
+As an example of the current issue with using choices in other projects,
+the AGGREGATION code has a divergent copies of
+[ChoicesDict](https://git.ling.washington.edu/agg/aggregation/-/blob/master/src/aggutils/ChoicesReader.py),
+[deffile.py](https://git.ling.washington.edu/agg/aggregation/-/blob/master/src/aggutils/deffile.py),
+and
+[matrixdef](https://git.ling.washington.edu/agg/aggregation/-/blob/master/src/aggutils/matrixdef)
+in order to read and write choices files. Moving to a decoupled choices
+format will allow for a single shared dependency.
+
 #### Schema Definition
 
 The schema definition is similar to the existing matrixdef file, but
 would not not store view information, but only name and type
-information. There are several valid types: lists, maps, strings,
-booleans, and integers. In addition, selects and radios are specified
-with list literals. To ease development, choices schemas would be stored
-in TOML files in a very similar format to the choices themselves, and
-would potentially help with the goal of readability of choices files,
-especially for newcomers. Using TOML also allows for comments, which is
-very helpful for schemas.
+information. To write and validate the schema, we propose using the
+[schema](https://pypi.org/project/schema/) project. The schema is
+written in Python, such as the following example schema for the
+morphology section of matrixdef above:
 
-The additional following conventions would be used:
+    import re
 
--   Typed lists are stored as single-item lists; empty and single-item
-    lists that are not typed lists are invalid; polymorphic lists should
-    either be invalid or interpreted as a literal list.
+    from schema import Schema, And, Or
 
--   Iterables are defined as single item arrays of tables.
+    withIndex = lambda expected: And(str, len, lambda actual: bool(re.match(rf"^{expected}\d+$", actual)))
+    Value = And(str, len)
+    yes_no = Or('yes', 'no')
+    on_off = Or('on', 'off')
+    orders = Or('prefix', 'suffix')
 
--   The {i} indexing syntax of matrixdef is not friendly with TOML and
-    can easily be replaced by \_i given that \_ is already a reserved
-    character in matrixdef files.
+    lri = {
+      'inflecting': yes_no,
+      Optional('orth'): Value
+    }
+
+    schema = Schema({'morphology':
+      {withIndex('noun-pc'):
+        {'name': Value,
+         'obligatory': on_off,
+         'order': orders,
+         'inputs': [Value], # References to nominal lexical types or lexical rules
+          withIndex('lrt'): {'name': Value,
+                             withIndex('feat'): {'name': Value,
+                                                 'value': [Value]},
+                             withIndex('lri'): lri}},
+       withIndex('verb-pc'):
+        {'name': Value,
+         'obligatory': on_off,
+         'order': orders,
+         'inputs': [Value],
+         withIndex('lrt'): {'name': Value,
+                            withIndex('feat'): {'name': Value,
+                                                'value': [Value],
+                                                'head': Or("verb", "subj", "obj"),},
+                            withIndex('lri'): lri
+
+})}}}
+
+Some notes:
+
+-   Iterables can be handled with something similar to the above
+    withIndex function, though more robust.
 
 -   References are stored as strings, and subsequently are typed in the
     schema as strings.
 
--   Currently in matrixdef some fields are specified as checkboxes while
-    others are specified as radio buttons, but both specify boolean
-    values. In the example, radio button values are specified as list
-    literals, but checkboxes are specified as booleans. This is probably
-    fine, but we could also allow for boolean radio buttons if that is
-    the desired UI (as it is for the "inflecting" choice), leave it
-    underspecified in the schema, and validate both boolean radio
-    buttons and checkboxes in matrixdef.
+-   Sections are stored in the schema.
 
--   Sections are stored in the choices schema.
+The structure generally map to types/functionality in matrixdef:
 
-For instance, the morphology choices as shown in the Background section
-on the matrixdef format would be stored in the following schema:
-
-    [morphology]
-    [[morphology.noun-pc_i]]
-    name = "str"
-    obligatory = "bool"
-    order = ["prefix", "suffix"]
-    inputs = ["str"] # References to nominal lexical types or lexical rules
-      [[morphology.noun-pc_i.lrt_j]]
-      name = "str"
-        [[morphology.noun-pc_i.lrt_j.feat_k]]
-        name = "str"
-        value = ["str"]
-        [[morphology.noun-pc_i.lrt_j.lri_k]]
-        inflecting = ["no", "yes"]
-        orth = "str"
-    [[morphology.verb-pc_i]]
-    name = "str"
-    obligatory = "bool"
-    order = ["prefix", "suffix"]
-      [[morphology.verb-pc_i.lrt_j]]
-      name = "str"
-        [[morphology.verb-pc_i.lrt_j.feat_k]]
-        name = "str"
-        value = ["str"]
-        # the 'head' choice specifies where the feat's value should be constrained
-        head = ["verb", "subj", "obj"]
-        [[morphology.verb-pc_i.lrt_j.lri_k]]
-        inflecting = ["no", "yes"]
-        orth = "str"
-
-The types generally map to types in matrixdef:
-
-    [name] => Section
-    [[name.thing_i]] => (Begin|End)Iter
-    "str" => Text|TextArea
-    "bool" => Check
-    ["str"] => MultiSelect
-    ["a", "b"] => Select|Radio
+    Top level keys => Section
+    withIndex keys => (Begin|End)Iter
+    Value => Text|TextArea|fillcache
+    [Value] => MultiSelect
+    bool => Check
+    Or("a", "b") => Select|Radio
 
 #### An Choices Schema API
 
@@ -620,18 +609,6 @@ This is a preliminary list:
 -   Coerce/sort a given choices file
 
 -   Coerce/sort a given matrixdef file
-
-## Questions
-
--   Should references and keys work differently? Removing indexing from
-    lists is convenient but makes referencing harder to read (as a
-    human) and more brittle to edit (as a human). For instance, we could
-    not use TOML lists at all and store everything in
-    tables/maps/dictionaries with the existing indexed key.
--   Should values be strongly typed in a choices file? e.g. should an
-    iterable always be stored as a list even if it is a single or empty
-    value?
--   Handling boolean types as checkboxes and radio buttons.
 
 # Meta
 
