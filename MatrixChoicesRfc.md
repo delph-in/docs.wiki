@@ -494,10 +494,9 @@ A choices schema would store all of the required information about a
 given choices version in one place such that the choices code
 dependencies would be much simpler:
 
-    choices.py (data structures, serialization code, deserialization code)
+    choices.py (data structures, serialization code, deserialization code, schema (section definitions, choice definitions))
     ├── tomlkit 3rd party dependency
-    ├── schema 3rd party dependency
-    └── choices_schema.toml (section definitions, choice definitions)
+    └── schema 3rd party dependency
 
 #### Decoupling Choices and Questionnaire Content
 
