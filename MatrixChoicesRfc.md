@@ -530,11 +530,9 @@ information. To write and validate the schema, we propose using the
 written in Python, such as the following example schema for the
 morphology section of matrixdef above (which is not production ready):
 
-    import re
+    from schema import Schema, And, Or, Regex
 
-    from schema import Schema, And, Or
-
-    withIndex = lambda expected: And(str, len, lambda actual: bool(re.match(rf"^{expected}\d+$", actual)))
+    withIndex = lambda expected: Regex(rf"^{expected}\d+$")
     Value = And(str, len)
     yes_no = Or('yes', 'no')
     on_off = Or('on', 'off')
@@ -550,12 +548,12 @@ morphology section of matrixdef above (which is not production ready):
         {'name': Value,
          'obligatory': on_off,
          'order': orders,
-         'inputs': [Value], # Yay comments
+         'inputs': [Value], # References to nominal lexical types or lexical rules
           withIndex('lrt'): {'name': Value,
                              withIndex('feat'): {'name': Value,
                                                  'value': [Value]},
                              withIndex('lri'): lri}},
-       withIndex('verb-pc'):
+       withIndex('verb-pc'): 
         {'name': Value,
          'obligatory': on_off,
          'order': orders,
@@ -565,7 +563,7 @@ morphology section of matrixdef above (which is not production ready):
                                                 'value': [Value],
                                                 'head': Or("verb", "subj", "obj"),},
                             withIndex('lri'): lri}}
-        }})
+      }})
 
 Some notes:
 
