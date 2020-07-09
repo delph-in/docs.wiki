@@ -50,7 +50,7 @@ The code implementing choices is defined in three locations:
 
 ## Motivations
 
-The goals for changing this set up include the following:
+The goals for changing this setup include the following:
 
 1.  **Ease of human reading**: the current choices file format is
     generally human readable, and this is an important consideration of
@@ -391,10 +391,10 @@ dictionaries/maps, which uses a similar notation:
         noun1_stem1_pred=_n1_n_rel
 
     # TOML
-    [[lexicon.noun]]
+    [lexicon.noun1]
     det = "imp"
 
-      [[lexicon.noun.stem]]
+      [lexicon.noun1.stem]
       orth = "n1"
       pred = "_n1_n_rel"
 
@@ -481,7 +481,7 @@ Grammar Matrix.
 This proposal has two parts:
 
 1.  Decoupling choices and questionnaire content
-2.  An API for validating schemas, matrixdef files, and choices files.
+2.  An API for validating schemas, choices files, and matrixdef files.
 
 Currently, reading and writing choices files has these dependencies:
 
@@ -494,9 +494,9 @@ A choices schema would store all of the required information about a
 given choices version in one place such that the choices code
 dependencies would be much simpler:
 
-    choices.py (data structures, serialization code, deserialization code, schema (section definitions, choice definitions))
-    ├── tomlkit 3rd party dependency
-    └── schema 3rd party dependency
+    choices.py (data structures, schema (section definitions, choice definitions))
+    ├── tomlkit 3rd party dependency (serialization code, deserialization code)
+    └── schema 3rd party dependency (schema parsing, validation)
 
 #### Decoupling Choices and Questionnaire Content
 
@@ -591,8 +591,8 @@ This is a preliminary list:
 
 -   Walk schema tree
 
--   Validate the schema is valid (valid syntax, no repeat names, valid
-    indexing, valid types)
+-   Validate the schema is valid (valid structure, no repeat names,
+    valid indexing)
 
 -   Validate a given choices file (or ChoicesFile object)
 
