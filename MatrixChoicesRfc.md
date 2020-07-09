@@ -528,7 +528,7 @@ would not not store view information, but only name and type
 information. To write and validate the schema, we propose using the
 [schema](https://pypi.org/project/schema/) project. The schema is
 written in Python, such as the following example schema for the
-morphology section of matrixdef above:
+morphology section of matrixdef above (which is not production ready):
 
     import re
 
@@ -550,7 +550,7 @@ morphology section of matrixdef above:
         {'name': Value,
          'obligatory': on_off,
          'order': orders,
-         'inputs': [Value], # References to nominal lexical types or lexical rules
+         'inputs': [Value], # Yay comments
           withIndex('lrt'): {'name': Value,
                              withIndex('feat'): {'name': Value,
                                                  'value': [Value]},
@@ -564,9 +564,8 @@ morphology section of matrixdef above:
                             withIndex('feat'): {'name': Value,
                                                 'value': [Value],
                                                 'head': Or("verb", "subj", "obj"),},
-                            withIndex('lri'): lri
-
-})}}}
+                            withIndex('lri'): lri}}
+        }})
 
 Some notes:
 
@@ -591,6 +590,8 @@ The structure generally map to types/functionality in matrixdef:
 
 Given a choices schema, one would want to do several things with it.
 This is a preliminary list:
+
+-   Walk schema tree
 
 -   Validate the schema is valid (valid syntax, no repeat names, valid
     indexing, valid types)
