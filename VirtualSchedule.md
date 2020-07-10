@@ -1,9 +1,16 @@
 # Plenary: Monday to Friday, July 13-17
 
-## Locations
+## Locations & Communication
 
 -   Plenary and SIGs will take place in this Zoom meeting room \[Link
     TBD\]
+
+-   In case of difficulty, email <summit@delph-in.net>.
+
+-   Email slides for live presentations (preferably a day beforehand) to
+    <summit@delph-in.net>.
+
+-   Link video presentations 24 hours beforehand in the schedule below.
 
 -   Social space via [VirtualTown](/VirtualTown) here (password:
     slowandsteady):
