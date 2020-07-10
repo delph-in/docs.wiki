@@ -88,7 +88,7 @@ days two-five:
 
 -   01:00-03:00 (convenient for the americas and asia; note that in the
     Americas, this will seem like days one to four)
--   11:30-13:20 (convenient for europe and asia)
+-   11:30-13:30 (convenient for europe and asia)
 -   17:30-19:30 (convenient for the americas and europe)
 
 ### Proposed topics
