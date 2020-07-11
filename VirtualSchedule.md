@@ -22,7 +22,7 @@
 -   Other:
     -   Social space via [VirtualTown](/VirtualTown) here (password:
         slowandsteady):
-        <https://theonline.town/D4n5TyNM32iwZw96/DELPH-IN%20town>
+        <https://theonline.town/bvw3fbl2JSZZQkUe/DELPHIN2020>
 
     -   In case of difficulty with connectivity, email
         <summit@delph-in.net>.
