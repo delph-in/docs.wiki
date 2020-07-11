@@ -2,22 +2,29 @@
 
 ## Locations & Communication
 
--   Plenary and SIG slots 1 & 3 will take place in this [Zoom meeting
-    room](https://washington.zoom.us/j/94545351692), hosted by UW.
+-   Zoom rooms:
+    -   Plenary and SIG slots 1 & 3 will take place in this [Zoom
+        meeting room](https://washington.zoom.us/j/94545351692), hosted
+        by UW.
 
--   SIG slot 2 (EMEA + Asia) will take place in the UiO Zoom. \[Link
-    TBA\].
+    -   SIG slot 2 (EMEA + Asia) will take place in the UiO Zoom. \[Link
+        TBA\].
 
--   In case of difficulty, email <summit@delph-in.net>.
+    -   If you need to connect by telephone, please email
+        <summit@delph-in.net> for the phone numbers.
+-   Posting materials:
+    -   Please email slides (preferably a day beforehand) to
+        <summit@delph-in.net>, and we will post them here.
 
--   Email slides for live presentations (preferably a day beforehand) to
-    <summit@delph-in.net>.
+    -   Please upload video presentations to your preferred platform
+        (e.g. [YouTube](/YouTube), Vimeo) and add a link at least 24
+        hours beforehand in the schedule below.
+-   Other:
+    -   Social space via [VirtualTown](/VirtualTown) here (password:
+        slowandsteady):
+        <https://theonline.town/D4n5TyNM32iwZw96/DELPH-IN%20town>
 
--   Link video presentations 24 hours beforehand in the schedule below.
-
--   Social space via [VirtualTown](/VirtualTown) here (password:
-    slowandsteady):
-    <https://theonline.town/D4n5TyNM32iwZw96/DELPH-IN%20town>
+    -   In case of difficulty, email <summit@delph-in.net>.
 
 ## All times UTC
 
