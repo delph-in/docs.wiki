@@ -165,7 +165,8 @@ but please leave UTC as the first entry):
 -   [AlexandreRademaker](AlexandreRademaker) (Monday-Friday,
     9:00AM-10:00PM UTC)
 
--   [UlrichSchaefer](UlrichSchaefer)
+-   [UlrichSchaefer](UlrichSchaefer) (Monday-Friday, 6:00-20:00 UTC, can
+    only attend sporadically)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
