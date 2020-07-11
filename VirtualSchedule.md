@@ -2,8 +2,13 @@
 
 ## Locations & Communication
 
--   Plenary and SIGs will take place in this Zoom meeting room \[Link
-    TBD\]
+-   Plenary and SIG slots 1 & 3 will take place in this
+    [https://washington.zoom.us/j/94545351692 Zoom meeting
+    room](https://washington.zoom.us/j/94545351692%20Zoom%20meeting%20room),
+    hosted by UW.
+
+-   SIG slot 2 (EMEA + Asia) will take place in the UiO Zoom. \[Link
+    TBA\].
 
 -   In case of difficulty, email <summit@delph-in.net>.
 
