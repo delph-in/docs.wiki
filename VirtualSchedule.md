@@ -24,7 +24,8 @@
         slowandsteady):
         <https://theonline.town/D4n5TyNM32iwZw96/DELPH-IN%20town>
 
-    -   In case of difficulty, email <summit@delph-in.net>.
+    -   In case of difficulty with connectivity, email
+        <summit@delph-in.net>.
 
 ## All times UTC
 
