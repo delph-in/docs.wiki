@@ -8,7 +8,7 @@ compilers, runtime environments or code libraries. The source code is in
 the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[65.4
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[67.4
 MB\]. A Windows binary should be available in late 2020.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
@@ -31,12 +31,9 @@ LKB-FOS, you do not need to install SBCL, McCLIM or SLIME.
 In order to use [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 functionality (only on Linux at present), the environment variable
 LD\_LIBRARY\_PATH must include the LKB-FOS shared library directory
-$DELPHINHOME/lkb\_fos/lib/linux.x86.64, and libtermcap.so.2 also needs
-to be available. The following Unix commands should accomplish this (the
-first only needs to be done once; the second can go in your
-\~/.bash\_profile file).
+$DELPHINHOME/lkb\_fos/lib/linux.x86.64. The following Unix command
+should accomplish this (it can go in your \~/.bash\_profile file).
 
-    ln -s <your system shared library directory>/libncurses.so.5.9 $DELPHINHOME/lkb_fos/lib/linux.x86.64/libtermcap.so.2
     export LD_LIBRARY_PATH=$DELPHINHOME/lkb_fos/lib/linux.x86.64:$LD_LIBRARY_PATH
 
 On macOS, LKB-FOS requires the open source application *XQuartz*. If you
