@@ -43,6 +43,8 @@ but please leave UTC as the first entry):
 
 -   [CleoCondoravdi](/CleoCondoravdi)
 
+-   [ElizabethConrad](/ElizabethConrad)
+
 -   [AnnCopestake](AnnCopestake) (Monday-Thursday, 07:00-23:00 GMT,
     Friday TBD but probably 13:00 GMT onwards at best)
 
