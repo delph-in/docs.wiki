@@ -7,8 +7,9 @@
         meeting room](https://washington.zoom.us/j/94545351692), hosted
         by UW.
 
-    -   SIG slot 2 (EMEA + Asia) will take place in the UiO Zoom. \[Link
-        TBA\].
+    -   SIG slot 2 (EMEA + Asia) will take place in the
+        \[\[<https://uio.zoom.us/j/4745466632%7CUiO> Zoom room\], which
+        is GDPR-compliant.
 
     -   If you need to connect by telephone, please email
         <summit@delph-in.net> for the phone numbers.
