@@ -92,6 +92,11 @@
 
 ## All times UTC
 
+Please enter your preferences into a shared [on-line
+spreadsheet](https://docs.google.com/spreadsheets/d/1ZDyYj-a-hzwy32NeWcmZYhhTq2eKFZIrvt52n7aJO-k/edit?usp=sharing),
+no later than 17:00 UTC on the first day (i.e. the end of the plenary
+session).
+
 ### Time slots
 
 three two-hour SIG slots per day (counting days of the week in UTC),
