@@ -95,12 +95,14 @@
 ### Time slots
 
 three two-hour SIG slots per day (counting days of the week in UTC),
-days two-five:
+days two to five:
 
--   01:00–03:00 (convenient for the americas and asia; note that in the
-    Americas, this will seem like days one to four)
--   11:30–13:30 (convenient for europe and asia)
--   17:30–19:30 (convenient for the americas and europe)
+-   **Slot 1**: 01:00–03:00 (convenient for the americas and asia; note
+    that in the americas, this will seem like days one to four)
+
+-   **Slot 2**: 11:30–13:30 (convenient for europe and asia)
+
+-   **Slot 3**: 17:30–19:30 (convenient for the americas and europe)
 
 ### Proposed topics
 
