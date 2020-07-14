@@ -107,7 +107,7 @@
 | Slot | Time (UTC)            | Topic                                      | Zoom room                                      | Host         | Scribe                               |
 | 1    | Tuesday 01:00-03:00   | Choices files                              | [UW](https://washington.zoom.us/j/94545351692) | Chris        | Angie,Olga ([notes](VirtualChoices)) |
 | 2    | Tuesday 11:30-13:30   | Grammars as components                     | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD                                  |
-| 2    | Tuesday 11:30-13:30   | Shared configs                             | .                                              | Mike         | TBD                                  |
+| 2    | Tuesday 11:30-13:30   | Shared configs                             | [NTU](https://ntu-sg.zoom.us/j/95771604522)    | Mike         | TBD                                  |
 | 3    | Tuesday 17:30-19:30   | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily, Angie | TBD                                  |
 | 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley      | TBD                                  |
 | 4    | Wednesday 01:00-03:00 | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily        | TBD                                  |
