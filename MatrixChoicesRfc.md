@@ -10,6 +10,8 @@ propose providing a schema for choices files and an associated API.
 These changes will make development easier and help enable connecting
 the Grammar Matrix to other projects, both as a component and a target.
 
+See [VirtualChoices](VirtualChoices) for a discussion on this topic.
+
 ## Introduction
 
 The Grammar Matrix is composed of several components, including but not
