@@ -7,6 +7,10 @@
         meeting room](https://washington.zoom.us/j/94545351692), hosted
         by UW.
 
+        -   UW site-wide Zoom settings disallow renaming. Please be sure
+            to enter the Zoom room with a display name that matches how
+            you would like to be addressed!
+
     -   SIG slot 2 (EMEA + Asia) will take place in the [UiO Zoom
         room](https://uio.zoom.us/j/4745466632), which is
         GDPR-compliant.
