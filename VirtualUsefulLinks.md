@@ -1,0 +1,24 @@
+# Overview
+
+We aren't recording the Zoom sessions or saving the chat, but this page
+is meant as a repository of useful links that were shared in the Zoom
+chat 'back-channel'.
+
+## Day 1
+
+-   DELPH-IN QA discourse site: <https://delphinqa.ling.washington.edu/>
+
+-   For comparison of semantic graphs:
+    <https://github.com/cfmrp/mtool#diagnostics>
+
+-   MOM-GUI for exploring inferred morphological specification files:
+    <http://uakari.ling.washington.edu/aggregation/mom-gui/>
+
+-   The salmon eating bears:
+    <https://explore.org/livecams/brown-bears/brown-bear-salmon-cam-brooks-falls>
+
+-   LREC 2010 on the Matrix:
+    <http://www.delph-in.net/matrix/HPSG2010.html>
+
+-   HPSG 2017 tutorial on grammar implementation for an HPSG audience:
+    <http://moin.delph-in.net/HpsgTutorial>
