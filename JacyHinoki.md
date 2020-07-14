@@ -1,4 +1,5 @@
-Jacy is being developed in cooperation with the Hinoki Treebank.
+[Jacy](JacyTop) is being developed in cooperation with the Hinoki
+Treebank.
 
 ## Corpora
 
