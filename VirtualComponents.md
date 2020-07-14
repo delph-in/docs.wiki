@@ -29,3 +29,4 @@ External:
 -   lemmatized, pos tagged text (for another task)
     -   with grammar specific POS mapped to something more general?
 -   MWE recognition
+-   scope of hedges/negation
