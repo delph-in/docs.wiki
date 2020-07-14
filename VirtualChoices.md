@@ -2,26 +2,30 @@ Choices File Grammar Specification SIG Notes
 
 Starting from <http://moin.delph-in.net/MatrixChoicesRfc>
 
-\* Ease of human reading: the current choices file format is generally
-human readable, and this is an important consideration of any new
-changes. However, indexing and non-obvious nesting can make choices
-difficult for newcomers to understand. \* Ease of human editing: along
-with reading, being able to identify and edit a choice without using the
-customization system is a critical requirement, for use with matrix.py,
-debugging, and development. \* Ease of creation: it is currently
-difficult to write a choices file from scratch. One must parse the
-current matrixdef file to understand available sections, choices, and
-options. Ideally, one would be able to write choices with very few
-dependencies. \* Computer serialization and deserialization: choices are
-currently stored in a proprietary format, so reading and writing them
-requires implementing a significant amount of code. \* Make development
-easier: currently, changing anything to do with choices probably
-requires changes in several locations and is brittle. \* Choices as a
-component: a modularized choices format could be used as a data format
-in other projects, targeting the Grammar Matrix or not. \* Matrix as a
-target: modularizing the choices format could help others develop
-systems that use the Grammar Matrix (i.e. matrix.py) without the
-Customization System (e.g. AGGREGATION).
+-   Ease of human reading: the current choices file format is generally
+    human readable, and this is an important consideration of any new
+    changes. However, indexing and non-obvious nesting can make choices
+    difficult for newcomers to understand.
+-   Ease of human editing: along with reading, being able to identify
+    and edit a choice without using the customization system is a
+    critical requirement, for use with matrix.py, debugging, and
+    development.
+-   Ease of creation: it is currently difficult to write a choices file
+    from scratch. One must parse the current matrixdef file to
+    understand available sections, choices, and options. Ideally, one
+    would be able to write choices with very few dependencies.
+-   Computer serialization and deserialization: choices are currently
+    stored in a proprietary format, so reading and writing them requires
+    implementing a significant amount of code.
+-   Make development easier: currently, changing anything to do with
+    choices probably requires changes in several locations and is
+    brittle.
+-   Choices as a component: a modularized choices format could be used
+    as a data format in other projects, targeting the Grammar Matrix or
+    not.
+-   Matrix as a target: modularizing the choices format could help
+    others develop systems that use the Grammar Matrix (i.e. matrix.py)
+    without the Customization System (e.g. AGGREGATION).
 
 EMB: Size -- web is slow, so, important to be able to edit by hand
 
