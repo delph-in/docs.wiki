@@ -79,7 +79,8 @@ but please leave UTC as the first entry):
 
 -   [MichaelGoodman](MichaelGoodman) (Monday-Friday, 0:00-15:00 UTC)
 
--   [CarlosGómez](/CarlosG%C3%B3mez)
+-   [CarlosGómez](/CarlosG%C3%B3mez) (will try to attend plenary Tuesday
+    14:30-17:30 UTC)
 
 -   [JonasGroschwitz](/JonasGroschwitz) (Mon-Fri, available 7:00-17:00
     UTC, but will mostly join only the plenary, i.e. 14-17)
