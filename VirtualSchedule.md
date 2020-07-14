@@ -76,7 +76,7 @@
 |                                                   14:40-15:05                                                    |                                                                                                                                        Long presentation: DMRS Algebra ([GuyEmerson](GuyEmerson)) \[video\]                                                                                                                                        |
 |                                                   15:05-15:30                                                    |                                                                                                   Long presentation: French infinitival passives ([BertholdCrysmann](BertholdCrysmann), [GabrielAguilaMultner](/GabrielAguilaMultner)) \[video\]                                                                                                   |
 |                                                   15:30-15:40                                                    |                                                                                                                                                                     **Break**                                                                                                                                                                      |
-|                                  *15:40–17:00 Plenary Session 8 -- Chair: TBD*                                   |                                                                                                                                                                                                                                                                                                                                                    |
+|                                  *15:40–17:00 Plenary Session 8 -- Chair: Olga*                                  |                                                                                                                                                                                                                                                                                                                                                    |
 |                                                   15:40-16:00                                                    |                                                                                                       Short presentation: [LKB-FOS: Recent improvements and future plans](http://www.delph-in.net/2020/lkb.pdf) ([JohnCarroll](JohnCarroll))                                                                                                       |
 |                                                   16:00-17:00                                                    |                                                                                                                               Discussion: MWE and NE handling in DELPH-IN ([AlexandreRademaker](AlexandreRademaker))                                                                                                                               |
 |                                               **Friday, 17 July**                                                |                                                                                                                                                                                                                                                                                                                                                    |
@@ -92,6 +92,29 @@
 # SIGs: Tuesday to Friday, July 14–17
 
 ## All times UTC
+
+|      |                       |                                            |                                                |              |        |
+|------|-----------------------|--------------------------------------------|------------------------------------------------|--------------|--------|
+| Slot | Time (UTC)            | Topic                                      | Zoom room                                      | Host         | Scribe |
+| 1    | Tuesday 01:00-03:00   | Choices files                              | [UW](https://washington.zoom.us/j/94545351692) | Chris        | TBD    |
+| 2    | Tuesday 11:30-13:30   | Grammars as components                     | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD    |
+| 2    | Tuesday 11:30-13:30   | Shared configs                             | .                                              | Mike         | TBD    |
+| 3    | Tuesday 17:30-19:30   | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily, Angie | TBD    |
+| 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley      | TBD    |
+| 4    | Wednesday 01:00-03:00 | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily        | TBD    |
+| 4    | Wednesday 01:00-03:00 | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley, Dan | TBD    |
+| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)           | .                                              | Mike         | TBD    |
+| 5    | Wednesday 11:30-13:30 | Tutorial: ltdb                             | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD    |
+| 6    | Wednesday 17:30-19:30 | Parsing Efficiency                         | [UW](https://washington.zoom.us/j/94545351692) | Woodley      | TBD    |
+| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                 | [UW](https://washington.zoom.us/j/94545351692) | Mike         | TBD    |
+| 7    | Thursday 01:00-03:00  | fftb develoment & maintenance              | .                                              | Woodley      | TBD    |
+| 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)           | [UiO](https://uio.zoom.us/j/4745466632)        | Mike         | TBD    |
+| 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition | [UW](https://washington.zoom.us/j/94545351692) | Emily,Guy    | TBD    |
+| 10   | Friday 01:00-03:00    | Educational applications                   | [UW](https://washington.zoom.us/j/94545351692) | Olga         | TBD    |
+| 11   | Friday 11:30-13:30    | Tutorial: LKB+FOS new & revived            | [UiO](https://uio.zoom.us/j/4745466632)        | John         | TBD    |
+| 12   | Friday 17:30-19:30    | Tutorial: LKB+FOS new & revived            | [UW](https://washington.zoom.us/j/94545351692) | John         | TBD    |
+
+### Organizational notes
 
 Please enter your preferences into a shared [on-line
 spreadsheet](https://docs.google.com/spreadsheets/d/1ZDyYj-a-hzwy32NeWcmZYhhTq2eKFZIrvt52n7aJO-k/edit?usp=sharing),
