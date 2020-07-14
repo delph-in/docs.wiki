@@ -1,8 +1,16 @@
-With the plethora of parser/generators (Agree, PET, ACE, LKB), there is
-a call to unify configuration files, since these files are largely the
-same. Agree already works with either PET or LKB config files, while ACE
-and PET have their own formats.
+There are a variety of processors that load TDL grammars, such as
+[agree](AgreeTop), [ACE](AceTop), the [LKB](LkbTop) (including
+[LkbFos](LkbFos)), [PET](PetTop), and to a limited degree
+[PyDelphin](PyDelphin). These all need some way to specify which files
+to load and how to load them, and most implement their own configuration
+format. There are some problems with this arrangement: duplication of
+information, subtle differences among implementations, increased mental
+burden on grammar developers, etc. This RFC, therefore, proposes a
+unified configuration file format that works with all processors,
+possibly with some processor-specific section for unique features.
 
-This RFC should define the components necessary for ACE or PET (or
-other?) configurations (perhaps in tabular format), and ultimately
-define a unified configuration file format.
+## Survey
+
+## Proposal
+
+## Questions
