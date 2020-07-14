@@ -1,6 +1,10 @@
 # Shared Configs SIG
 
-Host: Mike Scribe: Glenn Also present: Stephan, John, Woodley
+Host: Mike
+
+Scribe: Glenn
+
+Also present: Stephan, John, Woodley
 
 MIKE: latest need came up with Francis' ltdb LTDB wants a config file
 for building the database Configs - ace, pet, lkb, agree "not-quite TDL"
