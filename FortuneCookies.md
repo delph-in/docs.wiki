@@ -155,3 +155,6 @@
 
 -   "A lexical entry with a valence frame is like a snail with a house
     on its back." --- Lars
+
+-   The second mouse gets the cheese. —--
+    [link](https://quoteinvestigator.com/2013/01/25/second-mouse)
