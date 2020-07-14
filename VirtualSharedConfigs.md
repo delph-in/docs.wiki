@@ -1,4 +1,6 @@
-# Shared Configs SIG
+# Shared Config SIG
+
+7/14/2020
 
 Host: Mike
 
@@ -25,12 +27,15 @@ per-processor would need to either be ignored or flagged
 
 GLENN: namespaces?
 
-OE: tried to mimic namespaces concept in PET config 1. list of TDL files
-2. parameterizing the processor (lists parameter pseudo namespaces) \#1
-may also differ from engine to engine ERG has a handful of different
-overlapping configurations notion of "conditional" configuration
-language aka C-preproc post-Oslo mandate to formulate a proposal, did
-not occur
+OE: tried to mimic namespaces concept in PET config
+
+1.  list of TDL files
+2.  parameterizing the processor
+
+(lists parameter pseudo namespaces) \#1 may also differ from engine to
+engine ERG has a handful of different overlapping configurations notion
+of "conditional" configuration language aka C-preproc post-Oslo mandate
+to formulate a proposal, did not occur
 
 WOODLEY: any evidence for that?
 
