@@ -584,6 +584,41 @@ The structure generally map to types/functionality in matrixdef:
     bool => Check
     Or("a", "b") => Select|Radio
 
+Alternatively, the schema could be defined in a TOML structure mirroring
+the choices file itself. This would allow for schemas to be
+language-neutral, helping facilitate the reading and writing of choices
+in other programming languages. For instance, the morphology choices as
+shown above could be stored in the following schema:
+
+    [morphology]
+    [[morphology.noun-pc_i]]
+    name = "str"
+    obligatory = "bool"
+    order = ["prefix", "suffix"]
+    inputs = ["str"] # References to nominal lexical types or lexical rules
+      [[morphology.noun-pc_i.lrt_j]]
+      name = "str"
+        [[morphology.noun-pc_i.lrt_j.feat_k]]
+        name = "str"
+        value = ["str"]
+        [[morphology.noun-pc_i.lrt_j.lri_k]]
+        inflecting = ["no", "yes"]
+        orth = "str"
+    [[morphology.verb-pc_i]]
+    name = "str"
+    obligatory = "bool"
+    order = ["prefix", "suffix"]
+      [[morphology.verb-pc_i.lrt_j]]
+      name = "str"
+        [[morphology.verb-pc_i.lrt_j.feat_k]]
+        name = "str"
+        value = ["str"]
+        # the 'head' choice specifies where the feat's value should be constrained
+        head = ["verb", "subj", "obj"]
+        [[morphology.verb-pc_i.lrt_j.lri_k]]
+        inflecting = ["no", "yes"]
+        orth = "str"
+
 #### An Choices Schema API
 
 Given a choices schema, one would want to do several things with it.
