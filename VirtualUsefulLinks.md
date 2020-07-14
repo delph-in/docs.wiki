@@ -22,3 +22,5 @@ chat 'back-channel'.
 
 -   HPSG 2017 tutorial on grammar implementation for an HPSG audience:
     <http://moin.delph-in.net/HpsgTutorial>
+
+-   jq json helper tool: <https://stedolan.github.io/jq>
