@@ -9,6 +9,14 @@ repository](/MatrixDevTop#repository),
 structure](/MatrixDevTop#directory), and [other
 links](/MatrixDevTop#links).
 
+# Moving to GitHub
+
+As of July 2020, we are in the process of moving to [GitHub](/GitHub).
+The Matrix projects page is:
+<https://github.com/delph-in/matrix/projects/1>
+
+This page needs to be updated.
+
 # Matrix Developers links
 
 A collection of documentation regarding the Matrix project, aimed at
