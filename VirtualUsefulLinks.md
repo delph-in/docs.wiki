@@ -14,7 +14,7 @@ chat 'back-channel'.
 -   MOM-GUI for exploring inferred morphological specification files:
     <http://uakari.ling.washington.edu/aggregation/mom-gui/>
 
--   The salmon eating bears:
+-   The salmon-eating bears:
     <https://explore.org/livecams/brown-bears/brown-bear-salmon-cam-brooks-falls>
 
 -   LREC 2010 on the Matrix:
