@@ -37,7 +37,7 @@ do we need the editing to happen?
 Mike: Integrated with the code, hard to separate. Serialize Python
 objects to format.
 
-Mike: Going between CS and web, JSON is fine, but not for humans. TJ:
+Mike: Going between CS and web, JSON is fine, but not for humans. T.J.:
 not only separating choices from how it is implemented, but the
 specification then lives outside the system, as a first-class object
 
@@ -52,13 +52,13 @@ folks who created EDN (extensible data notation, native format for
 closure/lisp), was designed specifically as something in between xml and
 json, middle-ground. Chris: shows example. Olga: Parentheses are
 annoying, but which format wouldn’t have parentheses Glenn: whitespace
-is worse Olga: agreed TJ: likes TOML now. Full paths are shown. In
+is worse Olga: agreed T.J.: likes TOML now. Full paths are shown. In
 choices, you can randomize things except for sections; in TOML you can’t
 do that. But there is explicit nesting, and whitespace is not important.
 EMB: No need for the choices file to be HPSG-like but the it is good
 when something like dots in paths which is reminiscent of HPSG is good
 
-TJ: Other changes: current example was made by taking existing choices
+T.J.: Other changes: current example was made by taking existing choices
 file object and converting to TOML. You have nested dictionaries and
 lists. Nested dictionaries was better (?).
 
@@ -76,15 +76,15 @@ Mike: 3 proposals: list but above problem, lists but with ID attribute
 but no enforcement of unique IDs, using IDs in the path is the most
 robust. So instead of morphology.noun-pc1 change to morphology.noun-pc.1
 
-TJ: Yes, but: noun-pc is in fact separate from noun in the CS. Should it
-be “noun-pc.1”? Mike: Sure but you’d need to add quotes “1” which will
-be ugly, but could add a letter in front TJ: Another suggestion: instead
-of using the list indices, IDs (hashes) instead of ordinal
+T.J.: Yes, but: noun-pc is in fact separate from noun in the CS. Should
+it be “noun-pc.1”? Mike: Sure but you’d need to add quotes “1” which
+will be ugly, but could add a letter in front T.J.: Another suggestion:
+instead of using the list indices, IDs (hashes) instead of ordinal
 number-indices, included in the key name Olga: What does that do to the
 readability if you have weird IDs in the name? Glenn: Did you mean hash
-as a random number? TJ: Yes Glenn: That would take away from readability
-indeed Mike: User needs to be able to define their own name for
-something like position classes Chris: goes back to how choices
+as a random number? T.J.: Yes Glenn: That would take away from
+readability indeed Mike: User needs to be able to define their own name
+for something like position classes Chris: goes back to how choices
 interface with the CS. The fact that the name ends with 1 should not
 have any meaning from the CS’s point of view. We can probably avoid
 that.
@@ -112,21 +112,22 @@ keywords in the LISP sense, which others do not. Defined in
 customization. User defined don’t need to be as controlled as the things
 that the customization system is depending on. Olga: Already a list of
 keywords in the validation code. It won’t let you name your type if you
-want to call it TOP, etc. TJ: But that’s separate; that’s more has to do
-with the naming of the suffix ordering etc. Chris: Inside the
+want to call it TOP, etc. T.J.: But that’s separate; that’s more has to
+do with the naming of the suffix ordering etc. Chris: Inside the
 customization vs.
 
-TJ: Step back to the two things, this is the second thing: the existing
-choices file only has the dictionaries and the lists of dictionaries and
-strings with the exception of the version of the choices of the version
-is int. By moving to any of the above formats, we have the opportunity
-to have more types as values of objects. Once the move happens to the
-serialization, changing the code is a separate process.
+T.J.: Step back to the two things, this is the second thing: the
+existing choices file only has the dictionaries and the lists of
+dictionaries and strings with the exception of the version of the
+choices of the version is int. By moving to any of the above formats, we
+have the opportunity to have more types as values of objects. Once the
+move happens to the serialization, changing the code is a separate
+process.
 
 Chris: there is a section \[in the wiki\] using schema.py illustrating
 how this could be done. Schema defines acceptable types and values.
 
-TJ: The first problem I hit trying to mock up a customization system
+T.J.: The first problem I hit trying to mock up a customization system
 from scratch, was figuring out what a valid choices file is. A schema
 would take the key parts of matrixdef and (?) -- ultimately, provide
 information about valid etc. choices, to upstream and downstream tasks.
@@ -138,13 +139,13 @@ but maybe forgot. Chris: Clozure spec language, one of the features it
 comes with is generative capability. Will generate valid choices files
 based on given specifications
 
-TJ: In the section An Choices Schema API I listed some things we might
+T.J.: In the section An Choices Schema API I listed some things we might
 do, e.g. sorting choices files, etc.
 
 Chris: doesn’t have to be one solution: 1) human-readable; 2) closely
 tied to the schema of how that’s defined or validated
 
-TJ: if we are going to change the code, that’ll be a great opportunity
+T.J.: if we are going to change the code, that’ll be a great opportunity
 to pick up a better serialization format
 
 Chris: the interchange between the CS and the web and the choices file.
@@ -153,7 +154,7 @@ there is also the issue of the interaction of the front-end and
 Matrixdef, matrix.cgi, the engine behind that. Probably don’t want to
 put TOML interpreter right there in the browser (maybe?)
 
-TJ: the way it is now, choices are used for three things: 1) very bad:
+T.J.: the way it is now, choices are used for three things: 1) very bad:
 choices are stored on disk by the questionnaire and they are your
 “session” which can be retrieved at any point you are working with the
 questionnaire; 2) serialization/deserialization with the user; 3) ?
@@ -165,7 +166,7 @@ around. Orthogonal to making the choices file human-readable/writeable.
 
 Olga: Going back to the historical reasons for the “session” usage of
 the choices file, wasn’t the point to retrieve the choices file if
-something goes wrong? TJ: yes if something goes wrong you can retrieve
+something goes wrong? T.J.: yes if something goes wrong you can retrieve
 the choices file. If find an exception, serialize the log file and hand
 it to the user. Glenn: something bad happens and there’s an emergency
 isn’t a normal use case. Expanding on the point Olga brought up, the
@@ -187,11 +188,11 @@ format we decide on
 
 Glenn: session storage is competing with human readability
 
-TJ: That session storage is done with human-readable file is separate
+T.J.: That session storage is done with human-readable file is separate
 (irrelevant); can be changed
 
-Chris: define something that is both formats TJ: mutual dependency, but
-should focus on choices, then figure out matrixdef. Hopefully main
+Chris: define something that is both formats T.J.: mutual dependency,
+but should focus on choices, then figure out matrixdef. Hopefully main
 change would be deleting code. Chris: matrixdef needs to display the
 questionnaire, which is related to the way that the customization
 libraries are written. Would like to make those easier to read/write.
@@ -202,7 +203,7 @@ the uprev function to think about.
 EMB: also brings up the uprev function, we need to keep supporting
 legacy choices files
 
-TJ: uprev is working on data in memory. We need to keep old choices
+T.J.: uprev is working on data in memory. We need to keep old choices
 parsing code which is not that much code, and that should allow us to
 keep the current uprev functions. Actually maybe the entire current
 system will be required to support legacy choices.
@@ -222,7 +223,7 @@ presented, uprev will handle it, but what if an older version of
 customization/questionnaire is presented with a version of choices file
 from the future?
 
-TJ: The code is written such that once it’s in the back-end, matrix.py
+T.J.: The code is written such that once it’s in the back-end, matrix.py
 will just access that data structure. If there are choices there
 matrix.py does not care about, it won’t do anything. It should probably
 stay this way.
@@ -230,10 +231,10 @@ stay this way.
 Glenn: So we will lose information in serialization/deserialization?
 because customization system ignores features it’s not expecting?
 
-TJ: No, but in customization it may be lost (?). The only problem if fat
-fingering is if you broke a reference.
+T.J.: No, but in customization it may be lost (?). The only problem if
+fat fingering is if you broke a reference.
 
-TJ: If you add an invalid choice, it will stay in the file. Nothing
+T.J.: If you add an invalid choice, it will stay in the file. Nothing
 deletes information from the current choices file.
 
 Chris: as long as it’s well-formed, it will serialize it correctly. But
@@ -245,9 +246,9 @@ used”
 Glenn: this could happen if there is a dev version that’s ahead of the
 trunk
 
-TJ: I know because I’ve done that (load production system instead of my
-dev system and observe it ignore my new choices). We’ve been implicitly
-agreeing, can we explicitly agree?
+T.J.: I know because I’ve done that (load production system instead of
+my dev system and observe it ignore my new choices). We’ve been
+implicitly agreeing, can we explicitly agree?
 
 Olga: Are we trying to get a human readable and machine readable
 version, or are we trying to get code that transitions between the two?
@@ -266,7 +267,7 @@ multiple dependencies, just choices parser/unparser, is the scope of
 this particular effort. Although other subsequent changes will then be
 required (which is fine).
 
-TJ: right now we have values that are comma separated strings that are
+T.J.: right now we have values that are comma separated strings that are
 the output of the multi-selects. Changing these to arrays of strings
 would be a separate issue.
 
@@ -288,7 +289,7 @@ is always a list EMB: where do we locate the constraint that the feature
 is a singleton or a multiselect? EMB: this choice is down int the
 details of how each library is designed Chris: We need to look at a
 concrete example. No need to try to nail it down now without more hands
-on. TJ: Did we decide on indexing scheme? EMB: I like moving away from
+on. T.J.: Did we decide on indexing scheme? EMB: I like moving away from
 how we use “fake” indexing now (making something look like ordering when
 it isn’t)
 
@@ -299,7 +300,7 @@ choices file and uprev.
 
 Olga: Formats change, struggling through the choices format teaches an
 appreciation for off the shelf parsers. Glenn: Would it be possible to
-read the current version of the uprev and put it in a dictionary? TJ:
+read the current version of the uprev and put it in a dictionary? T.J.:
 Yes, I think we’re decided on that. Where did we end up on the schema?
 
 Chris: two pieces: 1) what does a valid choices file look like? 2) what
@@ -310,13 +311,13 @@ Mike: schema.py does many of the things that validate.py does. A JS
 schema would make sense for the questionnaire. We could use schema IN
 validate.py.
 
-TJ: Matrix writes empty sections for where there are no choices. Should
-we only serialize the choices that exist?
+T.J.: Matrix writes empty sections for where there are no choices.
+Should we only serialize the choices that exist?
 
 Mike: why does it do that? EMB: just to show the user that there is more
 stuff they could have done Glenn: aren’t there sections that are
-required? Olga: person is required, case is required. TJ: where we mark
-what’s required in multiple places, so serializing only what’s required
-would create a dependency again.
+required? Olga: person is required, case is required. T.J.: where we
+mark what’s required in multiple places, so serializing only what’s
+required would create a dependency again.
 
 Appreciation all around!
