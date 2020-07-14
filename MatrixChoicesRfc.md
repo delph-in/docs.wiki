@@ -1,5 +1,3 @@
-**Work in Progress!**
-
 ## Abstract
 
 In this document, we provide an outline for an overhaul of the choices
