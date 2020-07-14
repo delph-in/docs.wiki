@@ -17,6 +17,7 @@
 
     -   If you need to connect by telephone, please email
         <summit@delph-in.net> for the phone numbers.
+
 -   Posting materials:
     -   Please email slides (preferably a day beforehand) to
         <summit@delph-in.net>, and we will post them here.
@@ -24,6 +25,7 @@
     -   Please upload video presentations to your preferred platform
         (e.g. [YouTube](/YouTube), Vimeo) and add a link at least 24
         hours beforehand in the schedule below.
+
 -   Other:
     -   Social space via [VirtualTown](/VirtualTown) here (password:
         slowandsteady):
@@ -31,6 +33,9 @@
 
     -   In case of difficulty with connectivity, email
         <summit@delph-in.net>.
+
+-   Useful links shared during the Summit (e.g. in the Zoom chat):
+    [VirtualUsefulLinks](VirtualUsefulLinks)
 
 ## All times UTC
 
