@@ -102,26 +102,26 @@
 
 ## All times UTC
 
-|      |                       |                                            |                                                |              |         |
-|------|-----------------------|--------------------------------------------|------------------------------------------------|--------------|---------|
-| Slot | Time (UTC)            | Topic                                      | Zoom room                                      | Host         | Scribe  |
-| 1    | Tuesday 01:00-03:00   | Choices files                              | [UW](https://washington.zoom.us/j/94545351692) | Chris        | TBD     |
-| 2    | Tuesday 11:30-13:30   | Grammars as components                     | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD     |
-| 2    | Tuesday 11:30-13:30   | Shared configs                             | .                                              | Mike         | TBD     |
-| 3    | Tuesday 17:30-19:30   | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily, Angie | TBD     |
-| 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley      | TBD     |
-| 4    | Wednesday 01:00-03:00 | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily        | TBD     |
-| 4    | Wednesday 01:00-03:00 | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley, Dan | TBD     |
-| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)           | .                                              | Mike         | TBD     |
-| 5    | Wednesday 11:30-13:30 | Tutorial: ltdb                             | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD     |
-| 6    | Wednesday 17:30-19:30 | Parsing Efficiency                         | [UW](https://washington.zoom.us/j/94545351692) | Woodley      | TBD     |
-| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                 | [UW](https://washington.zoom.us/j/94545351692) | Mike         | TBD     |
-| 7    | Thursday 01:00-03:00  | fftb develoment & maintenance              | .                                              | Woodley      | TBD     |
-| 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)           | [UiO](https://uio.zoom.us/j/4745466632)        | Mike         | TBD     |
-| 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition | [UW](https://washington.zoom.us/j/94545351692) | Emily,Guy    | TBD     |
-| 10   | Friday 01:00-03:00    | Educational applications                   | [UW](https://washington.zoom.us/j/94545351692) | Olga         | Olga(?) |
-| 11   | Friday 11:30-13:30    | Tutorial: LKB+FOS new & revived            | [UiO](https://uio.zoom.us/j/4745466632)        | John         | TBD     |
-| 12   | Friday 17:30-19:30    | Tutorial: LKB+FOS new & revived            | [UW](https://washington.zoom.us/j/94545351692) | John         | TBD     |
+|      |                       |                                            |                                                |              |                                      |
+|------|-----------------------|--------------------------------------------|------------------------------------------------|--------------|--------------------------------------|
+| Slot | Time (UTC)            | Topic                                      | Zoom room                                      | Host         | Scribe                               |
+| 1    | Tuesday 01:00-03:00   | Choices files                              | [UW](https://washington.zoom.us/j/94545351692) | Chris        | Angie,Olga ([notes](VirtualChoices)) |
+| 2    | Tuesday 11:30-13:30   | Grammars as components                     | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD                                  |
+| 2    | Tuesday 11:30-13:30   | Shared configs                             | .                                              | Mike         | TBD                                  |
+| 3    | Tuesday 17:30-19:30   | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily, Angie | TBD                                  |
+| 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley      | TBD                                  |
+| 4    | Wednesday 01:00-03:00 | Data statements                            | [UW](https://washington.zoom.us/j/94545351692) | Emily        | TBD                                  |
+| 4    | Wednesday 01:00-03:00 | Tutorial: Treebanking (fftb+ERG)           | .                                              | Woodley, Dan | TBD                                  |
+| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)           | .                                              | Mike         | TBD                                  |
+| 5    | Wednesday 11:30-13:30 | Tutorial: ltdb                             | [UiO](https://uio.zoom.us/j/4745466632)        | Francis      | TBD                                  |
+| 6    | Wednesday 17:30-19:30 | Parsing Efficiency                         | [UW](https://washington.zoom.us/j/94545351692) | Woodley      | TBD                                  |
+| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                 | [UW](https://washington.zoom.us/j/94545351692) | Mike         | TBD                                  |
+| 7    | Thursday 01:00-03:00  | fftb develoment & maintenance              | .                                              | Woodley      | TBD                                  |
+| 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)           | [UiO](https://uio.zoom.us/j/4745466632)        | Mike         | TBD                                  |
+| 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition | [UW](https://washington.zoom.us/j/94545351692) | Emily,Guy    | TBD                                  |
+| 10   | Friday 01:00-03:00    | Educational applications                   | [UW](https://washington.zoom.us/j/94545351692) | Olga         | Olga(?)                              |
+| 11   | Friday 11:30-13:30    | Tutorial: LKB+FOS new & revived            | [UiO](https://uio.zoom.us/j/4745466632)        | John         | TBD                                  |
+| 12   | Friday 17:30-19:30    | Tutorial: LKB+FOS new & revived            | [UW](https://washington.zoom.us/j/94545351692) | John         | TBD                                  |
 
 ### Organizational notes
 
