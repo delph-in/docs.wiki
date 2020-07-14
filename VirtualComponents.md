@@ -20,3 +20,12 @@ External:
     -   *monostral generative grammar*, *generative grammar*, *grammar*
 
     -   useful for knowledge extraction
+-   curated lists of words
+    -   all Japanese irregular verbs
+
+    -   control verbs
+
+    -   nouns that take *pair*
+-   lemmatized, pos tagged text (for another task)
+    -   with grammar specific POS mapped to something more general?
+-   MWE recognition
