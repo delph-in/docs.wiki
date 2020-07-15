@@ -35,9 +35,10 @@ Discussion
 
 Olga: Introduced the topic. She noted that the IWPT paper above elicited
 positive reactions when presented; the results are surprising since many
-researchers have given up on top-down parsing for HPSG. John: Do
-different tasks have different requirements for parsing efficiency?
-Earlier today we heard about successes in producing semantic
+researchers have given up on top-down parsing for HPSG.
+
+John: Do different tasks have different requirements for parsing
+efficiency? Earlier today we heard about successes in producing semantic
 representations using DELPH-IN tools – for this task, is current HPSG
 parsing efficiency adequate? Specifically, is ACE fast enough to always
 produce a full forest that a grammarian can disambiguate?
@@ -63,8 +64,7 @@ as treebank producers. He would like to see more research in DELPH-IN
 into the core parsing problem. Shouldn't our parsers take advantage of
 recent deep learning approaches to improve tagging, for instance? Our
 current technology for tagging unknown words seems particularly
-inaccurate. \*\*\*unfortunately at this point my Zoom connection dropped
-for about 5 minutes\*\*\*
+inaccurate.
 
 Dan: Talks about how he is convinced there are certain very fundamental
 things that could be discovered through exploring massive ambiguity, but
@@ -81,8 +81,9 @@ type could be changed to stop such edges being created, but fixes of
 this kind never ended up having any significant effect on overall
 performance.
 
-Glenn: In that case, it seems likely there is no silver bullet. Dan:
-There might in some cases be 5-6 things that mutually interact to
+Glenn: In that case, it seems likely there is no silver bullet.
+
+Dan: There might in some cases be 5-6 things that mutually interact to
 inflate edge numbers. And extra edges can multiply out. Some 20-30 token
 sentences unexpectedly blow up.
 
@@ -123,11 +124,11 @@ computational tweaks, but none of these addressed the basic problem that
 parsing is very expensive if the valency of the main verb is not known
 until the end of the parse. Although CFG approximation seemed promising,
 it was not the solution to top-down prediction. He couldn't get
-supertagging to work with German's richer morphology.
+supertagging to work well with German's richer morphology.
 
-Dan: There is an ERG PCFG, but it's so large that it costs a lot to
-apply. It was designed for robust parsing, but it could potentially be
-used to guide beam search or top-down prediction.
+Dan: There is a PCFG derived from the ERG, but it's so large that it
+costs a lot to apply. It was designed for robust parsing, but it could
+potentially be used to guide beam search or top-down prediction.
 
 Olga: I'm afraid we're out of time. Thanks to all for the interesting
 discussion.
