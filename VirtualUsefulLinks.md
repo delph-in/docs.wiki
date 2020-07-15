@@ -24,3 +24,14 @@ chat 'back-channel'.
     <http://moin.delph-in.net/HpsgTutorial>
 
 -   jq json helper tool: <https://stedolan.github.io/jq>
+
+== Day 2 --
+
+-   one way of downloading EDSs for the bulk of Redwoods:
+    <http://sdp.delph-in.net/index.php?page=5>
+
+-   the old version of the Saarbrucken parser:
+    <http://amparser.coli.uni-saarland.de:8080/>
+
+-   Shi & Lee 2018 "Valency-Augmented Dependency Parsing"
+    <https://www.aclweb.org/anthology/D18-1159>
