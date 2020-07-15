@@ -43,3 +43,6 @@ chat 'back-channel'.
 
 -   Cats enjoying durian:
     <https://www.facebook.com/curtis.calamity/videos/3129595133750496/>
+
+-   agree lock-free concurrent parse chart
+    <http://www.agree-grammar.com/doc/agree-parser.pdf>
