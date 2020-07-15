@@ -25,7 +25,7 @@ chat 'back-channel'.
 
 -   jq json helper tool: <https://stedolan.github.io/jq>
 
-== Day 2 --
+## Day 2
 
 -   one way of downloading EDSs for the bulk of Redwoods:
     <http://sdp.delph-in.net/index.php?page=5>
