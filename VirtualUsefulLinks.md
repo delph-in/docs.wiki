@@ -41,5 +41,5 @@ chat 'back-channel'.
 -   iTELL (including the Grammarium):
     <https://github.com/lmorgadodacosta/iTELL>
 
--   Cats enjoying Durian:
+-   Cats enjoying durian:
     <https://www.facebook.com/curtis.calamity/videos/3129595133750496/>
