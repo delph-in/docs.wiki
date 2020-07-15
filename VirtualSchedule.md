@@ -112,7 +112,7 @@
 | 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)           | [Abbey](https://washington.zoom.us/j/9050466725)               | Woodley      | TBD                                  |
 | 4    | Wednesday 01:00-03:00 | Data statements                            | [UW](https://washington.zoom.us/j/94545351692)                 | Emily        | TBD                                  |
 | 4    | Wednesday 01:00-03:00 | Tutorial: Treebanking (fftb+ERG)           | [Abbey](https://washington.zoom.us/j/9050466725)               | Woodley, Dan | TBD                                  |
-| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)           | .                                                              | Mike         | TBD                                  |
+| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)           | [NTU](https://ntu-sg.zoom.us/j/95771604522) (password: 732305) | Mike         | TBD                                  |
 | 5    | Wednesday 11:30-13:30 | Tutorial: ltdb                             | [UiO](https://uio.zoom.us/j/4745466632)                        | Francis      | TBD                                  |
 | 6    | Wednesday 17:30-19:30 | Parsing Efficiency                         | [UW](https://washington.zoom.us/j/94545351692)                 | Woodley      | TBD                                  |
 | 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                 | [UW](https://washington.zoom.us/j/94545351692)                 | Mike         | TBD                                  |
