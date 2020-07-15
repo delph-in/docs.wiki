@@ -1,4 +1,6 @@
-===References:===
+July 15, 2020
+
+### References:
 
 Overview of HPSG parsing issues: Oepen et al, eds. Collaborative Grammar
 Engineering (2002)
@@ -6,9 +8,11 @@ Engineering (2002)
 Paper Berthold was sharing, from ACL 2007:
 <https://www.aclweb.org/anthology/W07-1219.pdf>
 
-Glenn’s work:
+Stephan and John’s work:
 <https://www.researchgate.net/publication/2539526_Ambiguity_Packing_in_Constraint-based_Parsing_-_Practical_Results>
-and also <http://www.agree-grammar.com/doc/agree-parser.pdf>
+
+Glenn unfinished manuscript on lock-free chart packing
+<http://www.agree-grammar.com/doc/agree-parser.pdf>
 
 Email thread on evaluation:
 <http://lists.delph-in.net/archives/developers/2015/002131.html>
@@ -30,7 +34,7 @@ From Jan Buys : Weiwei’s earlier work
 (<https://github.com/draplater/hrg-parser>) includes a constituency
 parser (although maybe not the lexical tags)
 
-===Discussion:===
+### Discussion:
 
 Dan: can treebank longer sentences if packing is more efficient. But
 slippery: which structures I choose to pack? As a grammarian, can
