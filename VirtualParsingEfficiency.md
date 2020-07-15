@@ -386,9 +386,12 @@ only 1% loss in robustness; for some applications maybe OK
 
 Glenn: but we’d fallback
 
-Dan: but there would still be wrong analyses then (OZ: why?)
+Dan: but there would still be wrong analyses then
 
-Glenn: false negatives
+Glenn: oh, I see “false negatives” in the sense of, at least one
+unwanted analysis from a “common” rule will always block all access to
+(the fallback inclusion of) any wanted “obscure” rule(s) which were
+preliminarily excluded
 
 Dan: very common in large grammars
 
