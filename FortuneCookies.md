@@ -160,3 +160,5 @@
     [link](https://quoteinvestigator.com/2013/01/25/second-mouse)
 
 -   “He continues to blame China on the virus front.” —-- Chuck Todd
+
+-   🐦⊄🐧 --- Alex L.
