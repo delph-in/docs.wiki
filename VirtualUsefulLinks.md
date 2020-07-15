@@ -35,3 +35,11 @@ chat 'back-channel'.
 
 -   Shi & Lee 2018 "Valency-Augmented Dependency Parsing"
     <https://www.aclweb.org/anthology/D18-1159>
+
+## Day 3
+
+-   iTELL (including the Grammarium):
+    <https://github.com/lmorgadodacosta/iTELL>
+
+-   Cats enjoying Durian:
+    <https://www.facebook.com/curtis.calamity/videos/3129595133750496/>
