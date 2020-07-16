@@ -35,6 +35,8 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 
 -   Memory leak over time
 
+-   Bad behavior on items with lexical gaps
+
 ## Done
 
 -   Include the port as a command line argument (FCB)
