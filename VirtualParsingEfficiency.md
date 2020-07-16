@@ -72,8 +72,10 @@ restrictiveness(??) Sometimes lose a lot of matching with the verb
 upfront (moved verb in German) with its arguments(?). Partial
 restriction: have a list that keeps track of how many elements but not
 the details of those elements; maybe pointers to head values. --SUBCAT
-in addition to SUBCAT (need to look up) Dan: I want to have anything
-under synsem be ignored as long as there was something on the inside?
+in addition to SUBCAT (need to look up)
+
+Dan: I want to have anything under synsem be ignored as long as there
+was something on the inside?
 
 B: Yes, anything except for head value
 
@@ -139,13 +141,16 @@ W: restrictor is implemented at grammar load time rather than runtime.
 We have version of grammar that’s restricted and the one that’s not
 restricted
 
-John: checked LKB, something gets copied before the restrictor applies.
+John: checked LKB - packing restrictors are applied to (copies of) all
+rules and and lexical entries immediately after lookup and before
+parsing starts. So parsing never sees any of those features that were
+restricted out
 
 W: Any further restrictions needs to be done at runtime?
 
 John: Not in the LKB
 
-W: when it’s just a single feature, (something) cannot happen
+W: when it’s just a single feature, that's a valid approach
 
 OE: I don’t believe that, if restrictor is applied prior to parsing,
 because parser only manipulates …. (Got lost here)
@@ -163,9 +168,11 @@ W: could have impact on how efficiently this can be done
 B: shares a graph with (?) Dan: loadtime vs runtime, how sure are we
 that (something) is impractical
 
-W: could be practical and beneficial John: copy the DAG when the rule
-finishes applying. Would be an extra bit of processing in the copy
-process.
+W: could be practical and beneficial
+
+John: path-based packing restrictors could be applied to the DAG that
+results from a rule application. Would just be an extra bit of
+processing in the copy process
 
 Dan: each time you copy a FS, (what?)
 
@@ -262,7 +269,7 @@ G: missed
 
 W: oe is talking about an arbitrary position on the list
 
-G: you can get to a particular position if you know (?)
+G: you can get to a particular position if you know its path
 
 D: you don’t know how long RELS list is. If you only need the pred name,
 it will be hard
@@ -292,8 +299,8 @@ B: 8 in one direction
 
 W: comparing to our situation, packin with full SLASH is what we are
 doing in these terms? Can’t predict what would happen with full ERG or
-Hague? We can’t predict(?) if we were to fully restrict SLASH we would
-win by a factor of 6?
+GG? We can’t predict(?) if we were to fully restrict SLASH we would win
+by a factor of 6?
 
 B: not sure at this point. Something around 2.5
 
@@ -332,17 +339,18 @@ B: Important paper, feel free to look it up later
 is from)
 
 Dan: Can we talk about the unprincipled but tempting notion of how to
-arrive at a first best part without enumerating the whole space? Chart
+arrive at a first best parse without enumerating the whole space? Chart
 pruning ,Supertagging, using CFG oracle as a guide, what else?
 
 John: Grammar specialization (grammar analog to supertagging). Some rule
-is not used in some domain, can get rid of. Done in the SRI project
+is not used in some domain, can get rid of. Done in the SRI Core
+Language Engine
 
 Dan: based on annotated data indicating some rules are never used (in
 some data)
 
-John: yes, their rules were Prolog CCG rules, combinations of terminals.
-Specialized the rules as well as the grammars
+John: yes, their rules were DCG rules, with categories being Prolog
+terms. Specialized rules internally as well as the grammars
 
 Dan: potential benefit, if we can get a large enough corpus. Parse in
 first-best mode, using our maxent model, can we find rules which we
@@ -359,8 +367,8 @@ etc. But I pay the price (15-20%) of considering rare constructions.
 
 OE: could we learn the distribution of the rules over domains?
 
-John: SRI(? Core language engine?) people did that, Explanation-based
-learning or something like that
+John: SRI people did that, I think using Explanation-Based Learning or
+something like that
 
 OE: learn variant grammar (that was). What I meant was learning graded
 distributions that translated into probability distributions. Can
