@@ -27,8 +27,7 @@
         hours beforehand in the schedule below.
 
 -   Other:
-    -   Social space via [VirtualTown](/VirtualTown) here (password:
-        slowandsteady):
+    -   Social space via OnlineTown here (password: slowandsteady):
         <https://theonline.town/bvw3fbl2JSZZQkUe/DELPHIN2020>
 
     -   In case of difficulty with connectivity, email
