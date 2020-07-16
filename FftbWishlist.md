@@ -13,7 +13,7 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 
 -   Include the ltdb url as a command line argument (FCB)
 
--   **OR *Read the location of the ltdb from the METADATA file (FCB)***
+-   **OR** Read the location of the ltdb from the METADATA file (FCB)
 
     -   (I need to add it to the METADATA FCB todo)
 
