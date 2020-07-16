@@ -29,7 +29,7 @@ separator (¦).
 What about self closing tags (for instance images)? The following should
 work okay:
 
-      ⌊img⌋?
+      ⌊✎⌋?
 
 # (Outdated) List of Element Types (in GML 0.9)
 
