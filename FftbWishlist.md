@@ -3,16 +3,24 @@
 Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 
 -   Show the probability mass of choices (WP)
+
 -   If the string you have seen before is in the treebank (as a
     constituent), show what choices were made before (FCB)
+
 -   Show the input sentence when you show the MRS (LM)
--   Read the location of the ltdb from the METADATA file (FCB)
-    -   (I need to add it to the METADATA FCB todo)
+
 -   Treebank remotely (FCB), sort of solved with nginx
--   Include the port as a command line argument (FCB)
+
 -   Include the ltdb url as a command line argument (FCB)
--   Use ltdb for all types (FCB)
+
+-   **OR *Read the location of the ltdb from the METADATA file (FCB)***
+
+    -   (I need to add it to the METADATA FCB todo)
+
+-   Use ltdb for all types (FCB) new assets file sent to Woodley
+
 -   Fix the 'Is A Constituent' method or remove it from the tool (FCB)
+
 -   Better handling for items with no parse (some subset of the
     following):
     -   Show which items have parses in the list
@@ -20,6 +28,11 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
         parse.
     -   Skip to the next item with a parse when accept or reject is
         selected.
+
 -   show the well-formedness
     -   what is the correct thing to do for an ungrammatical sentence
         with no parse?
+
+## Done
+
+-   Include the port as a command line argument (FCB)
