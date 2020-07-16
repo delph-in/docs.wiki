@@ -33,6 +33,8 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
     -   what is the correct thing to do for an ungrammatical sentence
         with no parse?
 
+-   Memory leak over time
+
 ## Done
 
 -   Include the port as a command line argument (FCB)
