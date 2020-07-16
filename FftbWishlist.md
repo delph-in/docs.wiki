@@ -13,11 +13,12 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 
 -   Include the ltdb url as a command line argument (FCB)
 
--   **OR** Read the location of the ltdb from the METADATA file (FCB)
+-   **OR** Read the location of the ltdb from the grammar
 
-    -   (I need to add it to the METADATA FCB todo)
+    -   means adding some metadata to ACE
+    -   ltdburl, license, contact, url, grammar name?
 
--   Use ltdb for all types (FCB) new assets file sent to Woodley
+-   Use ltdb for all types (FCB) *new assets file sent to Woodley*
 
 -   Fix the 'Is A Constituent' method or remove it from the tool (FCB)
 
