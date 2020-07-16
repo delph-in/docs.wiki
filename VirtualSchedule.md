@@ -115,7 +115,7 @@
 | 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)           | [NTU](https://ntu-sg.zoom.us/j/95771604522) (password: 732305) | Mike         | TBD                                            |
 | 5    | Wednesday 11:30-13:30 | Tutorial: [ltdb](LkbLtdb)                  | [UiO](https://uio.zoom.us/j/4745466632)                        | Francis      | TBD                                            |
 | 6    | Wednesday 17:30-19:30 | Parsing Efficiency                         | [UW](https://washington.zoom.us/j/94545351692)                 | Woodley      | Angie,Olga ([notes](VirtualParsingEfficiency)) |
-| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                 | [UW](https://washington.zoom.us/j/94545351692)                 | Mike         | TBD                                            |
+| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                 | [UW](https://washington.zoom.us/j/94545351692)                 | Mike         | T.J. ([notes](VirtualMatrix))                  |
 | 7    | Thursday 01:00-03:00  | fftb development & maintenance             | [Abbey](https://washington.zoom.us/j/9050466725)               | Woodley      | TBD                                            |
 | 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)           | [UiO](https://uio.zoom.us/j/4745466632)                        | Mike         | TBD                                            |
 | 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition | [UW](https://washington.zoom.us/j/94545351692)                 | Emily,Guy    | TBD                                            |
