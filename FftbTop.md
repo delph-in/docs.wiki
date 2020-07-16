@@ -31,7 +31,8 @@ Contents
     1.  [Error Messages](#Error_Messages)
         1.  [404 no stored forest found for this
             item](#A404_no_stored_forest_found_for_this_item)
-        2.  [500 unable to read TSDB home
+        2.  [404 not found](#A404_not_found)
+        3.  [500 unable to read TSDB home
             directory](#A500_unable_to_read_TSDB_home_directory)
     2.  [Span](#Span)
     3.  [LOGNAME](#LOGNAME)
@@ -259,16 +260,18 @@ without --browser.
 FFTB shows **404 no stored forest found for this item** for multiple
 reasons:
 
--   The most common of these reasons is that the parameter --webdir is
-    not passed correctly (or points to the wrong place).
-
--   The same as error message appears if the grammar is missing lexicon
-    entries. This can happen when it lacks a lexicon entry or, in the
-    case your language needs special tokenization, if the sentence is
-    not adequately tokenized.
+-   This message appears if the grammar is missing lexicon entries. This
+    can happen when it lacks a lexicon entry or, in the case your
+    language needs special tokenization, if the sentence is not
+    adequately tokenized.
 
 On the terminal-side, FFTB will say something
 like:  found a stored forest, but couldn't use it.-&gt; no usable stored forest
+
+### 404 not found
+
+The most common reason for this is that the parameter --webdir is not
+passed correctly (or points to the wrong place).
 
 ### 500 unable to read TSDB home directory
 
