@@ -643,5 +643,6 @@ must eat fish’?
 
 Dan: Reminiscent of discussion at Hankø where we started looking into
 this. \[EMB: I think that was [this
-discussion](WeSearch_ScopalArgCoord)\] Woodley: Main cost is in loss of
-existing tools for bug checking.
+discussion](WeSearch_ScopalArgCoord).\]
+
+Woodley: Main cost is in loss of existing tools for bug checking.
