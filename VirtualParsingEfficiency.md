@@ -82,8 +82,8 @@ B: Yes, anything except for head value
 Dan: but not globally? Only in embedded structures, I don’t want to see
 details?
 
-B: Yes. Path-restricted. Like in CFG approximation (by ?? some work
-cited here)
+B: Yes. Path-restricted. Like in CFG approximation (by DFKI and Tokyo
+colleagues)
 
 John: In LKB you won’t see some features, so you won’t see the
 difference.
@@ -104,8 +104,8 @@ Glenn: Unless there is a coreference between RELS list and (??)
 
 Dan: Can’t be the case.
 
-John: I was confusing it with the daughters. (John’s previous statement
-was not accurate)
+John: sorry, I was confusing it with the daughters restrictor. (John’s
+previous statement was not accurate)
 
 Dan: they will apply wherever they’re found. Can’t apply only in
 daughters, etc..
@@ -334,7 +334,7 @@ three.
 
 (confusion cleared up it seems)
 
-B: Important paper, feel free to look it up later
+B: Important paper, feel free to look it up later: in the chat
 <https://www.aclweb.org/anthology/W07-1219.pdf> (that’s where the graph
 is from)
 
@@ -350,20 +350,20 @@ Dan: based on annotated data indicating some rules are never used (in
 some data)
 
 John: yes, their rules were DCG rules, with categories being Prolog
-terms. Specialized rules internally as well as the grammars
+terms and many features being atomic-valued. Specialized rules
+internally as well as at grammar level
 
 Dan: potential benefit, if we can get a large enough corpus. Parse in
 first-best mode, using our maxent model, can we find rules which we
 never used in those? Human-cheaper way.
 
-OE: links
-<http://lists.delph-in.net/archives/developers/2015/002131.html>
+OE: in the chat links
+<http://lists.delph-in.net/archives/developers/2015/002131.html> about
+improvements in HPSG parsing performance
 
--   to chat
-
-Dan: can look at instantiated values in derivations, (to do what?
-missed) It is true in education space for sure. Learners use few rules
-etc. But I pay the price (15-20%) of considering rare constructions.
+Dan: can look at instantiated values of features in derivations. It is
+true in education space for sure. Learners use few rules etc. But I pay
+the price (15-20%) of considering rare constructions.
 
 OE: could we learn the distribution of the rules over domains?
 
@@ -375,8 +375,9 @@ distributions that translated into probability distributions. Can
 probably acquire rule distribution knowledge from inspection of WSJ
 treebanks etc. Having that knowledge, in our parsing setup we could take
 advantage of that. Most costs are in constructing forest (OZ: didn’t
-woodley say the opposite earlier? I must be confused about this) Dan:
-part of your (OE) suggestion would be to be able to widen the beam
+woodley say the opposite earlier? I must be confused about this)
+
+Dan: part of your (OE) suggestion would be to be able to widen the beam
 search as searching for a parse.
 
 OE: in beam search, (something) can get in the way… (missed)
@@ -410,24 +411,34 @@ corpora from some domain, measure (what? The rule probability I think)
 John: empirically it’s fine. The cost of doing it may be an issue. The
 core language engine (SRI grammar?) was smaller than ERG etc.
 
+John: on another topic, I've noticed some strange lexical edges from the
+ERG when looking at efficiency, e.g. "in" analysed as "E" + -in lexical
+rule
+
 Dan: I use the -in suffix for the informal southern style, dropping g
 (in -ing). I regretted it because it explodes in silly ways, need lots
 of irregular exceptions. But, that’s an example of something you could
 discover, that it is not being used and so don’t need to use it in the
-grammar. John: lexical rules as well as phrase structure rules. John: in
-ACE packing under generalization, does retroactive packing figure at
-all?
+grammar.
 
-W: Generalization packing always is a form of retroactive packing.
-(describes; missed). Some wasted computation there.
+John: so lexical rules as well as phrase structure rules.
+
+John: in ACE packing under generalization, does retroactive packing
+figure at all?
+
+W: Generalization packing can be retroactive (creates a generalized DAG
+and then checks it subsumes both inputs). Yes, some wasted computation
+before the packing is found
 
 John: would be good to minimize it.
 
 W: haven’t measured it vs. subsumption. But I am sure there is some
 wasted computation there.
 
-John: in LKB, prioritizing parsing from the right (?) while doing
-shorter constituents first, saves time. Not sure why.
+John: in LKB, prioritizing parsing spans starting further right while
+doing shorter constituents first seems to save time. Not sure why the
+right-most criterion helps (perhaps due to predominantly right-branching
+phrase structure?)
 
 W: interesting, doesn’t make sense
 
@@ -438,10 +449,11 @@ Dan: any experiments with trying to do some amount of top-down
 constraining? E.g. If wh word is in the front, I know I need a
 filler-gap construction. And if not, I don’t need filler gap at all.
 
-John: Core language engine, did left-corner table/parsing (because
-english is mostly left-headed). They checked for connectivity (missed).
-Sort of top-down prediction. I am sure there is a big gain, but their
-grammar is much much smaller than the ERG.
+John: Core Language Engine used a left-corner table for parsing (perhaps
+worked well since english is mostly left-headed). This allowed checked
+for connectivity top-down before proposing a rule bottom-up, i.e.
+top-down prediction. I am sure there was a big gain, but their grammar
+was much much smaller than the ERG.
 
 W: tried to do gains like that with the ERG, never been able to produce
 a useful inference where what’s given at the top is useful for
@@ -450,8 +462,11 @@ predicting what’s at the bottom.
 Dan: could that be applicable for the pcfg that W extracted from
 Wikiwoods?
 
-John: I’ve done that with Ross (?) grammar, much less rich than HPSG(?)
-The ERG is probably too big for this.
+John: I’ve done something similar with the RASP system grammar, but it's
+a GPSG-style unification grammar so much less rich than an HPSG. Created
+an LALR(1) parsing table from around 2500 CFG rules; this kind of table
+encodes a lot of top-down information. But the ERG is probably too big
+for this.
 
 Dan: we have bigger machines now
 
@@ -466,21 +481,25 @@ fails, then know where to do local work to build a constituent that’s
 not buildable. 2. Robustness. But currently too expensive, adds too much
 time.
 
-W: if I do LR-1 parsing, I can still build a full forest for that PCFG?
+W: if I do LR(1) parsing, I can still build a full forest for that PCFG?
 
 John: yes but it is less efficient, with a highly ambiguous grammar. You
-have a graph structure instead of a linear stack (?). Less sharing of
-computation than you should.
+have a graph structured stack which unfortunately leads to less sharing
+of computation than you get with a standard chart parser.
 
 W: won’t end up with CKY chart like structure, so can’t run inside out?
-algorithm. Dan: why a parse forest for PCFG?
+algorithm.
+
+Dan: why a parse forest for PCFG?
 
 W: to provide pruning info. Once you’ve parsed with pscfg, you know e.g.
-the P(head-comp-phrase) = x, in a certain cell Dan: can’t compute those
-probabilities without the parse forest?
+the P(head-comp-phrase) = x, in a certain cell
 
-W: Prob. is normalized by the mass of the forest (?) Dan: Can’t you
-approximate with mass of the training data?
+Dan: can’t compute those probabilities without the parse forest?
+
+W: Prob. is normalized by the mass of the forest (?)
+
+Dan: Can’t you approximate with mass of the training data?
 
 W: can come up with a score of some sort, without doing the whole
 forest. But I assumed you wanted an interpretable probability, to
@@ -490,9 +509,9 @@ not likely to appear in any tree
 John: the one best or n best pcfg analyses are probably not going to be
 as good as the ERG analyses
 
-Dan: I saw in PCFG, large regions are isomorphic (to what? To each
-other? ERG?) and sometimes I pick the wrong lexical head for the
-sentence etc. but still it was interesting to do (missed)
+Dan: I saw in PCFG, large regions are isomorphic (to the correct ERG
+analysis) but sometimes it picks the wrong lexical head for the sentence
+etc. but still it was interesting to do (missed)
 
 W: 30-50% of the time we get the right tree, vs 20% for pcfg (missed)
 
@@ -509,8 +528,8 @@ priorities...
 W: purity is not the reason to go for the maxent model. Only performance
 is.
 
-John: the opposite of what we were discussing, if you can’t parse
-quickly, try a smaller grammar
+John: how about this (the opposite of what we've discussed so far): if
+you can’t parse quickly with the full grammar, try a smaller grammar?
 
 Olga: what’s a scenario?
 
@@ -601,8 +620,10 @@ In the chart, you don’t have to score the label of parent and child at
 the same time. Just the score of the rule you want to apply at the given
 cell directly. Should think about computational cost because label size
 is larger here. A bit of added cost. But should be feasible.
-Supertagging could be some kind of separate step. W: Would you use the
-same set of embeddings at the bottom at the higher layers?
+Supertagging could be some kind of separate step.
+
+W: Would you use the same set of embeddings at the bottom at the higher
+layers?
 
 Jan: I don’t see why not. Only question with supertagger is scoring
 segments and not (?). Generally neural taggers work well for independent
@@ -644,10 +665,8 @@ W: could cluster the rules this way. Can be done.
 OE: If the instances of the rules have shared distribution that emerge
 in the embeddings?
 
-Jan links <https://arxiv.org/pdf/1705.03919.pdf> neural constituency
-parser
-
--   to the chat
+Jan: in the chat links <https://arxiv.org/pdf/1705.03919.pdf> neural
+constituency parser
 
 W: you don’t want to bake hypotheses into the embeddings? Families of
 rules would be convenient for categorizing (something; missed), for
