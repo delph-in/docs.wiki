@@ -1,5 +1,12 @@
-Virtual Matrix Maintenance SIG Notes 2020-7-15 Present: Emily, Mike,
-Olga, Chris, Angie, T.J., Ping
+Virtual Matrix Maintenance SIG Notes
+
+2020-7-15
+
+Present: Emily, Mike, Olga, Chris, Angie, T.J., Ping
+
+\[Scribe: T.J.\]
+
+##### Transcript
 
 Mike: I’m going to share my screen if I can get my mouse to work here
 
