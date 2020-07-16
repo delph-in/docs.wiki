@@ -34,6 +34,10 @@ From Jan Buys : Weiwei’s earlier work
 (<https://github.com/draplater/hrg-parser>) includes a constituency
 parser (although maybe not the lexical tags)
 
+Later, in John's presentation, Stephan also linked:
+<https://www.aclweb.org/anthology/W07-2207.pdf> (apropos pruning the
+space of unpacking failures, zhang yi made some progress in that space)
+
 ### Discussion:
 
 Dan: can treebank longer sentences if packing is more efficient. But
