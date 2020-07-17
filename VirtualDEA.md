@@ -4,6 +4,8 @@ Chair: Olga
 
 Scribe: also Olga
 
+==Context==
+
 Less selfish agenda can easily be constructed off the below selfish
 agenda, e.g.: Discuss resources which are usually required for DEA
 projects How can we scale from the ERG-based projects better? To do this
@@ -29,6 +31,8 @@ Maybe just focus on an application relying on just the ERG? Not ideal
 for the MCSA application Then the specialization needs to be wrt parsing
 There was not a single paper at ACL BEA SIG mentioning grammars While
 this is a concern, it does not in and of itself mean anything, I guess
+
+==Discussion==
 
 Luis: MCSA like localization of research-type of projects (so like Dan’s
 ERG project). Methods of delivery also important. Maybe focusing on data
