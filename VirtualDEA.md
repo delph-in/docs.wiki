@@ -2,7 +2,7 @@ DELPH-IN Educational Applications
 
 Chair: Olga
 
-Scribe: also Olga?
+Scribe: also Olga
 
 Less selfish agenda can easily be constructed off the below selfish
 agenda, e.g.: Discuss resources which are usually required for DEA
