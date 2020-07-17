@@ -1,3 +1,5 @@
+<img src="http://www.delph-in.net/2020/virtual.png" title="http://www.delph-in.net/2020/virtual.png" class="external_image" alt="http://www.delph-in.net/2020/virtual.png" />
+
 # Plenary: Monday to Friday, July 13–17
 
 ## Locations & Communication
