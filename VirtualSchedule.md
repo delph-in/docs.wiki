@@ -101,26 +101,26 @@
 
 ## All times UTC
 
-|      |                       |                                                                                  |                                                |              |                                                     |
-|------|-----------------------|----------------------------------------------------------------------------------|------------------------------------------------|--------------|-----------------------------------------------------|
-| Slot | Time (UTC)            | Topic                                                                            | Zoom room                                      | Host         | Scribe                                              |
-| 1    | Tuesday 01:00-03:00   | Choices files                                                                    | UW                                             | Chris        | Angie,Olga ([notes](VirtualChoices))                |
-| 2    | Tuesday 11:30-13:30   | Grammars as components                                                           | UiO                                            | Francis      | ([notes](VirtualComponents))                        |
-| 2    | Tuesday 11:30-13:30   | [Shared configs](VirtualSharedConfigs)                                           | NTU                                            | Mike         | Glenn                                               |
-| 3    | Tuesday 17:30-19:30   | Data statements                                                                  | UW                                             | Emily, Angie | TBD                                                 |
-| 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)                                                 | Abbey                                          | Woodley      | TBD                                                 |
-| 4    | Wednesday 01:00-03:00 | Data statements                                                                  | UW                                             | Emily        | TBD                                                 |
-| 4    | Wednesday 01:00-03:00 | Tutorial: Treebanking (fftb+ERG)                                                 | Abbey                                          | Woodley, Dan | TBD                                                 |
-| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)                                                 | NTU                                            | Mike         | TBD                                                 |
-| 5    | Wednesday 11:30-13:30 | Tutorial: [ltdb](LkbLtdb)                                                        | UiO                                            | Francis      | TBD                                                 |
-| 6    | Wednesday 17:30-19:30 | Parsing Efficiency                                                               | UW                                             | Woodley      | Angie,Olga ([notes](VirtualParsingEfficiency))      |
-| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                                                       | UW                                             | Mike         | T.J. ([notes](VirtualMatrix))                       |
-| 7    | Thursday 01:00-03:00  | fftb development & maintenance                                                   | Abbey                                          | Woodley      | TBD                                                 |
-| 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)                                                 | UiO                                            | Mike         | TBD                                                 |
-| 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition                                       | UW                                             | Emily,Guy    | Emily,Guy ([notes](VirtualCoordinationComposition)) |
-| 10   | Friday 01:00-03:00    | Educational applications                                                         | UW                                             | Olga         | Olga ([notes](VirtualDEA))                          |
-| 11   | Friday 11:30-13:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | UiO                                            | John         | Francis ([notes](VirtualLkbFos))                    |
-| 12   | Friday 17:30-19:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | [UW](https://washington.zoom.us/j/94545351692) | John         | Chris                                               |
+|      |                       |                                                                                  |           |              |                                                     |
+|------|-----------------------|----------------------------------------------------------------------------------|-----------|--------------|-----------------------------------------------------|
+| Slot | Time (UTC)            | Topic                                                                            | Zoom room | Host         | Scribe                                              |
+| 1    | Tuesday 01:00-03:00   | Choices files                                                                    | UW        | Chris        | Angie,Olga ([notes](VirtualChoices))                |
+| 2    | Tuesday 11:30-13:30   | Grammars as components                                                           | UiO       | Francis      | ([notes](VirtualComponents))                        |
+| 2    | Tuesday 11:30-13:30   | [Shared configs](VirtualSharedConfigs)                                           | NTU       | Mike         | Glenn                                               |
+| 3    | Tuesday 17:30-19:30   | Data statements                                                                  | UW        | Emily, Angie | TBD                                                 |
+| 3    | Tuesday 17:30-19:30   | Tutorial: Treebanking (fftb+ERG)                                                 | Abbey     | Woodley      | TBD                                                 |
+| 4    | Wednesday 01:00-03:00 | Data statements                                                                  | UW        | Emily        | TBD                                                 |
+| 4    | Wednesday 01:00-03:00 | Tutorial: Treebanking (fftb+ERG)                                                 | Abbey     | Woodley, Dan | TBD                                                 |
+| 4    | Wednesday 01:00-03:00 | Tutorial: [PyDelphin](PyDelphin)                                                 | NTU       | Mike         | TBD                                                 |
+| 5    | Wednesday 11:30-13:30 | Tutorial: [ltdb](LkbLtdb)                                                        | UiO       | Francis      | TBD                                                 |
+| 6    | Wednesday 17:30-19:30 | Parsing Efficiency                                                               | UW        | Woodley      | Angie,Olga ([notes](VirtualParsingEfficiency))      |
+| 7    | Thursday 01:00-03:00  | Grammar Matrix maintenance                                                       | UW        | Mike         | T.J. ([notes](VirtualMatrix))                       |
+| 7    | Thursday 01:00-03:00  | fftb development & maintenance                                                   | Abbey     | Woodley      | TBD                                                 |
+| 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)                                                 | UiO       | Mike         | TBD                                                 |
+| 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition                                       | UW        | Emily,Guy    | Emily,Guy ([notes](VirtualCoordinationComposition)) |
+| 10   | Friday 01:00-03:00    | Educational applications                                                         | UW        | Olga         | Olga ([notes](VirtualDEA))                          |
+| 11   | Friday 11:30-13:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | UiO       | John         | Francis ([notes](VirtualLkbFos))                    |
+| 12   | Friday 17:30-19:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | UW        | John         | Chris                                               |
 
 ### Organizational notes
 
