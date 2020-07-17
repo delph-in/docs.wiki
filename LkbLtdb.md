@@ -1,12 +1,12 @@
 The ***Linguistic Type Database*** processes grammars and treebanks to
 make online documentation for grammars made with the [LKB](LkbTop).
 
-The code can be found on github: <https://github.com/fcbond/ltdb>
+The code and documentation can mainly be found on github:
+<https://github.com/fcbond/ltdb>
 
-The **Linguistic Type Database** (LTDB, née Lextype DB), describes types
-and rules of the grammar with frequency information from the treebank.
-Currently, we have applied the LTDB to grammars and treebanks of
-Chinese, English, Japanese and Spanish.
+The **Linguistic Type Database** (LTDB, née Lextype DB), describes
+instances and types of the grammar with frequency information from the
+treebank if it exists.
 
 Contents
 
@@ -16,19 +16,20 @@ Contents
 2.  [Integration with FFTB and
     delphin-viz](#Integration_with_FFTB_and_delphin-viz)
 3.  [Installation](#Installation)
-    1.  [Tool Support](#Tool_Support)
+    1.  [Setting up your server](#Setting_up_your_server)
+    2.  [Tool Support](#Tool_Support)
 4.  [References](#References)
 5.  [To Do](#To_Do)
 
 The minimal Linguistic Type Database offers the following:
 
--   a web interface to types and rules in a DELPH-IN grammar, including
-    examples from the lexicon.
+-   a web interface to types and instances (rules, lexical items and
+    roots)q in a DELPH-IN grammar, including examples from the lexicon.
 
--   in-line documentation from the tdl file (if any):
-    -   human readable name
+-   in-line documentation from the tdl file (if any)
+    -   human readable name (if any)
     -   description (in Restructured text)
-    -   example sentences
+    -   example sentences (positive and negative)
 
 -   links to treebanks
     -   words, rules and lexical types in context
@@ -39,23 +40,17 @@ The minimal Linguistic Type Database offers the following:
     -   adds the information from the [Grammar Catalogue
         Metadata](/GrammarCatalogue#GeneratingMetadata)
 
--   faster cleaner python
+-   approximate match for type lookup
 
 -   dependency on [PyDelphin](https://github.com/delph-in/pydelphin)
 
--   approximate match for type lookup
-
-The LTDB has been updated by Francis Bond and Luis Morgado da Costa,
-using [PyDelphin](https://github.com/delph-in/pydelphin) and
-visualization from
-[delphin-viz](https://github.com/delph-in/delphin-viz). The software was
-originally written by [ChikaraHashimoto](ChikaraHashimoto) and
-[FrancisBond](FrancisBond) in perl, and used the html output provided by
-[StephanOepen](StephanOepen).
-
-Earlier versions of the lexical type database also included links to
-external references and other lexicons. We hope to revive them at some
-stage.
+The LTDB has been updated by Francis Bond, Luis Morgado da Costa and
+Michael Wayne Goodman, using
+[PyDelphin](https://github.com/delph-in/pydelphin) and visualization
+from [delphin-viz](https://github.com/delph-in/delphin-viz). The
+software was originally written by [ChikaraHashimoto](ChikaraHashimoto)
+and [FrancisBond](FrancisBond) in perl, and used the html output
+provided by [StephanOepen](StephanOepen).
 
 ## Sample In Line Documentation
 
@@ -114,33 +109,22 @@ It is assumed that the name is finished by a newline.
 
 ## Integration with FFTB and delphin-viz
 
-Watch this space
+If you shift-click on a rule or lexical entry in the [Full Forest
+TreeBanker](FftbTop)'s unary rules it will take you to the ltdb defined
+in assets/render.js:
+
+    var ltdburl = "https://lr.soh.ntu.edu.sg/~bond/cgi-bin/ERG_mo/search.cgi?typ="
 
 ## Installation
 
 The code can be found on github: <https://github.com/fcbond/ltdb>
 
-There is a README file that describes how to build the database. In
-summary:
-
-    ./make-ltdb.bash --grmdir /path/to/grammar
-
-E.g.
-
-    ./make-ltdb.bash --grmdir ~/git/jacy
-
-The code makes certain assumptions:
-
--   there is an lkb/script file
+There is a README file that describes how to build the database. The
+code makes certain assumptions:
 
 -   gold trees are under tsdb/gold
 
-    -   if multiple items have the same item i-id the first one found
-        will be used
-
--   currently all tdl files are read
-
-For the dependencies, please see the github page.
+### Setting up your server
 
 To enable CGI in user directories, add the following lines to the
 appropriate Apache configuration file. That could be
@@ -193,5 +177,3 @@ these, but recommends you wait for the LKB to support them.
 
     -   link to some running Lexical Type Databases (like
         [this](http://wiki.delph-in.net/moin/JacyLexTypes))
-
-    -   include the [FieldMappings](FieldMappings) page?
