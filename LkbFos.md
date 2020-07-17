@@ -43,7 +43,8 @@ In order to use [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 functionality (only on Linux at present), the environment variable
 LD\_LIBRARY\_PATH must include the LKB-FOS shared library directory
 $DELPHINHOME/lkb\_fos/lib/linux.x86.64. The following Unix command
-should accomplish this (it can go in your \~/.bash\_profile file).
+should accomplish this (it can go in your \~/.bash\_profile file or
+\~/.profile file, as appropriate).
 
     export LD_LIBRARY_PATH=$DELPHINHOME/lkb_fos/lib/linux.x86.64:$LD_LIBRARY_PATH
 
