@@ -143,6 +143,8 @@ coordinated Vs? *Kim believes that it is raining and doubts that it will
 clear up.* If *believe* and *doubt* end up at the same point in the
 tree, what about their arguments.
 
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" title="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" class="external_image" alt="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" />
+
 oe: It’s a tree, so why can’t it branch?
 
 Emily/Alex: How do we know which branch goes with which predicate
