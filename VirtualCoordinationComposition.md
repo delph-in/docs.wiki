@@ -622,6 +622,8 @@ Alex: Let him finish!
 Guy: This is why I drew the fully resolved scope DAG for *some but not
 all*. Let me show you what I would want for the underspecified version.
 
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" title="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" />
+
 Woodley: I assume if you’re going to do NPs with label of the quantifier
 as the ARG of coordination, you’ll also have the quantifier.
 
@@ -631,6 +633,10 @@ cat.*
 Dan: *Every dog chased a cat or a mouse* I don't know what the full
 range of scopes is, but I would think I don’t want both quantifiers
 trapped under ‘or’.
+
+Guy:
+
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" title="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" />
 
 Emily: These aren’t the examples that I as lead Matrix developer am
 worried about. Nouny coordination pointing to indices of is fine. For
