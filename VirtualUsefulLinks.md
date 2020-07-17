@@ -46,3 +46,32 @@ chat 'back-channel'.
 
 -   agree lock-free concurrent parse chart
     <http://www.agree-grammar.com/doc/agree-parser.pdf>
+
+## Day 4
+
+-   Efficiency in Unification-Based N-Best Parsing:
+    <https://www.aclweb.org/anthology/W07-2207.pdf>
+
+-   a comparison of (parsing into) the (very lightweight) approach to
+    NEs in ERS, vs. the (heavy-handed) one in AMR:
+
+<https://www.aclweb.org/anthology/W19-3304/>
+
+-   Grammar Markup Language: <http://moin.delph-in.net/ErgGml>
+
+## Day 5
+
+-   DELPH-IN QA discourse site: <http://delphinqa.ling.washington.edu>
+
+-   Wikis on [GitHub](/GitHub):
+    <https://docs.github.com/en/github/building-a-strong-community/about-wikis>
+
+-   <https://git-lfs.github.com>
+
+-   The (outdated) external wiki pages:
+    <http://www.delph-in.net/wiki/index.php/Home>
+
+-   svn to [GitHub](/GitHub):
+    <https://docs.github.com/en/github/importing-your-projects-to-github/support-for-subversion-clients>
+
+-   HPSG 2020: <https://hpsg.hu-berlin.de/hpsg2020/>
