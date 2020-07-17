@@ -240,3 +240,20 @@ is probably only partial, and additional links are welcome.
 
     -   [DiderotUnderspecifiedAttachment](DiderotUnderspecifiedAttachment):
         Should we underspecify PP attachment, and if so, how?
+
+-   From the [Cambridge Summit](CambridgeSchedule) (July 2019)
+
+    -   [CambridgeWhEvents](CambridgeWhEvents): Linking wh words to
+        specific questions (i.e. clauses) in the MRS, follow up to
+        [OsloQuestionRepresentation](OsloQuestionRepresentation)
+
+    -   CambridgeSEM-I: Do We Even Care About Fixed Arity Anymore?
+
+    -   [CambridgeNominalization](CambridgeNominalization): Semantics of
+        nominalization
+
+-   From the [Virtual Summit](VirtualSchedule) (July 2020)
+
+    -   [VirtualCoordinationComposition](VirtualCoordinationComposition):
+        What should the analysis of coordination look like? How does
+        this relate to an AM algebra from DMRS composition?
