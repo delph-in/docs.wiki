@@ -4,7 +4,7 @@ Chair: Olga
 
 Scribe: also Olga
 
-==Context==
+## Context
 
 Less selfish agenda can easily be constructed off the below selfish
 agenda, e.g.: Discuss resources which are usually required for DEA
@@ -32,7 +32,7 @@ for the MCSA application Then the specialization needs to be wrt parsing
 There was not a single paper at ACL BEA SIG mentioning grammars While
 this is a concern, it does not in and of itself mean anything, I guess
 
-==Discussion==
+## Discussion
 
 Luis: MCSA like localization of research-type of projects (so like Dan’s
 ERG project). Methods of delivery also important. Maybe focusing on data
