@@ -97,6 +97,8 @@ solid-state RAID5).
 
 <http://sdp.delph-in.net>
 
+# SWEAGLESW (ACE, FFTB, etc.)
+
 # Matrix Customization (UW)
 
 # Discourse Forum (UW)
