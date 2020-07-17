@@ -54,8 +54,7 @@ chat 'back-channel'.
 
 -   a comparison of (parsing into) the (very lightweight) approach to
     NEs in ERS, vs. the (heavy-handed) one in AMR:
-
-<https://www.aclweb.org/anthology/W19-3304/>
+    <https://www.aclweb.org/anthology/W19-3304/>
 
 -   Grammar Markup Language: <http://moin.delph-in.net/ErgGml>
 
