@@ -78,7 +78,8 @@ Alex: No clear it’s a grammar issue.
 
 Guy: Then why are we trying to do this with qeqs?
 
-oe: The grammar doesn’t give us scope constraints;...
+oe: The grammar doesn’t give us much in terms of syntactically
+determined scope constraints;...
 
 Guy: It does give useful, partial constraints. If there are clear
 principles of which scopes are possible, we should capture those.
