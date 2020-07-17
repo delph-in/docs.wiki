@@ -241,7 +241,7 @@ is probably only partial, and additional links are welcome.
     -   [DiderotUnderspecifiedAttachment](DiderotUnderspecifiedAttachment):
         Should we underspecify PP attachment, and if so, how?
 
--   From the [Cambridge Summit](CambridgeSchedule) (July 2019)
+-   From the [Cambridge Summit](CambridgeSchedule), July 2019
 
     -   [CambridgeWhEvents](CambridgeWhEvents): Linking wh words to
         specific questions (i.e. clauses) in the MRS, follow up to
@@ -252,7 +252,7 @@ is probably only partial, and additional links are welcome.
     -   [CambridgeNominalization](CambridgeNominalization): Semantics of
         nominalization
 
--   From the [Virtual Summit](VirtualSchedule) (July 2020)
+-   From the [Virtual Summit](VirtualSchedule), July 2020
 
     -   [VirtualCoordinationComposition](VirtualCoordinationComposition):
         What should the analysis of coordination look like? How does
