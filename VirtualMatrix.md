@@ -14,7 +14,7 @@ Olga: I hope we’re not going to look at the Matrix code
 
 Mike: no, I don’t think so
 
-Olga: no, I don’t think we should
+Olga: well actually, I think at some point we should
 
 Chris: we should do the maintenance during the SIG
 
