@@ -350,7 +350,7 @@ Guy: Would need modification.
 
 Guy: Draws DAG for *some but not all cats bark*
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" title="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" class="external_image" width="600" alt="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" title="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" />
 
 Emily: That’s scary. But it makes sense.
 
@@ -568,9 +568,9 @@ Guy: I’ve tried to draw the persuade/beg example but sleep would have to
 have two ARG1s. Or have the persuading and begging have two different
 sleep predicates.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" title="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" title="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" />
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" title="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" title="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" />
 
 Dan: Not convinced: *I begged my sister and ordered my brother to admire
 <span class="u"></span> self/selves*.
@@ -579,7 +579,7 @@ Alex: Has to be themselves.
 
 Dan: So it has to be a group.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" title="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" title="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" />
 
 Alex: Built how?
 
@@ -622,7 +622,7 @@ Alex: Let him finish!
 Guy: This is why I drew the fully resolved scope DAG for *some but not
 all*. Let me show you what I would want for the underspecified version.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" title="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" title="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-underspecified.png" />
 
 Woodley: I assume if you’re going to do NPs with label of the quantifier
 as the ARG of coordination, you’ll also have the quantifier.
@@ -636,7 +636,7 @@ trapped under ‘or’.
 
 Guy:
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" title="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" title="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/a-cat-or-a-mouse-underspecified.png" />
 
 Emily: These aren’t the examples that I as lead Matrix developer am
 worried about. Nouny coordination pointing to indices of is fine. For
