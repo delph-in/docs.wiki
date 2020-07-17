@@ -143,7 +143,7 @@ coordinated Vs? *Kim believes that it is raining and doubts that it will
 clear up.* If *believe* and *doubt* end up at the same point in the
 tree, what about their arguments.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" title="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" title="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" />
 
 oe: It’s a tree, so why can’t it branch?
 
