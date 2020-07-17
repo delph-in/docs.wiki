@@ -143,7 +143,7 @@ coordinated Vs? *Kim believes that it is raining and doubts that it will
 clear up.* If *believe* and *doubt* end up at the same point in the
 tree, what about their arguments.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" title="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" title="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" class="external_image" width="600" alt="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" />
 
 \[The image above shows the end state of the relevant part of the
 whiteboard, not where it was at this point in the discussion.\]
@@ -221,8 +221,8 @@ Alex: That’s pragmatics, not grammar.
 
 Woodley: But we’re doing some post-processing here, so why not that?
 
-Alex: It’s totally pragmatic: Did Charlotte break the vase? It broke and
-she dropped it. \[it goes the other way!\]
+Alex: It’s totally pragmatic: *Did Charlotte break the vase? It broke
+and she dropped it.* \[it goes the other way!\]
 
 Woodley: Just looking for cases where we have to do something with the
 MRS post-processing.
@@ -348,7 +348,9 @@ Dan: Can I use the current software to create fully resolved scopes
 
 Guy: Would need modification.
 
-Guy: Draws DAG for ‘some but not all cats bark’
+Guy: Draws DAG for *some but not all cats bark*
+
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" title="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" class="external_image" width="600" alt="http://faculty.washington.edu/ebender/VirtualSummit/some-but-not-all-scoped.png" />
 
 Emily: That’s scary. But it makes sense.
 
