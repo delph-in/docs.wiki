@@ -16,7 +16,18 @@ LKB-FOS has been developed using the tools and libraries *SBCL*,
 respectively). See the following sections for installation and usage
 instructions.
 
-### Installation
+Contents
+
+1.  [The Fully Open Source version of the
+    LKB](#The_Fully_Open_Source_version_of_the_LKB)
+    1.  [Installation](#Installation)
+    2.  [Features and Enhancements](#Features_and_Enhancements)
+    3.  [Practical Hints and Tips](#Practical_Hints_and_Tips)
+        1.  [Fonts](#Fonts)
+        2.  [Customization](#Customization)
+        3.  [Problems](#Problems)
+
+## Installation
 
 To install LKB-FOS, download the binary archive (link above) and follow
 the 'Manual Installation' instructions on the
@@ -62,7 +73,7 @@ LKB-FOS.
 
       Meta-x lkb RET
 
-### Features and Enhancements
+## Features and Enhancements
 
 Porting the LKB to an open source foundation has provided an opportunity
 to make some improvements to its code base. In addition, the use of a
@@ -124,7 +135,7 @@ execute the Lisp expression (tsdb:tsdb :podium).
 Refer to the README file for a detailed, up-to-date list of bug fixes
 and new features.
 
-### Practical Hints and Tips
+## Practical Hints and Tips
 
 Text fields in dialogs do not respond to mouse or trackpad gestures
 (clicking / dragging), but expect keyboard commands using the arrow
@@ -142,6 +153,8 @@ In addition, the following commands access the OS clipboard:
     Ctrl-X: cut to clipboard the text between cursor and mark
     Ctrl-V: paste from clipboard at cursor
     Ctrl-Z: undo the last change
+
+### Fonts
 
 For interactive input, on macOS the *Input Sources* menu can be used to
 switch between language scripts, and the *Keyboard Viewer* provides
@@ -194,6 +207,12 @@ The output of these commands should be
 You can then start up the LKB and it will use these fonts. Note that if
 you want to input or output non-ASCII characters, you should make sure
 you are using a Unicode *locale* such as en\_US.UTF-8.
+
+### Customization
+
+To make the LKB FOS start larger put this in your .lkbrc:
+
+    (setq clim:*default-text-style* (clim:make-text-style :sans-serif :roman 18))
 
 ### Problems
 
