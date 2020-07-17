@@ -233,8 +233,8 @@ important. First pass: say that every name is a person.
 SR: Does data sparsity matter less on the fipples because e.g., leave
 and table are almost always going to have the same arcs between them.
 
-WP: Probably not n<sup>5 rather than n</sup>3, but still much more than
-n^3.
+WP: Probably not n<sup>5</sup> rather than n<sup>3</sup> but still much
+more than n<sup>3</sup>.
 
 ZP: There could be some kind of inference model: if you leave something
 on something then it's lying there. Inject additional Eps.
