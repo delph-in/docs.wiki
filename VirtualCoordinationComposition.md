@@ -3,6 +3,8 @@
 Combined SIG, merging discussions of updating the analysis of
 coordination in the Matrix and DMRS algebra, proposed separately.
 
+Scribes: Guy, Emily
+
 ### Notes
 
 Emily: I want to update the analysis of coordination in the Grammar
