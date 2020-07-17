@@ -145,6 +145,9 @@ tree, what about their arguments.
 
 <img src="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" title="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/tree-into-cloud.png" />
 
+\[The image above shows the end state of the relevant part of the
+whiteboard, not where it was at this point in the discussion.\]
+
 oe: It’s a tree, so why can’t it branch?
 
 Emily/Alex: How do we know which branch goes with which predicate
@@ -261,8 +264,11 @@ link to the LTOP rather than the INDEX.
 
 Guy: Draws DMRS for the structure, with /EQ at the top (args of and).
 Can see that it’s a straightforward post-processing step to change these
-to /H. \[insert picture here?\] Guy: Dan, could you put in ARG0 of neg
-instead of doubt here?
+to /H.
+
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" title="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" />
+
+Guy: Dan, could you put in ARG0 of neg instead of doubt here?
 
 Dan: Yes, I could. I’ve just been discouraged from doing this in the
 past.
