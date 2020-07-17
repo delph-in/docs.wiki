@@ -84,6 +84,15 @@ messages for developers).
 
 <http://wesearch.delph-in.net>
 
+Built using Java Enterprise technologies (Apache Jena, Apache Tomcat,
+and others), hence near-trivial to maintain and adapt for adult software
+engineers. The original developer ([MilenKouylekov](/MilenKouylekov))
+has moved on, so remaining support at UiO (practically) is limited to
+keeping the current versions running in support of the [Semantic
+Dependency Parsing](http://sdp.delph-in.net) community. Hosted on (what
+used to be) relatively 'beefy' hardware (256 gbytes of RAM, 2 tbytes of
+solid-state RAID5).
+
 # Semantic Dependency Parsing
 
 <http://sdp.delph-in.net>
@@ -95,5 +104,7 @@ messages for developers).
 # DELPH-IN Visualizations (M$ GitHub)
 
 <http://delph-in.github.io/delphin-viz/demo/>
+
+# Linguistic Type Databases
 
 # Notes (by Emily M. Bender)
