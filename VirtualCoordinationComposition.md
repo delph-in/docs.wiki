@@ -568,12 +568,18 @@ Guy: I’ve tried to draw the persuade/beg example but sleep would have to
 have two ARG1s. Or have the persuading and begging have two different
 sleep predicates.
 
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" title="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/order-beg-sleep-sleep.png" />
+
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" title="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/sleep-with-2-ARG1.png" />
+
 Dan: Not convinced: *I begged my sister and ordered my brother to admire
 <span class="u"></span> self/selves*.
 
 Alex: Has to be themselves.
 
 Dan: So it has to be a group.
+
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" title="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" />
 
 Alex: Built how?
 
