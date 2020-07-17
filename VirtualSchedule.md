@@ -118,7 +118,7 @@
 | 7    | Thursday 01:00-03:00  | fftb development & maintenance             | [Abbey](https://washington.zoom.us/j/9050466725)               | Woodley      | TBD                                                 |
 | 8    | Thursday 11:30-13:30  | Tutorial: [PyDelphin](PyDelphin)           | [UiO](https://uio.zoom.us/j/4745466632)                        | Mike         | TBD                                                 |
 | 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition | [UW](https://washington.zoom.us/j/94545351692)                 | Emily,Guy    | Emily,Guy ([notes](VirtualCoordinationComposition)) |
-| 10   | Friday 01:00-03:00    | Educational applications                   | [UW](https://washington.zoom.us/j/94545351692)                 | Olga         | Olga(?)                                             |
+| 10   | Friday 01:00-03:00    | Educational applications                   | [UW](https://washington.zoom.us/j/94545351692)                 | Olga         | Olga (\[\[\|VirtualDEA\|notes\]\])                  |
 | 11   | Friday 11:30-13:30    | Tutorial: LKB+FOS new & revived            | [UiO](https://uio.zoom.us/j/4745466632)                        | John         | Francis                                             |
 | 12   | Friday 17:30-19:30    | Tutorial: LKB+FOS new & revived            | [UW](https://washington.zoom.us/j/94545351692)                 | John         | Chris                                               |
 
