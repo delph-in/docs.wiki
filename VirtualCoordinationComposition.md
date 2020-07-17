@@ -266,7 +266,7 @@ Guy: Draws DMRS for the structure, with /EQ at the top (args of and).
 Can see that it’s a straightforward post-processing step to change these
 to /H.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" title="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" class="external_image" width="800" alt="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" title="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/believe-and-not-doubt.png" />
 
 Guy: Dan, could you put in ARG0 of neg instead of doubt here?
 
@@ -579,7 +579,7 @@ Alex: Has to be themselves.
 
 Dan: So it has to be a group.
 
-<img src="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" title="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" class="external_image" width="400" alt="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" />
+<img src="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" title="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" class="external_image" width="600" alt="http://faculty.washington.edu/ebender/VirtualSummit/RNR-added-group-entity.png" />
 
 Alex: Built how?
 
