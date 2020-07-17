@@ -575,14 +575,14 @@ Mike, what class are you teaching?
 \[Discussion of Mike’s intro to compling class\]
 
 Olga: I don’t want to start a new discussion right now, but \[can we
-discuss style? I think style is great, and it would help us with this
-project. For instance, we could use more constants, which I think is
-generally good software engineering, but I think in our case, the
-literals are very useful.\] I don’t know if there is another project
-that is facing a similar problem that we can look at. It is really
-getting out of hand, the amount of literals on the one hand and the
-helpfulness of literals on the other hand. I don’t think we need to
-start a new discussion now, but…
+discuss style? I think style is controversial, it often hinders progress
+but at the same time it would help us with this project. For instance,
+while we could use more constants, which I think is generally good
+software engineering, in our case, the literals are very useful.\] I
+don’t know if there is another project that is facing a similar problem
+that we can look at. It is really getting out of hand, the amount of
+literals on the one hand and the helpfulness of literals on the other
+hand. I don’t think we need to start a new discussion now, but…
 
 \[Mike struggles to unmute due to mouse problems, discussion on
 unmuting\]
