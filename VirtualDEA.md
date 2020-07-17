@@ -109,8 +109,7 @@ Ping:
 Alexandre: In industry, no doubt at this point human input and hybrid
 systems are necessary. But there could be better ways of showing that
 (what? I guess, the strengths on our system? maintainability,
-consistency. Constant improvements, even if slow, are valuable for the
-industry)
+consistency. Slow and steady improvements are valuable for the industry)
 
 Luis: I don’t believe that we are after reverse-engineering some ideal
 language model that’s stored in our head. Need bottom-up approach.
