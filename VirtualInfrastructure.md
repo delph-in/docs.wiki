@@ -31,6 +31,10 @@ DELPH-IN standing committee (average two edits per year since 2013; last
 edit in August 2017). Practically unmaintained ... candidate for
 removal.
 
+Also used to serve non-versioned content for download, e.g. the
+materials from most previous summits and bulk like release versions of
+[DeepBank](DeepBank), the WeSearch Corpus, etc.
+
 # The Wiki (You are Here)
 
 <http://moin.delph-in.net>
@@ -46,6 +50,7 @@ target of spam attacks).
 |                      |          |             |
 |----------------------|----------|-------------|
 | *repository*         | *gbytes* | *revisions* |
+| LOGON                | 99.9     | 3989        |
 | ERG                  | 36       | 2090        |
 | [DeepBank](DeepBank) | 27       | 1306        |
 | LKB                  | 0.9      | 4724        |
