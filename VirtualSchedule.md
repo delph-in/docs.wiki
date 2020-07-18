@@ -27,8 +27,7 @@
         hours beforehand in the schedule below.
 
 -   Other:
-    -   Social space via OnlineTown here (password: slowandsteady):
-        <https://theonline.town/bvw3fbl2JSZZQkUe/DELPHIN2020>
+    -   Social space via OnlineTown
 
     -   In case of difficulty with connectivity, email
         <summit@delph-in.net>.
