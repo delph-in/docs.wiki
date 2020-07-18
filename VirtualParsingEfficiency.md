@@ -688,3 +688,91 @@ OE: yes? First neural HSPG parsing paper that comes to mind
 John: appeals to W. to publish on packing under generalization
 
 W: thanks everyone!
+
+### Secondary (much less complete) independent scribing by Woodley
+
+Parsing efficiency
+
+Woodley: packing appeals to me. Also happy to talk other efficiency
+ideas.
+
+Dan: let's talk packing. benefit to me: quicker, fuller treebank
+profiles
+
+Can I do some pick-and-choosing of my own about what to pack? packing
+restrictor list.
+
+Woodley: hard to get much benefit from that.
+
+Berthold: Gains to be had in GG from careful packing restriction...
+would like to restrict SUBCAT, but keep some important things from it,
+e.g. how many things on COMPS and their HEAD.
+
+Dan and Berthold: perhaps path-based restrictors.
+
+Woodley and John: feature-based restrictors applied at load time.
+
+Dan and Stephan: path-sensitive restrictors must be applied at runtime.
+
+Berthold: there's literature on cutting out SUBCAT from inside of SLASH.
+The baseline there was "unfilling."
+
+Woodley: why was unfilling abandoned? Stephan: hard to recollect
+exactly, but there was a correctness issue. Berthold: also, ERG min
+types largely negate its effect
+
+John: possibly the correctness issue has to do with unfilling losing
+coreferences. Glenn: maybe a version of unfilling that preserves
+coreferences...?
+
+Stephan: historical remark... DFKI had a way of specifying such
+restrictors, using cyclic feature structures. Concurrently traverse
+feature structure to be restricted and restrictor template.
+
+Dan: popping a few levels, what about finding a 1-best tree quickly
+without trying to do the whole forest, possibly using approximations or
+a different disambiguation goal? Methods: ubertagging, chart pruning,
+guiding with a shallow parser, ...? John: also, restricting the rule
+inventory for a particular domain. Dan: possibly parsing a subcorpus and
+seeing what rules never show up, and then using that to guide reducing
+the rule inventory. John: or possibly: this feature was always +, never
+-; enforcing that could speed things up. Dan: in many genres I care
+about, things like conditional inversion ("were I to do X, I would Y.")
+or extraction of nominal compliments basically never happen and cost a
+nontrivial amount. Stephan: possibly deploy automatic learning to guide
+this?
+
+John: in addition to agenda ordering shortest constituent first, I've
+found a benefit from right-most constituent first.
+
+John and Dan: how about giving the full grammar X amount of
+time/resource, and if we fail in that span, try with a reduced grammar?
+
+Stephan: we should consider using contextualized input tokens, e.g. from
+BiLSTM / BERT / ELMO. We aren't taking advantage of the technology of
+the time, which is very effective.
+
+Jan: @Woodley, trying to produce an embedding for a whole tree is a
+harder problem than doing some sort of tagging at the word level. What
+about using neural methods to learn to prune the chart based on
+contextualized embeddings? (paraphrased)
+
+Start with contextualized embeddings for each token. Use that to compute
+embedding for any subsequence, by concatenating the start and end
+tokens' representations.
+
+Woodley: ignoring the intervening tokens? Jan: yes, you assume the model
+will learn to summarize the useful information at the boundaries of the
+span. In practice that works fine. Or you can have an attention
+mechanism.
+
+Woodley: use the same embeddings for the rule predictor and the token
+supertagger? Jan: yes, I don't see why not.
+
+Jan: see: <https://arxiv.org/pdf/1705.03919.pdf> neural constituency
+parser <https://arxiv.org/pdf/1511.06018.pdf> for segmentation Weiwei’s
+earlier work (<https://github.com/draplater/hrg-parser>) includes a
+constituency parser (although maybe not the lexical tags)
+
+Stephan: <https://iwpt20.sigparse.org/pdf/2020.iwpt-1.14.pdf> for top
+down HPSG parsing.
