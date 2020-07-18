@@ -33,7 +33,42 @@ removal.
 
 Also used to serve non-versioned content for download, e.g. the
 materials from most previous summits and bulk like release versions of
-[DeepBank](DeepBank), the WeSearch Corpus, etc.
+[DeepBank](DeepBank), the WeSearch Corpus, etc. One might want to
+spring-clean a little (possibly consulting the web server logs) to
+determine which of these remain active.
+
+    du -h -s * |egrep -v 'cle|events|oe|synsem|titan|favicon.ico|gfx|images|robots.txt|\.php|\.html'
+    304K    2006
+    7.7M    2009
+    19M     2010
+    28M     2011
+    44M     2012
+    43M     2013
+    21M     2014
+    16M     2016
+    31M     2017
+    26M     2020
+    288K    bib
+    8.7M    cdc
+    130M    courses
+    616M    deepbank
+    288K    deler
+    845M    ftp
+    68K     generics.pdf
+    156K    include
+    14M     itsdb
+    2.9M    jacy
+    4.0K    lingo
+    830M    logon.tgz
+    404K    lui
+    381M    redwoods
+    5.6G    sdp
+    66M     tsnlp
+    3.9G    wescience
+    22M     wesearch
+    8.0K    wiki
+    100K    wikiwoods
+    348K    wordnet.pdf
 
 # The Wiki (You are Here)
 
