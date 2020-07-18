@@ -6,3 +6,7 @@ SubVersioN repository.
 # WSI
 
     /projects/ltg/python/bin/python2.7 svndumpfilterIN/svndumpfilter.py svn.dump include wsi -r /ltg/svn/data -o /ltg/ls/svn/wsi.dump
+
+# alternatives
+
+-   git svn
