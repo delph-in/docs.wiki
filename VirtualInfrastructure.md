@@ -12,8 +12,8 @@ Summit](http://moin.delph-in.net/VirtualSchedule).
     Creation Date: 2002-12-19T21:45:28
     Registrar Registration Expiration Date: 2020-12-19T21:45:28
 
-In 2020, some [50,000 visits](/traffic.delph-in.net) to DELPH-IN web
-pages per month (excluding SVN, WeSearch, and probably the ERG
+In 2020, some [50,000 visits](http://traffic.delph-in.net) to DELPH-IN
+web pages per month (excluding SVN, WeSearch, and probably the ERG
 demonstration).
 
 Used to be hosted as part of Norwegian HPC services (at Oslo
@@ -137,7 +137,11 @@ solid-state RAID5).
 
 <http://sdp.delph-in.net>
 
-# SWEAGLESW (ACE, FFTB, etc.)
+# Web Traffic Analyzer
+
+<http://traffic.delph-in.net>
+
+# The Abbey (ACE, FFTB, etc.)
 
 <http://sweaglesw.org/linguistics/ace/>
 <http://sweaglesw.org/linguistics/libtsdb/art.html>
