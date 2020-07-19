@@ -24,20 +24,22 @@ Contents
     2.  [Features and Enhancements](#Features_and_Enhancements)
     3.  [Practical Hints and Tips](#Practical_Hints_and_Tips)
         1.  [Fonts](#Fonts)
-        2.  [Customization](#Customization)
+        2.  [Text Size](#Text_Size)
         3.  [Problems](#Problems)
 
 ## Installation
 
 To install LKB-FOS, download the binary archive (link above) and follow
 the 'Manual Installation' instructions on the
-[LkbInstallation](LkbInstallation) page. You should unpack the files
-inside your directory $DELPHINHOME, which will create a new directory
-$DELPHINHOME/lkb\_fos. Note that on macOS, for the environment variable
-DELPHINHOME to be correctly set when you start *emacs* or the LKB by
-double clicking, you should set this variable in your \~/.bash\_profile
-file, not in \~/.bashrc. If you use the precompiled binary version of
-LKB-FOS, you do not need to install SBCL, McCLIM or SLIME.
+[LkbInstallation](LkbInstallation) page; in particular, note the
+instructions there on setting the the environment variable DELPHINHOME
+and creating a directory for temporary files. You should unpack the
+files inside your directory $DELPHINHOME, which will create a new
+directory $DELPHINHOME/lkb\_fos. Note that on macOS, for DELPHINHOME to
+be correctly set when you start *emacs* or the LKB by double clicking,
+you should set this variable in your \~/.bash\_profile file, not in
+\~/.bashrc. If you use the precompiled binary version of LKB-FOS, you do
+not need to install SBCL, McCLIM or SLIME.
 
 In order to use [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 functionality (only on Linux at present), the environment variable
@@ -209,9 +211,11 @@ You can then start up the LKB and it will use these fonts. Note that if
 you want to input or output non-ASCII characters, you should make sure
 you are using a Unicode *locale* such as en\_US.UTF-8.
 
-### Customization
+### Text Size
 
-To make the LKB FOS start larger put this in your .lkbrc:
+If you are using the LKB on a high-DPI display, you might want to
+increase the size of text in menus and in dialog buttons and labels. You
+can do this by putting the following in your \~/.lkbrc file:
 
     (setq clim:*default-text-style* (clim:make-text-style :sans-serif :roman 18))
 
