@@ -147,8 +147,10 @@ For example:
 
 The answer to (5a) is a list of people, as shown in (5b). However, the
 answer to (6b) is a single person, as shown in (6c) -- having clarified
-the original question (6a), the answer (6d) can be given. Should check
-how Ginzburg and Sag deal with this distinction.\]
+the original question (6a), the answer (6d) can be given.
+
+However, Ginzburg and Sag also discuss "non-reprise" (non-echo) in-situ
+wh-questions, which behave like normal questions.\]
 
 ------------------------------------------------------------------------
 
