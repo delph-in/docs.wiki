@@ -119,7 +119,7 @@
 | 9    | Thursday 17:30-19:30  | Semantics: coordination & DMRS composition                                       | UW        | Emily,Guy    | Emily,Guy ([notes](VirtualCoordinationComposition)) |
 | 10   | Friday 01:00-03:00    | Educational applications                                                         | UW        | Olga         | Olga ([notes](VirtualDEA))                          |
 | 11   | Friday 11:30-13:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | UiO       | John         | Francis ([notes](VirtualLkbFos))                    |
-| 12   | Friday 17:30-19:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | UW        | John         | Chris                                               |
+| 12   | Friday 17:30-19:30    | Tutorial: [LKB+FOS new & revived](http://www.delph-in.net/2020/lkb-tutorial.pdf) | UW        | John         | Chris ([notes](VirtualLkbFos2))                     |
 
 ### Organizational notes
 
