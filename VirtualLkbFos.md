@@ -5,16 +5,19 @@ We started off by looking through the
 
 They show the differences between versions.
 
-[LKB-FOS](LkbFos), [Classic LKB](LkbTop), [LOGON LKB](LogonTop)
+[LKB-FOS](LkbFos), [Classic LKB](LkbTop) (as corresponding to Ann's
+book), [LKB in the LOGON Environment](LogonTop)
 
-OE: I think of tsdb as separate from LKB
+OE: I think of [\[incr tsdb()\]](http://www.delph-in.net/itsdb) as
+separate from LKB
 
 OE: many clarifications of what could and could not run
 
--   probably not worth running SVMS, external MT system interface
+-   probably not worth running SVMs, external MT system interface
 -   PVM is perhaps the most useful
 
-LOGON LKB has more external binaries (e.g., tadm/evaluate, tsdb/swish++)
+LOGON includes broad range of external binaries, but Linux only (e.g.,
+tadm/evaluate)
 
 <http://tadm.sourceforge.net/>
 
@@ -25,9 +28,11 @@ JC: No, I prefer not to port stuff back to Classic LKB
 OE: let's discuss reducing variation across different branches of the
 code.
 
-OE: there has been very little work on lkb in the last ten years there
-have been changes to tsdb, I would like to keep them I would like
-LKB\_fos to become the new trunk!
+OE: there has been very little work on LKB in the last ten years, i
+believe, except for MRS manipulation and conversion maybe; there have
+been more changes to [\[incr tsdb()\]](http://www.delph-in.net/itsdb), I
+would like to keep them uniform across different LKB versions. I would
+like LKB\_fos to become the new trunk!
 
 JC: music to my ears!
 
@@ -68,13 +73,13 @@ JC: I will look at the ltdb interface code.
 
 JC: I can try to do a small number of features of rst for showing the
 docstrings, but the support for rst in common lisp only has html and
-LaTeX output not MacCLIM.
+LaTeX output not McCLIM.
 
 FCB: Thank you.
 
 OE: There may be changes in the LOGON LKB not in the Classic version,
 and maybe some of these should be put back into the trunk. It would be
-good to look at these togethers.
+good to look at these together.
 
 JC: shares mail to developers from OE proposing to retire the Classic
 LKB.
@@ -142,7 +147,7 @@ JC: Over the next year. I will probably go:
 -   grandparenting
 -   Windows
 
-JC: I will discuss cm with OE
+JC: I will discuss chart mapping with OE
 
 FCB: If you could add a little documentation as it did this, it would be
 great!
