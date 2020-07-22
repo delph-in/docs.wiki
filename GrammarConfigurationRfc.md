@@ -9,6 +9,37 @@ burden on grammar developers, etc. This RFC, therefore, proposes a
 unified configuration file format that works with all processors,
 possibly with some processor-specific section for unique features.
 
+Contents
+
+1.  [Survey](#Survey)
+    1.  [Grammar Version](#Grammar_Version)
+    2.  [Grammar Loading](#Grammar_Loading)
+    3.  [Lists](#Lists)
+    4.  [Types](#Types)
+    5.  [Features](#Features)
+    6.  [Feature Paths](#Feature_Paths)
+    7.  [Preprocessing](#Preprocessing)
+    8.  [External Interfaces](#External_Interfaces)
+    9.  [Models and Efficiency](#Models_and_Efficiency)
+    10. [Generation](#Generation)
+    11. [ICONS](#ICONS)
+    12. [Token Mapping](#Token_Mapping)
+    13. [Roots](#Roots)
+    14. [Generics](#Generics)
+    15. [Rules](#Rules)
+    16. [Chart, Packing, Mapping](#Chart.2C_Packing.2C_Mapping)
+    17. [Lattice Mapping](#Lattice_Mapping)
+    18. [MRS](#MRS)
+    19. [Other Settings](#Other_Settings)
+2.  [Proposal](#Proposal)
+    1.  [Sub-proposal 1: Conditionals](#Sub-proposal_1:_Conditionals)
+    2.  [Sub-proposal 2: Including Sub-config
+        Files](#Sub-proposal_2:_Including_Sub-config_Files)
+3.  [Example](#Example)
+4.  [Questions](#Questions)
+    1.  [Repeated Settings: Conflict or
+        Reassignment?](#Repeated_Settings:_Conflict_or_Reassignment.3F)
+
 ## Survey
 
 Part of loading a grammar is determining whether to load some TDL as
@@ -589,7 +620,7 @@ sections.
 We could define a new pseudo-environment that is read if some condition
 is met. For instance:
 
-    :begin :config
+    :begin :config.
     ...
 
     :if ACE.
@@ -599,7 +630,7 @@ is met. For instance:
     maximum-number-of-edges   := 4000.
 
     :endif.
-    :end config.
+    :end :config.
 
 We might allow boolean operations in the condition:
 
@@ -612,6 +643,23 @@ handling multiple processors or configurations, but it also increases
 the complexity for parsing and interpretation; the processor would need
 to handle :if, :elif, :else, and :endif, the boolean operators, and
 maybe parenthesized boolean expressions.
+
+Another possible syntax for conditionals is as an optional parameter for
+the config environment:
+
+    :begin :config.
+    grammar-version := "ERG (2020)".
+    ...
+
+      :begin :config ACE.
+      quickcheck-code := "../ace/ace-erg-qc.txt".
+      :end :config.
+
+      :begin :config LKB.
+      maximum-number-of-edges   := 4000.
+      :end :config.
+
+    :end :config.
 
 ### Sub-proposal 2: Including Sub-config Files
 
@@ -641,4 +689,107 @@ config files. To reduce redundancy, we could use core config files via
 This keeps the changes to the TDL spec to a minimum, but they cause a
 proliferation of individual config files.
 
+## Example
+
+Here is an attempt at an example configuration. First is a file with
+default values. If the grammar doesn't change these, they do not need to
+be configured (but I :include them anyway to be complete). You might
+imagine the Matrix grammars would use some variant of this.
+
+    ;;; configs/defaults.tdl
+    :begin :config.
+
+    ;; Lists
+    list-type       := *list*.
+    cons-type       := *cons*.
+    empty-list-type := *null*.
+    diff-list-type  := *diff-list*.
+    list-tail       := REST.
+    list-head       := FIRST.
+    diff-list-list  := LIST.
+    diff-list-last  := LAST.
+
+    ;; Types
+    top-type            := *top*.
+    string-type         := string.
+    top-semantics-type  := predsort.
+    false-type          := -.
+    true-type           := +.
+    label-template-type := label.
+    token-type          := token.
+
+    ;; Features
+    sc-arg-feature      := HARG.
+    outscpd-feature     := LARG.
+    bv-feature          := ARG0.
+    scope-feature       := BODY.
+    icons-left-feature  := IARG1.
+    icons-right-feature := IARG2.
+
+    ;; Feature Paths
+    orth-path               := ORTH.
+    head-path               := SYNSEM LOCAL CAT HEAD.
+    head-daughter-path      := HD-DTR.
+    semantics-path          := SYNSEM LOCAL CONT.
+    lex-rels-path           := SYNSEM LOCAL CONT RELS.
+    lex-carg-path           := SYNSEM LKEYS KEYREL CARG.
+    lex-pred-path           := SYNSEM LKEYS KEYREL PRED.
+    rule-rels-path          := C-CONT RELS.
+    label-path              := LNAME.
+    prefix-path             := META-PREFIX.
+    suffix-path             := META-SUFFIX.
+    local-path              := SYNSEM LOCAL.
+    recursive-path          := SYNSEM NONLOC SLASH LIST FIRST.
+    discriminant-path       := SYNSET LOCAL MINORS MIN.
+    hook-path               := HOOK.
+    hook-index-path         := HOOK INDEX.
+    hook-top-path           := HOOK LTOP.
+    mrs-hcons-list          := HCONS LIST
+    mrs-icons-list          := ICONS LIST.
+    mrs-rels-list           := RELS LIST.
+    mrs-rel-label-path      := LBL.
+    lexicon-tokens-path     := TOKENS +LIST.
+    lexicon-last-token-path := TOKENS +LAST.
+    token-form-path         := +FORM.
+    token-id-path           := +ID.
+    token-from-path         := +FROM.
+    token-to-path           := +TO.
+
+    ;; External Interfaces
+    semantic-interface-top-type := top.
+    ignored-sem-features        := LNK CFROM CTO.
+
+    :end :config.
+
+And here is the main config for the ERG:
+
+    ;;; config.tdl
+    :begin :config.
+    grammar-version    := "ERG (2020)".
+    character-encoding := "utf-8".
+
+    :include "configs/defaults.tdl".
+
+    ;; Grammar Loading
+    :include "english.tdl".
+    irregular-forms    := "irregs.tab".
+
+    ;; Features
+    deleted-daughters   := ARGS HD-DTR NH-DTR LCONJ-DTR RCONJ-DTR DTR DTR1 DTR2 DTRA DTRB.
+
+    ;; Token Mapping
+    token-postags-path      := +TNT +TAGS.
+    token-posprobs-path     := +TNT +PRBS.
+
+    ;;; (to be continued)
+    :end :config.
+
 ## Questions
+
+### Repeated Settings: Conflict or Reassignment?
+
+If a setting is present two or more times, do the successive occurrences
+cause an error (like feature that don't unify) or do they overwrite the
+previous occurrences, like variable reassignment? The latter would
+probably be more useful, but it changes the TDL paradigm within the
+config environment.
