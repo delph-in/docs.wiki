@@ -671,3 +671,33 @@ this. \[EMB: I think that was [this
 discussion](WeSearch_ScopalArgCoord).\]
 
 Woodley: Main cost is in loss of existing tools for bug checking.
+
+# Postscript
+
+one of the (many) related prior discussions was
+[WeSearch/ScopalArgCoord](http://moin.delph-in.net/WeSearch/ScopalArgCoord).
+i believe that the *slipped and stumbled into the room* examples were
+among the motivation for the CAS simplification of coordinate structures
+(as non-scopal), because the PP is lexically selected for and both
+*slip* and *stumble* want to equate its label (LTOP) with their own.
+during the CAS discussions, we further assumed a (currently
+hypothetical) universe were other non-scopal arguments (e.g.
+non-quantified noun phrases, say a proper name or pronoun) actually
+expose a relevant label as their LTOP. on this view, *She hired and
+fired Abrams* would seem to present a similar need, of 'breaking' the
+lexical expectations regarding their argument's labels.
+
+in the current ERG analysis (equating the labels involved in a
+coordinate structure), i believe at CAS we further noted that for
+'verbal' coordination the ARG1 and ARG2 could be said to be redundant,
+on the assumption that coordination is symmetric (and any cues to
+interpretation based on surface order should be recovered from
+characterization):
+
+      h0:and(e0), h0:slip(e1, x1), h0:stumble(e2, x1), h0:into(_, e0, x2), the(x2, h1) =q h2:room(x2)
+
+      ∃ x2 : room(x2) ; and{slip(e1, x1) ∧ stumble(e2, x1) ∧ into(_, e0, x2)}
+
+here, the arguments of and{} are unordered, and removing ARG1 and ARG2
+in this analysis would enable paraphrases that permute the conjuncts
+(possibly even in nested coordinate structures, come to think of it).
