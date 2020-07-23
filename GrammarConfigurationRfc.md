@@ -23,14 +23,13 @@ Contents
     9.  [Models and Efficiency](#Models_and_Efficiency)
     10. [Generation](#Generation)
     11. [ICONS](#ICONS)
-    12. [Token Mapping](#Token_Mapping)
+    12. [Chart Mapping](#Chart_Mapping)
     13. [Roots](#Roots)
     14. [Generics](#Generics)
     15. [Rules](#Rules)
-    16. [Chart, Packing, Mapping](#Chart.2C_Packing.2C_Mapping)
-    17. [Lattice Mapping](#Lattice_Mapping)
-    18. [MRS](#MRS)
-    19. [Other Settings](#Other_Settings)
+    16. [Chart Packing](#Chart_Packing)
+    17. [MRS](#MRS)
+    18. [Other Settings](#Other_Settings)
 2.  [Proposal](#Proposal)
     1.  [Sub-proposal 1: Conditionals](#Sub-proposal_1:_Conditionals)
     2.  [Sub-proposal 2: Including Sub-config
@@ -350,7 +349,7 @@ environments to determine how to load grammar definitions.
 (defparameter *icons-p* t)
 ```
 
-### Token Mapping
+### Chart Mapping
 
 ##### ACE
 
@@ -365,6 +364,11 @@ environments to determine how to load grammar definitions.
     token-to-path       := +TO.         ; [optional] surface end position
     token-postags-path  := +TNT +TAGS.  ; [optional] list of POS tags
     token-posprobs-path := +TNT +PRBS.  ; [optional] list of POS probabilities
+
+    lattice-mapping-input-path    := +INPUT.
+    lattice-mapping-output-path   := +OUTPUT.
+    lattice-mapping-context-path  := +CONTEXT.
+    lattice-mapping-position-path := +POSITION.
 
 ##### LKB
 
@@ -440,16 +444,12 @@ environments to determine how to load grammar definitions.
             hdn-np_app-idf-p_c hdn-n_prnth_c n-n_num-seq_c
             [...].
 
-    old-hyper-active-rules :=
-      adv_coord_mid num_seq np_city_state adv_coord_top
-      [...].
-
 ##### LKB
 
 ```
 ```
 
-### Chart, Packing, Mapping
+### Chart Packing
 
 ##### ACE
 
@@ -480,20 +480,11 @@ environments to determine how to load grammar definitions.
     (SYNSEM LKEYS --+ARGIND) (SYNSEM --SIND)))
 ```
 
-### Lattice Mapping
-
-##### ACE
-
-    lattice-mapping-input-path    := +INPUT.
-    lattice-mapping-output-path   := +OUTPUT.
-    lattice-mapping-context-path  := +CONTEXT.
-    lattice-mapping-position-path := +POSITION.
-
-##### LKB
-
 ### MRS
 
 ##### ACE
+
+    invent-ltop := yes.
 
 ##### LKB
 
@@ -777,7 +768,7 @@ And here is the main config for the ERG:
     ;; Features
     deleted-daughters   := ARGS HD-DTR NH-DTR LCONJ-DTR RCONJ-DTR DTR DTR1 DTR2 DTRA DTRB.
 
-    ;; Token Mapping
+    ;; Chart Mapping
     token-postags-path      := +TNT +TAGS.
     token-posprobs-path     := +TNT +PRBS.
 
