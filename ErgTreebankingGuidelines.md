@@ -15,7 +15,7 @@ Contents
         4.  [Native names preferred when
             available](#Native_names_preferred_when_available)
     2.  [Proper names and punctuation](#Proper_names_and_punctuation)
-    3.  [PP attachment](#PP_attachment)
+    3.  [PP/modifier attachment](#PP.2Fmodifier_attachment)
     4.  [Temporal modifiers](#Temporal_modifiers)
     5.  [Complex compound nouns](#Complex_compound_nouns)
     6.  [Coordination](#Coordination)
@@ -91,13 +91,19 @@ Contents
     -   \|U.S.\|
         -   Choose PUNCT\_PERIOD\_ORULE if word is at end of sentence
 
-## PP attachment
+## PP/modifier attachment
 
 -   Choose highest attachment point consistent with meaning
     -   \|remain steady at 1,200 cars\|
         -   attach to VP, not to \|steady\|
+
     -   \|reserve a room for Browne\|
         -   attach to VP, not to \|room\|
+
+    -   **but** disprefer modifier attachment to semantically vacuous
+        heads
+
+        -   e.g. attach modifiers to *hiring ...*, not *be hiring ...*
 -   In copula constructions (with forms of verb "be"), attach PP inside
     -   \|be payable Feb. 15\|
         -   First combine \|payable\| with \|Feb. 15\| with HADJ\_I\_UNS
