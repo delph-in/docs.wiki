@@ -164,6 +164,8 @@ Contents
 
 ## Punctuation
 
+-   Attach punctuation to the proceeding words
+    -   except for some rare conjunctions
 -   Paired commas marking off a modifier: choose "paired" rule (-PR
     suffix)
     -   \|Bell, based in Los Angeles\|
