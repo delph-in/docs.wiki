@@ -25,9 +25,9 @@ non-ASCII. Is this fixed in LKB-FOS?
 JC: You can paste Unicode characters, but font may not support them in
 which case they would show up as boxes (aka “tofu”). It's not easy to
 change the font, because X11 wasn't designed with this in mind. The more
-difficult problem is typing them; none of the Linux input methods don't
-work. With macOS you can do some things with the keyboard widget, but
-not other input methods.
+difficult problem is typing them; none of the Linux input methods work.
+With macOS you can do some things with the keyboard widget, but not
+other input methods.
 
 Glenn: Was able to enter and paste using Trollet; still supported?
 
