@@ -11,8 +11,9 @@ WP: "Random" unpacking
 ((setq \*unpacking-scoring-hook\* (constantly 0.0))) isn't really
 random, right?
 
-JC: No, it's just standard output order. \#(lambda () (random 1.0)) for
-example would give random ordering.
+JC: No, it gives an arbitrary - but fixed - order.
+\#(lambda (&rest x) (random 1.0)) for example would give random
+ordering.
 
 PX: Is there a configuration file for the control parameters?
 
@@ -21,21 +22,22 @@ JC: Yes, you can put them in .lkbrc
 EMB: One of the problems we have with Ubuntu+LKB is you can't paste
 non-ASCII. Is this fixed in LKB-FOS?
 
-JC: You can paste Unicode characters, but the issue is the output font
-may not support it and they might show up as boxes (aka “tofu”). It's
-not easy to change the font, because old. The more difficult problem is
-typing them; most of the Linux input methods don't work. With macOS you
-can do some things with the keyboard widget, but not other input
-methods.
+JC: You can paste Unicode characters, but font may not support them in
+which case they would show up as boxes (aka “tofu”). It's not easy to
+change the font, because X11 wasn't designed with this in mind. The more
+difficult problem is typing them; none of the Linux input methods don't
+work. With macOS you can do some things with the keyboard widget, but
+not other input methods.
 
 Glenn: Was able to enter and paste using Trollet; still supported?
 
-JC: Started integrating, but it didn't work as expected (it's a brittle
-socket interface). Hopeful the McCLIM developers will be adding better
-features via CLX, but not there at the moment.
+JC: Started integrating Trollet, but turned out to be more difficult
+than expected (it's a brittle socket interface). Hopeful that the McCLIM
+developers will be adding input method support, but not there at the
+moment.
 
-JC: Probably needs a week or so of work, but I see it as a dead-end so
-not very keen to put the effort in.
+JC: Trollet integration probably needs a week or so of work, but I see
+it as a dead-end so not very keen to put the effort in.
 
 EMB: Any reason not to have the next version of the Ubuntu+LKB VM to be
 LKB-FOS?
