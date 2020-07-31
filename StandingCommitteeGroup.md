@@ -9,5 +9,3 @@
 -   [DanFlickinger](DanFlickinger)
 
 -   [StephanOepen](StephanOepen)
-
--   [HansUszkoreit](HansUszkoreit)
