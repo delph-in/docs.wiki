@@ -13,10 +13,9 @@ correct.
 The [\[incr tsdb()\]](http://www.delph-in.net/itsdb) environment is a
 tool for grammar and system profiling and treebanking. Some people find
 its name hard to pronounce, especially novice users. It is meant to be
-pronounced as though it were written *tee ess dee bee plus plus*. To
-some, it is also known as *The Fine System*, although this nicknaming is
-discouraged by the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
-developers.
+pronounced as though it were written *tee ess dee bee plus plus*.
+Nicknaming the system is discouraged by the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) developers.
 
 The DELPH-IN ‘developers’ [mailing
 list](http://lists.delph-in.net/mailman/listinfo/developers) is a good
