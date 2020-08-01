@@ -14,8 +14,6 @@ asterisk), so as to not interfere with access control.
 
 -   [TimBaldwin](TimBaldwin)
 
--   [EmmaBateman](EmmaBateman)
-
 -   [DorotheeBeermann](/DorotheeBeermann)
 
 -   [NuriaBel](/NuriaBel)
@@ -35,8 +33,6 @@ asterisk), so as to not interfere with access control.
 -   [JohnCarroll](JohnCarroll)
 
 -   [YufeiChen](/YufeiChen)
-
--   [ElizabethConrad](/ElizabethConrad)
 
 -   [CleoCondoravdi](/CleoCondoravdi)
 
@@ -72,11 +68,7 @@ asterisk), so as to not interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
--   [CarlosGómez](/CarlosG%C3%B3mez)
-
 -   [BrandonGraves](/BrandonGraves)
-
--   [JonasGroschwitz](/JonasGroschwitz)
 
 -   [MichaelHaeger](/MichaelHaeger)
 
@@ -113,8 +105,6 @@ asterisk), so as to not interfere with access control.
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
 -   [AlexLascarides](AlexLascarides)
-
--   [MatthiasLindemann](/MatthiasLindemann)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
 
@@ -171,8 +161,6 @@ asterisk), so as to not interfere with access control.
 -   [GlennSlayden](GlennSlayden)
 
 -   [SanghounSong](SanghounSong)
-
--   [ShaneSteinertThrelkeld](/ShaneSteinertThrelkeld)
 
 -   [LonnyStrunk](/LonnyStrunk)
 
