@@ -380,16 +380,11 @@ for Common Lisp (PPCRE). PPCRE supports most of the regex syntax of Perl
 non-greedy repetitions, positive and negative look-ahead and look-behind
 assertions, 'standalone' sub-expressions, and conditional sub-patterns.
 However, PPCRE does *not* support Posix character classes like, say,
-/\[\[:alnum:\]\]+/, and the version of PPCRE included with the LKB as of
-early 2009 neither has built-in support for testing so-called UniCode
-properties (using a syntax like /\\p{Script:Latin}+/). We expect to
-update the PPCRE bundle in the near future, but note that already now
-there is otherwise complete UniCode support.
+/\[\[:alnum:\]\]+/.
 
 The native REPP implementation in PET builds on the [Boost Regular
 Expression](http://www.boost.org/doc/libs/release/libs/regex/) library,
-which in turn is Perl-compatible (including Posix character classes
-*and* testing UniCode properties).
+which in turn is Perl-compatible (including Posix character classes).
 
 # History and Outlook
 
