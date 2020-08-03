@@ -206,6 +206,36 @@ final group call will no longer match successfully any of the rules. At
 that point, processing of the internal group call is complete, and the
 REPP machinery moves on to the next rule.
 
+# Sub-String Masking
+
+Some characters typically induce token boundaries (e.g. dashes and
+slashes, at least starting with the ERG 2020 version) but also occur
+frequently in contexts that should not be segmented, for example email
+and web addresses. In mid-2020, the REPP language was augmented with a
+*masking* facility, using the additional operator character '=', e.g.
+
+    ;;
+    ;; email addresses, optionally wrapped in angle brackets (no dashes in TLD)
+    ;;
+    =<?[\p{L}\p{N}._-]+@[\p{L}\p{N}_-]+(?:\.[\p{L}\p{N}_-]+)*\.[\p{L}\p{N}]+>?
+
+The above rule only has a left-hand side pattern and is intended to
+recognize sub-strings that (with great certainty) represent email
+addresses and, thus, should be exempted from subsequent input
+normalization and tokenization. The sub-string range(s) matching by a
+masking rule receive special treatment in subsequent processing: rewrite
+rules (operator type '!') must be prevented from changing the masked
+sub-string.
+
+Masking rules follow the ordinary flow of control in REPP processing,
+meaning they can occur at (an) arbitrary point(s) in the rewriting
+sequence and will be invoked when processing has reached that point. It
+can be convenient to 'package' sets of masking rules as named external
+groups, in which case they need to be invoked (at the right point in
+time) using the group call operator '&gt;'. In principle, masking can
+apply to overlapping sub-strings, i.e. it is legitimate (if arguably
+unnecessary) for a sub-string to be masked multiple times.
+
 # REPP Support in the LKB and \[incr tsdb()\]
 
 An implementation of the REPP machinery is available as part of the LKB
