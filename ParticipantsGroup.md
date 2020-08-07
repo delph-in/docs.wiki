@@ -54,8 +54,6 @@ asterisk), so as to not interfere with access control.
 
 -   [BrandonGraves](/BrandonGraves)
 
--   [MichaelHaeger](/MichaelHaeger)
-
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
@@ -71,8 +69,6 @@ asterisk), so as to not interfere with access control.
 -   [BerndKiefer](BerndKiefer)
 
 -   [JongBokKim](JongBokKim)
-
--   [PrescottKlassen](/PrescottKlassen)
 
 -   [AlexanderKoller](AlexanderKoller)
 
