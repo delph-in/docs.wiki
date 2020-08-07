@@ -6,8 +6,6 @@ asterisk), so as to not interfere with access control.
 
 -   [GabrielAguilaMultner](/GabrielAguilaMultner)
 
--   [TaliAradGreshler](TaliAradGreshler)
-
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
 -   [TimBaldwin](TimBaldwin)
@@ -20,8 +18,6 @@ asterisk), so as to not interfere with access control.
 
 -   [FrancisBond](FrancisBond)
 
--   [AntonioBranco](AntonioBranco)
-
 -   [JanBuys](JanBuys)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
@@ -29,8 +25,6 @@ asterisk), so as to not interfere with access control.
 -   [JohnCarroll](JohnCarroll)
 
 -   [YufeiChen](/YufeiChen)
-
--   [CleoCondoravdi](/CleoCondoravdi)
 
 -   [AnnCopestake](AnnCopestake)
 
@@ -52,8 +46,6 @@ asterisk), so as to not interfere with access control.
 
 -   [AntskeFokkens](AntskeFokkens)
 
--   [SanaeFujita](/SanaeFujita)
-
 -   [ClaireGardent](/ClaireGardent)
 
 -   [AjdaGokcen](/AjdaGokcen)
@@ -64,13 +56,9 @@ asterisk), so as to not interfere with access control.
 
 -   [MichaelHaeger](/MichaelHaeger)
 
--   [DagHaug](/DagHaug)
-
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
-
--   [FabiolaHenri](/FabiolaHenri)
 
 -   [AurelieHerbelot](/AurelieHerbelot)
 
@@ -79,8 +67,6 @@ asterisk), so as to not interfere with access control.
 -   [KristenHowell](/KristenHowell)
 
 -   [DavidInman](/DavidInman)
-
--   [MartinKay](/MartinKay)
 
 -   [BerndKiefer](BerndKiefer)
 
@@ -93,8 +79,6 @@ asterisk), so as to not interfere with access control.
 -   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
-
--   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
 -   [AlexLascarides](AlexLascarides)
 
@@ -110,15 +94,9 @@ asterisk), so as to not interfere with access control.
 
 -   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
 
--   [NuritMelnik](NuritMelnik)
-
 -   [DavidMoeljadi](DavidMoeljadi)
 
--   [MathieuMorey](/MathieuMorey)
-
 -   [LuisMorgadoCosta](LuisMorgadoCosta)
-
--   [DavidMott](DavidMott)
 
 -   [EwaMuszynska](/EwaMuszynska)
 
@@ -130,8 +108,6 @@ asterisk), so as to not interfere with access control.
 
 -   [WoodleyPackard](/WoodleyPackard)
 
--   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
-
 -   [ZinaPozen](ZinaPozen)
 
 -   [AlexandreRademaker](AlexandreRademaker)
@@ -139,8 +115,6 @@ asterisk), so as to not interfere with access control.
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MelanieSiegel](/MelanieSiegel)
-
--   [JoaoSilva](JoaoSilva)
 
 -   [KirilSimov](/KirilSimov)
 
@@ -164,17 +138,9 @@ asterisk), so as to not interfere with access control.
 
 -   [AntoineVenant](/AntoineVenant)
 
--   [RuiWang](/RuiWang)
-
--   [WenjieWang](WenjieWang)
-
 -   [TomWasow](/TomWasow)
 
--   [HuangyangXiao](/HuangyangXiao)
-
 -   [HuiyuanXie](/HuiyuanXie)
-
--   [FeiyuXu](FeiyuXu)
 
 -   [PingXue](/PingXue)
 
@@ -187,7 +153,5 @@ asterisk), so as to not interfere with access control.
 -   [YiZhang](YiZhang)
 
 -   [ChowSiewYeng](ChowSiewYeng)
-
--   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [TestUser](/TestUser)
