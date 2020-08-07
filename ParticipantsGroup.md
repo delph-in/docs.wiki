@@ -54,6 +54,8 @@ asterisk), so as to not interfere with access control.
 
 -   [BrandonGraves](/BrandonGraves)
 
+-   [JonasGroschwitz](/JonasGroschwitz)
+
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
@@ -85,6 +87,8 @@ asterisk), so as to not interfere with access control.
 -   Gyu-minLee
 
 -   [NedLetcher](NedLetcher)
+
+-   [MatthiasLindemann](/MatthiasLindemann)
 
 -   [MontserratMarimon](/MontserratMarimon)
 
