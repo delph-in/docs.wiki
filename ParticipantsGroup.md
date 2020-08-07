@@ -4,8 +4,6 @@ private pages in the DELPH-IN Wiki, hence annotations to individual
 participants need to go on a separate line (and not be prefixed with an
 asterisk), so as to not interfere with access control.
 
--   [EliasAamodt](/EliasAamodt)
-
 -   [GabrielAguilaMultner](/GabrielAguilaMultner)
 
 -   [TaliAradGreshler](TaliAradGreshler)
@@ -24,8 +22,6 @@ asterisk), so as to not interfere with access control.
 
 -   [AntonioBranco](AntonioBranco)
 
--   [ToreBruland](/ToreBruland)
-
 -   [JanBuys](JanBuys)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
@@ -42,13 +38,9 @@ asterisk), so as to not interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [BrunoCuconato](/BrunoCuconato)
-
 -   [ChrisCurtis](ChrisCurtis)
 
 -   [PaulaCzarnowska](/PaulaCzarnowska)
-
--   [LaurieDermer](/LaurieDermer)
 
 -   [RebeccaDridan](RebeccaDridan)
 
@@ -120,8 +112,6 @@ asterisk), so as to not interfere with access control.
 
 -   [NuritMelnik](NuritMelnik)
 
--   [YusukeMiyao](/YusukeMiyao)
-
 -   [DavidMoeljadi](DavidMoeljadi)
 
 -   [MathieuMorey](/MathieuMorey)
@@ -137,8 +127,6 @@ asterisk), so as to not interfere with access control.
 -   [StephanOepen](StephanOepen)
 
 -   [PetyaOsenova](PetyaOsenova)
-
--   [RomanPearah](/RomanPearah)
 
 -   [WoodleyPackard](/WoodleyPackard)
 
