@@ -168,5 +168,5 @@ and browse archives of previous postings through the [DELPH-IN mailing
 list](http://lists.delph-in.net/) manager. If you click on a list, there
 is a link to the archive near the top of the page.
 
-There is also an [experimental stack-exchange style
+There is also an active [stack-exchange style
 forum](http://discourse.delph-in.net), using the Discourse platform.
