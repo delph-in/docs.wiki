@@ -88,18 +88,30 @@ resources to the common task.
 
     -   [\[incr tsdb()](ItsdbTop)\]: Competence and Performance Profiler
 
+    -   [ACE](AceTop): Answer Constraint Engine, parsing and generation
+        with DELPH-IN grammars
+
+    -   [PyDelphin](PyDelphinTop): Python library for working with
+        DELPH-IN representations
+
+    -   [LOGON](LogonTop): Information about the LOGON machine
+        translation infrastructure.
+
     -   [Pet](PetTop): Platform for Experimentation with efficient HPSG
         processing Techniques
 
     -   [Heart of Gold](HeartofgoldTop): XML-based middleware for the
         integration of deep and shallow NLP components
 
-    -   [LOGON](LogonTop): Information about the LOGON machine
-        translation infrastructure.
-
     -   [Other tools](ToolsTop): Supporting software, addons, peripheral
         contributions
 -   Grammars, Frameworks and Treebanks
+    -   [English Resource Grammar](ErgTop): DELPH-IN's most
+        comprehensive grammar.
+
+        -   [Tutorial](ErsTutorial) on using the ERG, presented at NAACL
+            2016
+
     -   [Catalogue of Grammars](GrammarCatalogue)
 
     -   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
