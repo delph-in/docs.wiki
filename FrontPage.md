@@ -14,45 +14,67 @@ licensing and transparency.
 DELPH-IN is a long-standing collaboration over many years involving
 researchers from the following institutions, among others:
 
-\*[Bulgarian Academy of Science](http://www.bas.bg/) (Bulgaria),
-\[<http://lml.bas.bg/%7CLinguistic> Modeling Department\] \*[Cambridge
-University](http://www.cam.ac.uk/) (UK),
-\[<http://www.cl.cam.ac.uk/%7CComputer> Laboratory\] \*[DFKI Saarbrücken
-GmbH](http://www.dfki.de/) (Germany),
-\[<http://www.dfki.de/lt/%7CLanguage> Technology Lab (co-founder)\]
-\*[Kyung Hee University](http://www.kyunghee.ac.kr/) (Korea),
-\[<http://web.khu.ac.kr/~english> School of English\] \*[Melbourne
-University](http://www.unimelb.edu.au/) (Australia),
-\[<http://www.cs.mu.oz.au/research/lt/%7CLanguage> Technology Group\]
-\*[NTT Communication Science Laboratories](http://www.kecl.ntt.co.jp/)
-(Japan), \[<http://www.kecl.ntt.co.jp/icl/lirg/index.html> Linguistic
-Intelligence Research Group\] \*[Nanyang Technological
-University](http://www.ntu.edu.sg/) (Singapore),
-\[<http://www.ntu.edu.sg/HSS/Linguistics/%7CDivision> of Linguistics and
-Multilingual Studies\] \*[Norwegian University of Science and
-Technology](http://www.ntnu.no/) (Norway),
-\[<http://mime.hf.ntnu.no/hf/isk/%7CDepartment> of Language and
-Communication Studies\] \*[Saarland
-University](http://www.uni-saarland.de/) (Germany),
-\[<http://www.coli.uni-sb.de/%7CDepartment> for Computational
-Linguistics\] \*[Stanford University](http://www.stanford.edu/) (US),
-\[<http://lingo.stanford.edu/%7CLinGO> Laboratory at CSLI (co-founder)\]
-\*[University of Lisbon](http://www.ul.pt/) (Portugal),
-\[<http://nlx.di.fc.ul.pt/%7CNatural> Language and Speech Group\]
-\*[Universtitat de Barcelona](http://www.ub.edu/) (Spain),
-\[<http://grial.uab.es/%7CGrup> de Recerca Interuniversitari en
-Aplicacions Lingüístiques (GRIAL)\] \*[CNRS](http://www.cnrs.fr/) &
-[Université Paris Diderot](http://www.univ-paris-diderot.fr/) (France),
-\[<http://www.llf.cnrs.fr/%7CLaboratoire> de Linguistique Formelle (UMR
-7110)\] \*[Universtitat Pompeu Fabra](http://www.upf.edu/) (Spain),
-\[<http://www.iula.upf.edu/%7CInstitut> Universitari de Lingüística
-Aplicada (IULA)\] \*[University of Oslo](http://www.uio.no/) (Norway),
-\[<http://www.mn.uio.no/ifi/english/research/groups/ltg/%7CLanguage>
-Technology Group\] \*[University of Sussex](http://www.sussex.ac.uk/)
-(UK), \[<http://www.sussex.ac.uk/calps/%7CCognitive> and Language
-Processing Systems Group\] \*[University of
-Washington](http://www.washington.edu/) (US),
-\[<http://www.washington.edu/%7CComputational> Linguistics Laboratory\]
+-   [Bulgarian Academy of Science](http://www.bas.bg/) (Bulgaria),
+    [Linguistic Modeling Department](http://lml.bas.bg/)
+
+-   [Cambridge University](http://www.cam.ac.uk/) (UK), [Computer
+    Laboratory](http://www.cl.cam.ac.uk/)
+
+-   [DFKI Saarbrücken GmbH](http://www.dfki.de/) (Germany), [Language
+    Technology Lab (co-founder)](http://www.dfki.de/lt/)
+
+-   [Kyung Hee University](http://www.kyunghee.ac.kr/) (Korea),
+    [http://web.khu.ac.kr/\~english School of
+    English](http://web.khu.ac.kr/~english%20School%20of%20English)
+
+-   [Melbourne University](http://www.unimelb.edu.au/) (Australia),
+    [Language Technology Group](http://www.cs.mu.oz.au/research/lt/)
+
+-   [NTT Communication Science Laboratories](http://www.kecl.ntt.co.jp/)
+    (Japan), [http://www.kecl.ntt.co.jp/icl/lirg/index.html Linguistic
+    Intelligence Research
+    Group](http://www.kecl.ntt.co.jp/icl/lirg/index.html%20Linguistic%20Intelligence%20Research%20Group)
+
+-   [Nanyang Technological University](http://www.ntu.edu.sg/)
+    (Singapore), [Division of Linguistics and Multilingual
+    Studies](http://www.ntu.edu.sg/HSS/Linguistics/)
+
+-   [Norwegian University of Science and
+    Technology](http://www.ntnu.no/) (Norway), [Department of Language
+    and Communication Studies](http://mime.hf.ntnu.no/hf/isk/)
+
+-   [Saarland University](http://www.uni-saarland.de/) (Germany),
+    [Department for Computational
+    Linguistics](http://www.coli.uni-sb.de/)
+
+-   [Stanford University](http://www.stanford.edu/) (US), [LinGO
+    Laboratory at CSLI (co-founder)](http://lingo.stanford.edu/)
+
+-   [University of Lisbon](http://www.ul.pt/) (Portugal), [Natural
+    Language and Speech Group](http://nlx.di.fc.ul.pt/)
+
+-   [Universtitat de Barcelona](http://www.ub.edu/) (Spain), [Grup de
+    Recerca Interuniversitari en Aplicacions Lingüístiques
+    (GRIAL)](http://grial.uab.es/)
+
+-   [CNRS](http://www.cnrs.fr/) & [Université Paris
+    Diderot](http://www.univ-paris-diderot.fr/) (France), [Laboratoire
+    de Linguistique Formelle (UMR 7110)](http://www.llf.cnrs.fr/)
+
+-   [Universtitat Pompeu Fabra](http://www.upf.edu/) (Spain), [Institut
+    Universitari de Lingüística Aplicada
+    (IULA)](http://www.iula.upf.edu/)
+
+-   [University of Oslo](http://www.uio.no/) (Norway), [Language
+    Technology
+    Group](http://www.mn.uio.no/ifi/english/research/groups/ltg/)
+
+-   [University of Sussex](http://www.sussex.ac.uk/) (UK), [Cognitive
+    and Language Processing Systems
+    Group](http://www.sussex.ac.uk/calps/)
+
+-   [University of Washington](http://www.washington.edu/) (US),
+    [Computational Linguistics Laboratory](http://www.washington.edu/)
 
 The DELPH-IN collaboration is open to additional partners who share our
 ambitious goals and commitments and who can dedicate the necessary
