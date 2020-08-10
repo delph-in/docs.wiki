@@ -28,6 +28,9 @@ information.
 -   [Matrix web site](http://www.delph-in.net/matrix), includes
     publications and a list of languages
 
+-   [MatrixGettingStarted](MatrixGettingStarted): Some pointers to where
+    to get started when using the Grammar Matrix for the first time
+
 -   [Customization
     page](http://www.delph-in.net/matrix/customize/matrix.cgi), to
     customize and download a current copy of the Matrix
