@@ -234,16 +234,60 @@ can be convenient to 'package' sets of masking rules as named external
 groups, in which case they need to be invoked (at the right point in
 time) using the group call operator '&gt;'. In principle, masking can
 apply to overlapping sub-strings, i.e. it is legitimate (if arguably
-unnecessary) for a sub-string to be masked multiple times.
+unnecessary) for a sub-string to be masked multiple times; in this case,
+masked regions are *unioned*.
+
+# REPP Regular Expression Syntax
+
+The original LKB implementation of REPP (see below) is built using the
+[Portable Perl-Compatible Regular
+Expressions](http://weitz.de/cl-ppcre/) library for Common Lisp (PPCRE).
+PPCRE supports most of the regex syntax of Perl 5.8 (as described in
+man perlre), including extended features like non-greedy repetitions,
+positive and negative look-ahead and look-behind assertions,
+'standalone' sub-expressions, and conditional sub-patterns. Thus, the
+language reference for REPP regular expressions is the Perl
+documentation, in particular
+[PERLRE](https://perldoc.perl.org/5.8.9/perlre.html),
+[PERLRECHARCLASS](https://perldoc.perl.org/5.8.9/perlrecharclass.html),
+[PERLREBACKSLASH](https://perldoc.perl.org/5.8.9/perlrebackslash.html),
+and friends.
+
+To accomodate various limitations in REPP implementations outside of
+Perl, it is recommended to steer clear of the following (in principle
+valid) language elements:
+
+-   unescaped square brackets in character classes, e.g. /\[\]\[\]/
+    (which can alternatively be written as \[\\\]\\\[\]), for
+    compatibility with the Python regex module;
+
+-   named POSIX character classes like, say, /\[\[:alnum:\]\]/, which
+    are not supported in PPCRE library used for the LKB implementation
+    of REPP.
+
+Regarding the latter, their interpretation can vary in unforseen ways
+with locale settings and encodings; therefore, REPP embraces the
+recommendation from the [Perl
+documentation](https://perldoc.perl.org/5.8.9/perlrecharclass.html#Locale%2c-Unicode-and-UTF-8):
+
+-   *For portability reasons, it may be better to not use \\w, \\d, \\s
+    or the POSIX character classes, and use the Unicode properties
+    instead.*
+
+The native REPP implementation in PET (see below) builds on the [Boost
+Regular Expression](http://www.boost.org/doc/libs/release/libs/regex/)
+library, which in turn is (considered) highly Perl-compatible. The ACE
+parser–generator uses the same regular expression library for its REPP
+interpreter.
 
 # REPP Support in the LKB and \[incr tsdb()\]
 
-An implementation of the REPP machinery is available as part of the LKB
-as of early 2009; for using REPP, please make sure that your build is
-dated at least February 1, 2009, or newer. An LKB grammar can load any
-number of REPP instances by means of the read-repp() directive. The
-January 2009 release of the ERG, for example, includes the following in
-its script file:
+An implementation of the REPP machinery has been available as part of
+the LKB as of early 2009; for using REPP, please make sure that your
+build is dated at least February 1, 2009, or newer. An LKB grammar can
+load any number of REPP instances by means of the read-repp() directive.
+The January 2009 release of the ERG, for example, includes the following
+in its script file:
 
       ;;;
       ;;; as of September 2008, REPP supports `ensembles' of rule sets, where select
@@ -400,21 +444,6 @@ messages like
 "configure: error: cannot find the flags to link with Boost system",
 then make sure you have all Boost libraries installed (e.g., on Ubuntu
 install libboost-system-dev, etc.).
-
-# REPP Regular Expression Syntax
-
-The LKB implementation of REPP is built using the [Portable
-Perl-Compatible Regular Expressions](http://weitz.de/cl-ppcre/) library
-for Common Lisp (PPCRE). PPCRE supports most of the regex syntax of Perl
-5.8 (as described in man perlre), including extended features like
-non-greedy repetitions, positive and negative look-ahead and look-behind
-assertions, 'standalone' sub-expressions, and conditional sub-patterns.
-However, PPCRE does *not* support Posix character classes like, say,
-/\[\[:alnum:\]\]+/.
-
-The native REPP implementation in PET builds on the [Boost Regular
-Expression](http://www.boost.org/doc/libs/release/libs/regex/) library,
-which in turn is Perl-compatible (including Posix character classes).
 
 # History and Outlook
 
