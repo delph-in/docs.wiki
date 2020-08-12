@@ -280,7 +280,7 @@ valid) language elements:
 Regarding the latter, their interpretation can vary in unforseen ways
 with locale settings and encodings; therefore, REPP embraces a
 recommendation for standardizing toward Unicode properties instead (e.g.
-/\\p{L}\\p{N}/ for letters and numbers, no matter the language or
+/\[\\p{L}\\p{N}\]/ for letters and numbers, no matter the language or
 script) from the [Perl
 documentation](https://perldoc.perl.org/5.8.9/perlrecharclass.html#Locale%2c-Unicode-and-UTF-8):
 
