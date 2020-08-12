@@ -237,7 +237,7 @@ apply to overlapping sub-strings, i.e. it is legitimate (if arguably
 unnecessary) for a sub-string to be masked multiple times; in this case,
 masked regions are *unioned*.
 
-# REPP Regular Expression Syntax
+# REPP Regular Expression Flavor
 
 The original LKB implementation of REPP (see below) is built using the
 [Portable Perl-Compatible Regular
@@ -259,15 +259,18 @@ valid) language elements:
 
 -   unescaped square brackets in character classes, e.g. /\[\]\[\]/
     (which can alternatively be written as \[\\\]\\\[\]), for
-    compatibility with the Python regex module;
+    compatibility with the [Python
+    regex](https://pypi.org/project/regex/) module;
 
 -   named POSIX character classes like, say, /\[\[:alnum:\]\]/, which
-    are not supported in PPCRE library used for the LKB implementation
-    of REPP.
+    are not available in the PPCRE library used for the LKB
+    implementation of REPP.
 
 Regarding the latter, their interpretation can vary in unforseen ways
-with locale settings and encodings; therefore, REPP embraces the
-recommendation from the [Perl
+with locale settings and encodings; therefore, REPP embraces a
+recommendation for standardizing toward Unicode properties instead (e.g.
+/\\p{L}p{N}/ for letters and numbers, no matter the language or script)
+from the [Perl
 documentation](https://perldoc.perl.org/5.8.9/perlrecharclass.html#Locale%2c-Unicode-and-UTF-8):
 
 -   *For portability reasons, it may be better to not use \\w, \\d, \\s
