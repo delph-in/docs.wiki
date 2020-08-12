@@ -63,10 +63,12 @@ there are three rules, one for each line starting with the exclamation
 point operator '!' in column zero. The colon operator ':' does not
 specify a string re-writing rule, but rather the pattern used to break
 up the string (after re-writing) into a sequence of tokens; there cannot
-be multiple usages of ':' within one REPP. Finally, the at sign operator
-'@' records REPP meta-information, exclusively used for versioning. Like
-':', there can be at most one '@' declaration, but whether it is
-provided or not has no bearing on actual processing.
+be multiple usages of ':' within one REPP module, and the active
+tokenization pattern must be defined in the top-level module. Finally,
+the at sign operator '@' records REPP meta-information, exclusively used
+for versioning. Like ':', there can be at most one '@' declaration in
+each module, but whether it is provided or not has no bearing on actual
+processing.
 
 REPP files use a simple, line-oriented format with relatively rigid
 syntax. Non-empty lines must start with a valid REPP operator in column
@@ -205,6 +207,15 @@ call to the same group will tokenize off the percent sign next, until a
 final group call will no longer match successfully any of the rules. At
 that point, processing of the internal group call is complete, and the
 REPP machinery moves on to the next rule.
+
+The identifier space for numbered internal groups is local to each REPP
+module, i.e. in principle it is legitimate to have multiple internal
+groups numbered, say, \#1, if spread out over multiple REPP files.
+Accordingly, calls to numbered groups must be resolved within a local
+module, but the group definition (processed at REPP compile-time) need
+not precede the group call (which is invoked at run-time). Owing to
+their non-sequential status, the tokenizer (:) and version (@) operators
+cannot occur inside a numbered internal group.
 
 # Sub-String Masking
 
