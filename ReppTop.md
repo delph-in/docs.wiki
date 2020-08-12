@@ -280,8 +280,8 @@ valid) language elements:
 Regarding the latter, their interpretation can vary in unforseen ways
 with locale settings and encodings; therefore, REPP embraces a
 recommendation for standardizing toward Unicode properties instead (e.g.
-/\\p{L}p{N}/ for letters and numbers, no matter the language or script)
-from the [Perl
+/\\p{L}\\p{N}/ for letters and numbers, no matter the language or
+script) from the [Perl
 documentation](https://perldoc.perl.org/5.8.9/perlrecharclass.html#Locale%2c-Unicode-and-UTF-8):
 
 -   *For portability reasons, it may be better to not use \\w, \\d, \\s
@@ -473,7 +473,7 @@ functionality (notably characterization and (S)MAF support; see the
 [SafFspp](SafFspp) page), albeit at the expense of backwards
 compatibility with FSPP 1.0. Ben took over FSPP maintenance in 2006 and
 enabled compiling FSPP into PET, adding (partial) (S)MAF support to PET
-at the same time However, due to a limitation in the Embedded Common
+at the same time. However, due to a limitation in the Embedded Common
 Lisp (ECL) system used in this integration, FSPP 2.0 support in PET
 provides no support for international characters (aka UniCode), which
 nowadays limits its utility (in PET) severely. Since sometime in 2007,
@@ -515,7 +515,7 @@ bridging solutions.
 -   As part of <http://moin.delph-in.net/PyDelphinTop> library. See
     <https://pydelphin.readthedocs.io/en/latest/api/delphin.repp.html>
 
--   By Woodley, link at <http://sweaglesw.org/linguistics/ace/> to repp
+-   By Woodley, link at <http://sweaglesw.org/linguistics/ace/> to REPP
     version 0.2.2.
 
 -   As part of
