@@ -25,7 +25,7 @@ use the export script, after making a directory to receive them:
       mkdir ~/redwoods
       ./export.sh
 
-This script assumes that you want the exported results in \~/redwoords
+This script assumes that you want the exported results in \~/redwoods
 and that the parse profiles are located at
 $LOGONROOT/lingo/lkb/src/tsdb/home/gold/terg. This will be the case if
 the ERG SVN tree switched to above has a tsdb/gold directory. You may
