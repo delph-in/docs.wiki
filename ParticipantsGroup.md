@@ -10,8 +10,6 @@ asterisk), so as to not interfere with access control.
 
 -   [TimBaldwin](TimBaldwin)
 
--   [DorotheeBeermann](/DorotheeBeermann)
-
 -   [NuriaBel](/NuriaBel)
 
 -   [EmilyBender](EmilyBender)
@@ -70,11 +68,7 @@ asterisk), so as to not interfere with access control.
 
 -   [BerndKiefer](BerndKiefer)
 
--   [JongBokKim](JongBokKim)
-
 -   [AlexanderKoller](AlexanderKoller)
-
--   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
@@ -117,8 +111,6 @@ asterisk), so as to not interfere with access control.
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [KirilSimov](/KirilSimov)
-
--   [JoannaSio](/JoannaSio)
 
 -   [GlennSlayden](GlennSlayden)
 
