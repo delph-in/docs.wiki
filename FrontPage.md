@@ -112,8 +112,8 @@ resources to the common task.
         -   [Tutorial](ErsTutorial) on using the ERG, presented at NAACL
             2016
 
-        -   \[\[[ErgSemantic](/ErgSemantic)\|Documentation of the ERG's
-            semantic representations\]
+        -   [Documentation](ErgSemantics) of the ERG's semantic
+            representations
 
     -   [Catalogue of Grammars](GrammarCatalogue)
 
