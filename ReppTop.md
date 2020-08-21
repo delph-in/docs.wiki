@@ -5,6 +5,9 @@ relatively simple finite-state device used to prepare textual input for
 'deep' parsing (using DELPH-IN grammars). For a high-level discussion of
 REPP and its application to English tokenization, please see [Dridan &
 Oepen (2012)](http://aclweb.org/anthology/P/P12/P12-2074.pdf).
+[MichaelGoodman](MichaelGoodman) has taken an important role in
+clarifying the REPP specification while working on his implementation in
+the [pyDelphin](https://pypi.org/project/PyDelphin/) library.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who is the original REPP designer and current maintainer of the LKB
