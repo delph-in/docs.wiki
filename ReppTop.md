@@ -215,7 +215,11 @@ Accordingly, calls to numbered groups must be resolved within a local
 module, but the group definition (processed at REPP compile-time) need
 not precede the group call (which is invoked at run-time). Owing to
 their non-sequential status, the tokenizer (:) and version (@) operators
-cannot occur inside a numbered internal group.
+cannot occur inside a numbered internal group. In principle, it is
+possible to have an internal group nested inside another one (which
+could be useful, for example, to allow calling into either the outer
+group as a whole, or just its inner sub-group); the numbered identifier
+space, however, is global for each REPP module.
 
 # Sub-String Masking
 
