@@ -60,7 +60,16 @@ et al.
 [Sun, et al. (2017b)](http://aclweb.org/anthology/K/K17/K17-1005.pdf),
 [Cao, et al. (2017b)](http://aclweb.org/anthology/D/D17/D17-1003.pdf),
 Schuster, et al. (2017), Kurtz & Kuhlmann (2017), or Gildea, et al.
-(2017).
+(2017). From two more recent CoNLL Shared Tasks on *Cross-Framework
+Meaning Representation Parsing* ([MRP 2019](http://mrp.nlpl.eu/2019) and
+[MRP 2020](http://mrp.nlpl.eu)), there is a broad body of data-driven
+parsing work into EDS, using both transition- or factorization-based
+approaches, as well as compositional and translational architectures
+(see [Oepen et al., 2019](https://www.aclweb.org/anthology/K19-2001/)
+for an overview; [Oepen & Flickinger,
+2019](https://www.aclweb.org/anthology/K19-2003/) provide an empirical
+comparison between the top-performing data-driven parsers and parsing
+with the full ERG).
 
 This development owes in part to the inclusion of EDS-derived bi-lexical
 dependencies in [Task 8](http://sdp.delph-in.net/2014/) and [Task
@@ -242,6 +251,11 @@ bit of compactness and readability for additional information content.
       }
 
 # Alternative Serializations
+
+EDS examples in the above are shown in what is called *native* EDS
+serialization, a multi-line format, where nodes are separated by line
+breaks, bracketed by opening and closing curly braces, also each on its
+own line.
 
 The EDS graphs are formally (if not necessarily linguistically) very
 similar to [Abstract Meaning Representation](http://amr.isi.edu/) (AMR),
