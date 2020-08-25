@@ -658,7 +658,7 @@ file this under further motivation for GRAB-ME.
 Glenn: If that feature becomes real, it needs to be named better. How
 about something about publication?
 
-Emily/DAn: Yes, it’s clearly the project code-name. Silly name indicates
+Emily/Dan: Yes, it’s clearly the project code-name. Silly name indicates
 that it’s not theoretically grounded (yet).
 
 Dan: Anything else?
