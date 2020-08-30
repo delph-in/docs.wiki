@@ -28,6 +28,7 @@ generating metadata.
 | [ManGO](/GrammarCatalogue#MGO)                                           | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)       |
 | [HeGram](/GrammarCatalogue#HeGram)                                       | Hebrew                                                 | [LivnatHerzigSheinfux](LivnatHerzigSheinfux) |
 | [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
+| [Mandarin Chinese](/GrammarCatalogue#Zhong)                              | Mandarin Chinese                                       | Zhenzhen Fan                                 |
 | *Experimental grammars*                                                  |                                                        |                                              |
 |                                                                          | Turkish                                                | [AntskeFokkens](AntskeFokkens)               |
 |                                                                          | Georgian                                               | [IrinaBorisova](/IrinaBorisova)              |
