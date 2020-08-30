@@ -28,7 +28,7 @@ generating metadata.
 | [ManGO](/GrammarCatalogue#MGO)                                           | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)       |
 | [HeGram](/GrammarCatalogue#HeGram)                                       | Hebrew                                                 | [LivnatHerzigSheinfux](LivnatHerzigSheinfux) |
 | [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
-| [Mandarin Chinese](/GrammarCatalogue#Zhong)                              | Mandarin Chinese                                       | Zhenzhen Fan                                 |
+| [Zhong \[∣](/GrammarCatalogue#Zhong)\]                                   | Chinese, especially Simplified Mandarin                | [ZhenzhenFan](/ZhenzhenFan)                  |
 | *Experimental grammars*                                                  |                                                        |                                              |
 |                                                                          | Turkish                                                | [AntskeFokkens](AntskeFokkens)               |
 |                                                                          | Georgian                                               | [IrinaBorisova](/IrinaBorisova)              |
@@ -305,6 +305,21 @@ generating metadata.
 | grammar type                 | medium-sized linguistic grammar                  |
 | required external components | none                                             |
 | associated resources         | none                                             |
+
+## Zhong \[∣\]
+
+|                    |                                                                                                                                                                                                                                                                   |
+|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer         | [ZhenzhenFan](/ZhenzhenFan)                                                                                                                                                                                                                                       |
+| contributors       | [SanghounSong](SanghounSong), [FrancisBond](FrancisBond), [JustinChunleiYang](JustinChunleiYang)                                                                                                                                                                  |
+| latest release     | 2019                                                                                                                                                                                                                                                              |
+| website            | <http://wiki.delph-in.net/moin/ZhongTop>                                                                                                                                                                                                                          |
+| vcs                | git clone <https://github.com/delph-in/zhong.git>                                                                                                                                                                                                                 |
+| demo               | <http://delph-in.github.io/delphin-viz/demo/>                                                                                                                                                                                                                     |
+| documentation      | none yet                                                                                                                                                                                                                                                          |
+| canonical citation | Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [An HPSG-based Shared-Grammar for the Chinese Languages: Zhong \[∣\]](http://www.aclweb.org/anthology/W15-3303), Grammar Engineering Across Frameworks 2015 (in conjunction with ACL 2015). Beijing, China. 2015. |
+| license            |                                                                                                                                                                                                                                                                   |
+| grammar type       | medium-sized linguistic grammar                                                                                                                                                                                                                                   |
 
 ## GMG
 
