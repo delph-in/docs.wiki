@@ -12,10 +12,10 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
         grammars, supporting both parsing and generation.
 
--   [Pet](PetTop)
+-   [Pet](PetTop) Platform for Experimentation with efficient HPSG
+    processing Techniques
 
-    -   Platform for Experimentation with efficient HPSG processing
-        Techniques
+    -   An efficient parser for DELPH-IN grammars.
 
 -   ["Agree" grammar engineering environment](AgreeTop)
     ([GlennSlayden](GlennSlayden))
@@ -23,9 +23,14 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A project to develop a new grammar engineering environment for
         working with DELPH-IN style TDL grammars.
 
--   [LKB](LkbInstallation)
+-   [LKB](LkbInstallation) Linguistic Knowledge Builder
 
--   [Fully Open-Source LKB](LkbFos)
+    -   Grammar development environment including support for parsing,
+        generation, visualization, and debugging.
+
+-   [LKB-FOS](LkbFos) ([JohnCarroll](JohnCarroll))
+
+    -   Fully open-source LKB
 
 ## Utilities
 
