@@ -149,17 +149,28 @@ resources to the common task.
 
 # About this Site
 
-This is the on-line wiki forum for [DELPH-IN](http://www.delph-in.net/)
-software and resources. It serves to enable both developers and users to
-incrementally create further documentation and up-to-date information on
-aspects of installation or usage of DELPH-IN technology. Mostly to
-enforce some discipline among ourselves, these pages require that users
-are registered to the wiki server in order to obtain write access.
-Please create a [WikiName](WikiName) for yourself, which may require
-obtaining a ‘textcha’ to protect against wiki spam; once registered at
-the wiki, to request write access please contact info *at* delph-in.net.
-The developers do hope that active DELPH-IN users will contribute to
-these pages over time.
+This is the on-line wiki forum for DELPH-IN software and resources. It
+serves to enable both developers and users to incrementally create
+further documentation and up-to-date information on aspects of
+installation or usage of DELPH-IN technology. Mostly to enforce some
+discipline among ourselves, these pages require that users are
+registered to the wiki server in order to obtain write access. Please
+create a [WikiName](WikiName) for yourself, which may require obtaining
+a ‘textcha’ to protect against wiki spam; once registered at the wiki,
+to request write access please contact info *at* delph-in.net. The
+developers do hope that active DELPH-IN users will contribute to these
+pages over time.
+
+# Archives
+
+Some information from the earlier years of DELPH-IN collaborations is
+preserved on the following pages, for historical interest:
+
+[Earlier DELPH-IN news items](/OldNews)
+
+[Links to earlier DELPH-IN-related projects](OldProjects)
+
+[Earlier overviews of the DELPH-IN consortium](OldOverviews)
 
 # Further Information
 
