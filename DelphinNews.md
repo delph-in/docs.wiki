@@ -1,5 +1,33 @@
--   **JUN-11** The [Seventh Annual DELPH-IN Meeting](SuquamishTop) will
-    be held in Suquamish, WA, near Seattle.
+-   **JUL-20** The [Sixteenth Annual DELPH-IN Meeting](BellinghamTop)
+    was held via Zoom for the first time, instead of physically in
+    Bellingham, WA.
+
+-   **JUL-19** The [Fifteenth Annual DELPH-IN Meeting](CambridgeTop) was
+    held in Cambridge, England.
+
+-   **JUN-18** The [Fourteenth Annual DELPH-IN Meeting](DiderotTop) was
+    held in Paris, France.
+
+-   **AUG-17** The [Thirteenth Annual DELPH-IN Meeting](OsloTop) was
+    held in Oslo, Norway.
+
+-   **JUN-16** The [Twelfth Annual DELPH-IN Meeting](StanfordTop) was
+    held in Stanford, CA.
+
+-   **AUG-15** The [Eleventh Annual DELPH-IN Meeting](SingaporeTop) was
+    held in Singapore.
+
+-   **JUL-14** The [Tenth Annual DELPH-IN Meeting](TomarTop) was held in
+    Tomar, Portugal.
+
+-   **JUL-13** The [Ninth Annual DELPH-IN Meeting](SaarlandTop) was held
+    in St. Wendel, Germany, near Saarbrücken.
+
+-   **JUL-12** The [Eighth Annual DELPH-IN Meeting](SofiaTop) was held
+    in Sofia, Bulgaria.
+
+-   **JUN-11** The [Seventh Annual DELPH-IN Meeting](SuquamishTop) was
+    held in Suquamish, WA, near Seattle.
 
 -   **JUL-10** The [Sixth Annual DELPH-IN Meeting](ParisTop) was held in
     Paris, France.
