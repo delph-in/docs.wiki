@@ -100,9 +100,6 @@ resources to the common task.
     -   [Pet](PetTop): Platform for Experimentation with efficient HPSG
         processing Techniques
 
-    -   [Heart of Gold](HeartofgoldTop): XML-based middleware for the
-        integration of deep and shallow NLP components
-
     -   [Other tools](ToolsTop): Supporting software, addons, peripheral
         contributions
 -   Grammars, Frameworks and Treebanks
@@ -115,7 +112,10 @@ resources to the common task.
         -   [Documentation](ErgSemantics) of the ERG's semantic
             representations
 
-    -   [Catalogue of Grammars](GrammarCatalogue)
+    -   [Catalogue of Grammars](GrammarCatalogue), including
+        broad-coverage grammars for German, Japanese, Norwegian, and
+        Spanish, along with significant grammars for several other
+        languages.
 
     -   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
         LKB-compatible precision grammars
