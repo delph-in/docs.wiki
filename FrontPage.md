@@ -166,7 +166,7 @@ pages over time.
 Some information from the earlier years of DELPH-IN collaborations is
 preserved on the following pages, for historical interest:
 
-[Earlier DELPH-IN news items](/OldNews)
+[Earlier DELPH-IN news items](DelphinNews)
 
 [Links to earlier DELPH-IN-related projects](OldProjects)
 
