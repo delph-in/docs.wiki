@@ -2,7 +2,9 @@
 
 This is a reverse chronological listing (by final year) of DELPH-IN
 members' projects on related topics. Funded projects show their funding
-source as far as possible.
+source as far as possible. Some links may no longer work, but are
+preserved here anyway as they may help indicate what to look up on the
+[Internet Archive](https://archive.org/web/).
 
 -   [AGGREGATION](http://depts.washington.edu/uwcl/aggregation):
     2012–2015. UW. Investigating the automatic creation of
