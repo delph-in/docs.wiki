@@ -4,7 +4,8 @@ This is a reverse chronological listing (by final year) of DELPH-IN
 members' projects on related topics. Funded projects show their funding
 source as far as possible.
 
--   AGGREGATION: 2012–2015. UW. Investigating the automatic creation of
+-   [AGGREGATION](http://depts.washington.edu/uwcl/aggregation):
+    2012–2015. UW. Investigating the automatic creation of
     Matrix-derived grammars on the basis of collections of interlinear
     glossed text. (Funding: NSF Documenting Endangered Languages grant)
 
