@@ -131,8 +131,8 @@ resources to the common task.
         MRS (RMS), Elementary Dependency Structures (EDS) and Dependency
         MRS (DMRS))
 
-        -   [ErgSemanticDocumentation](/ErgSemanticDocumentation):
-            Emerging documentation of MRS as used in the ERG
+        -   [ErgSemantics](ErgSemantics): Emerging documentation of MRS
+            as used in the ERG
 
         -   [RmrsDiscussions](RmrsDiscussions): Links to discussions
             related to MRS at various DELPH-IN events
@@ -174,7 +174,7 @@ preserved on the following pages, for historical interest:
 
 [Earlier DELPH-IN news items](DelphinNews)
 
-[Descriptions of earlier DELPH-IN-related projects](OldProjects)
+[Links to earlier DELPH-IN-related projects](OldProjects)
 
 [Earlier overviews of the DELPH-IN consortium](OldOverviews)
 
