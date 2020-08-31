@@ -131,6 +131,12 @@ resources to the common task.
         MRS (RMS), Elementary Dependency Structures (EDS) and Dependency
         MRS (DMRS))
 
+        -   [ErgSemanticDocumentation](/ErgSemanticDocumentation):
+            Emerging documentation of MRS as used in the ERG
+
+        -   [RmrsDiscussions](RmrsDiscussions): Links to discussions
+            related to MRS at various DELPH-IN events
+
     -   Shared Corpora, [Treebanks](TreebankingTop)
 
         -   [MRS Test Suite](MatrixMrsTestSuite): Core Test Suite (\~100
@@ -168,7 +174,7 @@ preserved on the following pages, for historical interest:
 
 [Earlier DELPH-IN news items](DelphinNews)
 
-[Links to earlier DELPH-IN-related projects](OldProjects)
+[Descriptions of earlier DELPH-IN-related projects](OldProjects)
 
 [Earlier overviews of the DELPH-IN consortium](OldOverviews)
 
