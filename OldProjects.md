@@ -32,10 +32,10 @@ source as far as possible.
     equivalences. (Funding: JSPS, NTU, Erasmus)
 
 -   [The Grammar Matrix: Computational Linguistic
-    Typology](http://www.delph-in.net/matrix/) — 2007–2012. UW. Develop
-    the Grammar Matrix core grammar and customization system to support
-    the development of new DELPH-IN style grammars. (Funding: NSF CAREER
-    grant)
+    Typology](http://matrix.ling.washington.edu/index.html) — 2007–2012.
+    UW. Develop the Grammar Matrix core grammar and customization system
+    to support the development of new DELPH-IN style grammars. (Funding:
+    NSF CAREER grant)
 
 -   Automatically determining meaning by comparing a text to its
     translation: 2009-2011. NTU This project looked at ways of modeling
