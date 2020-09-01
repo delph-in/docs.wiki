@@ -17,8 +17,8 @@ researchers from the following institutions, among others:
 -   [Bulgarian Academy of Science](http://www.bas.bg/) (Bulgaria),
     [Linguistic Modeling Department](http://lml.bas.bg/)
 
--   [Cambridge University](http://www.cam.ac.uk/) (UK), [Computer
-    Laboratory](http://www.cl.cam.ac.uk/)
+-   [University of Cambridge](http://www.cam.ac.uk/) (UK), [Department
+    of Computer Science and Technology](http://www.cst.cam.ac.uk/)
 
 -   [DFKI Saarbrücken GmbH](http://www.dfki.de/) (Germany), [Language
     Technology Lab (co-founder)](http://www.dfki.de/lt/)
