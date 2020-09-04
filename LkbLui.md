@@ -27,19 +27,35 @@ only) as part of [Trollet](LkbTrollet), developed by
 Contents
 
 1.  [Overview](#Overview)
-2.  [Existing LUI Browsers](#Existing_LUI_Browsers)
-3.  [Obtaining and Running LUI](#Obtaining_and_Running_LUI)
+2.  [LUI Documentation at a Glance](#LUI_Documentation_at_a_Glance)
+3.  [Existing LUI Browsers](#Existing_LUI_Browsers)
+4.  [Obtaining and Running LUI](#Obtaining_and_Running_LUI)
     1.  1.  [Activating (or Deactivating) LUI
             Support](#Activating_.28or_Deactivating.29_LUI_Support)
         2.  [Turning on LUI by Default](#Turning_on_LUI_by_Default)
         3.  [Alternate LUI
             Implementations](#Alternate_LUI_Implementations)
         4.  [LUI Remote Mode](#LUI_Remote_Mode)
-4.  [Testing and Bug Reporting](#Testing_and_Bug_Reporting)
-5.  [LUI Documentation at a Glance](#LUI_Documentation_at_a_Glance)
+5.  [Testing and Bug Reporting](#Testing_and_Bug_Reporting)
 6.  [Ongoing Development](#Ongoing_Development)
 7.  [Comparison with CLIM](#Comparison_with_CLIM)
 8.  [Trouble Shooting](#Trouble_Shooting)
+
+# LUI Documentation at a Glance
+
+-   [LuiUi](LuiUi)
+
+-   [LuiTree](LuiTree)
+
+-   [LuiAvm](LuiAvm)
+
+-   [LuiUnification](LuiUnification)
+
+-   [LuiMrs](LuiMrs)
+
+-   [LuiRc](LuiRc)
+
+-   [AceLui](AceLui) --- Interacting with \[[AceTop](AceTop)\|Ace\]
 
 # Existing LUI Browsers
 
@@ -189,20 +205,6 @@ DELPH-IN *developers* mailing list and always attach a corresponding LUI
 log file from the \`/tmp/' directory.
 
 Please add wishlist requests to [LuiWishlist](LuiWishlist).
-
-# LUI Documentation at a Glance
-
--   [LuiUi](LuiUi)
-
--   [LuiTree](LuiTree)
-
--   [LuiAvm](LuiAvm)
-
--   [LuiUnification](LuiUnification)
-
--   [LuiMrs](LuiMrs)
-
--   [LuiRc](LuiRc)
 
 # Ongoing Development
 
