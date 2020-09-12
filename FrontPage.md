@@ -69,9 +69,8 @@ researchers from the following institutions, among others:
     Technology
     Group](http://www.mn.uio.no/ifi/english/research/groups/ltg/)
 
--   [University of Sussex](http://www.sussex.ac.uk/) (UK), [Cognitive
-    and Language Processing Systems
-    Group](http://www.sussex.ac.uk/calps/)
+-   [University of Sussex](http://www.sussex.ac.uk/) (UK), [Data Science
+    Research Group](http://www.sussex.ac.uk/dsrg/)
 
 -   [University of Washington](http://www.washington.edu/) (US),
     [Computational Linguistics Laboratory](http://www.washington.edu/)
