@@ -18,3 +18,14 @@ be a bit detailed at first, but we would recommend you join:
     ‘textcha’ to protect against wiki spam; once registered at the wiki,
     to request write access please contact info *at* delph-in.net. We
     hope that you will contribute to these pages over time.
+
+Here are a few pages designed for people getting familiar with DELPH-IN
+technology:
+
+-   [ErsTutorial](ErsTutorial): A tutorial on using the ERG
+
+-   [ErgSemantics](ErgSemantics): Documentation of the semantic
+    representations produced by the ERG
+
+-   [MatrixGettingStarted](MatrixGettingStarted): A starting point for
+    using the Grammar Matrix
