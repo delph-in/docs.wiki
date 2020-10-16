@@ -82,6 +82,8 @@ resources to the common task.
 # Components and Resources
 
 -   Tools and Architectures
+    -   [DelphinWelcome](DelphinWelcome)
+
     -   [LKB](LkbTop): Lexical Knowledge Builder --- Grammar Engineering
         Environment
 
