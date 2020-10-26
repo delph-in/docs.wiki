@@ -122,7 +122,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
     ([EmilyBender](EmilyBender) and many others)
 
     -   Grammar customization system, creates grammars to spec. [GitHub
-        repo](https://github.com/delph-in/matrix)
+        repo](https://github.com/delph-in/matrix) See also:
+        [MatrixGettingStarted](MatrixGettingStarted)
 
 -   [AGGREGATION](http://depts.washington.edu/uwcl/aggregation/)
     ([EmilyBender](EmilyBender) and many others)
