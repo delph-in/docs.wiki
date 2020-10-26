@@ -116,6 +116,21 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A [Ruby](http://www.ruby-lang.org) package for working with
         DELPH-IN data and tools
 
+## Grammar Creation Support
+
+-   [Grammar Matrix](http://matrix.ling.washington.edu/index.html)
+    ([EmilyBender](EmilyBender) and many others)
+
+    -   Grammar customization system, creates grammars to spec. [GitHub
+        repo](https://github.com/delph-in/matrix)
+
+-   [AGGREGATION](http://depts.washington.edu/uwcl/aggregation/)
+    ([EmilyBender](EmilyBender) and many others)
+
+    -   System for creating grammar specifications on the basis of IGT
+        corpora. [gitlab
+        repo](https://git.ling.washington.edu/agg/aggregation)
+
 ## Others
 
 -   <http://github.com/delph-in/homebrew-delphin>
