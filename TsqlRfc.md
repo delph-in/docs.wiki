@@ -173,3 +173,8 @@ Multiple where clauses are useful for assembling queries. A user may add
 an additional global constraint by appending a new where clause without
 having to worry about altering the order of operations of existing
 conditions.
+
+## Feature Requests
+
+1\. adding support for left/right/inner joins. See
+<https://github.com/delph-in/pydelphin/issues/321>.
