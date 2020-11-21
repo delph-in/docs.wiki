@@ -8,13 +8,14 @@ Yang ([JustinChunleiYang](JustinChunleiYang)) and Dan Flickinger
 
 #### Note on naming
 
-The grammar's name is frequently written "Zhong \[∣\]", where the final
-three characters are an ASCII approximation of the Chinese character 中.
-In some fonts this looks better, with the middle pipe character
-extending above and below the brackets. You can approximate this in
-LaTeX with something like Zhong \\texttt{\[{\\large$\|$}\]}. The final
-three characters are not pronounced, and it is also acceptable to call
-the grammar merely "Zhong".
+The grammar's name is the first character of 中文 *Zhōngwén* “Chinese
+Language”. The grammar's name is frequently written "Zhong \[∣\]", where
+the final three characters are an ASCII approximation of the Chinese
+character 中. In some fonts this looks better, with the middle pipe
+character extending above and below the brackets. You can approximate
+this in LaTeX with something like Zhong \\texttt{\[{\\large$\|$}\]}. The
+final three characters are not pronounced, and it is also acceptable to
+call the grammar merely "Zhong".
 
 # Repository
 
