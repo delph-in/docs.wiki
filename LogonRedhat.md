@@ -10,3 +10,7 @@ page, please take care to spell out (a) the specific problem to be
 addressed, including observable symptoms; (b) the exact platform (32- or
 64-bit) and version of the distribution affected; and (c) the exact
 procedure to be applied for fixing the problem.
+
+# RHEL8
+
+      dnf install libnsl glibc.i686
