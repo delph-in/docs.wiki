@@ -35,7 +35,7 @@ tests.
 [Click here](/MatrixRegressionTesting#original) to see the information
 on the original regression testing framework.
 
-<a name="run">
+<a name="run"/>
 ### Running regression tests
 
 NB: Below, it is assumed that your matrix/trunk and any matrix/branches
