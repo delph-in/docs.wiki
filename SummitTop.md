@@ -1,3 +1,4 @@
+
 Since 2005, [DELPH-IN](http://wwww.delph-in.net) has held an annual
 Summit. This is a loosely structured
 [unconference](http://en.wikipedia.org/wiki/Unconference) where people
@@ -7,46 +8,22 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2020 — 16th Summit: [Bellingham/Virtual Summit](BellinghamTop) (July
-    13-17)
-
+-   2020 — 16th Summit: [Bellingham/Virtual Summit](BellinghamTop) (July 13-17)
 -   2019 — 15th Summit: [Cambridge](CambridgeTop) (July 15-19)
-
 -   2018 — 14th Summit: [Paris](DiderotTop) (June 18-22)
-
 -   2017 — 13th Summit: [Oslo](OsloTop) (Aug 7-11)
-
 -   2016 — 12th Summit: [Stanford](StanfordTop) (June 16-20)
-
--   2015 — 11th Summit: [Singapore](SingaporeTop) (sandwiched between
-    [ACL-IJCNLP 2015](http://acl2015.org/) in Beijing and [HPSG
-    2015](http://compling.hss.ntu.edu.sg/events/2015-hpsg/) (co-located
-    at NTU)
-
+-   2015 — 11th Summit: [Singapore](SingaporeTop) (sandwiched between [ACL-IJCNLP 2015](http://acl2015.org/) in Beijing and [HPSG 2015](http://compling.hss.ntu.edu.sg/events/2015-hpsg/) (co-located at NTU)
 -   2014 — 10th Summit: [Tomar](TomarTop) (near Lisbon)
-
--   2013 — 9th Summit: [Saarland](SaarlandTop) (week before [ACL
-    2013](http://acl2013.org/site/) in Sofia)
-
+-   2013 — 9th Summit: [Saarland](SaarlandTop) (week before [ACL 2013](http://acl2013.org/site/) in Sofia)
 -   2012 — 8th Summit: [Sofia](SofiaTop)
-
--   2011 — 7th Summit: [Suquamish](SuquamishTop) (near Seattle; week
-    after [ACL 2011](http://www.acl2011.org/) in Portland)
-
--   2010 — 6th Summit: [Paris](ParisTop) (co-located with
-    [HPSG](http://hpsg2010.linguist.univ-paris-diderot.fr/))
-
+-   2011 — 7th Summit: [Suquamish](SuquamishTop) (near Seattle; week after [ACL 2011](http://www.acl2011.org/) in Portland)
+-   2010 — 6th Summit: [Paris](ParisTop) (co-located with [HPSG](http://hpsg2010.linguist.univ-paris-diderot.fr/))
 -   2009 — 5th Summit: [Barcelona](BarcelonaTop)
-
--   2008 — 4th Summit: [Kyoto](KyotoTop) (co-located with
-    [HPSG](http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/))
-
+-   2008 — 4th Summit: [Kyoto](KyotoTop) (co-located with [HPSG](http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/))
 -   2007 — 3rd Summit: [Berlin](BerlinTop)
-
 -   2006 — 2nd Summit: [Fefor](FeforTop)
-
--   2005 — 1st Summit: [Lisbon](LisbonTop) (co-located with
-    [HPSG](http://csli-publications.stanford.edu/HPSG/6/toc.shtml))
+-   2005 — 1st Summit: [Lisbon](LisbonTop) (co-located with [HPSG](http://csli-publications.stanford.edu/HPSG/6/toc.shtml))
 
 We occasionally also have smaller more focused meetings between these
 larger meetings.
