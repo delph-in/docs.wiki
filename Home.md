@@ -64,61 +64,66 @@ The DELPH-IN collaboration is open to additional partners who share our
 ambitious goals and commitments and who can dedicate the necessary
 resources to the common task.
 
-# Components and Resources
+## Components and Resources
 
--   Tools and Architectures
-    -   [DelphinWelcome](DelphinWelcome)
-    -   [LKB](LkbTop): Lexical Knowledge Builder --- Grammar
-        Engineering Environment
-    -   [\[incr tsdb()](ItsdbTop)\]: Competence and Performance Profiler
-    -   [ACE](AceTop): Answer Constraint Engine, parsing and generation
+### Tools and Architectures
+
+-   [DelphinWelcome](DelphinWelcome)
+-   [LKB](LkbTop): Lexical Knowledge Builder --- Grammar Engineering
+    Environment
+-   [\[incr tsdb()](ItsdbTop)\]: Competence and Performance Profiler
+-   [ACE](AceTop): Answer Constraint Engine, parsing and generation
         with DELPH-IN grammars
-    -   [PyDelphin](PyDelphinTop): Python library for working with
+-   [PyDelphin](PyDelphinTop): Python library for working with
         DELPH-IN representations
-    -   [LOGON](LogonTop): Information about the LOGON machine
-        translation infrastructure.
-    -   [Pet](PetTop): Platform for Experimentation with efficient HPSG
+-   [LOGON](LogonTop): Information about the LOGON machine translation
+        infrastructure.
+-   [Pet](PetTop): Platform for Experimentation with efficient HPSG
         processing Techniques
-    -   [Other tools](ToolsTop): Supporting software, addons, peripheral
+-   [Other tools](ToolsTop): Supporting software, addons, peripheral
         contributions
--   Grammars, Frameworks and Treebanks
-    -   [English Resource Grammar](ErgTop): DELPH-IN's most
-        comprehensive grammar.
-        -   [Tutorial](ErsTutorial) on using the ERG, presented at NAACL
-            2016
-        -   [Documentation](ErgSemantics) of the ERG's semantic
-            representations
-    -   [Catalogue of Grammars](GrammarCatalogue), including
-        broad-coverage grammars for German, Japanese, Norwegian, and
-        Spanish, along with significant grammars for several other
-        languages.
-    -   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
-        LKB-compatible precision grammars
-    -   [CLIMB](ClimbTop): Tools to support grammar development of
-        LKB-compatible precision grammars
-    -   [Redwoods](RedwoodsTop): HPSG Treebank Comprised of Analyses
-        from the ERG
-    -   [MRS](RmrsTop): Minimal Recursion Semantics --- Theory and
-        Implementation (including extensions and variants such Robust
-        MRS (RMS), Elementary Dependency Structures (EDS) and Dependency
-        MRS (DMRS))
-        -   [ErgSemantics](ErgSemantics): Emerging documentation of MRS
-            as used in the ERG
-        -   [RmrsDiscussions](RmrsDiscussions): Links to discussions
-            related to MRS at various DELPH-IN events
-    -   Shared Corpora, [Treebanks](TreebankingTop)
-        -   [MRS Test Suite](MatrixMrsTestSuite): Core Test Suite (\~100
-            sentences)
-        -   [Cathedral and the Bazaar](MatrixMrsCatb): Parallel Corpus
-            based on an Open Source Essay (\~800 sentences)
-    -   [Grammar discussions](GrammarDiscussionsTop): Discussions for
-        grammar developers (analyses, terminology, harmonization, …)
-    -   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
-        specifications)
--   Applications
-    -   [DELPH-IN Applications](DelphinApplications)
 
-# About this Site
+### Grammars, Frameworks and Treebanks
+
+-   [English Resource Grammar](ErgTop): DELPH-IN's most comprehensive
+    grammar.
+    - [Tutorial](ErsTutorial) on using the ERG, presented at NAACL
+      2016
+    - [Documentation](ErgSemantics) of the ERG's semantic
+      representations
+-   [Catalogue of Grammars](GrammarCatalogue), including
+    broad-coverage grammars for German, Japanese, Norwegian, and
+    Spanish, along with significant grammars for several other
+    languages.
+-   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
+    LKB-compatible precision grammars
+-   [CLIMB](ClimbTop): Tools to support grammar development of
+    LKB-compatible precision grammars
+-   [Redwoods](RedwoodsTop): HPSG Treebank Comprised of Analyses
+    from the ERG
+-   [MRS](RmrsTop): Minimal Recursion Semantics --- Theory and
+    Implementation (including extensions and variants such Robust MRS
+    (RMS), Elementary Dependency Structures (EDS) and Dependency MRS
+    (DMRS))
+    -   [ErgSemantics](ErgSemantics): Emerging documentation of MRS
+        as used in the ERG
+    -   [RmrsDiscussions](RmrsDiscussions): Links to discussions
+        related to MRS at various DELPH-IN events
+-   Shared Corpora, [Treebanks](TreebankingTop)
+    -   [MRS Test Suite](MatrixMrsTestSuite): Core Test Suite (\~100
+        sentences)
+    -   [Cathedral and the Bazaar](MatrixMrsCatb): Parallel Corpus
+        based on an Open Source Essay (\~800 sentences)
+-   [Grammar discussions](GrammarDiscussionsTop): Discussions for
+    grammar developers (analyses, terminology, harmonization, …)
+-   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
+    specifications)
+
+### Applications
+
+- [DELPH-IN Applications](DelphinApplications)
+
+## About this Site
 
 This is the on-line wiki forum for DELPH-IN software and resources. It
 serves to enable both developers and users to incrementally create
@@ -132,7 +137,7 @@ to request write access please contact info *at* delph-in.net. The
 developers do hope that active DELPH-IN users will contribute to these
 pages over time.
 
-# Archives
+## Archives
 
 Some information from the earlier years of DELPH-IN collaborations is
 preserved on the following pages, for historical interest:
@@ -141,7 +146,7 @@ preserved on the following pages, for historical interest:
 - [Links to earlier DELPH-IN-related projects](OldProjects)
 - [Earlier overviews of the DELPH-IN consortium](OldOverviews)
 
-# Further Information
+## Further Information
 
 There is a collection of [DELPH-IN mailings
 lists](http://lists.delph-in.net/) to which users can subscribe on-line
