@@ -12,7 +12,7 @@ The most modern framework for regression testing is with
 requires that you check out the Matrix code and install pydelphin and
 [ACE](AceTop). Pydelphin allows you to:
 
--   [Create](#creating-a-new-regression-test) and [update](#newupdate) regression tests
+-   [Create](#creating-a-new-regression-test) and [update](#updating-a-regression-test) regression tests
 
 -   [Run](#newrun) all or some of the regression
     tests listed in the regression-test-index file (located in
