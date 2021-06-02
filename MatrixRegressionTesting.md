@@ -42,7 +42,7 @@ NB: Below, it is assumed that your matrix/trunk and any matrix/branches
 are located right in your home directory. Please adjust according to
 your actual directory structure.
 
-After you have [checked out the matrix code](/MatrixDevTop#repository)
+After you have [checked out the matrix code](MatrixDevTop#repository)
 and have descended into the matrix/trunk directory (or to your branch),
 create and activate a virtual environment (not necessary but strongly
 recommended):

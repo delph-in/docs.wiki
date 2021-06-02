@@ -57,7 +57,7 @@ Matrix developers.
 
 -   [MatrixLibraryWishList](MatrixLibraryWishList)
 
-# Matrix Repository
+# Matrix Repository <a name="repository"/>
 
     svn co svn://lemur.ling.washington.edu/shared/matrix matrix
 
