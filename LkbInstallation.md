@@ -18,27 +18,27 @@ simply as a somewhat low-level form of reference documentation.
 Should you have any problems with installation, please email the support
 address for the LKB (and other LinGO resources): lingo@delph-in.net.
 
-Contents
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
 
-1.  [Overview](#Overview)
-2.  [Supported Hard- and Software
-    Platforms](#Supported_Hard-_and_Software_Platforms)
-3.  [Automated Installation](#Automated_Installation)
-4.  [Which Version to Use: Stable vs.
-    Latest](#Which_Version_to_Use:_Stable_vs._Latest)
-5.  [Manual Installation](#Manual_Installation)
-6.  [First-Time Use](#First-Time_Use)
-    1.  [Directory for LKB Temporary
-        Files](#Directory_for_LKB_Temporary_Files)
-7.  [Virtual Machine Image](#Virtual_Machine_Image)
-8.  [Development and Supported Lisp
-    Environments](#Development_and_Supported_Lisp_Environments)
-9.  [Further Pointers](#Further_Pointers)
-10. [Trouble Shooting](#Trouble_Shooting)
-    1.  [amd64 Version](#amd64_Version)
-    2.  [libXm.so.4](#libXm.so.4)
-    3.  [libXpm.so.4](#libXpm.so.4)
-    4.  [uming font problem](#uming_font_problem)
+- [Overview](#overview)
+- [Supported Hard- and Software Platforms](#supported-hard--and-software-platforms)
+- [Automated Installation](#automated-installation)
+- [Which Version to Use: Stable vs. Latest](#which-version-to-use-stable-vs-latest)
+- [Manual Installation](#manual-installation)
+- [First-Time Use](#first-time-use)
+    - [Directory for LKB Temporary Files](#directory-for-lkb-temporary-files)
+- [Virtual Machine Image](#virtual-machine-image)
+- [Development and Supported Lisp Environments](#development-and-supported-lisp-environments)
+- [Further Pointers](#further-pointers)
+- [Trouble Shooting](#trouble-shooting)
+    - [amd64 Version](#amd64-version)
+    - [libXm.so.4](#libxmso4)
+    - [libXpm.so.4](#libxpmso4)
+    - [uming font problem](#uming-font-problem)
+
+<!-- markdown-toc end -->
+
 
 # Supported Hard- and Software Platforms
 
