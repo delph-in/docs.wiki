@@ -3,20 +3,15 @@ Morphological analyzer notes
 Existing documentation:
 
 -   [LkbSppp](LkbSppp)
-
--   [FreeLing SPPP
-    README](http://svn.emmtee.net/trunk/upf/srg/freeling/README)
-
+-   [FreeLing SPPP README](http://svn.emmtee.net/trunk/upf/srg/freeling/README)
 -   [CLARIN paper](http://portal.acm.org/citation.cfm?id=1564038)
-
--   [Chart\_Mapping](http://wiki.delph-in.net/moin/Chart_Mapping)
+-   [ChartMapping](ChartMapping)
 
 What's SPPP? In the same space as chart mapping, may become redundant.
 Predates chart mapping. Might also overlap with REPP, supported in LKB
 and soon in PET.
 
--&gt; Send question to Rebecca: Will SPPP be part of extended support
-for PET?
+> Send question to Rebecca: Will SPPP be part of extended support for PET?
 
 \[oe, 15-jul-11\] SPPP is unrelated to chart mapping. It is rather yet
 another way of feeding partially annotated token lattices into the
