@@ -4,29 +4,29 @@ during parsing and generation.
 This page attempts to give a rough idea of how to tweak your grammar for
 better performance. As people add new techniques, please link them here.
 
-Contents
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
 
-1.  [Things to tweak for overall
-    performance](#Things_to_tweak_for_overall_performance)
-    1.  [Quick Check](#Quick_Check)
-        1.  [PET](#PET)
-        2.  [ACE](#ACE)
-        3.  [LKB](#LKB)
-        4.  [ToDo](#ToDo)
-    2.  [Key Arguments](#Key_Arguments)
-        1.  [ToDo](#ToDo-1)
-    3.  [Spanning Only Rules](#Spanning_Only_Rules)
-    4.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
-    5.  [Don't copy things you won't
-        use](#Don.27t_copy_things_you_won.27t_use)
-    6.  [Ubertagging](#Ubertagging)
-2.  [Things to do to reduce noise during grammar
-    engineering](#Things_to_do_to_reduce_noise_during_grammar_engineering)
-3.  [Things that magically just
-    happen](#Things_that_magically_just_happen)
-    1.  [Ambiguity Packing](#Ambiguity_Packing)
-    2.  [Packing under Generalization](#Packing_under_Generalization)
-4.  [To Do](#To_Do)
+- [Things to tweak for overall performance](#things-to-tweak-for-overall-performance)
+    - [Quick Check](#quick-check)
+        - [PET](#pet)
+        - [ACE](#ace)
+        - [LKB](#lkb)
+        - [ToDo](#todo)
+    - [Key Arguments](#key-arguments)
+        - [ToDo](#todo-1)
+    - [Spanning Only Rules](#spanning-only-rules)
+    - [Trigger Rules for Generation](#trigger-rules-for-generation)
+    - [Don't copy things you won't use](#dont-copy-things-you-wont-use)
+    - [Ubertagging](#ubertagging)
+- [Things to do to reduce noise during grammar engineering](#things-to-do-to-reduce-noise-during-grammar-engineering)
+- [Things that magically just happen](#things-that-magically-just-happen)
+    - [Ambiguity Packing](#ambiguity-packing)
+    - [Packing under Generalization](#packing-under-generalization)
+- [To Do](#to-do)
+    - [-](#-)
+
+<!-- markdown-toc end -->
 
 # Things to tweak for overall performance
 
