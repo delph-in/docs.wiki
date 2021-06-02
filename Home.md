@@ -16,62 +16,47 @@ researchers from the following institutions, among others:
 
 -   [Bulgarian Academy of Science](http://www.bas.bg/) (Bulgaria),
     [Linguistic Modeling Department](http://lml.bas.bg/)
-
 -   [University of Cambridge](http://www.cam.ac.uk/) (UK), [Department
     of Computer Science and Technology](http://www.cst.cam.ac.uk/)
-
 -   [DFKI Saarbrücken GmbH](http://www.dfki.de/) (Germany), [Language
     Technology Lab (co-founder)](http://www.dfki.de/lt/)
-
 -   [Kyung Hee University](http://www.kyunghee.ac.kr/) (Korea),
     [http://web.khu.ac.kr/\~english School of
     English](http://web.khu.ac.kr/~english%20School%20of%20English)
-
 -   [Melbourne University](http://www.unimelb.edu.au/) (Australia),
     [Language Technology Group](http://www.cs.mu.oz.au/research/lt/)
-
--   [NTT Communication Science Laboratories](http://www.kecl.ntt.co.jp/)
-    (Japan), [http://www.kecl.ntt.co.jp/icl/lirg/index.html Linguistic
+-   [NTT Communication Science
+    Laboratories](http://www.kecl.ntt.co.jp/) (Japan),
+    [http://www.kecl.ntt.co.jp/icl/lirg/index.html Linguistic
     Intelligence Research
     Group](http://www.kecl.ntt.co.jp/icl/lirg/index.html%20Linguistic%20Intelligence%20Research%20Group)
-
 -   [Nanyang Technological University](http://www.ntu.edu.sg/)
     (Singapore), [Division of Linguistics and Multilingual
     Studies](http://www.ntu.edu.sg/HSS/Linguistics/)
-
 -   [Norwegian University of Science and
     Technology](http://www.ntnu.no/) (Norway), [Department of Language
     and Communication Studies](http://mime.hf.ntnu.no/hf/isk/)
-
 -   [Saarland University](http://www.uni-saarland.de/) (Germany),
     [Department for Computational
     Linguistics](http://www.coli.uni-sb.de/)
-
 -   [Stanford University](http://www.stanford.edu/) (US), [LinGO
     Laboratory at CSLI (co-founder)](http://lingo.stanford.edu/)
-
 -   [University of Lisbon](http://www.ul.pt/) (Portugal), [Natural
     Language and Speech Group](http://nlx.di.fc.ul.pt/)
-
 -   [Universtitat de Barcelona](http://www.ub.edu/) (Spain), [Grup de
     Recerca Interuniversitari en Aplicacions Lingüístiques
     (GRIAL)](http://grial.uab.es/)
-
 -   [CNRS](http://www.cnrs.fr/) & [Université Paris
     Diderot](http://www.univ-paris-diderot.fr/) (France), [Laboratoire
     de Linguistique Formelle (UMR 7110)](http://www.llf.cnrs.fr/)
-
 -   [Universtitat Pompeu Fabra](http://www.upf.edu/) (Spain), [Institut
     Universitari de Lingüística Aplicada
     (IULA)](http://www.iula.upf.edu/)
-
 -   [University of Oslo](http://www.uio.no/) (Norway), [Language
     Technology
     Group](http://www.mn.uio.no/ifi/english/research/groups/ltg/)
-
 -   [University of Sussex](http://www.sussex.ac.uk/) (UK), [Data Science
     Research Group](http://www.sussex.ac.uk/dsrg/)
-
 -   [University of Washington](http://www.washington.edu/) (US),
     [Computational Linguistics Laboratory](http://www.washington.edu/)
 
@@ -83,72 +68,51 @@ resources to the common task.
 
 -   Tools and Architectures
     -   [DelphinWelcome](DelphinWelcome)
-
-    -   [LKB](LkbTop): Lexical Knowledge Builder --- Grammar Engineering
-        Environment
-
+    -   [LKB](LkbTop): Lexical Knowledge Builder --- Grammar
+        Engineering Environment
     -   [\[incr tsdb()](ItsdbTop)\]: Competence and Performance Profiler
-
     -   [ACE](AceTop): Answer Constraint Engine, parsing and generation
         with DELPH-IN grammars
-
     -   [PyDelphin](PyDelphinTop): Python library for working with
         DELPH-IN representations
-
     -   [LOGON](LogonTop): Information about the LOGON machine
         translation infrastructure.
-
     -   [Pet](PetTop): Platform for Experimentation with efficient HPSG
         processing Techniques
-
     -   [Other tools](ToolsTop): Supporting software, addons, peripheral
         contributions
 -   Grammars, Frameworks and Treebanks
     -   [English Resource Grammar](ErgTop): DELPH-IN's most
         comprehensive grammar.
-
         -   [Tutorial](ErsTutorial) on using the ERG, presented at NAACL
             2016
-
         -   [Documentation](ErgSemantics) of the ERG's semantic
             representations
-
     -   [Catalogue of Grammars](GrammarCatalogue), including
         broad-coverage grammars for German, Japanese, Norwegian, and
         Spanish, along with significant grammars for several other
         languages.
-
     -   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
         LKB-compatible precision grammars
-
     -   [CLIMB](ClimbTop): Tools to support grammar development of
         LKB-compatible precision grammars
-
     -   [Redwoods](RedwoodsTop): HPSG Treebank Comprised of Analyses
         from the ERG
-
     -   [MRS](RmrsTop): Minimal Recursion Semantics --- Theory and
         Implementation (including extensions and variants such Robust
         MRS (RMS), Elementary Dependency Structures (EDS) and Dependency
         MRS (DMRS))
-
         -   [ErgSemantics](ErgSemantics): Emerging documentation of MRS
             as used in the ERG
-
         -   [RmrsDiscussions](RmrsDiscussions): Links to discussions
             related to MRS at various DELPH-IN events
-
     -   Shared Corpora, [Treebanks](TreebankingTop)
-
         -   [MRS Test Suite](MatrixMrsTestSuite): Core Test Suite (\~100
             sentences)
-
         -   [Cathedral and the Bazaar](MatrixMrsCatb): Parallel Corpus
             based on an Open Source Essay (\~800 sentences)
-
     -   [Grammar discussions](GrammarDiscussionsTop): Discussions for
         grammar developers (analyses, terminology, harmonization, …)
-
     -   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
         specifications)
 -   Applications
@@ -173,11 +137,9 @@ pages over time.
 Some information from the earlier years of DELPH-IN collaborations is
 preserved on the following pages, for historical interest:
 
-[Earlier DELPH-IN news items](DelphinNews)
-
-[Links to earlier DELPH-IN-related projects](OldProjects)
-
-[Earlier overviews of the DELPH-IN consortium](OldOverviews)
+- [Earlier DELPH-IN news items](DelphinNews)
+- [Links to earlier DELPH-IN-related projects](OldProjects)
+- [Earlier overviews of the DELPH-IN consortium](OldOverviews)
 
 # Further Information
 
