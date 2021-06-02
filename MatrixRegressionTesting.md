@@ -14,9 +14,7 @@ requires that you check out the Matrix code and install pydelphin and
 
 -   [Create](#creating-a-new-regression-test) and [update](#updating-a-regression-test) regression tests
 
--   [Run](#running-regression-tests) all or some of the regression
-    tests listed in the regression-test-index file (located in
-    gmcs/regression\_tests/)
+-   [Run](#running-regression-tests) all or some of the regression tests listed in the regression-test-index file (located in `gmcs/regression_tests/`)
 
 Note that you should refer to the official [pydelphin
 docs](https://pydelphin.readthedocs.io/en/latest/) for the information
