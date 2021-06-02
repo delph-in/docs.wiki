@@ -14,7 +14,7 @@ requires that you check out the Matrix code and install pydelphin and
 
 -   [Create](#creating-a-new-regression-test) and [update](#updating-a-regression-test) regression tests
 
--   [Run](#running-regression-tests) all or some of the regression tests listed in the regression-test-index file (located in `gmcs/regression_tests/`)
+-   [Run](#run) all or some of the regression tests listed in the regression-test-index file (located in `gmcs/regression_tests/`)
 
 Note that you should refer to the official [pydelphin
 docs](https://pydelphin.readthedocs.io/en/latest/) for the information
@@ -35,7 +35,7 @@ tests.
 [Click here](/MatrixRegressionTesting#original) to see the information
 on the original regression testing framework.
 
-<href name="newrun">
+<a name="run">
 ### Running regression tests
 
 NB: Below, it is assumed that your matrix/trunk and any matrix/branches
