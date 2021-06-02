@@ -110,8 +110,7 @@ grammars:
 
 -   The [NorSource](/NorSource) Grammar (Hellan and Haugereid, 2003)
 
--   [KRG](http://wiki.delph-in.net/moin/KrgTop): The Korean Resource
-    Grammar (Kim and Yang, 2003)
+-   [KRG](KrgTop): The Korean Resource Grammar (Kim and Yang, 2003)
 
 -   The Modern Greek Grammar (Kordoni and Neu, 2005)
 
