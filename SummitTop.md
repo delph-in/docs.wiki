@@ -6,6 +6,20 @@ update each other about the work they are doing, seek feedback on
 current work, and occasionally hammer out agreement on standards and
 best practice.
 
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Previous and Future Meetings](#previous-and-future-meetings)
+- [Planning Guidelines](#planning-guidelines)
+    - [Physical Requirements](#physical-requirements)
+    - [Timing](#timing)
+    - [Costs](#costs)
+    - [Participation Policy](#participation-policy)
+    - [Program format](#program-format)
+    - [Successful SIG scheduling](#successful-sig-scheduling)
+
+<!-- markdown-toc end -->
+
 ## Previous and Future Meetings
 
 -   2020 — 16th Summit: [Bellingham/Virtual Summit](BellinghamTop) (July 13-17)
