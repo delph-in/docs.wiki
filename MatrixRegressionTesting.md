@@ -12,10 +12,9 @@ The most modern framework for regression testing is with
 requires that you check out the Matrix code and install pydelphin and
 [ACE](AceTop). Pydelphin allows you to:
 
--   [Create](/MatrixRegressionTesting#create) and
-    [update](/MatrixRegressionTesting#newupdate) regression tests
+-   [Create](#create) and [update](#newupdate) regression tests
 
--   [Run](/MatrixRegressionTesting#newrun) all or some of the regression
+-   [Run](#newrun) all or some of the regression
     tests listed in the regression-test-index file (located in
     gmcs/regression\_tests/)
 
@@ -38,6 +37,7 @@ tests.
 [Click here](/MatrixRegressionTesting#original) to see the information
 on the original regression testing framework.
 
+<href name="newrun">
 ### Running regression tests
 
 NB: Below, it is assumed that your matrix/trunk and any matrix/branches
