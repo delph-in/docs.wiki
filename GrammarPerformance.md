@@ -1,8 +1,15 @@
-There are several ways to increase the performance of DELPH-IN grammars
-during parsing and generation.
 
-This page attempts to give a rough idea of how to tweak your grammar for
-better performance. As people add new techniques, please link them here.
+There are several ways to increase the performance of DELPH-IN
+grammars during parsing and generation.
+
+This page attempts to give a rough idea of how to tweak your grammar
+for better performance. As people add new techniques, please link them
+here.
+
+This page aims to document DELPH-IN techniques. It was started by
+[Francis](FrancisBond), inspired by the [Capitol Hill Grammar
+Engineering Meeting](CapitolHillTop) and based on a page originally
+written for Jacy ([JacyPerformance](JacyPerformance)).
 
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
@@ -23,8 +30,6 @@ better performance. As people add new techniques, please link them here.
 - [Things that magically just happen](#things-that-magically-just-happen)
     - [Ambiguity Packing](#ambiguity-packing)
     - [Packing under Generalization](#packing-under-generalization)
-- [To Do](#to-do)
-    - [-](#-)
 
 <!-- markdown-toc end -->
 
@@ -323,11 +328,3 @@ to turn it off when debugging:
 
      --disable-generalization
 
-# To Do
-
-##### Postface
-
-This page aims to document DELPH-IN techniques. It was started by
-[Francis](FrancisBond), inspired by the [Capitol Hill Grammar
-Engineering Meeting](CapitolHillTop) and based on a page originally
-written for Jacy ([JacyPerformance](JacyPerformance)).
