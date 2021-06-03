@@ -24,7 +24,7 @@ increase robustness of HPSG grammars for various languages such as
 [German](http://www.dfki.de/~crysmann/gg/),
 [Japanese](http://www.delph-in.net/jacy),
 [Greek](http://www.delph-in.net/mgrg) and
-[Norwegian](http://wiki.delph-in.net/moin/NorsourceSummary). HPSG
+[Norwegian](NorsourceSummary). HPSG
 grammars can be developed with the [LKB](LkbTop), compiled to a binary
 grammar image, and at runtime executed by PET within the Heart of Gold.
 
