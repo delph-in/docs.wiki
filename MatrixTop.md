@@ -128,7 +128,7 @@ grammars:
 
 -   [MCG](http://mcg.opendfki.de/) Mandarin
 
--   [ManGO](http://wiki.delph-in.net/moin/MandarinGrammarOnline)
+-   [ManGO](MandarinGrammarOnline)
     Mandarin
 
 # Current events
