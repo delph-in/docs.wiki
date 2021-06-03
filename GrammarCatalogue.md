@@ -47,7 +47,7 @@ generating metadata.
 | contact                     | <erg@delph-in.net>                                                                                                |
 | website                     | <http://www.delph-in.net/erg>                                                                                     |
 | demo                        | <http://erg.delph-in.net/>                                                                                        |
-| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
+| documentation               | <https://github.com/delph-in/docs/wiki/ErgTop>                                                                            |
 | issue tracker               |                                                                                                                   |
 | version control             | svn co <http://svn.delph-in.net/erg/trunk>                                                                        |
 | latest revision             | 20743                                                                                                             |
@@ -72,9 +72,9 @@ generating metadata.
 | maintainer                  | [FrancisBond](FrancisBond)                                                                                                                                                                      |
 | contributors                | [MelanieSiegel](/MelanieSiegel); [EmilyBender](EmilyBender); [ChikaraHashimoto](ChikaraHashimoto); [StephanOepen](StephanOepen); [SanghounSong](SanghounSong); [MichaelGoodman](MichaelGoodman) |
 | contact                     | <bond@ieee.org>                                                                                                                                                                                 |
-| website                     | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                                                                         |
+| website                     | <https://github.com/delph-in/docs/wiki/JacyTop>                                                                                                                                                         |
 | demo                        | <http://delph-in.github.io/delphin-viz/demo/>                                                                                                                                                   |
-| documentation               | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                                                                         |
+| documentation               | <https://github.com/delph-in/docs/wiki/JacyDoc>                                                                                                                                                         |
 | issue tracker               | <https://github.com/delph-in/jacy/issues>                                                                                                                                                       |
 | version control             | git clone <https://github.com/delph-in/jacy.git>                                                                                                                                                |
 | latest revision             |                                                                                                                                                                                                 |
@@ -236,7 +236,7 @@ generating metadata.
 | maintainer         | [JustinChunleiYang](JustinChunleiYang)                                                                                                                           |
 | contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang)                                                                |
 | latest release     | July 2011                                                                                                                                                        |
-| website            | <http://wiki.delph-in.net/moin/MandarinGrammarOnline>                                                                                                            |
+| website            | <https://github.com/delph-in/docs/wiki/MandarinGrammarOnline>                                                                                                            |
 | vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                                                                                                           |
 | demo               | none yet                                                                                                                                                         |
 | documentation      | none yet                                                                                                                                                         |
@@ -271,7 +271,7 @@ generating metadata.
 | maintainer                  | Emily M. Bender                                                                                                                       |
 | contributors                |                                                                                                                                       |
 | contact                     | ebender -at- uw -dot- edu                                                                                                             |
-| website                     | <http://wiki.delph-in.net/moin/WambayaTop>                                                                                            |
+| website                     | <https://github.com/delph-in/docs/wiki/WambayaTop>                                                                                            |
 | demo                        |                                                                                                                                       |
 | documentation               |                                                                                                                                       |
 | issue tracker               |                                                                                                                                       |
@@ -313,7 +313,7 @@ generating metadata.
 | maintainer         | [ZhenzhenFan](/ZhenzhenFan)                                                                                                                                                                                                                                       |
 | contributors       | [SanghounSong](SanghounSong), [FrancisBond](FrancisBond), [JustinChunleiYang](JustinChunleiYang)                                                                                                                                                                  |
 | latest release     | 2019                                                                                                                                                                                                                                                              |
-| website            | <http://wiki.delph-in.net/moin/ZhongTop>                                                                                                                                                                                                                          |
+| website            | <https://github.com/delph-in/docs/wiki/ZhongTop>                                                                                                                                                                                                                          |
 | vcs                | git clone <https://github.com/delph-in/zhong.git>                                                                                                                                                                                                                 |
 | demo               | <http://delph-in.github.io/delphin-viz/demo/>                                                                                                                                                                                                                     |
 | documentation      | none yet                                                                                                                                                                                                                                                          |
