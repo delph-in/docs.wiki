@@ -124,7 +124,7 @@
     including a unified [mailing list
     manager](http://lists.delph-in.net/), [concise web access
     statistics](http://traffic.delph-in.net/), and a [wiki
-    forum](http://wiki.delph-in.net/moin/) for collaborative publishing.
+    forum](http://moin.delph-in.net/wiki/) for collaborative publishing.
 
 -   **SEP-04** The EU-funded [Deep-Thought
     Consortium](http://www.project-deepthought.net/) (coordinated at
