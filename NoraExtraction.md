@@ -20,7 +20,7 @@ contrastively look at non-open tools like [A-PDF Text
 Extractor](http://a-pdf.com/text/index.htm) and Adobe Acrobat. Some of
 these packages were briefly discussed at the 2009 DELPH-IN Summit;
 please see the [discussion
-notes](http://wiki.delph-in.net/moin/BarcelonaPreprocessing) for
+notes](BarcelonaPreprocessing) for
 details.
 
 Summary of DELPH-IN's thoughts plus the ones of
