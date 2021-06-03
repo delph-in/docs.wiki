@@ -176,4 +176,4 @@ these, but recommends you wait for the LKB to support them.
     -   add screenshots
 
     -   link to some running Lexical Type Databases (like
-        [this](http://wiki.delph-in.net/moin/JacyLexTypes))
+        [this](JacyLexTypes))
