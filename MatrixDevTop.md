@@ -4,10 +4,10 @@ This wiki is a reference for Grammar Matrix developers. Users of the
 Grammar Matrix should start from [MatrixTop](MatrixTop).
 
 Below we have information about the [SVN
-repository](/MatrixDevTop#repository),
-[configuration](/MatrixDevTop#configuration), the [directory
-structure](/MatrixDevTop#directory), and [other
-links](/MatrixDevTop#links).
+repository](MatrixDevTop#repository),
+[configuration](MatrixDevTop#configuration), the [directory
+structure](MatrixDevTop#directory-structure), and [other
+links](MatrixDevTop#links).
 
 # Moving to GitHub
 
@@ -26,7 +26,7 @@ Matrix developers.
 
 -   [matrixdef\_File\_Syntax](matrixdef_File_Syntax)
 
--   [matrix.py](/MatrixDevTop#matrixpy) (main script for customization)
+-   [matrix.py](MatrixDevTop#matrixpy) (main script for customization)
 
 -   [MatrixDevConventions](MatrixDevConventions) (Listing of global
     variables and other conventions)
@@ -48,7 +48,7 @@ Matrix developers.
     MatrixTDB2 from MatrixTDB)
 
 -   [MatrixValidationDebugging](MatrixValidationDebugging) (Deprecated.
-    See the section on [matrix.py](/MatrixDevTop#matrixpy))
+    See the section on [matrix.py](MatrixDevTop#matrixpy))
 
 -   [MatrixDevBlueprints](MatrixDevBlueprints) (Ideas and proposals for
     Matrix development)
@@ -107,7 +107,7 @@ opposed to the actual ACE binary.
 You can download the latest version of ACE
 [here](http://sweaglesw.org/linguistics/ace/download).
 
-## Matrix.py
+## Matrix.py <a name="matrixpy"/>
 
 matrix.py is a top-level script used mainly by developers to do a wide
 range of tasks, such as customization, validation, unit-testing,
