@@ -3,8 +3,8 @@
 Contents
 
 1.  [Request For Comments: MRS](#Request_For_Comments:_MRS)
-    1.  [Overview](#Overview)
-    2.  [Formal Properties](#Formal_Properties)
+    1.  [Overview](#overview)
+    2.  [Formal Properties](#formal-properties)
     3.  [General Remarks](#General_Remarks)
     4.  [Serialization Formats](#Serialization_Formats)
         1.  [Simple](#Simple)
