@@ -61,7 +61,7 @@ For a blend of linguistic and technical reasons, the ERG also introduces
 intrinsic variables in the semantics of, among others, adjectives,
 adverbs, and prepositions–eventualities in all three cases (for further
 background, see the
-[ErgSemantics/Design](/ErgSemantics/Design#IntrinsicArguments) page).
+[ErgSemantics/Design](ErgSemantics_Design#intrinsic-arguments-on-adjectives-and-adverbs) page).
 
 # Surface vs. Abstract Predicates (and Naming Conventions)
 
