@@ -40,7 +40,7 @@ Predicate–argument structure is expressed in a collection of *n*-ary
 predications (or relations) linked together by (typed) variables. Thus,
 argument sharing across predicates will be captured through variable
 equality, as for example in [non-scopal
-modification](/ErgSemantics/Design#NonScopalModification), [control
+modification](ErgSemantics_Design#NonScopalModification), [control
 constructions](ErgSemantics_ControlRelations), [coordinate
 structures](ErgSemantics_Coordination), as illustrated in Example (1),
 as well as others (like relative clauses and certain types of
