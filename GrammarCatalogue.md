@@ -14,7 +14,7 @@ generating metadata.
 | [KRG](#KRG)                                             | Korean                                                 | [JongBokKim](JongBokKim)                     |
 | MGRG                                                                     | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)                 |
 | [NorSource](NorsourceTop)                                                | Norwegian                                              | [LarsHellan](/LarsHellan)                    |
-| [G-CLIMB German](#GMC)                                  | German                                                 | [AntskeFokkens](AntskeFokkens)               |
+| [G-CLIMB German](#GMG)                                  | German                                                 | [AntskeFokkens](AntskeFokkens)               |
 | *Treebank-trained grammars*                                              |                                                        |                                              |
 | [Cheetah](#Cheetah)                                     | German                                                 | [BartCramer](BartCramer)                     |
 | *Medium-sized linguistic grammars*                                       |                                                        |                                              |
