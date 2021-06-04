@@ -18,6 +18,8 @@ Contents
     5.  [Acknowledgements](#Acknowledgements)
     6.  [Publications](#Publications)
 
+<a name="Background"/>
+
 ## Background
 
 The **[DeepBank](DeepBank)** project has the goal of annotating the one
