@@ -232,7 +232,7 @@ generating metadata.
 | maintainer                   | Olga Zamaraeva                                           |
 | contributors                 |                                                          |
 | latest release               | 20200601                                                 |
-| website                      | <https://students.washington.edu/olzama/rqg.zip/>        |
+| website                      | <https://olzama.github.io/rqg.zip/>        |
 | vcs                          |                                                          |
 | demo                         |                                                          |
 | documentation                | [RussianQuestionsGrammarTop](RussianQuestionsGrammarTop) |
