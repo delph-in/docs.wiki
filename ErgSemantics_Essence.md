@@ -258,6 +258,8 @@ and the elements they out-scope because of examples such as:
 <span class="small">\[Examples (2) and (3) are due to Lee
 (2009).\]</span>
 
+<a name="ArgumentIdentification"/>
+
 # Predicates and Argument Identification
 
 ERS does not make explicit lexical semantics beyond what correlates with
@@ -442,6 +444,8 @@ outline some of these and describe how ERS can serve as a useful
 interface for systems or projects annotating (manually or automatically)
 these additional layers. For more discussion, see Bender, et al., 2015.
 
+< a name="senses"/>
+
 ## Below the Level of Composition
 
 On the one hand, there are layers of meaning representation that the
@@ -449,7 +453,7 @@ grammar does not constrain because they concern only atoms within the
 composition. Two prominent examples are fine-grained word sense
 distinctions and named entity types. Regarding the former, ERS only
 marks those sense distinctions that are morphosyntactically marked (as
-described [above](/ErgSemantics/Essence#ArgumentIdentification)). Since
+described [above](#ArgumentIdentification)). Since
 further sense distinctions could never be disambiguated based on
 grammatical structure alone, ERS instead provides predicate symbols
 intended to be underspecified representations of a range of more
