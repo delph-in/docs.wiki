@@ -17,7 +17,7 @@ The Matrix projects page is:
 
 This page needs to be updated.
 
-# Matrix Developers links
+# Matrix Developers links <a name="links"/>
 
 A collection of documentation regarding the Matrix project, aimed at
 Matrix developers.
