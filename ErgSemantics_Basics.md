@@ -110,7 +110,7 @@ in an object-language logic). Parameters are represented as
 than one parameter.
 
 For example, proper names are represented as follows in the ‘fingerprint
-language’ (see the [ErgSemantics](/ErgSemantics#SemanticFingerprints)
+language’ (see the [ErgSemantics](ErgSemantics#semantic-fingerprints)
 page for background):
 
       named(Abrams)[ARG0 x]
