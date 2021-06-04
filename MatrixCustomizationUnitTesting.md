@@ -10,12 +10,12 @@ the Python documentation for the [unittest
 module](http://docs.python.org/library/unittest.html).
 
 Below are instructions for
-[running](/MatrixCustomizationUnitTesting#run),
-[adding](/MatrixCustomizationUnitTesting#add), and
-[maintaining](/MatrixCustomizationUnitTesting#maintain) unit tests, and
-[understanding](/MatrixCustomizationUnitTesting#understand) the output,
+[running](MatrixCustomizationUnitTesting#running-unit-tests),
+[adding](MatrixCustomizationUnitTesting#adding-unit-tests), and
+[maintaining](MatrixCustomizationUnitTesting#maintaining-unit-tests) unit tests, and
+[understanding](MatrixCustomizationUnitTesting#understanding-unit-test-output) the output,
 as well as description on the [directory
-structure](/MatrixCustomizationUnitTesting#directory) of unit test
+structure](MatrixCustomizationUnitTesting#directory-structure) of unit test
 modules.
 
 # Running Unit Tests
