@@ -6,35 +6,37 @@ generating metadata.
 |--------------------------------------------------------------------------|--------------------------------------------------------|----------------------------------------------|
 | Name                                                                     | Language                                               | Maintainer                                   |
 | *Resource Grammars*                                                      |                                                        |                                              |
-| [English Resource Grammar (ERG)](/GrammarCatalogue#ERG)                  | English                                                | [DanFlickinger](DanFlickinger)               |
-| [Jacy Japanese Grammar (Jacy)](/GrammarCatalogue#Jacy)                   | Japanese                                               | [FrancisBond](FrancisBond)                   |
-| [GG](/GrammarCatalogue#GG)                                               | German                                                 |                                              |
-| [SRG](/GrammarCatalogue#SRG)                                             | Spanish                                                | [MontserratMarimon](/MontserratMarimon)      |
-| [LXGram](/GrammarCatalogue#LXGram)                                       | Portuguese                                             | [AntonioBranco](AntonioBranco)               |
-| [KRG](/GrammarCatalogue#KRG)                                             | Korean                                                 | [JongBokKim](JongBokKim)                     |
+| [English Resource Grammar (ERG)](#ERG)                  | English                                                | [DanFlickinger](DanFlickinger)               |
+| [Jacy Japanese Grammar (Jacy)](#Jacy)                   | Japanese                                               | [FrancisBond](FrancisBond)                   |
+| [GG](#GG)                                               | German                                                 |                                              |
+| [SRG](#SRG)                                             | Spanish                                                | [MontserratMarimon](/MontserratMarimon)      |
+| [LXGram](#LXGram)                                       | Portuguese                                             | [AntonioBranco](AntonioBranco)               |
+| [KRG](#KRG)                                             | Korean                                                 | [JongBokKim](JongBokKim)                     |
 | MGRG                                                                     | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)                 |
 | [NorSource](NorsourceTop)                                                | Norwegian                                              | [LarsHellan](/LarsHellan)                    |
-| [G-CLIMB German](/GrammarCatalogue#GMC)                                  | German                                                 | [AntskeFokkens](AntskeFokkens)               |
+| [G-CLIMB German](#GMC)                                  | German                                                 | [AntskeFokkens](AntskeFokkens)               |
 | *Treebank-trained grammars*                                              |                                                        |                                              |
-| [Cheetah](/GrammarCatalogue#Cheetah)                                     | German                                                 | [BartCramer](BartCramer)                     |
+| [Cheetah](#Cheetah)                                     | German                                                 | [BartCramer](BartCramer)                     |
 | *Medium-sized linguistic grammars*                                       |                                                        |                                              |
 | La Grenouille                                                            | French                                                 | [JesseTseng](JesseTseng)                     |
-| [MCG](/GrammarCatalogue#MCG)                                             | Mandarin Chinese                                       | [YiZhang](YiZhang)                           |
-| [BURGER](/GrammarCatalogue#BURGER)                                       | Bulgarian                                              | [PetyaOsenova](PetyaOsenova)                 |
-| [wmb (wmb)](/GrammarCatalogue#wmb)                                       | Wambaya                                                | Emily M. Bender                              |
+| [MCG](#MCG)                                             | Mandarin Chinese                                       | [YiZhang](YiZhang)                           |
+| [BURGER](#BURGER)                                       | Bulgarian                                              | [PetyaOsenova](PetyaOsenova)                 |
+| [wmb (wmb)](#wmb)                                       | Wambaya                                                | Emily M. Bender                              |
 | HaG                                                                      | Hausa                                                  | [BertholdCrysmann](BertholdCrysmann)         |
-| [RRG](/GrammarCatalogue#RRG)                                             | Russian                                                | [TaniaAvgustinova](TaniaAvgustinova)         |
-| [G-CLIMB Dutch](/GrammarCatalogue#DMG)                                   | Dutch                                                  | [AntskeFokkens](AntskeFokkens)               |
-| [ManGO](/GrammarCatalogue#MGO)                                           | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)       |
-| [HeGram](/GrammarCatalogue#HeGram)                                       | Hebrew                                                 | [LivnatHerzigSheinfux](LivnatHerzigSheinfux) |
-| [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
-| [Zhong \[∣\]](/GrammarCatalogue#Zhong)                                   | Chinese: Simplified Mandarin                           | [ZhenzhenFan](/ZhenzhenFan)                  |
+| [RRG](#RRG)                                             | Russian                                                | [TaniaAvgustinova](TaniaAvgustinova)         |
+| [G-CLIMB Dutch](#DMG)                                   | Dutch                                                  | [AntskeFokkens](AntskeFokkens)               |
+| [ManGO](#MGO)                                           | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)       |
+| [HeGram](#HeGram)                                       | Hebrew                                                 | [LivnatHerzigSheinfux](LivnatHerzigSheinfux) |
+| [Indonesian Resource Grammar (INDRA)](#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
+| [Zhong \[∣\]](#Zhong)                                   | Chinese: Simplified Mandarin                           | [ZhenzhenFan](/ZhenzhenFan)                  |
 | *Experimental grammars*                                                  |                                                        |                                              |
 |                                                                          | Turkish                                                | [AntskeFokkens](AntskeFokkens)               |
 |                                                                          | Georgian                                               | [IrinaBorisova](/IrinaBorisova)              |
 |                                                                          | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)                 |
-| [Vietnamese Resource Grammar Obviously (VIRGO)](/GrammarCatalogue#VIRGO) | Vietnamese                                             | [TuanAnhLe](TuanAnhLe)                       |
-| [RQG](/GrammarCatalogue#RQG)                                             | Russian                                                | [OlgaZamaraeva](OlgaZamaraeva)               |
+| [Vietnamese Resource Grammar Obviously (VIRGO)](#VIRGO) | Vietnamese                                             | [TuanAnhLe](TuanAnhLe)                       |
+| [RQG](#RQG)                                             | Russian                                                | [OlgaZamaraeva](OlgaZamaraeva)               |
+
+<a name="ERG"/>
 
 ## English Resource Grammar (ERG)
 
@@ -63,6 +65,8 @@ generating metadata.
 | features                    | 215                                                                                                               |
 | types (with glb)            | 9086                                                                                                              |
 
+<a name="Jacy"/>
+
 ## Jacy Japanese Grammar (Jacy)
 
 *Published 2017-06-08*
@@ -90,6 +94,8 @@ generating metadata.
 | features                    | 189                                                                                                                                                                                             |
 | types (with glb)            | 2,569                                                                                                                                                                                           |
 
+<a name="LXGram"/>
+
 ## LXGram
 
 |                             |                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -108,6 +114,8 @@ generating metadata.
 | grammar type                | resource grammar                                                                                                                                                                                                                                                                                                                                                                                          |
 | required external resources | LX-Tokenizer, LX-Suite, LX-Lemmatizer, LX-Inflector, LX-NER                                                                                                                                                                                                                                                                                                                                               |
 | associated resources        | parse ranking model, CINTIL [DeepGramBank](/DeepGramBank), CINTIL [TreeBank](/TreeBank), CINTIL [DependencyBank](/DependencyBank), CINTIL [PropBank](/PropBank), CINTIL [LogicalFormBank](/LogicalFormBank)                                                                                                                                                                                               |
+
+<a name="GG"/>
 
 ## GG
 
@@ -131,6 +139,8 @@ generating metadata.
 | features                     | 320                                                             |
 | types (with glb)             | 9,722                                                           |
 
+<a name="KRG"/>
+
 ## KRG
 
 |                    |                                                                                                                                                               |
@@ -151,6 +161,8 @@ generating metadata.
 | features           | 150                                                                                                                                                           |
 | types (with glb)   | 2,343                                                                                                                                                         |
 
+<a name="Cheetah"/>
+
 ## Cheetah
 
 |                              |                                                                         |
@@ -167,6 +179,8 @@ generating metadata.
 | grammar type                 | Treebank-derived grammar                                                |
 | required external components | For grammar improvement: Tiger treebank.                                |
 | associated resources         | The Savannah treebank (25k sentences); PCFG model; Disambiguation model |
+
+<a name="SRG"/>
 
 ## Spanish Resource Grammar
 
@@ -190,6 +204,8 @@ generating metadata.
 | features                     | 141                                                                                                          |
 | types (with glb)             | 6,076                                                                                                        |
 
+<a name="RRG"/>
+
 ## Russian Resource Grammar
 
 |                              |                                               |
@@ -207,6 +223,8 @@ generating metadata.
 | required external components | MYSTEM                                        |
 | associated resources         | [SynTagRus](/SynTagRus)                       |
 
+<a name="RQG"/>
+
 ## Russian Questions Grammar
 
 |                              |                                                          |
@@ -218,7 +236,7 @@ generating metadata.
 | vcs                          |                                                          |
 | demo                         |                                                          |
 | documentation                | [RussianQuestionsGrammarTop](RussianQuestionsGrammarTop) |
-| canonical citation           | Zamaraeva (forth.)                                       |
+| canonical citation           | Zamaraeva 2021                                       |
 | license                      | LGPL-LR                                                  |
 | grammar type                 | Matrix-based experimental linguistic grammar             |
 | required external components |                                                          |
@@ -228,6 +246,8 @@ generating metadata.
 | grammar rules                | 39                                                       |
 | features                     | 162                                                      |
 | types (with glb)             | 1732                                                     |
+
+<a name="ManGO"/>
 
 ## Mandarin Grammar Online
 
@@ -245,6 +265,8 @@ generating metadata.
 | license            | [MIT](http://svn.delph-in.net/erg/trunk/LICENSE)                                                                                                                 |
 | grammar type       | medium-sized linguistic grammar                                                                                                                                  |
 
+<a name="BURGER"/>
+
 ## BURGER
 
 |                              |                                                                                                                                                                                                                                                     |
@@ -261,6 +283,8 @@ generating metadata.
 | grammar type                 | medium-sized grammar                                                                                                                                                                                                                                |
 | required external components |                                                                                                                                                                                                                                                     |
 | associated resources         |                                                                                                                                                                                                                                                     |
+
+<a name="wmb"/>
 
 ## wmb (wmb)
 
@@ -289,6 +313,8 @@ generating metadata.
 | features                    | 150                                                                                                                                   |
 | types (with glb)            | 3430                                                                                                                                  |
 
+<a name="MCG"/>
+
 ## MCG
 
 |                              |                                                  |
@@ -306,6 +332,8 @@ generating metadata.
 | required external components | none                                             |
 | associated resources         | none                                             |
 
+<a name="Zhong"/>
+
 ## Zhong \[∣\]
 
 |                    |                                                                                                                                                                                                                                                                   |
@@ -320,6 +348,8 @@ generating metadata.
 | canonical citation | Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [An HPSG-based Shared-Grammar for the Chinese Languages: Zhong \[∣\]](http://www.aclweb.org/anthology/W15-3303), Grammar Engineering Across Frameworks 2015 (in conjunction with ACL 2015). Beijing, China. 2015. |
 | license            |                                                                                                                                                                                                                                                                   |
 | grammar type       | medium-sized linguistic grammar                                                                                                                                                                                                                                   |
+
+<a name="GMG"/>
 
 ## GMG
 
@@ -338,6 +368,8 @@ generating metadata.
 | required external components | morphology (standard not decided)                                                                  |
 | associated resources         | [DMG](/GrammarCatalogue#DMG)                                                                       |
 
+<a name="DMG"/>
+
 ## DMG
 
 |                              |                                                                                                    |
@@ -355,6 +387,8 @@ generating metadata.
 | required external components | morphology                                                                                         |
 | associated resources         | [GMG](/GrammarCatalogue#GMG)                                                                       |
 
+<a name="HeGram"/>
+
 ## HeGram
 
 |                              |                                                                                                                                                                                   |
@@ -371,6 +405,8 @@ generating metadata.
 | grammar type                 | Medium-sized linguistic grammar                                                                                                                                                   |
 | required external components |                                                                                                                                                                                   |
 | associated resources         | the MILA morphological processor of Hebrew                                                                                                                                        |
+
+<a name="INDRA"/>
 
 ## Indonesian Resource Grammar (INDRA)
 
@@ -397,6 +433,8 @@ generating metadata.
 | grammar rules               | 44                                                                                                                                                                                               |
 | features                    | 164                                                                                                                                                                                              |
 | types (with glb)            | 2066                                                                                                                                                                                             |
+
+<a name="VIRGO"/>
 
 ## Vietnamese Resource Grammar (Obviously) (VIRGO)
 
