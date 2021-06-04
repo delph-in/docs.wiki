@@ -40,6 +40,8 @@ Oslo, have also contributed to the development and release of the
 resource. In the long term, the [DeepBank](DeepBank) will be further
 supported by the DELPH-IN community with updates and maintenance.
 
+<a name="Development_Methodology"/>
+
 ## Development Methodology
 
 The project is technically built on top of resources developed in the
@@ -66,6 +68,8 @@ correctly analysed by the current version of the
 [ERG](http://www.delph-in.net/erg). Semantic structures are also
 composed robustly for these sentences, which comprise some 15% of the
 50,000-sentence total.
+
+<a name="Stages_of_Development"/>
 
 ## Stages of Development
 
@@ -104,6 +108,8 @@ original [\[incr tsdb()\]](http://www.delph-in.net/itsdb) format.
 Further sections and other formats are included in the public release,
 v1.0, described below.
 
+<a name="Version_1.0:_Available_Formats"/>
+
 ## Version 1.0: Available Formats
 
 The public release (v1.0) of [DeepBank](DeepBank) includes annotation in
@@ -129,6 +135,8 @@ site](http://metashare.dfki.de/repository/browse/deepbank/d550713c0bd211e38e2e00
 For further information or feedback, please feel free to subscribe to
 the [mailing list](http://lists.delph-in.net/mailman/listinfo/deepbank),
 or contact the developers.
+
+<a name="Acknowledgements"/>
 
 ## Acknowledgements
 
@@ -169,6 +177,8 @@ by the [German Cluster of Excellence on "Multimodal Computing and
 Interaction"](http://www.mmci.uni-saarland.de/) (MMCI) funded by the
 DFG, and the [Deependance](http://deependance.dfki.de/) project funded
 by BMBF (01IW11003).
+
+<a name="Publications"/>
 
 ## Publications
 
