@@ -13,7 +13,7 @@ To parse running text using the ERG, a number of tools are required.
 Basically, there are three possible paths towards a software environment
 supporting the ERG: (a) a [‘full-blown’ DELPH-IN distribution
 for](#logon) Linux; (b) [the stand-alone ACE or PET
-parsers](/ErgProcessing#standalone), which can be compiled in various
+parsers](#standalone), which can be compiled in various
 operating environments; and (c) a ‘thin’, portable client against the
 [RESTful on-line interface](#restful). Each of these
 choices has distinct advantages and limitations—discussed briefly in the
@@ -146,6 +146,8 @@ genres, and more generally to a specific use case. Furthermore, (even)
 more detailed syntacto-semantic information is available from the full
 HPSG analyses delivered by the grammar than what is exposed through the
 four interface representations shown in the above.
+
+<a name="standalone"/>
 
 # ACE and FFTB in the LOGON Distribution
 
