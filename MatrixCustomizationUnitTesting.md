@@ -36,7 +36,7 @@ a test module gmcs/tests/testChoices.py. It is not necessary to prefix
 the file with "test", but it is convention, and helps in automatic test
 discovery (a feature in later Python versions, which we may use in the
 future). Please read the [directory
-structure](/MatrixCustomizationUnitTesting#directory) to see where the
+structure](MatrixCustomizationUnitTesting#directory-structure) to see where the
 test modules should be placed.
 
 If a module does not have an associated test module (e.g.
