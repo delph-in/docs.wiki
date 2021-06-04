@@ -247,7 +247,7 @@ generating metadata.
 | features                     | 162                                                      |
 | types (with glb)             | 1732                                                     |
 
-<a name="ManGO"/>
+<a name="MGO"/>
 
 ## Mandarin Grammar Online
 
