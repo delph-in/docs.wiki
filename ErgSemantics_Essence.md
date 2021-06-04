@@ -444,7 +444,7 @@ outline some of these and describe how ERS can serve as a useful
 interface for systems or projects annotating (manually or automatically)
 these additional layers. For more discussion, see Bender, et al., 2015.
 
-< a name="senses"/>
+<a name="senses"/>
 
 ## Below the Level of Composition
 
