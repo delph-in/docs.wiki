@@ -5,9 +5,9 @@ Contents
 1.  [Request For Comments: MRS](#Request_For_Comments:_MRS)
     1.  [Overview](#overview)
     2.  [Formal Properties](#formal-properties)
-    3.  [General Remarks](#General_Remarks)
-    4.  [Serialization Formats](#Serialization_Formats)
-        1.  [Simple](#Simple)
+    3.  [General Remarks](#general-remarks)
+    4.  [Serialization Formats](#serialization-formats)
+        1.  [Simple](#simple)
         2.  [XML](#XML)
         3.  [JSON](#JSON)
         4.  [Indexed](#Indexed)
@@ -20,9 +20,9 @@ framework for computational semantics characterised by a flat structure
 true scopal ambiguities can be left ambiguous, or fully specified if
 needed. This RFC aims to be a reference document for developers writing
 code to process MRSs. See below for the [formal
-properties](/MrsRfc#FormalProperties) of MRS objects. For ways to
+properties](MrsRfc#formal-properties) of MRS objects. For ways to
 represent MRS objects textually, see the [serialization
-formats](/MrsRfc#SerializationFormats) section.
+formats](MrsRfc#serialization-formats) section.
 
 Unless otherwise noted, most information below is adapted from Copestake
 et al. (2005). The reader is referred to this paper for more information
