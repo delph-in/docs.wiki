@@ -21,13 +21,13 @@ complexity with voice and valence changing/applicatives.
 
 The following topics will be presented:
 
-1.  [Intransitive and transitive verbs](/LADIndonesianMorphology#Verb)
+1.  [Intransitive and transitive verbs](/LADIndonesianMorphology#verbs)
 
-2.  [Voice](/LADIndonesianMorphology#Voice)
+2.  [Voice](/LADIndonesianMorphology#voice)
 
-3.  [Applicative constructions](/LADIndonesianMorphology#App)
+3.  [Applicative constructions](/LADIndonesianMorphology#applicative-constructions)
 
-4.  [Reduplication](/LADIndonesianMorphology#Redup)
+4.  [Reduplication](/LADIndonesianMorphology#reduplication)
 
 ## Verbs
 
