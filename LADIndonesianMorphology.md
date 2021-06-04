@@ -48,7 +48,7 @@ explanation for the following forms other than usage:
 changes) or morphology process occur. [Moeljadi, Bond and Song
 (2015)](http://aclweb.org/anthology/W/W15/W15-3302.pdf) discuss the
 implementation of this morphology process in INDRA. See also [Transitive
-verbs in INDRA](/LADIndonesianMorphology#Trans).
+verbs in INDRA](LADIndonesianMorphology#transitive-verbs).
 
 If the base is other than verb, either *ber-* or *meN-* must occur to
 derive verb. Here also there is sometimes no predictability about which
@@ -178,7 +178,7 @@ object, apply \[base\] to the object". For example,
 
 Because the verbs appear without affixes in imperative constructions and
 in passive constructions with a pronoun agent (see
-[Voice](/LADIndonesianMorphology#Voice)), only the bases are listed in
+[Voice](LADIndonesianMorphology#voice)), only the bases are listed in
 the lexicon. For example, for the verb base *kejar* "chase",
 
     kejar := tr-verb-lex &
