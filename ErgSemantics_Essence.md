@@ -151,7 +151,7 @@ of (5a) may need revisiting.
 ERS makes explicit which parts of the linguistic signal express
 quantification and provides partially-specified information about the
 scope of quantifiers (and other ‘operator-like’ predications; see
-[below](/ErgSemantics/Essence#SenseDistinctions)). The representation is
+[below](#senses)). The representation is
 *underspecified* in the sense that we give just one ERS for the
 following type of examples, even though there are two readings,
 depending on the relative scope of the quantifiers:
