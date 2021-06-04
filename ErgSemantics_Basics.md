@@ -222,7 +222,7 @@ includes the sub-structure
 where x is the intrinsic argument of \_cat\_n\_1 and the ARG1 of
 \_white\_a\_1, and both predications share one label (viz. h). This type
 of configuration and its role in our analyses are described further on
-the [ErgSemantics/Design](/ErgSemantics/Design#NonScopalModification)
+the [ErgSemantics/Design](ErgSemantics_Design#non-scopal-modification)
 page. When mapped to an object language, label sharing will typically
 correspond to logical conjunction, e.g. for the above something akin to
 *cat(x) ∧ white(e, x)*.
