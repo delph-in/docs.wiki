@@ -206,7 +206,7 @@ prints the following (as of 2011.04.26):
 # Directory Structure
 
 If you get the repository using the command
-[above](/MatrixDevTop#repository), you will see three subdirectories:
+[above](MatrixDevTop#repository), you will see three subdirectories:
 branches, tags, and trunk. Each of these contain a copy of the Matrix
 code (a "branch"), but "trunk" is the official version, "tags" contains
 frozen snapshots (e.g. the version used for a dissertation, etc.), and
