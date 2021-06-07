@@ -79,6 +79,8 @@ including an access date:
 
 -   [Matrix Yes/No Questions](MatrixDoc_YesNoQ)
 
+-   [Constituent (wh-) Questions](MatrixDoc_WhQuestions)
+
 -   [Information Structure](MatrixDoc_InformationStructure)
 
 -   [Argument Optionality](MatrixDoc_ArgumentOptionality)
