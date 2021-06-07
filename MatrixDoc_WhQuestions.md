@@ -47,9 +47,13 @@ To summarize:
 
 1. Specify question words on the Lexicon page. Some POS will have a checkbox "interrogative"; check that if you are specifying a question word.
 
-2. Specify question particles on the Yes/No Questions page.
+2. Specify question particles on the Yes/No Questions page. 
 
 3. Specify all other wh-questions-related things on the Constituent (wh-) Questions page.
+
+### Notes on choices for question particles
+
+With question particles, one thing to keep in mind is that the particles used in polar (Yes/No) questions are always optional in the Matrix. This led to wh-questions particles specification being a bit confusing at the moment (if you have an idea on how to improve this, please file an issue!). As it is, there are three separate areas in the Yes/No questionnaire which mention particle optionality. You can either say that all particles are optional; otherwise, you must specify for each function whether it is obligatory or impossible in wh-questions (the default still being "optional" for each particle).
 
 ## Corresponding dissertation (canonical citation) and code snapshot
 
