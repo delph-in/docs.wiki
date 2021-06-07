@@ -1,14 +1,14 @@
 # Updating the Customization System
 
-There are several [steps](/Updating_the_Customization_System#steps) to
+There are several [steps](Updating_the_Customization_System#steps) to
 updating the customization system, although you won't necessarily do all
 of them for every change. We also have some instructions for [committing
-or vivifying](/Updating_the_Customization_System#committing) changes.
+or vivifying](Updating_the_Customization_System#committing) changes.
 There are also a few [basic
-examples](/Updating_the_Customization_System#examples) of things to play
+examples](Updating_the_Customization_System#examples) of things to play
 with if you are starting out.
 
-# Steps to Update the System
+# Steps to Update the System <a name="steps"/>
 
 The Matrix questionnaire is a web application that presents a
 user-linguist with a linguistic-typological questions, and in response
@@ -112,7 +112,7 @@ instance to a directory called matrix, and inside that directory, also
 create a directory sessions, and make it writealbe (e.g.
 chmod a+w sessions).
 
-# Committing and Vivifying Changes
+# Committing and Vivifying Changes <a name="committing"/>
 
 1.  svn update
 
@@ -187,7 +187,7 @@ These properties can be removed as follows:
 Be sure to remove the properties from all branches that copied them, or
 it might get copied back again.
 
-# Basic things to try
+# Basic things to try <a name="examples"/>
 
 You can extend the subpages form with a placeholder for your new
 subpage. That's an easy and fun way to start making changes.
