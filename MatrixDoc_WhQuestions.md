@@ -47,7 +47,7 @@ To summarize:
 
 1. Specify question words on the Lexicon page. Some POS will have a checkbox "interrogative"; check that if you are specifying a question word.
 
-2. Specify question particles on the Yes/No Questions page. 
+2. Specify question particles and morphological marking on the Yes/No Questions page. 
 
 3. Specify all other wh-questions-related things on the Constituent (wh-) Questions page.
 
