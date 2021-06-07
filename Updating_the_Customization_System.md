@@ -103,9 +103,12 @@ the changes.
 You can install an instance of the Grammar Customization System in a
 test location for local development using matrix.py
 
-    python matrix.py -C /path/to/local/gmcs install /path/to/install/location
+    `python matrix.py install username@patas.ling.washington.edu:/home/www-matrix/html/name-of-instance`
 
-Make sure there is a sessions directory where you install the matrix; if
+**NB:** AS of June 2021, new instances (with new names, that is) result in the 500-Internal-Server error and need to be fixed manually by the UW admin.
+Hopefully this will be resolved soon. In the meantime, your options are reusing one of the existing instances (e.g. `trunktest`) or simply copying all the files somewhere on your own server and figuring out yourself how to set that server up... (The `install` script simply copies files.)
+
+**Other notes:** Make sure there is a sessions directory where you install the matrix; if
 there is not, create it yourself and make writeable. It seems like
 without it, you can't run matrix.cgi from localhost. E.g. install the
 instance to a directory called matrix, and inside that directory, also
