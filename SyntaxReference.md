@@ -1,5 +1,4 @@
-# Update June 7 2021
-The content of this page refers to the [MoinMoin](http://moin.delph-in.net/) markup language.
+**NB:** The content of this page refers to the [MoinMoin](http://moin.delph-in.net/) markup language.
 For GitHub markdown language used here, see e.g.: [Mastering markdown](https://guides.github.com/features/mastering-markdown/).    
 
 # Original page begins below:
