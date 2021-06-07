@@ -144,7 +144,7 @@ are ignored. Therefore the following predicates are equivalent:
     "_dog_n_1_rel"
 
 Furthermore, a surface predicate and its corresponding decomposed "real"
-pred (see the [Real vs Surface](PredicateRfc#real-vs-surface) section
+pred (see the [Real vs Surface](PredicateRfc#serialization-real-vs-surface) section
 above) are equivalent:
 
     _dog_n_1
