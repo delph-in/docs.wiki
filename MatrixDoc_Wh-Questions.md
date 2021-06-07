@@ -55,4 +55,14 @@ The library covers some of the fronting patterns including no fronting (*in situ
 
 ## Relevant Questionnaire portions
 
+The best way to figure out how to fill out the questionnaire is probably by uploading the choices files from the wh- [regression tests](MatrixRegressionTesting) on the Matrix [website](https://matrix.ling.washington.edu/customize/matrix.cgi). All of the typological combinations which were tested will be (by definition) covered there. All wh- regression test names start with *wh*, e.g. `wh-bxl`, `wh-dev-rus`, or `wh-sov-sg-opt`.
+
+To summarize:
+
+1. Specify question words on the Lexicon page. Some POS will have a checkbox "interrogative"; check that if you are specifying a question word.
+
+2. Specify question particles on the Yes/No Questions page.
+
+3. Specify all other wh-questions-related things on the Constituent (wh-) Questions page.
+
 ## References
