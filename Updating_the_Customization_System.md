@@ -114,7 +114,7 @@ chmod a+w sessions).
 
 # Committing and pushing changes to the remote repository (this one!) using git <a name="committing"/>
 
-1. **NB*: Avoid working directly on the trunk. Work in a branch, then merge your branch into the trunk once it's ready. See [related issue](https://github.com/delph-in/matrix/issues/503).
+1. **NB**: Avoid working directly on the trunk. Work in a branch, then merge your branch into the trunk once it's ready. See [related issue](https://github.com/delph-in/matrix/issues/503).
 
 2. Don't forget to run all of the [regression tests](MatrixRegressionTesting) before merging your branch with the trunk and before installing a version on the main public website! 
 
