@@ -112,7 +112,15 @@ instance to a directory called matrix, and inside that directory, also
 create a directory sessions, and make it writealbe (e.g.
 chmod a+w sessions).
 
-# Committing and Vivifying Changes <a name="committing"/>
+# Committing and pushing changes to the remote repository (this one!) using git <a name="committing"/>
+
+1. **NB*: Avoid working directly on the trunk. Work in a branch, then merge your branch into the trunk once it's ready. See [related issue](https://github.com/delph-in/matrix/issues/503).
+
+2. Don't forget to run all of the [regression tests](MatrixRegressionTesting) before merging your branch with the trunk and before installing a version on the main public website! 
+
+3. Refer to [git docs/tutorials](https://www.atlassian.com/git/tutorials) for information about committing, resolving conflicts, etc.
+
+# Committing and Vivifying Changes in the old SVN repository <a name="committing-svn"/>
 
 1.  svn update
 
