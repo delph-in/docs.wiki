@@ -1,3 +1,7 @@
+# Update June 7 2021
+The content of this page refers to the [MoinMoin](http://moin.delph-in.net/) markup language.
+For GitHub markdown language used here, see e.g.: [Mastering markdown](https://guides.github.com/features/mastering-markdown/).    
+
     #pragma section-numbers off
     #acl All:admin,read,write,delete,revert
     ##language:en
@@ -23,7 +27,7 @@ Contents
 5.  [Blockquote](#Blockquote)
 6.  [Bullet list](#bullet-list)
 7.  [Numbered list](#numbered-list)
-8.  [Decriptions + Definitions](#decriptions-2b-definitions)
+8.  [Descriptions + Definitions](#descriptions--definitions)
 9.  [Code display](#code-display)
 10. [Tables](#Tables)
     1.  [General table layout and HTML like
@@ -198,13 +202,13 @@ WikiName WikiName
     1.  item 1
     2.  item 2
 
-# Decriptions + Definitions
+# Descriptions + Definitions
 
-     Term:: Decription
+     Term:: Description
      Label:: Definition
 
 Term  
-Decription
+Description
 
 Label  
 Definition
