@@ -55,6 +55,9 @@ To summarize:
 
 With question particles, one thing to keep in mind is that the particles used in polar (Yes/No) questions are always optional in the Matrix. This led to wh-questions particles specification being a bit confusing at the moment (if you have an idea on how to improve this, please file an issue!). As it is, there are three separate areas in the Yes/No questionnaire which mention particle optionality. You can either say that all particles are optional; otherwise, you must specify for each function whether it is obligatory or impossible in wh-questions (the default still being "optional" for each particle).
 
+### Notes on morphological marking choices
+The checkbox for morphological marking on the Wh-questions webpage is actually not serving any purpose except for the user to "register" a typological feature for themselves. In reality, the only checkbox that matters is "Verbal inflection" on Yes/No Questions page. Check that, and then on the Morphology page, specify lexical rules and choose the appropriate value for the `question` feature.
+
 ## Corresponding dissertation (canonical citation) and code snapshot
 
 The most complete information about the library can be found in [Olga Zamaraeva's 2021 dissertation](https://olzama.github.io/OZ-diss.pdf):
