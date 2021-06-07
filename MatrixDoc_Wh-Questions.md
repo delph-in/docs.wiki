@@ -1,4 +1,4 @@
-# Documentation for the Matrix Constituent Questions library.
+# Minimal documentation for the Matrix Constituent Questions library
 
 The constituent questions library provides support for a range of syntactic patterns associated with constructions like:
 
@@ -14,20 +14,6 @@ The constituent questions library provides support for a range of syntactic patt
 
 ...and similar.
 
-## Corresponding dissertation (canonical citation) and code snapshot
-
-The most complete information about the library can be found in [Olga Zamaraeva's 2021 dissertation](https://olzama.github.io/OZ-diss.pdf):
-
-```
-@phdthesis{zamaraeva-diss,
-author={Olga Zamaraeva},
-title={Assembling Syntax: A cross-linguistic analysis of constituent questions in a grammar engineering framework},
-school={University of Washington},
-year={2021}
-}
-```
-
-The code snapshot corresponding to the dissertation when it was submitted is committed to Github under tag ["Zamaraeva-dissertation"](https://github.com/delph-in/matrix/releases/tag/Zamaraeva-dissertation).
 
 ## Typological scope
 
@@ -65,4 +51,17 @@ To summarize:
 
 3. Specify all other wh-questions-related things on the Constituent (wh-) Questions page.
 
-## References
+## Corresponding dissertation (canonical citation) and code snapshot
+
+The most complete information about the library can be found in [Olga Zamaraeva's 2021 dissertation](https://olzama.github.io/OZ-diss.pdf):
+
+```
+@phdthesis{zamaraeva-diss,
+author={Olga Zamaraeva},
+title={Assembling Syntax: A cross-linguistic analysis of constituent questions in a grammar engineering framework},
+school={University of Washington},
+year={2021}
+}
+```
+
+The code snapshot corresponding to the dissertation when it was submitted is committed to Github under tag ["Zamaraeva-dissertation"](https://github.com/delph-in/matrix/releases/tag/Zamaraeva-dissertation).
