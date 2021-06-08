@@ -4,8 +4,7 @@ participation by editing this table to indicate which dates you'll be
 attending and during which hours UTC on those dates you can attend, or
 to send your regrets.
 
-This link may be helpful (please add your timezone if it's not listed
-but please leave UTC as the first entry):
+Please add times **in UTC**:
 [worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=13&Mon=7&Y=2020&L1=US-WA&L2=SG&L3=BR-RJ&L4=&L5=&L6=&L7=)
 
 | Name | Dates | Comments |
