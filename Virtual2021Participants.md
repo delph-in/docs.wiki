@@ -1,4 +1,4 @@
-The following is a list of participants registered for the 2021 Summit, to be held
+The following is a list of participants registered for the **2021 Summit** 🌏, to be held
 online during the week of July 19-23, 2021. 
 
 Any member of the DELPHIN organization is invited and is encouraged to register here.
