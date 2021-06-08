@@ -8,12 +8,6 @@ This link may be helpful (please add your timezone if it's not listed
 but please leave UTC as the first entry):
 [worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=13&Mon=7&Y=2020&L1=US-WA&L2=SG&L3=BR-RJ&L4=&L5=&L6=&L7=)
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
-
 | Name | Dates | Comments |
 -------|------ | ---------|
 |Dan Flickinger | | |
