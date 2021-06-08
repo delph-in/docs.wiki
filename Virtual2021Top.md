@@ -14,7 +14,7 @@ but please leave UTC as the first entry):
 | Content Cell  | Content Cell  |
 
 
-Name | Dates | Comments 
------------- | -------------
-Dan Flickinger | 
-Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | 13:00-5:00 UTC if need be
+| Name | Dates | Comments |
+-------|------ | ---------|
+|Dan Flickinger | | |
+|Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | 13:00-5:00 UTC if need be|
