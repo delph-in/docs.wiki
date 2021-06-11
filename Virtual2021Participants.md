@@ -13,6 +13,6 @@ Please add times **in UTC**:
 
 | Name | Dates | Comments |
 -------|------ | ---------|
-|Ann Copestake | | |
+|Ann Copestake | July 19--23, 11:30-19:30 UTC | |
 |Dan Flickinger | | |
 |Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | 13:00-5:00 UTC if need be|
