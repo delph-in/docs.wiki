@@ -15,4 +15,5 @@ Please add times **in UTC**:
 -------|------ | ---------|
 |Ann Copestake | July 19--23, 11:30-19:30 UTC | |
 |Dan Flickinger | | |
+|Michael Goodman | July 19--23, 15:00-02:00 UTC | In quarantine, internet may be spotty |
 |Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | 13:00-5:00 UTC if need be|
