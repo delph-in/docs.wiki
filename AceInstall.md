@@ -159,6 +159,6 @@ to this:
 ACE can be installed via [Homebrew](https://brew.sh) on macOS using the
 following command:
 
-    brew tap delphbrew install delph-in/delphin/ace
+    brew tap delph-in/delphin && brew install delph-in/delphin/ace
 
 See <https://github.com/delph-in/homebrew-delphin> for the Homebrew tap.
