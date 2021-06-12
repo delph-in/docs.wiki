@@ -136,7 +136,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
 -   <http://github.com/delph-in/homebrew-delphin>
 
-    -   A homebrew distribution of ACE and its dependents.
+    -   Homebrew distributions (tap) of DELPHI-IN tools, including ACE and PyDelphin.
 
 -   <https://github.com/own-pt/docker-delphin>
 
