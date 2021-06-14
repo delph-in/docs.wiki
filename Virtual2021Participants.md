@@ -16,4 +16,4 @@ Please add times **in UTC**:
 |Ann Copestake | July 19--23, 11:30-19:30 UTC | |
 |Dan Flickinger | | |
 |Michael Goodman | July 19--23, 15:00-02:00 UTC | In quarantine, internet may be spotty |
-|Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | It's possible that I am in Europe then, but for now I am still in Seattle, so, indicating Seattle hours |
+|Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | It's possible that I will be in Europe then, but for now I am still in Seattle, so, indicating Seattle hours |
