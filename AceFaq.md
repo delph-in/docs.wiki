@@ -149,17 +149,14 @@ or whatever number you like.
 
 ## How to cite Ace?
 
-
-`@inproceedings{crysmann-packard-2012-towards,`
-    `title = "Towards Efficient {HPSG} Generation for {G}erman, a Non-Configurational Language",`
-    `author = "Crysmann, Berthold  and`
-      `Packard, Woodley",`
-    `booktitle = "Proceedings of {COLING} 2012",`
-    `month = dec,`
-    `year = "2012",`
-    `address = "Mumbai, India",`
-    `publisher = "The COLING 2012 Organizing Committee",`
-    `url = "https://www.aclweb.org/anthology/C12-1043",`
-    `pages = "695--710",`
-`}`
-
+    @inproceedings{crysmann-packard-2012-towards,
+    title = "Towards Efficient {HPSG} Generation for {G}erman, a Non-Configurational Language",
+    author = "Crysmann, Berthold  and
+      Packard, Woodley",
+    booktitle = "Proceedings of {COLING} 2012",
+    month = dec,
+    year = "2012",
+    address = "Mumbai, India",
+    publisher = "The COLING 2012 Organizing Committee",
+    url = "https://www.aclweb.org/anthology/C12-1043",
+    pages = "695--710"}
