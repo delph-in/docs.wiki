@@ -30,14 +30,14 @@ Expression-Based Pre-Processing (REPP) rules as part of each grammar.
 Older grammars may not have been upgraded yet for REPP usage. For
 example, in Jacy's pet/japanese.set file:
 
- punctuation-characters := "!\\"!&'()\*+,-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆" 
+      punctuation-characters := "!\\"!&'()\*+,-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆" 
 
 ACE uses the REPP tokenizer (see [ReppTop](ReppTop)) to accomplish this.
 The above can be made into a REPP rule as follows (where → is a tab
 character and ▁ is a space; note that special characters may need to be
 escaped):
 
- !\[!"&'()\*+,\\-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
+      !\[!"&'()\*+,\\-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
 
 ## Does ACE use the maxent model for both parsing and generation?
 
@@ -79,13 +79,13 @@ missing a morpheme / orthographemic rule.
 If you find the error surprising, you can check what hypotheses were
 generated with something like this:
 
-echo "my sentence" \| ace -g mygrammar.dat -vvv \| less
+      echo "my sentence" \| ace -g mygrammar.dat -vvv \| less
 
 The section of the output that you’re interested in is after "finished
 token mapping" and before "finished lexical lookup". When I try the
 following:
 
-echo "eatinginging" \| ./ace -g erg-1214.dat -vvv \| less
+      echo "eatinginging" \| ./ace -g erg-1214.dat -vvv \| less
 
 the section of the output that talks about these hypotheses is something
 like this:
@@ -123,9 +123,7 @@ pre1-stem-suf1-suf2 -&gt; sten \[1 way\]
 
 <!-- -->
 
--   **I am fairly sure I have all the lexemes and morphemes in the
-    grammar, but ACE fails to parse the sentence and gives the "lexemes
-    do not span position ..." message. Why could that be?**
+## I am fairly sure I have all the lexemes and morphemes in the grammar, but ACE fails to parse the sentence and gives the "lexemes do not span position ..." message. Why could that be?
 
 A problem may arise with polysynthetic languages. By default ACE is
 willing to entertain the possibility of up to 7 orthographemic rules
@@ -134,8 +132,7 @@ large search spaces.
 
 You should then see something like:
 
-WARNING: ran up against orthographemic rule chain limit (configured at
-7) during orthographemic analysis
+WARNING: ran up against orthographemic rule chain limit (configured at 7) during orthographemic analysis
 
 when you try to parse, although if you are parsing with art rather than
 directly with ace from the commandline, that warning will likely be
@@ -143,7 +140,7 @@ silently ignored.
 
 It can be changed in your ace/config.tdl as follows:
 
-ortho-max-rules := 500.
+      ortho-max-rules := 500.
 
 or whatever number you like.
 
