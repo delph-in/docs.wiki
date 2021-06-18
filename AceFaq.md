@@ -1,7 +1,7 @@
 # ACE Frequently Asked Questions
 
--   **When I try to compile my grammar with ACE, I see a lot of
-    errors.**
+
+## When I try to compile my grammar with ACE, I see a lot of errors
 
 You may inadvertently be using a very old copy of ACE. If you have
 installed an older version of the LOGON distribution (dating to before
@@ -14,7 +14,7 @@ its full path. Modern versions of ACE support the -V command-line option
 to report the version; if your ACE does not recognize the -V option, it
 is too old to be useful.
 
--   **Why are the compiled grammar images so big?**
+## Why are the compiled grammar images so big?
 
 The ACE precompiler prepares a complete image of the initial contents of
 memory that will be needed for runtime processing. For complex grammars,
@@ -22,7 +22,7 @@ this can be a few hundred megabytes. The advantage of this is that ACE
 can start up and be ready to parse or generate in a matter of a few
 milliseconds, if the file is in cache.
 
--   **Why isn't ACE stripping punctuation like the LKB or PET?**
+## Why isn't ACE stripping punctuation like the LKB or PET?
 
 The LKB and PET used to have their own idiosyncratic methods for
 stripping punctuation, pre-dating the inclusion of Regular
@@ -39,12 +39,11 @@ escaped):
 
  !\[!"&'()\*+,\\-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
 
--   **Does ACE use the maxent model for both parsing and generation?**
+## Does ACE use the maxent model for both parsing and generation?
 
 Yes. If you want separate models, you can make two grammar images.
 
--   **I tried using the -l option for LUI display, and yzlui is on PATH,
-    but the display window closed immediately after opening.**
+## I tried using the -l option for LUI display, and yzlui is on PATH, but the display window closed immediately after opening.
 
 The LUI window closes when ACE exits, and ACE exits when it reaches the
 end of its input stream. If you piped sentences to ACE at the command
@@ -59,8 +58,7 @@ it waits for input on STDIN:
     # LUI window displayed here
     # Ctrl-D exits ACE
 
--   **What does "Lexemes do not span position ... " message means when
-    ACE is run to parse sentences?**
+## What does "Lexemes do not span position ... " message means when ACE is run to parse sentences?
 
 This message means ACE couldn’t find any appropriate feature structure
 to use for that word for the bottom of a derivation tree, so it couldn’t
@@ -148,3 +146,20 @@ It can be changed in your ace/config.tdl as follows:
 ortho-max-rules := 500.
 
 or whatever number you like.
+
+## How to cite Ace?
+
+
+`@inproceedings{crysmann-packard-2012-towards,`
+    `title = "Towards Efficient {HPSG} Generation for {G}erman, a Non-Configurational Language",`
+    `author = "Crysmann, Berthold  and`
+      `Packard, Woodley",`
+    `booktitle = "Proceedings of {COLING} 2012",`
+    `month = dec,`
+    `year = "2012",`
+    `address = "Mumbai, India",`
+    `publisher = "The COLING 2012 Organizing Committee",`
+    `url = "https://www.aclweb.org/anthology/C12-1043",`
+    `pages = "695--710",`
+`}`
+
