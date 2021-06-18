@@ -132,7 +132,7 @@ large search spaces.
 
 You should then see something like:
 
-WARNING: ran up against orthographemic rule chain limit (configured at 7) during orthographemic analysis
+> WARNING: ran up against orthographemic rule chain limit (configured at 7) during orthographemic analysis
 
 when you try to parse, although if you are parsing with art rather than
 directly with ace from the commandline, that warning will likely be
