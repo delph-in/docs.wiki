@@ -79,13 +79,13 @@ missing a morpheme / orthographemic rule.
 If you find the error surprising, you can check what hypotheses were
 generated with something like this:
 
-      echo "my sentence" \| ace -g mygrammar.dat -vvv \| less
+      echo "my sentence" | ace -g mygrammar.dat -vvv | less
 
 The section of the output that you’re interested in is after "finished
 token mapping" and before "finished lexical lookup". When I try the
 following:
 
-      echo "eatinginging" \| ./ace -g erg-1214.dat -vvv \| less
+      echo "eatinginging" | ace -g erg-1214.dat -vvv | less
 
 the section of the output that talks about these hypotheses is something
 like this:
@@ -124,7 +124,6 @@ pre1-stem-suf1-suf2 -&gt; sten \[1 way\]
 
 -   rule-pre1-prefix rule-suf1-suffix rule-suf2-suffix
 
-<!-- -->
 ```
 
 ## I am fairly sure I have all the lexemes and morphemes in the grammar, but ACE fails to parse the sentence and gives the "lexemes do not span position ..." message. Why could that be?
