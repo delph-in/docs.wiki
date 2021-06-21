@@ -119,11 +119,13 @@ hypothesis is the list of rule sequences that arrive at that hypothesis,
 already somewhat filtered by rule unifiability considerations. For a
 healthy analysis, you would want to see something like the following:
 
+```
 pre1-stem-suf1-suf2 -&gt; sten \[1 way\]
 
 -   rule-pre1-prefix rule-suf1-suffix rule-suf2-suffix
 
 <!-- -->
+```
 
 ## I am fairly sure I have all the lexemes and morphemes in the grammar, but ACE fails to parse the sentence and gives the "lexemes do not span position ..." message. Why could that be?
 
