@@ -90,6 +90,7 @@ following:
 the section of the output that talks about these hypotheses is something
 like this:
 
+```
 eatinginging -&gt; eatinginging \[2 ways\]
 
 -   non\_third\_sg\_fin\_v\_rbst
@@ -110,6 +111,7 @@ ways\] .......
     lexeme 'eat\_of\_v1' lexical lookup found lexeme 'eat\_out\_v1'
     lexical lookup found lexeme 'eat\_up\_v1' lexical lookup found
     lexeme 'eat1'
+```
 
 If you actually try it you’ll see the list of hypotheses is triplicated,
 because the ERG posits 3 tokens for the single input word. After each
