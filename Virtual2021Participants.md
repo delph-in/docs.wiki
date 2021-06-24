@@ -21,3 +21,4 @@ Please add times **in UTC**:
 |Alexandre Rademaker| July 19-23, all hours | |
 |Guy Emerson | July 19--23, 07:00-22:00 UTC | July 19 and 21: preferably only until 18:00 UTC |
 |Angie McMillan-Major| July 19--23, 15:00-02:00 UTC ||
+|Alex Lascarides | None | I doubt I can come (holiday, dodgy internet), but I will try (on BST) |
