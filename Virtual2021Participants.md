@@ -19,3 +19,4 @@ Please add times **in UTC**:
 |Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | It's possible that I will be in Europe then, but for now I am still in Seattle, so, indicating Seattle hours |
 |John Carroll | July 19--23, 07:00-22:00 UTC | Except July 20, 07:00-14:00 UTC |
 |Alexandre Rademaker| July 19-23, all hours | |
+|Guy Emerson | July 19--23, 07:00-22:00 UTC | July 19 and 21: preferably only until 18:00 UTC |
