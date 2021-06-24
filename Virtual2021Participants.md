@@ -22,3 +22,4 @@ Please add times **in UTC**:
 |Guy Emerson | July 19--23, 07:00-22:00 UTC | July 19 and 21: preferably only until 18:00 UTC |
 |Angie McMillan-Major| July 19--23, 15:00-02:00 UTC ||
 |Alex Lascarides | None | I doubt I can come (holiday, dodgy internet), but I will try (on BST) |
+|Emily M. Bender | July 19--23, 13:30--03:00 UTC | May have conflict 15:00--17:00 UTC on July 20, will try to minimize |
