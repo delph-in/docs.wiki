@@ -20,3 +20,4 @@ Please add times **in UTC**:
 |John Carroll | July 19--23, 07:00-22:00 UTC | Except July 20, 07:00-14:00 UTC |
 |Alexandre Rademaker| July 19-23, all hours | |
 |Guy Emerson | July 19--23, 07:00-22:00 UTC | July 19 and 21: preferably only until 18:00 UTC |
+|Angie McMillan-Major| July 19--23, 15:00-02:00 UTC ||
