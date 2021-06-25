@@ -25,3 +25,4 @@ Please add times **in UTC**:
 |Emily M. Bender | July 19--23, 13:30-03:00 UTC | May have conflict 15:00--17:00 UTC on July 20, will try to minimize |
 |Sanghoun Song | July 19--23, 10:00-17:00 UTC | |
 |Paula Czarnowska| July 19--23, 09:00-20:00 UTC | |
+|Bec Dridan | July 19--23, 07:00-12:00 UTC | Realistically, I am only going to be dropping in for parts of the time, so don't plan around me |
