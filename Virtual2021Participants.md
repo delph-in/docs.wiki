@@ -28,3 +28,4 @@ Please add times **in UTC**:
 |Bec Dridan | July 19--23, 07:00-12:00 UTC | Realistically, I am only going to be dropping in for parts of the time, so don't plan around me |
 |Leonel Figueiredo de Alencar | July 19--22, 11:00-14:00 UTC; July 23, 11:00-23:00 UTC | The event mostly coincided with a long-planned family vacation trip, I will try to attend as much as I can under these circumstances. |
 |Carlos Gómez-Rodríguez | | Some sessions |
+| Le Tuan Anh | July 19--23, 01:-14:00 UTC | I am working full time at the moment but I will try to join as many sessions as possible in my own time |
