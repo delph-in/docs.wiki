@@ -7,26 +7,31 @@ to upload a lexicon in SIL's
 [Toolbox](http://www.sil.org/computing/toolbox/index.htm) format, and
 define a mapping from Toolbox fields to Grammar Matrix lexical types.
 
-# Options
+# Sample input
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe the effects
-    of the various options provided in this library in terms of the
-    behavior of the grammar. It is also a good place for tips on how to
-    get the most from the library. \]</span>
+### Choices:
 
-# Analyses
+```
+section=toolbox-import
+  toolboximportconfig1_idtag=\id
+  toolboximportconfig1_glosstag=\ge
+  toolboximportconfig1_stemtag=\lex
+  toolboximportconfig1_tbpredvalues=gloss
+    toolboximportconfig1_importclass1_importlextype=n1
+      toolboximportconfig1_importclass1_toolboxtag1_tbtag=\psrev
+      toolboximportconfig1_importclass1_toolboxtag1_tbvalue=n
+    toolboximportconfig1_importclass2_importlextype=iv
+      toolboximportconfig1_importclass2_toolboxtag1_tbtag=\psrev
+      toolboximportconfig1_importclass2_toolboxtag1_tbvalue=v
+      toolboximportconfig1_importclass2_toolboxtag2_tbtag=\val
+      toolboximportconfig1_importclass2_toolboxtag2_tbvalue=S-ABS V-S
+```
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe the analyses
-    that are implemented as part of this library and/or point to
-    publications where those analyses are described. \]</span>
+### Toolbox file:
 
-# Upcoming Work
-
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe any
-    modifications to or enhancements of this library that are either in
-    progress or planned. \]</span>
-
-# References
+```
+\id 1
+\lex nounlexeme1
+\ge noungloss1
+\psrev n
+```
