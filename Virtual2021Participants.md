@@ -30,3 +30,4 @@ Please add times **in UTC**:
 |Carlos Gómez-Rodríguez | | Some sessions, esp. on parsing. European time zones |
 | Le Tuan Anh | July 19--23, 01:00-14:00 UTC | I am working full time at the moment but I will try to join as many sessions as possible in my own time |
 |Francis Bond | July 19--23, 00:00-15:00 UTC |May have some meetings but generally free|
+|Luis Morgado da Costa | July 19--23, 02:00-18:00 UTC |My fully-committed attendance is predicated on my ability to submit before the summit starts. Fingers crossed!|
