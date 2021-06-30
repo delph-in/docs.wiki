@@ -32,4 +32,4 @@ Please add times **in UTC**:
 |Francis Bond | July 19--23, 00:00-15:00 UTC |May have some meetings but generally free|
 |Luis Morgado da Costa | July 19--23, 02:00-18:00 UTC |My fully-committed attendance is predicated on my ability to submit before the summit starts. Fingers crossed!|
 | | |^^ GOOD LUCK, LUIS!!!^^ |
-| Sharon Hargus | | US time zone; Will try to attend for the Sahaptin grammar discussion |
+| Sharon Hargus | | US time zone; Will try to attend the Sahaptin grammar discussion |
