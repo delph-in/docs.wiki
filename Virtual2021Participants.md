@@ -33,3 +33,4 @@ Please add times **in UTC**:
 |Luis Morgado da Costa | July 19--23, 02:00-18:00 UTC |My fully-committed attendance is predicated on my ability to submit before the summit starts. Fingers crossed!|
 | | |^^ GOOD LUCK, LUIS!!!^^ |
 | Sharon Hargus | | US time zone; Will try to attend the Sahaptin grammar discussion |
+| Chris Curtis | July 19--23, 14:00-03:00 UTC |Will likely be in and out depending on work meetings |
