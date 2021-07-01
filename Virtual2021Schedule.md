@@ -6,6 +6,8 @@ Dear Participants:
 
 Below you will find the schedule **draft**. We think this year's program will allow us to have a more live format, without expecting people to watch prerecorded videos beforehand (so: **no** prerecorded videos!). We can record the live presentations though, in order to make them accessible to all time zones. The gathertown space will be open at all times, in addition to the scheduled socials. The main social will be via Zoom on Thursday.
 
+Long presentations are intended to be 25+20, short are 10+10.
+
 **Please study the schedule below and let Olga and Dan know if:**
 
 1. ...we forgot to include your program item (we did not reject anything, so if your suggestion was not included, that is just a mistake)
@@ -26,8 +28,9 @@ Thank you!
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
-|13:55-14:35 | Long discussion |Zhong updates | Luis Morgado da Costa | 
-| 14:35-15:00| |**Social in gathertown** | Link TBA |
+| 13:55-14:00| | **break** | |
+|14:00-14:45 | Long discussion |Zhong updates | Luis Morgado da Costa | 
+| 14:45-15:30| |**Social in gathertown** | Link TBA |
 | | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
@@ -35,6 +38,11 @@ Thank you!
 | 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Hyggingface? | Angie McMillan-Major and Emily Bender |
 | | |*2:00–3:00 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
-
+| | |**Day 2: Tuesday 20 July** | |
+| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
+|13:00-13:45 | Long presentation |Mal-rule enhanced treebanks| Luis Morgado da Costa |
+| 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
+| 14:05-14:15| | **break** | |
+| 14:15-15:00 | Long presentation  | Turing completeness and unification | Guy Emerson |
 
 
