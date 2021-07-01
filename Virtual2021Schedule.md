@@ -108,5 +108,5 @@ Thank you!
 | 14:30-14:45|  | **break** | |
 | 14:45-15:15| | Business meeting | Chair: **TBD** |
 | 15:15-15:20| | Closing remarks | Dan and Olga |
-| 15:00-15:30| |**Social in gathertown** | Link TBA |
+| 15:20-16:00| |**Social in gathertown** | Link TBA |
 
