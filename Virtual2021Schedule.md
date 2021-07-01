@@ -20,8 +20,8 @@ P.S.: WE have considered pushing the 3rd session later so that Europe could atte
 **All times UTC** (13 UTC is 6 am Seattle, 2 pm London, 10 pm Seoul; 16 UTC is 9 am Seattle, 5 pm London, 1 am Seoul; 2 UTC is 7 pm Seattle, 10 am Singapore, 3 am London)
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
-| | **Day 1: Monday 19 July** | |
-| |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
+| | |**Day 1: Monday 19 July** | |
+| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
 |13:55-14:15 | |**break** | |
