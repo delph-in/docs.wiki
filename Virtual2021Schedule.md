@@ -31,6 +31,8 @@ Thank you!
 | 13:55-14:00| | **break** | |
 |14:00-14:45 | Long discussion |Zhong updates | Luis Morgado da Costa | 
 | 14:45-15:30| |**Social in gathertown** | Link TBA |
+|    | |    |      |
+|    | |    |      |
 | | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
@@ -52,7 +54,8 @@ Thank you!
 | 17:10-18:10 | Discussion | Linking plural features to semantic plurality | Ann Copestake |
 | | |*2:00–3:30 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
-| 2:45-3:05| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
+| 2:45-2:50| | **break** | |
+| 2:50-3:10| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
 | | |**Day 3: Wednesday 21 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
@@ -60,7 +63,7 @@ Thank you!
 | 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre Rademaker; Hosts: **TBD** |
 | 15:00-15:30| |**Social in gathertown** | Link TBA |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
-| 16:00--17:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
+| 16:00-17:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
 | 17:00-17:10| | **break** | | 
 | 17:10-18:10| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
 | | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
@@ -71,7 +74,7 @@ Thank you!
 | | |*13:00–15:00 Session 1 (possible for all) Chair: TBD*| |
 | 13:00-15:00| | **Main Social: Trivia game** (and hanging out afterwards) | |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
-| 16:00--16:20| Short presentation| Rademaker WQL/WSI web interface for querying profiles | Alexandre Rademaker |
+| 16:00-16:20| Short presentation| Rademaker WQL/WSI web interface for querying profiles | Alexandre Rademaker |
 | 16:20-17:05| Long presentation | RepGraph: A Tool for Visualising and Analysing Meaning Representation Graphs  | Jan Buys|
 | 17:05-17:10|  | **break** | |
 | 17:10-18:10| Tutorial | Functional Distributional Semantics | Requestor: Alexandre; Host: **TBD** |
