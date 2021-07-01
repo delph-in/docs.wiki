@@ -26,5 +26,5 @@ P.S.: WE have considered pushing the 3rd session later so that Europe could atte
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
-|13:55-14:15 | |**break** | |
-| 14:15-15:00| Long discussion |Zhong updates | Luis Morgado da Costa | 
+|13:55-14:35 | Long discussion |Zhong updates | Luis Morgado da Costa | 
+| 14:35-15:00| |**Social in gathertown** | Link TBA |
