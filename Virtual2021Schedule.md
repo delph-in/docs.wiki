@@ -32,14 +32,17 @@ Thank you!
 |14:00-14:45 | Long discussion |Zhong updates | Luis Morgado da Costa | 
 | 14:45-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
-|    | |    |      |
 | | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
 |16:40-17:00 |  |**break** |  |
 | 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
+|    | |    |      |
 | | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
+|    | |    |      |
+|    | |    |      |
+|    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:45 | Long presentation |Mal-rule enhanced treebanks| Luis Morgado da Costa |
