@@ -11,7 +11,7 @@ Long presentations are intended to be 25+20, short are 10+10.
 **Please study the schedule below and let Olga and Dan know if:**
 
 1. ...we **forgot to include your program item** (we did not reject anything, so if your suggestion was not included, that is just a mistake)
-2. ...**you are a presenter**, and **your presentation is in a time slot that is not feasible** for you (in such a case, we will find a way to move it to a slot that works for you).
+2. ...**you are a presenter**, and **your presentation is in a time slot that is not feasible or difficult** for you (in such a case, we will find a way to move it to a slot that works for you).
 3. ...you **cannot attend something you really would like to attend** (in such a case, we may or may not be able to help, but we will do our best).
 4. ...you would like to **offer one of the requested tutorials**! (Thank you)
 
