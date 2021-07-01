@@ -36,3 +36,4 @@ Please add times **in UTC**:
 | Chris Curtis | July 19--23, 14:00-03:00 UTC |Will likely be in and out depending on work meetings |
 | David Moeljadi | July 19--23, 01:00-14:00 UTC | I am working full time at the moment but I will try to join as many sessions as possible in my own time |
 | Lonny Alaskuk Strunk | July 19--23, 15:00-01:00 UTC | I'll attend as many as I can outside of work meetings. |
+| Jan Buys | July 19--23, 11:30-17:00 UTC | |
