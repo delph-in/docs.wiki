@@ -10,16 +10,16 @@ Long presentations are intended to be 25+20, short are 10+10.
 
 **Please study the schedule below and let Olga and Dan know if:**
 
-1. ...we forgot to include your program item (we did not reject anything, so if your suggestion was not included, that is just a mistake)
-2. ...you are a presenter, and your presentation is in a time slot that is not feasible for you (in such a case, we will find a way to move it to a slot that works for you).
-3. ...you cannot attend something you really would like to attend (in such a case, we may or may not be able to help, but we will do our best).
-4. ...you would like to offer one of the requested tutorials! (Thank you)
+1. ...we **forgot to include your program item** (we did not reject anything, so if your suggestion was not included, that is just a mistake)
+2. ...**you are a presenter**, and **your presentation is in a time slot that is not feasible** for you (in such a case, we will find a way to move it to a slot that works for you).
+3. ...you **cannot attend something you really would like to attend** (in such a case, we may or may not be able to help, but we will do our best).
+4. ...you would like to **offer one of the requested tutorials**! (Thank you)
 
-The deadline for your feedback is Tuesday July 6. The program will be finalized soon after.
+The **deadline** for your feedback is Tuesday July 6. The program will be finalized soon after.
 
 Thank you!
 
-**P.S.:** We have considered pushing the 3rd session later so that Europe could attend, but that would mean some of us would have to stay very late while also having to wake up very early. Our goal was to avoid that. We apologize for the schedule not being perfect; there is no perfect solution in such a case!
+**P.S.:** We have considered pushing the 3rd session later so that Europe could attend, but that would mean some of us would have to stay very late while also having to wake up very early. Our goal was to avoid that. We apologize for the schedule not being perfect; there is no perfect solution in such a case! 
 
 **All times UTC** (13 UTC is 6 am Seattle, 2 pm London, 10 pm Seoul; 16 UTC is 9 am Seattle, 5 pm London, 1 am Seoul; 2 UTC is 7 pm Seattle, 10 am Singapore, 3 am London)
 |    | |    |      |
