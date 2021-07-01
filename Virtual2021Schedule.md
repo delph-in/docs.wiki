@@ -75,3 +75,15 @@ Thank you!
 | 16:20-17:05| Long presentation | RepGraph: A Tool for Visualising and Analysing Meaning Representation Graphs  | Jan Buys|
 | 17:05-17:10|  | **break** | |
 | 17:10-18:10| Tutorial | Functional Distributional Semantics | Requestor: Alexandre; Host: **TBD** |
+| | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+|2:00-2:45 | Long presentation |Rademaker Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
+| 2:45-3:00|  | **break** | |
+| 3:00-4:00| Discussion |  Matrix-derived grammars for pursuing linguistic research questions (starting a project on Sahaptin)| Olga Zamaraeva, Sharon Hargus|
+| | |**Day 5: Friday 23 July** | |
+| | |*13:00–16:00 Session 1 (possible for all; though end not so good for Asia) Chair: TBD*| |
+| 13:00-14:30| Long discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
+| 14:30-14:45|  | **break** | |
+| 14:45-15:15| | Business meeting | Chair: **TBD** |
+| 15:15-15:20| | Closing remarks | Dan and Olga |
+| 15:00-15:30| |**Social in gathertown** | Link TBA |
+
