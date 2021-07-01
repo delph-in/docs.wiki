@@ -65,5 +65,5 @@ Thank you!
 | 17:10-18:10| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
 | | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
-| 2:45-3:00|  | **break** | |
-| 3:00-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
+| 2:45-2:50|  | **break** | |
+| 2:50-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
