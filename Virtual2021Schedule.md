@@ -15,7 +15,9 @@ Long presentations are intended to be 25+20, short are 10+10.
 3. ...you **cannot attend something you really would like to attend** (in such a case, we may or may not be able to help, but we will do our best).
 4. ...you would like to **offer one of the requested tutorials**! (Thank you)
 
-The **deadline** for your feedback is Tuesday July 6. The program will be finalized soon after.
+The **deadline** for your feedback is Tuesday July 6. Email your feedback to Dan and Olga; please **do not edit this wiki page directly**. 
+
+The program will be finalized soon.
 
 Thank you!
 
