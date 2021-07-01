@@ -35,7 +35,7 @@ Thank you!
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
 |16:40-17:00 |  |**break** |  |
-| 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Hyggingface? | Angie McMillan-Major and Emily Bender |
+| 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
 | | |*2:00–3:00 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
 | | |**Day 2: Tuesday 20 July** | |
@@ -44,5 +44,15 @@ Thank you!
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:15| | **break** | |
 | 14:15-15:00 | Long presentation  | Turing completeness and unification | Guy Emerson |
+| 15:00-15:30| |**Social in gathertown** | Link TBA |
+| | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
+|16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
+|16:20-17:05 | Long presentation |Lexical threading in the Grammar Matrix | Olga Zamaraeva |
+| 17:05-17:10| | **break** | |
+| 17:10-18:10 | Discussion | Linking plural features to semantic plurality | Ann Copestake |
+| | |*2:00–3:00 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
+|2:00-2:20 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
+| 2:20-2:40| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
+|2:40-3:00| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
 
 
