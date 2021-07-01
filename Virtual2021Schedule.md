@@ -15,5 +15,5 @@ Thank you!
 **All times UTC** (13 UTC is 6 am Seattle, 10 pm Seoul; 2 UTC is 7 pm Seattle, 10 am Singapore, 4 am London)
 |                                             |
 |---------------------------------------------|
-| **Day 1: Monday 19 July ** |
+| **Day 1: Monday 19 July** |
 |*13:00–15:30 Session 1.           Chair: TBD*|
