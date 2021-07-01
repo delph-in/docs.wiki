@@ -3,8 +3,14 @@ interconverted with MRSs which are produced by grammars which obey the
 MRS algebra (with some wiggle room) and which also obey the
 characteristic variable property. More details will be added soon!
 
--   [RmrsDmrsComparison](RmrsDmrsComparison): Efficient comparison of
-    packed DMRSs
+In [RmrsDmrsComparison](RmrsDmrsComparison) we have a discussion aobut
+the efficient comparison of packed DMRSs.
+
+The XML serialization of an DRMS, produced by PyDelphinTop, is defined in
+http://svn.emmtee.net/trunk/lingo/lkb/src/rmrs/dmrs.dtd
+
+
+## References
 
 Copestake, A. (2009). [Slacker semantics: Why superficiality, dependency
 and avoidance of commitment can be the right way to

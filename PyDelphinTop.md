@@ -1,3 +1,4 @@
+
 PyDelphin is a Python library for working with DELPH-IN representations,
 as well as client interfaces to the [ACE](AceTop) processor and [web
 API](ErgApi).
@@ -16,5 +17,3 @@ application. For example:
    3 $ pip install pydelphin    # install to the environment
    4 
 ```
-
-:warning:
