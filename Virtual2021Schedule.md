@@ -30,3 +30,5 @@ P.S.: WE have considered pushing the 3rd session later so that Europe could atte
 | 14:35-15:00| |**Social in gathertown** | Link TBA |
 | | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
+|16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
+
