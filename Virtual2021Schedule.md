@@ -4,7 +4,9 @@
 
 Dear Participants:
 
-Please study the schedule below and let Olga and Dan know if:
+Below you will find the schedule draft. We think this year's program will allow us to have a more live format, without expecting people to watch prerecorded videos beforehand (so: no prerecorded videos!). We can record the live presentations though, in order to make them accessible to all time zones.
+
+**Please study the schedule below and let Olga and Dan know if:**
 
 1. ...we forgot to include your program item (we did not reject anything, so if your suggestion was not included, that is just a mistake)
 2. ...you are a presenter, and your presentation is in a time slot that is not feasible for you (in such a case, we will find a way to move it to a slot that works for you).
