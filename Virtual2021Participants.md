@@ -35,3 +35,4 @@ Please add times **in UTC**:
 | Sharon Hargus | | US time zone; Will try to attend the Sahaptin grammar discussion |
 | Chris Curtis | July 19--23, 14:00-03:00 UTC |Will likely be in and out depending on work meetings |
 | David Moeljadi | July 19--23, 01:00-14:00 UTC | I am working full time at the moment but I will try to join as many sessions as possible in my own time |
+| Lonny Alaskuk Strunk | July 19--23, 15:00-01:00 UTC | I'll attend as many as I can outside of work meetings. |
