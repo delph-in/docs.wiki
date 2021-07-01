@@ -36,7 +36,7 @@ Thank you!
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
 |16:40-17:00 |  |**break** |  |
 | 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
-| | |*2:00–3:00 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
+| | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
 | | |**Day 2: Tuesday 20 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
@@ -45,12 +45,12 @@ Thank you!
 | 14:05-14:15| | **break** | |
 | 14:15-15:00 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 15:00-15:30| |**Social in gathertown** | Link TBA |
-| | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
+| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
 |16:20-17:05 | Long presentation |Lexical threading in the Grammar Matrix | Olga Zamaraeva |
 | 17:05-17:10| | **break** | |
 | 17:10-18:10 | Discussion | Linking plural features to semantic plurality | Ann Copestake |
-| | |*2:00–3:30 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
+| | |*2:00–3:30 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
 | 2:45-3:05| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
@@ -58,4 +58,12 @@ Thank you!
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 | 13:00-13:45| Long presentation | LKB-FOS update | John Carroll |
 | 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre Rademaker; Hosts: **TBD** |
-
+| 15:00-15:30| |**Social in gathertown** | Link TBA |
+| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
+| 16:00--17:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
+| 17:00-17:10| | **break** | | 
+| 17:10-18:10| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
+| | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+|2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
+| 2:45-3:00|  | **break** | |
+| 3:00-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
