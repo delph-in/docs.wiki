@@ -50,9 +50,12 @@ Thank you!
 |16:20-17:05 | Long presentation |Lexical threading in the Grammar Matrix | Olga Zamaraeva |
 | 17:05-17:10| | **break** | |
 | 17:10-18:10 | Discussion | Linking plural features to semantic plurality | Ann Copestake |
-| | |*2:00–3:00 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
-|2:00-2:20 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
-| 2:20-2:40| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
-|2:40-3:00| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
-
+| | |*2:00–3:30 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
+|2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
+| 2:45-3:05| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
+|3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
+| | |**Day 3: Wednesday 21 July** | |
+| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
+| 13:00-13:45| Long presentation | LKB-FOS update | John Carroll |
+| 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre Rademaker; Hosts: **TBD** |
 
