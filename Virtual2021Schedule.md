@@ -4,7 +4,7 @@
 
 Dear Participants:
 
-Below you will find the schedule **draft**. We think this year's program will allow us to have a more live format, without expecting people to watch prerecorded videos beforehand (so: **no** prerecorded videos!). We can record the live presentations though, in order to make them accessible to all time zones. The gathertown space will be open at all times, in addition to the scheduled socials. The main social will be via Zoom on Thursday.
+Below you will find the schedule **draft**. We think this year's program will allow us to have a more live format, without expecting people to watch prerecorded videos beforehand (so: **no** prerecorded videos!). We can record the live presentations though, in order to make them accessible to all time zones. The gathertown space will be open at all times, in addition to the scheduled socials. We will try to have some kind of organization in place for every scheduled social. The **main social** will be via Zoom on Thursday, and it will be a trivia game (details to follow).
 
 Long presentations are intended to be 25+20, short are 10+10.
 
