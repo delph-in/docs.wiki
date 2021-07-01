@@ -1,16 +1,18 @@
-Contents
 
-1.  [Sets of interests or constituencies that have a stake in the design
-    of (R)MRS
-    representations:](#Sets_of_interests_or_constituencies_that_have_a_stake_in_the_design_of_.28R.29MRS_representations:)
-2.  [Agenda items](#Agenda_items)
-3.  [Demise of pronoun\_q\_rel](#Demise_of_pronoun_q_rel)
-4.  [Optionality of pronoun\_n\_rel](#Optionality_of_pronoun_n_rel)
-5.  [PRED with internal structure](#PRED_with_internal_structure)
-6.  [Non-restrictive relative
-    clauses](#Non-restrictive_relative_clauses)
-7.  [Predicate Hierarchies](#Predicate_Hierarchies)
-8.  [EPs v. properties](#EPs_v._properties)
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Sets of interests or constituencies that have a stake in the design of (R)MRS representations:](#sets-of-interests-or-constituencies-that-have-a-stake-in-the-design-of-rmrs-representations)
+- [Agenda items](#agenda-items)
+- [Demise of pronoun\_q\_rel](#demise-of-pronoun_q_rel)
+- [Optionality of pronoun\_n\_rel](#optionality-of-pronoun_n_rel)
+- [PRED with internal structure](#pred-with-internal-structure)
+- [Non-restrictive relative clauses](#non-restrictive-relative-clauses)
+- [Predicate Hierarchies](#predicate-hierarchies)
+- [EPs v. properties](#eps-v-properties)
+
+<!-- markdown-toc end -->
+
 
 ### Sets of interests or constituencies that have a stake in the design of (R)MRS representations:
 
