@@ -17,7 +17,7 @@ The deadline for your feedback is Tuesday July 6. The program will be finalized 
 
 Thank you!
 
-P.S.: WE have considered pushing the 3rd session later so that Europe could attend; but that 
+**P.S.:** We have considered pushing the 3rd session later so that Europe could attend, but that would mean some of us would have to stay very late while also having to wake up very early. Our goal was to avoid that. We apologize for the schedule not being perfect; there is no perfect solution in such a case!
 
 **All times UTC** (13 UTC is 6 am Seattle, 2 pm London, 10 pm Seoul; 16 UTC is 9 am Seattle, 5 pm London, 1 am Seoul; 2 UTC is 7 pm Seattle, 10 am Singapore, 3 am London)
 |    | |    |      |
@@ -31,4 +31,10 @@ P.S.: WE have considered pushing the 3rd session later so that Europe could atte
 | | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
+|16:40-17:00 |  |**break** |  |
+| 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Hyggingface? | Angie McMillan-Major and Emily Bender |
+| | |*2:00–3:00 Session 3 (good for Asia and OK for West Coast America) Chair: TBD*| |
+| 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
+
+
 
