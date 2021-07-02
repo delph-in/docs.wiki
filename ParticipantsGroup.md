@@ -18,7 +18,7 @@ private pages.)
 -   ChrisCurtis
 -   PaulaCzarnowska
 -   RebeccaDridan
--   GuyEmerson
+-   [GuyEmerson](/guyemerson)
 -   ZhenzhenFan
 -   DanFlickinger
 -   AntskeFokkens
