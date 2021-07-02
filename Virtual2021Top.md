@@ -8,7 +8,7 @@ The preliminary schedule is up: [Virtual2021Schedule](Virtual2021Schedule)
 
 The program will consist of short presentations, long presentations, and discussions. All of it will be live (no prerecorded videos this year).
 
-Each day, there will be three sessions, one of which we hope is possible to attend for all participants, from all time zones. The other two sessions are only really comfortable for two out of three "major time zones" (the Americas, Europe and Africa, and Asia and Oceania).
+Each day, there will be three sessions, one of which (Session 1) we hope is possible to attend for all participants, from all time zones. Session 1 runs 13:00--15:30 UTC. The other two sessions are only really comfortable for two out of three "major time zones" (the Americas, Europe and Africa, and Asia and Oceania).
 
 In lieu of a banquet, we will have a scheduled social event on Thursday in Session 1, and it will be a trivia game. There will also be 30-minute scheduled socials after Session 1 on every other day, in lieu of real-life coffee breaks. Other kinds of breaks, allowing people to leave the computer and rest between talks, will also be included in most sessions.
 
