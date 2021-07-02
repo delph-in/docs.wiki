@@ -31,7 +31,7 @@ Thank you!
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
 | 13:55-14:00| | **break** | |
-|14:00-14:45 | Long discussion |Zhong updates | Luis Morgado da Costa | 
+|14:00-14:45 | Long presentation |Zhong updates | Luis Morgado da Costa | 
 | 14:45-15:05| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
 | 15:05-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
