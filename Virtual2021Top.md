@@ -1,8 +1,8 @@
 # DELPH-IN 2021 (virtual) summit
 
-The 17th DELPH-IN summit will be held virtually on July 19--23 2021.
-
 ## Overview
+
+The 17th DELPH-IN summit will be held virtually on July 19--23 2021.
 
 The registration is free.
 
