@@ -2,7 +2,13 @@
 
 The 17th DELPH-IN summit will be held virtually on July 19--23 2021.
 
+## Overview
+
+The registration is free.
+
 Anyone already in the organization is encouraged to register via the [Virtual2021Participants](Virtual2021Participants) wiki. If you are a DELPH-IN participant but were not yet added to the Github org, please email Emily M. Bender about it. 
+
+## Program
 
 The preliminary schedule is up: [Virtual2021Schedule](Virtual2021Schedule)
 
