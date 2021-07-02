@@ -12,7 +12,7 @@ Long presentations are intended to be 25+20, short are 10+10.
 
 1. ...we **forgot to include your program item** (we did not reject anything, so if your suggestion was not included, that is just a mistake)
 2. ...**you are a presenter**, and **your presentation is in a time slot that is not feasible or difficult** for you (in such a case, we will find a way to move it to a slot that works for you).
-3. ...you **cannot attend something you really would like to attend or will be missing some crucial audience** (in such a case, we may or may not be able to help, but we will do our best).
+3. ...you **cannot attend something you really would like to attend, or you would be missing some crucial audience** as a presenter (in such a case, we may or may not be able to help, but we will do our best).
 4. ...you would like to **offer one of the requested tutorials**! (Thank you)
 
 The **deadline** for your feedback is Tuesday July 6. Email your feedback to Dan and Olga; please **do not edit this wiki page directly**. 
