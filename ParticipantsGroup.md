@@ -63,7 +63,7 @@ private pages.)
 -   [LilingTan](/alvations)
 -   [TJTrimble](/dantiston)
 -   JunichiTsujii
--   Leonel Figueiredo de Alencar(/leoalenc)
+-   [Leonel Figueiredo de Alencar](/leoalenc)
 -   HansUszkoreit
 -   AntoineVenant
 -   TomWasow
