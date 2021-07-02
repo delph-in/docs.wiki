@@ -94,7 +94,7 @@ Thank you!
 | 16:00-16:20| Short presentation| WQL/WSI web interface for querying profiles | Alexandre Rademaker |
 | 16:20-17:05| Long presentation | RepGraph: A Tool for Visualising and Analysing Meaning Representation Graphs  | Jan Buys|
 | 17:05-17:10|  | **break** | |
-| 17:10-18:10| Tutorial | Functional Distributional Semantics | Requestor: Alexandre; Host: **TBD** |
+| 17:10-18:10| Tutorial | Functional Distributional Semantics | Requestor: Alexandre; Host: Guy |
 |    | |    |      |
 | | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
