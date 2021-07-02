@@ -14,7 +14,7 @@ Long presentations are intended to be 25+20, short are 10+10.
 2. ...**you are a presenter**, and **your presentation is in a time slot that is not feasible or difficult** for you (in such a case, we will find a way to move it to a slot that works for you).
 3. ...you **cannot attend something you really would like to attend, or you would be missing some crucial audience** as a presenter (in such a case, we may or may not be able to help, but we will do our best).
 4. ...you would like to **offer one of the requested tutorials**! (Thank you)
-5. ...you feel like the allocated time would not be enough for your topic (particularly the SIG-type content). (We may be able to allocate more time if you feel this way.)
+5. ...you feel like the **allocated time would not be enough for your topic** (particularly the SIG-type content). (We may be able to allocate more time if you feel this way.)
 
 The **deadline** for your feedback is Tuesday July 6. Email your feedback to Dan and Olga; please **do not edit this wiki page directly**. 
 
