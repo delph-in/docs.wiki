@@ -32,7 +32,8 @@ Thank you!
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
 | 13:55-14:00| | **break** | |
 |14:00-14:45 | Long discussion |Zhong updates | Luis Morgado da Costa | 
-| 14:45-15:30| |**Social in gathertown** | Link TBA |
+| 14:45-15:05| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
+| 15:05-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
