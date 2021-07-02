@@ -24,11 +24,12 @@ Thank you!
 
 **P.S.:** We have considered pushing the 3rd session later so that Europe could attend, but that would mean some of us would have to stay very late while also having to wake up very early. Our goal was to avoid that. We apologize for the schedule not being perfect; there is no perfect solution in such a case! 
 
-**All times UTC** (13 UTC is 6 am Seattle, 2 pm London, 10 pm Seoul; 16 UTC is 9 am Seattle, 5 pm London, 1 am Seoul; 2 UTC is 7 pm Seattle, 10 am Singapore, 3 am London)
+**All times UTC** (13 UTC is 6 am Seattle, 2 pm London, 10 pm Seoul; 16 UTC is 9 am Seattle, 5 pm London, 1 am Seoul; 2 UTC is 7 pm Seattle, 10 am Singapore, 3 am London; *we hereby declare that "possible" should be taken to mean hours between 6 am and 12 am, but only one or the other, not both. So, someone who is expected to start at 6 is not expected to also stay till midnight, and vice versa.)
+
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |**Day 1: Monday 19 July** | |
-| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
+| | |*13:00–15:30 Session 1 (possible* for all) Chair: TBD*| |
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
 | 13:55-14:00| | **break** | |
