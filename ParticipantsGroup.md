@@ -1,151 +1,77 @@
 The following is the list of people invited for the Annual DELPH-IN
-Summit. Furthermore, this page provides the access control list for
-private pages in the DELPH-IN Wiki, hence annotations to individual
-participants need to go on a separate line (and not be prefixed with an
-asterisk), so as to not interfere with access control.
+Summit. (On the original MoinMoin wiki, this page also provided the access control list for
+private pages.)
 
--   [GabrielAguilaMultner](/GabrielAguilaMultner)
-
--   [TaniaAvgustinova](TaniaAvgustinova)
-
--   [TimBaldwin](TimBaldwin)
-
--   [NuriaBel](/NuriaBel)
-
--   [EmilyBender](EmilyBender)
-
--   [FrancisBond](FrancisBond)
-
--   [JanBuys](JanBuys)
-
--   [UlrichCallmeier](/UlrichCallmeier)
-
--   [JohnCarroll](JohnCarroll)
-
--   [YufeiChen](/YufeiChen)
-
--   [AnnCopestake](AnnCopestake)
-
--   [JoshuaCrowgey](JoshuaCrowgey)
-
--   [BertholdCrysmann](BertholdCrysmann)
-
--   [ChrisCurtis](ChrisCurtis)
-
--   [PaulaCzarnowska](/PaulaCzarnowska)
-
--   [RebeccaDridan](RebeccaDridan)
-
--   [GuyEmerson](GuyEmerson)
-
--   [ZhenzhenFan](/ZhenzhenFan)
-
--   [DanFlickinger](DanFlickinger)
-
--   [AntskeFokkens](AntskeFokkens)
-
--   [ClaireGardent](/ClaireGardent)
-
--   [AjdaGokcen](/AjdaGokcen)
-
--   [MichaelGoodman](MichaelGoodman)
-
--   [BrandonGraves](/BrandonGraves)
-
--   [JonasGroschwitz](/JonasGroschwitz)
-
--   [PetterHaugereid](PetterHaugereid)
-
--   [LarsHellan](/LarsHellan)
-
--   [AurelieHerbelot](/AurelieHerbelot)
-
--   [MaticHorvat](/MaticHorvat)
-
--   [KristenHowell](/KristenHowell)
-
--   [DavidInman](/DavidInman)
-
--   [BerndKiefer](BerndKiefer)
-
--   [AlexanderKoller](AlexanderKoller)
-
--   [AlexanderKuhnle](/AlexanderKuhnle)
-
--   [AlexLascarides](AlexLascarides)
-
--   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
-
--   [TuanAnhLe](TuanAnhLe)
-
+-   GabrielAguilaMultner
+-   TaniaAvgustinova
+-   TimBaldwin
+-   NuriaBel
+-   EmilyBender
+-   FrancisBond
+-   JanBuys
+-   UlrichCallmeier
+-   JohnCarroll
+-   YufeiChen
+-   AnnCopestake
+-   JoshuaCrowgey
+-   BertholdCrysmann
+-   ChrisCurtis
+-   PaulaCzarnowska
+-   RebeccaDridan
+-   GuyEmerson
+-   ZhenzhenFan
+-   DanFlickinger
+-   AntskeFokkens
+-   ClaireGardent
+-   AjdaGokcen
+-   MichaelGoodman
+-   BrandonGraves
+-   JonasGroschwitz
+-   PetterHaugereid
+-   LarsHellan
+-   AurelieHerbelot
+-   MaticHorvat
+-   KristenHowell
+-   DavidInman
+-   BerndKiefer
+-   AlexanderKoller
+-   AlexanderKuhnle
+-   AlexLascarides
+-   TuấnAnhLê
+-   TuanAnhLe
 -   Gyu-minLee
-
--   [NedLetcher](NedLetcher)
-
--   [MatthiasLindemann](/MatthiasLindemann)
-
--   [MontserratMarimon](/MontserratMarimon)
-
--   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
-
--   [DavidMoeljadi](DavidMoeljadi)
-
--   [LuisMorgadoCosta](LuisMorgadoCosta)
-
--   [EwaMuszynska](/EwaMuszynska)
-
--   [ElizabethNielsen](/ElizabethNielsen)
-
--   [StephanOepen](StephanOepen)
-
--   [PetyaOsenova](PetyaOsenova)
-
--   [WoodleyPackard](/WoodleyPackard)
-
--   [ZinaPozen](ZinaPozen)
-
--   [AlexandreRademaker](AlexandreRademaker)
-
--   [UlrichSchaefer](UlrichSchaefer)
-
--   [MelanieSiegel](/MelanieSiegel)
-
--   [KirilSimov](/KirilSimov)
-
--   [GlennSlayden](GlennSlayden)
-
--   [SanghounSong](SanghounSong)
-
--   [LonnyStrunk](/LonnyStrunk)
-
--   [WeiweiSun](WeiweiSun)
-
--   [LilingTan](LilingTan)
-
+-   NedLetcher
+-   MatthiasLindemann
+-   MontserratMarimon
+-   AngelinaMcMillanMajor
+-   DavidMoeljadi
+-   LuisMorgadoCosta
+-   EwaMuszynska
+-   ElizabethNielsen
+-   StephanOepen
+-   PetyaOsenova
+-   WoodleyPackard
+-   ZinaPozen
+-   AlexandreRademaker
+-   UlrichSchaefer
+-   MelanieSiegel
+-   KirilSimov
+-   GlennSlayden
+-   SanghounSong
+-   LonnyStrunk
+-   WeiweiSun
+-   LilingTan
 -   TJTrimble
-
--   [JunichiTsujii](/JunichiTsujii)
-
--   [HansUszkoreit](HansUszkoreit)
-
--   [AntoineVenant](/AntoineVenant)
-
--   [TomWasow](/TomWasow)
-
--   [HuangYangXiao](/HuangYangXiao)
-
--   [HuiyuanXie](/HuiyuanXie)
-
--   [PingXue](/PingXue)
-
--   [JustinChunleiYang](JustinChunleiYang)
-
--   [OlgaZamaraeva](OlgaZamaraeva)
-
--   [ClaudeZhang](/ClaudeZhang)
-
--   [YiZhang](YiZhang)
-
--   [ChowSiewYeng](ChowSiewYeng)
-
--   [TestUser](/TestUser)
+-   JunichiTsujii
+-   HansUszkoreit
+-   AntoineVenant
+-   TomWasow
+-   HuangYangXiao
+-   HuiyuanXie
+-   PingXue
+-   JustinChunleiYang
+-   OlgaZamaraeva
+-   ClaudeZhang
+-   YiZhang
+-   ChowSiewYeng
+-   TestUser
