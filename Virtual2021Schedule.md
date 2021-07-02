@@ -32,14 +32,14 @@ Thank you!
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
 | 13:55-14:00| | **break** | |
 |14:00-14:45 | Long presentation |Zhong updates | Luis Morgado da Costa | 
-| 14:45-15:05| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
-| 15:05-15:30| |**Social in gathertown** | Link TBA |
+| 14:45-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
-| | |*16:00–18:00 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
+| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
-|16:40-17:00 |  |**break** |  |
-| 17:00-18:00 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
+| 16:40-17:00| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
+|17:00-17:10 |  |**break** |  |
+| 17:10-18:10 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
 |    | |    |      |
 | | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
