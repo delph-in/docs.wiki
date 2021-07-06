@@ -37,7 +37,7 @@ Thank you!
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
 | 13:55-14:00| | **break** | |
-|14:00-14:45 | Long presentation |Zhong updates | Luis Morgado da Costa | 
+|14:00-14:45 | Long presentation |PhD report: Zhong updates and mal-ruled treebanks (ERG+Zhong) | Luis Morgado da Costa | 
 | 14:45-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
@@ -54,7 +54,7 @@ Thank you!
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
-|13:00-13:45 | Long presentation |Mal-rule enhanced treebanks| Luis Morgado da Costa |
+|13:00-13:45 | TBA | TBA | TBA |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:15| | **break** | |
 | 14:15-15:00 | Long presentation  | Turing completeness and unification | Guy Emerson |
