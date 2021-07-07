@@ -39,3 +39,4 @@ Please add times **in UTC**:
 | Jan Buys | July 19--23, 11:30-17:00 UTC | |
 | David Inman | July 21--23 | I'll attend as I can, outside of work. :) |
 | Woodley Packard | July 19-23 | I expect to be mostly able to pay attention :-). |
+| Eric Zinda | July 19-23 | Available during 13:00-18:00 UTC. Will attend most meetings during that period, modulo work meetings |
