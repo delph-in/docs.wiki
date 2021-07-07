@@ -10,7 +10,7 @@ Anyone already in the organization is encouraged to register via the [Virtual202
 
 ## Program
 
-The preliminary schedule is up: [Virtual2021Schedule](Virtual2021Schedule)
+The schedule is up: [Virtual2021Schedule](Virtual2021Schedule)
 
 The program will consist of short presentations, long presentations, and discussions. All of it will be live (no prerecorded videos this year). We will not record anything (though if you would like to have your talk recorded, we can do that on case-by-case basis).
 
