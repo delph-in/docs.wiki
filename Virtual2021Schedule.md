@@ -47,7 +47,7 @@ Thank you!
 |17:00-17:10 |  |**break** |  |
 | 17:10-18:10 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
 |    | |    |      |
-| (Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+| (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
 |    | |    |      |
 |    | |    |      |
@@ -66,7 +66,7 @@ Thank you!
 | 17:05-17:10| | **break** | |
 | 17:10-18:10 | Discussion | Linking plural features to semantic plurality | Ann Copestake |
 |    | |    |      |
-|(Wed 21st in Asia) | |*2:00–3:30 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+|(+1 day; Wed 21st in Asia) | |*2:00–3:30 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
 | 2:45-2:50| | **break** | |
 | 2:50-3:10| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
@@ -85,7 +85,7 @@ Thank you!
 | 17:00-17:10| | **break** | | 
 | 17:10-18:10| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
 |    | |    |      |
-| (Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+| (+1 day; Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
 | 2:45-2:50|  | **break** | |
 | 2:50-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
@@ -102,7 +102,7 @@ Thank you!
 | 17:05-17:10|  | **break** | |
 | 17:10-18:10| Tutorial | Functional Distributional Semantics | Requestor: Alexandre; Host: Guy |
 |    | |    |      |
-| (Fri 23d in Asia)| |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+| (+1 day; Fri 23d in Asia)| |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
 | 2:45-3:00|  | **break** | |
 | 3:00-4:00| Discussion |  Matrix-derived grammars for pursuing linguistic research questions (starting a project on Sahaptin)| Olga Zamaraeva, Sharon Hargus|
