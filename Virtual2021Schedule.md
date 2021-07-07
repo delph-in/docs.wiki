@@ -1,28 +1,6 @@
-# Preliminary schedule; subject to change
+# Schedule
 
 ### Please do not edit yourself 
-
-Dear Participants:
-
-Below you will find the schedule **draft**. We think this year's program will allow us to have a more live format, without expecting people to watch prerecorded videos beforehand (so: **no** prerecorded videos required!). We can record the live presentations though, in order to make them accessible to all time zones. The gathertown space will be open at all times, in addition to the scheduled socials. We will try to have some kind of organization in place for every scheduled social. The **main social** will be via Zoom on Thursday, and it will be a trivia game (details to follow).
-
-Long presentations are intended to be 25+20, short are 10+10.
-
-**Please study the schedule below and let Olga and Dan know if:**
-
-1. ...we **forgot to include your program item** (we did not reject anything, so if your suggestion was not included, that is just a mistake)
-2. ...**you are a presenter**, and **your presentation is in a time slot that is not feasible or difficult** for you (in such a case, we will find a way to move it to a slot that works for you).
-3. ...you **cannot attend something you really would like to attend, or you would be missing some crucial audience** as a presenter (in such a case, we may or may not be able to help, but we will do our best).
-4. ...you would like to **offer one of the requested tutorials**! (Thank you)
-5. ...you feel like the **allocated time would not be enough for your topic** (particularly the SIG-type content). (We may be able to allocate more time if you feel this way.)
-
-The **deadline** for your feedback is Tuesday July 6. Email your feedback to Dan and Olga; please **do not edit this wiki page directly**. 
-
-The program will be finalized soon.
-
-Thank you!
-
-**P.S.:** We have considered pushing the 3rd session later so that Europe could attend, but that would mean some of us would have to stay very late while also having to wake up very early. Our goal was to avoid that. We apologize for the schedule not being perfect; there is no perfect solution in such a case! 
 
 **All times UTC** 
 
@@ -47,17 +25,17 @@ Thank you!
 |17:00-17:10 |  |**break** |  |
 | 17:10-18:10 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
 |    | |    |      |
-| (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+| (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
 |    | |    |      |
 |    | |    |      |
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
-|13:00-13:45 | TBA | TBA | TBA |
+|13:00-13:45 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
-| 14:05-14:15| | **break** | |
-| 14:15-15:00 | Long presentation  | Turing completeness and unification | Guy Emerson |
+| 14:05-14:10| | **break** | |
+| 14:10-15:10 | Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
 | 15:00-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
@@ -80,10 +58,8 @@ Thank you!
 | 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre Rademaker; Hosts: **TBD** |
 | 15:00-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
-| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
-| 16:00-17:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
-| 17:00-17:10| | **break** | | 
-| 17:10-18:10| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
+| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Not required| |
+| 16:00-17:00| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
 |    | |    |      |
 | (+1 day; Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
