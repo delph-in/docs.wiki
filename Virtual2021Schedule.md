@@ -31,12 +31,12 @@
 |    | |    |      |
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
-| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
+| | |*13:00–15:40 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:45 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
 | 14:10-15:10 | Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
-| 15:00-15:30| |**Social in gathertown** | Link TBA |
+| 15:10-15:40| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
