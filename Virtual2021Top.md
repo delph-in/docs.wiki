@@ -12,7 +12,7 @@ Anyone already in the organization is encouraged to register via the [Virtual202
 
 The preliminary schedule is up: [Virtual2021Schedule](Virtual2021Schedule)
 
-The program will consist of short presentations, long presentations, and discussions. All of it will be live (no prerecorded videos this year).
+The program will consist of short presentations, long presentations, and discussions. All of it will be live (no prerecorded videos this year). We will not record anything (though if you would like to have your talk recorded, we can do that on case-by-case basis).
 
 Each day, there will be three sessions, one of which (Session 1) we hope is possible to attend for all participants, from all time zones. Session 1 runs 13:00--15:30 UTC. The other two sessions are only really comfortable for two out of three "major time zones" (the Americas, Europe and Africa, and Asia and Oceania).
 
