@@ -38,3 +38,4 @@ Please add times **in UTC**:
 | Lonny Alaskuk Strunk | July 19--23, 15:00-01:00 UTC | I'll attend as many as I can outside of work meetings. |
 | Jan Buys | July 19--23, 11:30-17:00 UTC | |
 | David Inman | July 21--23 | I'll attend as I can, outside of work. :) |
+| Woodley Packard | July 19-23 | I expect to be mostly able to pay attention :-). |
