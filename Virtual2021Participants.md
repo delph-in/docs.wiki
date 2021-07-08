@@ -13,7 +13,7 @@ Please add times **in UTC**:
 
 | Name | Dates | Comments |
 -------|------ | ---------|
-|Ann Copestake | July 19--23, 11:30-19:30 UTC | |
+|Ann Copestake | July 19--22, 11:30-19:30 UTC | Can't make Friday now, sorry |
 |Dan Flickinger | July 29--23, 15:00-02:00 UTC | |
 |Michael Goodman | July 19--23, 15:00-02:00 UTC | In quarantine, internet may be spotty |
 |Olga Zamaraeva | July 19--23, 15:00-02:00 UTC | It's possible that I will be in Europe then, but for now I am still in Seattle, so, indicating Seattle hours |
