@@ -55,7 +55,7 @@
 | | |**Day 3: Wednesday 21 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 | 13:00-13:45| Long presentation | LKB-FOS update | John Carroll |
-| 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre Rademaker; Hosts: Emily/Liz (AGG), **TBD** (rest) |
+| 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre; Hosts: Emily/Liz (AGG), **TBD** (rest) |
 | 15:00-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Not required| |
