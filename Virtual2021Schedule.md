@@ -13,7 +13,7 @@
 | | |**Day 1: Monday 19 July** | |
 | | |*13:00–15:30 Session 1 (possible\* for all) Chair: TBD*| |
 |13:00-13:10 | |Opening remarks | Dan, Olga |
-|13:10-13:55 | |site updates |  Emily, Francis, Guy, Lars, Sanghoun, Dan, Alexandre |
+|13:10-13:55 | |site updates |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
 | 13:55-14:00| | **break** | |
 |14:00-14:45 | Long presentation |PhD report: Zhong updates and mal-ruled treebanks (ERG+Zhong) | Luis Morgado da Costa | 
 | 14:45-15:30| |**Social in gathertown** | Link TBA |
