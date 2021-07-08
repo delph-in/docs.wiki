@@ -8,6 +8,8 @@ The registration is free.
 
 Anyone already in the organization is encouraged to register via the [Virtual2021Participants](Virtual2021Participants) wiki. If you are a DELPH-IN participant but were not yet added to the Github org, please email Emily M. Bender about it. 
 
+## Communications and Zoom info
+
 **Communications** (including any Zoom links) will be via the usual participants mailing list and in addition, there will be posts on the Github discussion board, visible only to the Github Participants team. Please email Olga and Dan (or summit at delph dash in dot net) if you are unsure where to find the Zoom links.
 
 ## Program
