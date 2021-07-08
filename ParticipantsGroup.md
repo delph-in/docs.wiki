@@ -1,6 +1,8 @@
-The following is the list of people invited for the Annual DELPH-IN
-Summit. (On the original MoinMoin wiki, this page also provided the access control list for
-private pages.)
+The following was the list of people invited for the Annual DELPH-IN Summit,
+at the point when this wiki was migrated from MoinMoin to GitHub.
+(It also used to provide the access control list for private pages.)
+
+This list provides an incomplete mapping from MoinMoin usernames to GitHub usernames.
 
 -   GabrielAguilaMultner
 -   TaniaAvgustinova
@@ -63,7 +65,6 @@ private pages.)
 -   [LilingTan](/alvations)
 -   [TJTrimble](/dantiston)
 -   JunichiTsujii
--   [Leonel Figueiredo de Alencar](/leoalenc)
 -   HansUszkoreit
 -   AntoineVenant
 -   TomWasow
