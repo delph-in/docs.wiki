@@ -42,3 +42,4 @@ Please add times **in UTC**:
 | Eric Zinda | July 19-23 | Available during 13:00-18:00 UTC. Will attend most meetings during that period, modulo work meetings |
 | Allison Dods | July 19-23 | attending as possible outside of work |
 | Elizabeth Conrad | July 19--23, 15:00-02:00 UTC ||
+| Ping Xue | July 19--23 | Will attend most meetings |
