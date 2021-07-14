@@ -5,7 +5,7 @@ at the point when this wiki was migrated from MoinMoin to GitHub.
 This list provides an incomplete mapping from MoinMoin usernames to GitHub usernames.
 
 -   GabrielAguilaMultner
--   TaniaAvgustinova
+-   [TaniaAvgustinova](/SlavicLab)
 -   TimBaldwin
 -   NuriaBel
 -   [EmilyBender](/emilymbender)
@@ -34,7 +34,7 @@ This list provides an incomplete mapping from MoinMoin usernames to GitHub usern
 -   AurelieHerbelot
 -   [MaticHorvat](/matichorvat)
 -   KristenHowell
--   DavidInman
+-   [DavidInman](/davidainman)
 -   BerndKiefer
 -   [AlexanderKoller](/alexanderkoller)
 -   [AlexanderKuhnle](/AlexKuhnle)
@@ -70,7 +70,7 @@ This list provides an incomplete mapping from MoinMoin usernames to GitHub usern
 -   TomWasow
 -   [HuangYangXiao](/capfle)
 -   [HuiyuanXie](/xiehuiyuan)
--   PingXue
+-   [PingXue](/p-xue)
 -   [JustinChunleiYang](/JustinChunleiYang)
 -   [OlgaZamaraeva](/olzama)
 -   ClaudeZhang
