@@ -81,7 +81,7 @@
 | (+1 day; Fri 23d in Asia)| |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
 | 2:45-3:00|  | **break** | |
-| 3:00-4:00| Discussion |  Matrix-derived grammars for pursuing linguistic research questions (starting a project on Sahaptin)| Olga Zamaraeva, Sharon Hargus|
+| 3:00-4:00| Discussion |  Implemented grammars for pursuing linguistic research questions (starting a project on Sahaptin)| Olga Zamaraeva, Sharon Hargus|
 |    | |    |      |
 |    | |    |      |
 |    | |    |      |
