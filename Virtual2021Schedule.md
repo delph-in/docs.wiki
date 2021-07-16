@@ -8,6 +8,8 @@
 
 *We hereby declare that "possible" below should be taken to mean hours between 6 am and 12 am, but only one or the other, not both. So, someone who is expected to start at 6 is not expected to also stay till midnight, and vice versa.
 
+**Zoom and gathertown links** are in the private Participants discussion area. Let Dan and Olga know if you cannot find them.
+
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |**Day 1: Monday 19 July** | |
@@ -16,7 +18,7 @@
 |13:10-13:55 | |site updates |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
 | 13:55-14:00| | **break** | |
 |14:00-14:45 | Long presentation |PhD report: Zhong updates and mal-ruled treebanks (ERG+Zhong) | Luis Morgado da Costa | 
-| 14:45-15:30| |**Social in gathertown** | Link TBA |
+| 14:45-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |[PhD thesis report: Wh-questions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/slides/summits/2021/DELPH_IN2021_wh.pdf) | Olga Zamaraeva |
@@ -36,7 +38,7 @@
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
 | 14:10-15:10 | Discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
-| 15:10-15:30| |**Social in gathertown** | Link TBA |
+| 15:10-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
@@ -56,7 +58,7 @@
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 | 13:00-13:45| Long presentation | LKB-FOS update | John Carroll |
 | 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre; Hosts: Emily/Liz (AGG), **TBD** (rest) |
-| 15:00-15:30| |**Social in gathertown** | Link TBA |
+| 15:00-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Not required| |
 | 16:00-17:00| Discussion | Parsing prospects for and with HPSG | Olga Zamaraeva |
@@ -91,5 +93,5 @@
 | 14:00-14:15|  | **break** | |
 | 14:15-14:45| | Business meeting | Chair: **TBD** |
 | 14:45-15:00| | Closing remarks | Dan and Olga |
-| 15:00-15:30| |**Social in gathertown** | Link TBA |
+| 15:00-15:30| |**Social in gathertown** |  |
 
