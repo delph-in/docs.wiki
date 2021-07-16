@@ -35,8 +35,8 @@
 |13:00-13:45 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
-| 14:10-15:30 | Long discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
-| 15:30-16:00| |**Break OR Social in gathertown** | Link TBA |
+| 14:10-15:10 | Discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
+| 15:10-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
