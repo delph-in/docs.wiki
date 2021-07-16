@@ -19,7 +19,7 @@
 | 14:45-15:30| |**Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
-|16:00-16:20 | Short presentation |PhD thesis report: Wh-questions in the Grammar Matrix | Olga Zamaraeva |
+|16:00-16:20 | Short presentation |[PhD thesis report: Wh-questions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/slides/summits/2021/DELPH_IN2021_wh.pdf) | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
 | 16:40-17:00| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
 |17:00-17:10 |  |**break** |  |
