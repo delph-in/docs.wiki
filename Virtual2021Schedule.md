@@ -31,7 +31,7 @@
 |    | |    |      |
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
-| | |*13:00–16:00 Session 1 (possible for all) Chair: TBD*| |
+| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:45 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
