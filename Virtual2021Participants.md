@@ -44,3 +44,4 @@ Please add times **in UTC**:
 | Elizabeth Conrad | July 19--23, 15:00-02:00 UTC ||
 | Ping Xue | July 19--23 | Will attend most meetings |
 | Yanfei Fang| July 19-23 | Will attend most meetings |
+| Glenn Slayden | July 19-23 | |
