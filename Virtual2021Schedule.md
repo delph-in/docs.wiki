@@ -31,12 +31,12 @@
 |    | |    |      |
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
-| | |*13:00–15:40 Session 1 (possible for all) Chair: TBD*| |
+| | |*13:00–16:00 Session 1 (possible for all) Chair: TBD*| |
 |13:00-13:45 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
-| 14:10-15:10 | Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
-| 15:10-15:40| |**Social in gathertown** | Link TBA |
+| 14:10-15:30 | Long discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
+| 15:30-16:00| |**Break OR Social in gathertown** | Link TBA |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
 |16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
@@ -87,9 +87,9 @@
 |    | |    |      |
 | | |**Day 5: Friday 23 July** | |
 | | |*13:00–16:00 Session 1 (possible for all; though end not so good for Asia) Chair: TBD*| |
-| 13:00-14:30| Long discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
-| 14:30-14:45|  | **break** | |
-| 14:45-15:15| | Business meeting | Chair: **TBD** |
-| 15:15-15:20| | Closing remarks | Dan and Olga |
-| 15:20-16:00| |**Social in gathertown** | Link TBA |
+| 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
+| 14:00-14:15|  | **break** | |
+| 14:15-14:45| | Business meeting | Chair: **TBD** |
+| 14:45-15:00| | Closing remarks | Dan and Olga |
+| 15:00-15:30| |**Social in gathertown** | Link TBA |
 
