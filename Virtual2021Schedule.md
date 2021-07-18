@@ -56,7 +56,7 @@
 |    | |    |      |
 | | |**Day 3: Wednesday 21 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
-| 13:00-13:45| Long presentation | LKB-FOS update | John Carroll |
+| 13:00-13:45| Long presentation | [LKB-FOS update](https://github.com/delph-in/docs/blob/main/summits/2021/lkb-fos-update-21.pdf) | John Carroll |
 | 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre; Hosts: Emily/Liz (AGG), **TBD** (rest) |
 | 15:00-15:30| |**Social in gathertown** |  |
 |    | |    |      |
