@@ -1,7 +1,5 @@
 # Schedule
 
-### Please do not edit yourself 
-
 **All times UTC** 
 
 13 UTC is 6 am Seattle, 2 pm London, 9:00 pm Singapore, 10 pm Seoul; 16 UTC is 9 am Seattle, 5 pm London, Midnight Singapore, 1 am (+1 day) Seoul; 2 UTC (+1 day) is 7 pm Seattle, 10 am (+1 day) Singapore, 11 am Seoul, 3 am (+1 day) London. 
