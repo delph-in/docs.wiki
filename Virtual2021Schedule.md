@@ -6,7 +6,7 @@
 
 *We hereby declare that "possible" below should be taken to mean hours between 6 am and 12 am, but only one or the other, not both. So, someone who is expected to start at 6 is not expected to also stay till midnight, and vice versa.
 
-**Zoom and gathertown links** are in the private Participants discussion area. Let Dan and Olga know if you cannot find them.
+**Zoom and gathertown links** are in the [private Participants discussion area](https://github.com/orgs/delph-in/teams/participants). Let Dan and Olga know if you cannot find them.
 
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
