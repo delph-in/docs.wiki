@@ -1,12 +1,14 @@
 Scribe: Olga
 
+Emily (via chat): Neither Angie nor I bear any responsibility for the name! (HuggingFace)
+
 Angie: Brief overview of what HF is, what they offer, what their audience (see slides).
 
 Will any of that be useful to DELPH-IN?
 
 HF is a set of open-source python libraries for NLP: transformers, datasets, tokenizers, accelerate; a community forum, docs etc. Also some teaching resources, introductory course (on what?)
 
-A web catalogue, portal, searchable by task and other criteria. Including: which datasets models are trained on. Licenses.  Angie shows a picture from the portal. For each model, a "model card", usually hand-written. 
+A web catalog, portal, searchable by task and other criteria. Including: which datasets models are trained on. Licenses.  Angie shows a picture from the portal. For each model, a "model card", usually hand-written. 
 
 Key point: algorithmic choosing of what input/output is, for the type of model. Similar for datasets, e.g. searchable by task. Also, "dataset cards".  Links to related information, all the relevant tags displayed.
 
@@ -27,19 +29,25 @@ Eric: I came to ERG to build an application; I had found HF very early and it di
 
 Glenn: seems like HF is narrow in terms of types of models. They don't look like they are set up to offer things like the ERG.
 
-Dan: Glenn is probably largely right but if the UD is there, maybe we should be, too. Maybe at least some of the treebanks. Need to figure out the "right", learnable annotation scheme. E.g. dependency structures, or something resembling AMR. Maybe something like a conll. Maybe, start with examples of what annotations they have, try to come up with something similar. 
+Dan: Glenn is probably largely right but if the UD is there, maybe we should be, too. Maybe at least some of the treebanks. Need to figure out the "right", learnable annotation scheme. E.g. dependency structures, or something resembling AMR. Maybe something like a conll. Maybe, start with examples of what annotations they have, try to come up with something similar. Also: how to expose our generation capabilities? 
 
-Also: how to expose our generation capabilities? 
+Guy (via chat): Are AMR, UCCA there? Anything other than UD.
+
+Angie (replying to Guy via chat): Only UD, looks like. And not as a parser; as a dataset. conll2000,2002,2003 are there in the catalog.
+
+Alex (via chat): UD uses https://universaldependencies.org/format.html
+
+Emily (via chat): Maybe we could put out the EDS data from MRP: HTTP://mrp.nlpl.eu/2020/index.php?page=14
 
 Glenn: maybe get foot in the door, then actually educate people about our resources.
 
 Dan: Yes, probably plenty of people wanting slightly richer annotation. Give them a gateway drug.
 
-Eric: What sold D. for me was seeing the results.
+Eric: What sold DELPH-IN for me was seeing the results.
 
 Emily: maybe exposing Redwoods in different formats, and Wikiwoods, to show we are scalable.
 
-dan: Maybe also expose some derivatives; our maxent models may be obsolete but they are interpretable by the ML-people. Also what Woodley is doing based on Zhang's work. 
+Dan: Maybe also expose some derivatives; our maxent models may be obsolete but they are interpretable by the ML-people. Also what Woodley is doing based on Zhang's work. 
 
 Glenn: Aren't the maxent models in cahoots with the phrase structure rules?
 
@@ -75,9 +83,11 @@ Dan: Or maybe there could be something in between; wikiwoods derives from human 
 
 Emily: HF is interested in being flexible and extendable. Angie is currently working for them so we even have our own person there, to influence things. And resources can be linked to one another.
 
-Jan says:  The simplest representation would be a linearized representation of parses, as that can be used in seq2seq models. 
+Jan (in the chat):  The simplest representation would be a linearized representation of parses, as that can be used in seq2seq models. 
 
-Guy agrees.
+Guy agrees with Jan in the chat.
+
+Emily (in the chat): Angelina Ivanova was working on projecting syntactic dependencies from ERG derivations. https://aclanthology.org/W12-3602.pdf -- and her PhD thesis would be relevant here.
 
 Emily: Is there interest at HF in adding structured predictions?
 
@@ -95,7 +105,7 @@ Dan: not sure.
 
 Mike: formatting ourselves as UD or conll is doable, but actually converting our labels would be more work.
 
-Ann: Another topic. There seems to be a change in terms of the appetite to use delphin to produce datasets (as in: it's bigger now). Artificial data is in this week and out next week, so you never know. But when it's in, we are probably unbeatable there. We could put Alex Kuhle's work on HF, to start with. ShapeWorld is actively used by Jesse Mu, for example.
+Ann: Another topic. There seems to be a change in terms of the appetite to use delphin to produce datasets (as in: it's bigger now). Artificial data is in this week and out next week, so you never know. But when it's in, we are probably unbeatable there. We could put Alex Kuhle's work on HF, to start with. ShapeWorld is actively used by Jesse Mu, for example. https://arxiv.org/abs/2106.02668 -- this is about Lewis Games.
 
 Emily: how do we turn this enthusiasm into resources! Let's now talk a bit about our concerns. What should we be careful about. This may become the image of D. for a larger community.
 
@@ -117,11 +127,15 @@ Angie: model cards and data statements actually come out of very different persp
 
 Emily: Semi-structured documentation is used across both kinds of documentation. What's new to me here (in HF) is we have multiple different resources, and within that schematized documentation, we can do sub-standartization. 
 
-Olga: Back to what Glenn was saying about exposing "minor" resources: But mainstream NLP doesn't even have resources for most languages that we do have some stuff for! So, what Glenn said could go either way, we may impress someone by having resources for Thai or even the smaller, 567 or even baseline matrix grammars. Can generate data in those languages with them!
+Olga: Back to what Glenn was saying about exposing "minor" resources: But mainstream NLP doesn't even have resources for most languages that we do have some stuff for! So, what Glenn said could go either way, we may impress someone by having resources for Thai or even the smaller, 567 or even baseline matrix grammars. 
+
+Ann (in the chat): We can generate data in those languages with smaller grammars. Generally artificial data is relevant here. And generation with small grammars is actually easier than with the ERG. 
 
 Dan: Yes, focus on what's unique for DELPH-IN. We could engage Matrix grammars: here's some sentences which the grammars accommodate. 
 
 Mike: Performance benchmarking. If we choose the ERG as our standard, we could come up with a metric which puts other resources in relation to ERG.
+
+Angie (in the chat): Here's the BliMP dataset, one of the more linguistic ones on HF: https://huggingface.co/datasets/viewer/?dataset=blimp
 
 Emily: Was great to see lots of enthusiasm for the topic.
 
