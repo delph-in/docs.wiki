@@ -26,7 +26,7 @@
 | 17:10-18:10 | Discussion/SIG | DELPH-IN resources via Huggingface? | Angie McMillan-Major and Emily Bender |
 |    | |    |      |
 | (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required*| |
-| 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: **TBD** |
+| 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: Dan |
 |    | |    |      |
 |    | |    |      |
 |    | |    |      |
