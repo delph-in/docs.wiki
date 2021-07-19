@@ -23,7 +23,7 @@
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
 | 16:40-17:00| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
 |17:00-17:10 |  |**break** |  |
-| 17:10-18:10 | Discussion/SIG | [DELPH-IN resources via Huggingface?](https://github.com/delph-in/docs/raw/main/summits/2021/mcmillanmajor2021HuggingFace.pdf)  [notes](Virtual2021HuggingFace)| Angie McMillan-Major and Emily Bender |
+| 17:10-18:10 | Discussion/SIG | [DELPH-IN resources via Huggingface?](https://github.com/delph-in/docs/raw/main/summits/2021/mcmillanmajor2021HuggingFace.pdf)  ([notes](Virtual2021HuggingFace)| Angie McMillan-Major and Emily Bender) |
 |    | |    |      |
 | (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: Dan |
