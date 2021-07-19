@@ -11,7 +11,7 @@
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |**Day 1: Monday 19 July** | |
-| | |*13:00–15:30 Session 1 (possible\* for all) Chair: TBD*| |
+| | |*13:00–15:30 Session 1 (possible\* for all) Chair: Dan*| |
 |13:00-13:10 | |Opening remarks | Dan, Olga |
 |13:10-13:55 | |site updates |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
 | 13:55-14:00| | **break** | |
