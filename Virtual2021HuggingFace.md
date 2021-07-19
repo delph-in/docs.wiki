@@ -137,6 +137,8 @@ Mike: Performance benchmarking. If we choose the ERG as our standard, we could c
 
 Angie (in the chat): Here's the BliMP dataset, one of the more linguistic ones on HF: https://huggingface.co/datasets/viewer/?dataset=blimp
 
+Emily (in the chat): Remember that Grammar Catalog we started back in 2011?
+
 Emily: Was great to see lots of enthusiasm for the topic.
 
 
