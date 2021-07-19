@@ -12,18 +12,18 @@
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |**Day 1: Monday 19 July** | |
 | | |*13:00–15:30 Session 1 (possible\* for all) Chair: Dan*| |
-|13:00-13:10 | |[Opening remarks](https://github.com/delph-in/docs/blob/main/summits/2021/2021OpeningRemarks.pdf) | Dan, Olga |
-|13:10-13:55 | |site updates: [NTU](https://github.com/delph-in/docs/raw/main/summits/2021/ntu-update-2021.pdf), [Brazil](https://github.com/delph-in/docs/raw/main/summits/2021/update-br-2021.pdf), [Cambridge](https://github.com/delph-in/docs/raw/main/summits/2021/cambridge.pdf), [UW](https://github.com/delph-in/docs/blob/main/summits/2021/UW-site-update.pdf), [Korea](https://github.com/delph-in/docs/blob/main/summits/2021/korea2021.pdf) |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
+|13:00-13:10 | |[Opening remarks](https://github.com/delph-in/docs/raw/main/summits/2021/2021OpeningRemarks.pdf) | Dan, Olga |
+|13:10-13:55 | |site updates: [NTU](https://github.com/delph-in/docs/raw/main/summits/2021/ntu-update-2021.pdf), [Brazil](https://github.com/delph-in/docs/raw/main/summits/2021/update-br-2021.pdf), [Cambridge](https://github.com/delph-in/docs/raw/main/summits/2021/cambridge.pdf), [UW](https://github.com/delph-in/docs/raw/main/summits/2021/UW-site-update.pdf), [Korea](https://github.com/delph-in/docs/raw/main/summits/2021/korea2021.pdf) |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
 | 13:55-14:00| | **break** | |
 |14:00-14:45 | Long presentation |PhD report: Zhong updates and mal-ruled treebanks (ERG+Zhong) | Luis Morgado da Costa | 
 | 14:45-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
-|16:00-16:20 | Short presentation |[PhD thesis report: Wh-questions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2021/Zamaraeva_DELPH_IN2021_wh.pdf) | Olga Zamaraeva |
+|16:00-16:20 | Short presentation |[PhD thesis report: Wh-questions in the Grammar Matrix](https://github.com/delph-in/docs/raw/main/summits/2021/Zamaraeva_DELPH_IN2021_wh.pdf) | Olga Zamaraeva |
 |16:20-16:40 | Short presentation |Master's thesis proposal: Adnominal possession inference for AGGREGATION | Allison Dods |
 | 16:40-17:00| Short presentation | Using synthetic Polish grammar variants to evaluate biases in neural dependency parsing models | Paula Czarnowska |
 |17:00-17:10 |  |**break** |  |
-| 17:10-18:10 | Discussion/SIG | [DELPH-IN resources via Huggingface?](https://github.com/delph-in/docs/blob/main/summits/2021/mcmillanmajor2021HuggingFace.pdf) | Angie McMillan-Major and Emily Bender |
+| 17:10-18:10 | Discussion/SIG | [DELPH-IN resources via Huggingface?](https://github.com/delph-in/docs/raw/main/summits/2021/mcmillanmajor2021HuggingFace.pdf) | Angie McMillan-Major and Emily Bender |
 |    | |    |      |
 | (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required*| |
 | 2:00-3:00 | Tutorial | fftb, chart mapping, generic entries | Requestor: Luis; Host: Dan |
@@ -54,7 +54,7 @@
 |    | |    |      |
 | | |**Day 3: Wednesday 21 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
-| 13:00-13:45| Long presentation | [LKB-FOS update](https://github.com/delph-in/docs/blob/main/summits/2021/lkb-fos-update-21.pdf) | John Carroll |
+| 13:00-13:45| Long presentation | [LKB-FOS update](https://github.com/delph-in/docs/raw/main/summits/2021/lkb-fos-update-21.pdf) | John Carroll |
 | 13:45-14:45| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre; Hosts: Emily/Liz (AGG), **TBD** (rest) |
 | 15:00-15:30| |**Social in gathertown** |  |
 |    | |    |      |
