@@ -126,7 +126,7 @@ messages for developers).
 
 Built using Java Enterprise technologies (Apache Jena, Apache Tomcat,
 and others), hence near-trivial to maintain and adapt for adult software
-engineers. The original developer ([MilenKouylekov](/MilenKouylekov))
+engineers. The original developer (MilenKouylekov)
 has moved on, so remaining support at UiO (practically) is limited to
 keeping the current versions running in support of the [Semantic
 Dependency Parsing](http://sdp.delph-in.net) community. Hosted on (what
