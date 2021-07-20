@@ -13,7 +13,7 @@ lexical choices, syntactic constructions, or attachment sites.
 Coordinated with the 1212 version of the ERG (released in mid-2013),
 there are two large collections of gold-standard ERG analyses: the
 Eighth Growth of the [Redwoods
-Treebank](http://www.delph-in.net/redwoods), and [DeepBank](DeepBank)
+Treebank](redwoods), and [DeepBank](DeepBank)
 1.0—the first release of the new ERG annotation of (most of) the
 venerable WSJ text originally annotated in the Penn Treebank.
 
