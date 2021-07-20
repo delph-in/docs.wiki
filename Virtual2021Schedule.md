@@ -31,14 +31,14 @@
 |    | |    |      |
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
-| | |*13:00–15:30 Session 1 (possible for all) Chair: TBD*| |
+| | |*13:00–15:30 Session 1 (possible for all) Chair: Francis*| |
 |13:00-13:45 | Long presentation  | Turing completeness and unification | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
 | 14:10-15:10 | Discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
 | 15:10-15:30| |**Social in gathertown** |  |
 |    | |    |      |
-| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
+| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Emily*| |
 |16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
 |16:20-17:05 | Long presentation |Lexical threading in the Grammar Matrix | Olga Zamaraeva |
 | 17:05-17:10| | **break** | |
