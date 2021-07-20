@@ -1,3 +1,10 @@
+Moderators: Olga Zamaraeva, Michael Wayne Goodman, Alexandre Rademaker
+
+Scribe: Emily M. Bender
+***
+
+For set up, see [slides](https://github.com/delph-in/docs/raw/main/summits/2021/delph-in_infrastructure.pdf)
+
 [Note taking began partway through.]
 
 EMB: Admins group should make proposal to SC re what kinds of decisions are admins only, and which SC, and how that communication will go.
