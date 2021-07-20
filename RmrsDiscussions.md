@@ -257,3 +257,8 @@ is probably only partial, and additional links are welcome.
     -   [VirtualCoordinationComposition](VirtualCoordinationComposition):
         What should the analysis of coordination look like? How does
         this relate to an AM algebra from DMRS composition?
+
+-   From the the [2021 Virtual Summit](Virtual2021Schedule), July 2021
+
+    -   [Virtual2021PluralSemantics](Virtual2021PluralSemantics):
+        How to relate morphosyntactic marking of plurality to semantic plurality?
