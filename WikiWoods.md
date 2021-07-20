@@ -97,4 +97,4 @@ on-line [Language Technology Resources](http://ltr.uio.no) collection.
 
 Following is an attempt at listing related initiatives. In case you know
 of additional pointers that should be included, please email
-[StephanOepen](StephanOepen).
+Stephan Oepen.
