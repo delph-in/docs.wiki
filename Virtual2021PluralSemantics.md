@@ -36,7 +36,7 @@ Ann: Wrote about this a long time ago. Have to be careful about whether you're t
 
 Dan: Yes, with of phrase pretty easy to get the plural agreement.
 
-Ann: I collected some examples.... depends on the predicate. I can't say _The band is hungry_. Because when you're talking about the individual members of the band... Lots of examples about members of the committee v. the committee and judges and hangmen (scribe missed source for these).
+Ann: I collected some examples.... depends on the predicate. I can't say _The band is hungry_. Because when you're talking about the individual members of the band... Lots of examples about members of the committee v. the committee and judges and hangmen (Landman - Landman, F. (1989). Groups, Linguistics and philosophy, 12(5), 559-605 plus Groups, ii." Linguistics and philosophy 12, no. 6 (1989): 723-744 - it's a looooooooooooong paper...)
 
 Ann: In terms of agreement, what's going on is that there's plural reference there and BrE shows that with plural agreement on the verb. I would have to deal with that with some sort of shift, just like with _a beer_ (mass term categorized with portion). I've always done this with lexical rules because I quite like them. Would be happy to do that with the team example too. People who want to do this with underspecification get stuck here because they have to underspecify everything.
 
@@ -44,7 +44,7 @@ Dan: In the ERG we've ended up drawing distinction between morphosyntactic and s
 
 EMB: What does it mean to keep sg/pl with individuals (binoculars example)? (Where is the individual?)
 
-Ann: Depends on your theory of formal semantics. Happens with gender in German forms of _it_. Also number in English, as Guy said in the chat: _Can you get them?_ even if you haven't said _binoculars_. _When's it going to arrive?_ use form of _it_ that matches gender of the word for _bus_ or whatever word you would use. Dowty argues that means that gender is semantics. But maybe that's pushing it: what you use for anaphora resolution isn't necessarily semantics, but that depends on what you think semantics is.
+Ann: Depends on your theory of formal semantics. Happens with gender in German forms of _it_. Also number in English, as Guy said in the chat: _Can you get them?_ even if you haven't said _binoculars_. _When's it going to arrive?_ use form of _it_ that matches gender of the word for _bus_ or whatever word you would use. Dowty argues that means that gender is semantics ([can't find the paper at the moment but I think it's Dowty and Jacobson 1989]). But maybe that's pushing it: what you use for anaphora resolution isn't necessarily semantics, but that depends on what you think semantics is.
 
 EMB: Thanks, I think I agree.
 
@@ -70,7 +70,7 @@ EMB: No, but I think it's about counting events v. events that are distributed a
 
 Dan: Like _the children sneezed_ where there had to be multiple sneezes?
 
-Ann: Can look up the Corbett examples: sending multiple packages to different places
+Ann: Can look up the Corbett examples: sending multiple packages to different places - p246 Hausa - "I send them" vs "I send-PL them" first can always be used  - second form cannot be used for the simple case "I sent them at the same time to the same place."   
 
 EMB: ASL might be interesting here: e.g. giving to one person/whole group vs. giving to everyone in the group.
 
@@ -78,7 +78,7 @@ Ann: Changing topic to _The number who were annoyed was surprising_ v. _A number
 
 Dan: Two lex entries for number. One projects its own semantic number in its agreement, the other takes the info from the of PP. Could view as a lex rule, but it's a bit more vexed than that, so I have pairs of entries.
 
-Ann: I think one would do something similar for German _drei Glas wein_ examples. It's really just a measure term. If you want to say there are three glasses of wine on the table have to say _Glase_. There are examples in English where the measury noun isn't behaving like a noun at all.
+Ann: I think one would do something similar for German _drei Glas Wein_ examples. It's really just a measure term. If you want to say there are three glasses of wine on the table have to say _Gläser_. There are examples in English where the measury noun isn't behaving like a noun at all.
 
 Guy: _Three head of cattle_ (*_Three heads of cattles_)
 
@@ -86,7 +86,7 @@ Ann: You do say it that way.
 
 Olga: _Three million dollars_
 
-Guy: In the German case it also varies in different morphological paradigms. _Drei Flaschen wein_ -- the measure noun if feminine uses the plural morphology.
+Guy: In the German case it also varies in different morphological paradigms. _Drei Flaschen Wein_ -- the measure noun if feminine uses the plural morphology.
 
 Ann: That's the generalization I've seen, but it isn't quite a fit with some German speakers, of course.
 
@@ -104,6 +104,6 @@ Ann: I'm inclined to say these are cases where the plural marker happens not to 
 
 EMB: Yes: need to keep track of difference between singular and underspecified (cf. first member of NN compound as underspecified). Also difference between mass, underspecified, singular and general. Sometimes the morphology in the rest of the sentence helps. Might be good to look at Italian where the singular is arguably not unmarked morphologically. Or to cases where there's an overt plural and a mismatch.
 
-Ann: Arguments about whether singular is semantically unmarked. But _no dogs_: can set things up so that the plural is general semantically. Then _the cats_, _my cats_ have to force it to be genuinely plural. That's the sort of approach that you might do on the basis that it would not give the wrong answer, but you've got to force the case where the determiner is unmarked for number to get a sensible answer out. But plural with "no" feels like an agreement fact, not conveying semantics. So having a default plurality that gets over-written by the zero or other cases where you force the number.
+Ann: Arguments about whether singular is semantically unmarked. But _no dogs_: can set things up so that the plural is general semantically  (Ojeda 1993). Then _the cats_, _my cats_ have to force it to be genuinely plural. That's the sort of approach that you might do on the basis that it would not give the wrong answer, but you've got to force the case where the determiner is unmarked for number to get a sensible answer out. But plural with "no" feels like an agreement fact, not conveying semantics. So having a default plurality that gets over-written by the zero or other cases where you force the number.
 
 Olga (in chat): For Russian, it will be million:SG-GEN with two, three four, but then million:PL-GEN with five through ten.
