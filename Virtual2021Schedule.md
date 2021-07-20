@@ -47,7 +47,7 @@
 |(+1 day; Wed 21st in Asia) | |*2:00–3:30 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
 | 2:45-2:50| | **break** | |
-| 2:50-3:10| Short presentation | Adjective-headed sentences in Singlish | Siew Yeng Chow|
+| 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/blob/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
 |    | |    |      |
 |    | |    |      |
