@@ -35,7 +35,7 @@
 |13:00-13:45 | Long presentation  | [Turing completeness of unification](https://github.com/delph-in/docs/raw/main/summits/2021/turing.pdf) [[demo grammar](https://github.com/delph-in/docs/tree/main/summits/2021/turing-demo-grammar)] | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
-| 14:10-15:10 | Discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
+| 14:10-15:10 | Discussion | [Infrastructure and governance; move to Github](https://github.com/delph-in/docs/raw/main/summits/2021/delph-in_infrastructure.pdf) | Michael, Alexandre, and Olga |
 | 15:10-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Emily*| |
