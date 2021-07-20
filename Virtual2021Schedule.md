@@ -32,7 +32,7 @@
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: Francis*| |
-|13:00-13:45 | Long presentation  | [Turing completeness of unification](https://github.com/delph-in/docs/raw/main/summits/2021/turing.pdf) | Guy Emerson |
+|13:00-13:45 | Long presentation  | [Turing completeness of unification](https://github.com/delph-in/docs/raw/main/summits/2021/turing.pdf) [[demo grammar](https://github.com/delph-in/docs/tree/main/summits/2021/turing-demo-grammar)] | Guy Emerson |
 | 13:45-14:05| Short presentation | ERG 2020 update | Dan Flickinger|
 | 14:05-14:10| | **break** | |
 | 14:10-15:10 | Discussion |Infrastructure and governance; move to Github  | Michael, Alexandre, and Olga |
