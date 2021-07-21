@@ -16,13 +16,15 @@ I’m looking for literature. There are some resources such as John and Stephan�
 
 **Guy:** I would suggest looking at CCG on supertagging? Try a Transformer model to predict lexical types
 
-**the Berthold:** There was work in 2006 from Tokyo group building on context free approximation. Can do top-down prediction. Were in the same ball park performance wise as [] crowd.
+**Berthold:** There was work in 2006 from Tokyo group building on context free approximation. Can do top-down prediction. Were in the same ball park performance wise as [] crowd.
 
-Emily and Guy in chat
+**Emily (in chat):** If you're looking at the supertagging literature, Bec's disseration on ubertagging is also probably relevant, as an adaptation (and improvements) to DELPH-IN/HPSG. [Paper](https://aclanthology.org/D13-1120.pdf)
+
+**Guy (in chat):** You could also look at shift-reduce neural parsing, i.e. neuralise the lexical predictions, and neuralise the choice of parser transitions. 
 
 **Alexandre:** Are these contrastive perspectives (audio quality issues)
 
-**Woodley:** I think he’s suggesting to use a smarter tagger to make better part of speech predictions. Like Rebecca Dryden did. Maybe more modern techniques could do better by throwing out large portions of the search space. 
+**Woodley:** I think he’s suggesting to use a smarter tagger to make better part of speech predictions. Like Rebecca Dridan did. Maybe more modern techniques could do better by throwing out large portions of the search space. 
 
 **Olga:** Would like to go back to literature question. What Berthold was talking about is already in the DELPH-IN space. But before we get into the DELPH-IN space, how do I become a specialist in parsing.
 
@@ -30,9 +32,9 @@ Emily and Guy in chat
 
 **Alexandre (in chat):** My question is if predicting POS is different from predicting lexical types?
 
-Emily (in chat)
+**Emily (in chat)**: @Alexandre, lexical types can be conceptualized as very fine-grained POS. For getting a sense of what's going on in parsing now I think check out [IWPT](https://iwpt21.sigparse.org/) might be good
 
-**John:** I’ve written a chapter on parsing, one for 1st ed one for 2nd ed, for the Oxford Handbook (in chat)
+**John:** I’ve written a chapter on parsing, one for 1st ed one for 2nd ed, for the [Oxford Handbook](https://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780199573691.001.0001/oxfordhb-9780199573691-e-018) (in chat) will email the PDFs
 
 **Woodley:** I assume you have Implementing Typed Feature Structures.
 
@@ -54,6 +56,8 @@ Or even if the goal is to produce an MRS, what are the ways to position the task
 
 **Eric:** Has there been success with using MRS for microworld things? Shapeworld may be another example. 
 
+**Alexandre (in chat):** @Dan, you mentioned earlier that moving from the external prediction of POS to an internal curation of lexicon. But Guy and Woodley mention the use of neural models of modern ML tools to predict lexical types... it would seem to be an opposite direction. The 'layers of interpretation...' paper is the one that motivates the generation of semantic representations in a modular way driven by careful syntactic analysis, right?
+
 **Emily:** Alexandre put in the chat about the layers of interpretation paper we wrote, but I don’t know that that connects to speed.
 
 **Berthold:** Where in parsing is the information available? It depends on the language you want to work on. One thing would be to look into the lexical type prediction problem. Morphological classes need to be treated different according to the syntactic level, particularly with verbs. This would be more than replication. How do you get the right granularity to work between the morphology and the morphosyntax. It hasn’t been done and it’s not the same as English. Morphology tends to trip up neural methods, so it might be interesting.
@@ -72,7 +76,7 @@ Or even if the goal is to produce an MRS, what are the ways to position the task
 
 **Berthold:** Speed up by factor of 2. It was coded in PET at the time. It penalized any parses that crossed the brackets 
 
-**John:** Guided Earley parsing. There was a paper in IPWT (in chat)
+**John:** [Guided Earley parsing](https://aclanthology.org/W03-3005/). There was a paper in IPWT (in chat)
 
 **Emily:** Faster things might require less compute. The neural parsers trained on Redwoods may stumble. Buying speed with also some other thing that people are interested in. Over tagging may be faster and less computer intensive.
 
@@ -104,6 +108,6 @@ Or even if the goal is to produce an MRS, what are the ways to position the task
 
 **Berthold:** if you want to do anything like approximations, make sure that the grammar can generate because it’s a good way to spot termination problems. If it’s not constrained by a finite input, it can spin. For the german grammar, it always died in the fourth iteration. It was probably an unconstrained list. It may be good to use attribute grammars. Keep some attributes like agreement, but parse more efficiently by constraining the size of the CFG grammars.
 
-**Emily:** https://sites.google.com/view/sustainlp2021/home
+**Emily (in chat):** [SustaiNLP](https://sites.google.com/view/sustainlp2021/home)
 
 
