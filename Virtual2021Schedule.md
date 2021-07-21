@@ -8,9 +8,9 @@
 
 **Zoom and gathertown links** are in the [private Participants discussion area](https://github.com/orgs/delph-in/teams/participants). Let Dan and Olga know if you cannot find them.
 
-|    | |    |      |
+## Day 1: Monday 19 July
+
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
-| | |**Day 1: Monday 19 July** | |
 | | |*13:00–15:30 Session 1 (possible\* for all) Chair: Dan*| |
 |13:00-13:10 | |[Opening remarks](https://github.com/delph-in/docs/raw/main/summits/2021/2021OpeningRemarks.pdf) | Dan, Olga |
 |13:10-13:55 | |site updates: [NTU](https://github.com/delph-in/docs/raw/main/summits/2021/ntu-update-2021.pdf), [Brazil](https://github.com/delph-in/docs/raw/main/summits/2021/update-br-2021.pdf), [Cambridge](https://github.com/delph-in/docs/raw/main/summits/2021/cambridge.pdf), [UW](https://github.com/delph-in/docs/raw/main/summits/2021/UW-site-update.pdf), [Korea](https://github.com/delph-in/docs/raw/main/summits/2021/korea2021.pdf), [Trondheim](https://github.com/delph-in/docs/raw/main/summits/2021/Trondheim2021.pdf), [Stanford](https://github.com/delph-in/docs/raw/main/summits/2021/Stanford2021.pdf) |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
@@ -27,10 +27,10 @@
 |    | |    |      |
 | (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required*| |
 | 2:00-3:00 | Tutorial | [fftb, chart mapping, generic entries](https://github.com/delph-in/docs/raw/main/summits/2021/2021_delphin_fftb-repp-chartmap-discussion-notes.pdf) | Requestor: Luis; Host: Dan |
-|    | |    |      |
-|    | |    |      |
-|    | |    |      |
-| | |**Day 2: Tuesday 20 July** | |
+
+
+## Day 2: Tuesday 20 July
+
 | | |*13:00–15:30 Session 1 (possible for all) Chair: Francis*| |
 |13:00-13:45 | Long presentation  | [Turing completeness of unification](https://github.com/delph-in/docs/raw/main/summits/2021/turing.pdf) [[demo grammar](https://github.com/delph-in/docs/tree/main/summits/2021/turing-demo-grammar)] | Guy Emerson |
 | 13:45-14:05| Short presentation | [ERG 2020 update](https://github.com/delph-in/docs/raw/main/summits/2021/ERG2020update.pdf) | Dan Flickinger|
@@ -49,10 +49,9 @@
 | 2:45-2:50| | **break** | |
 | 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/blob/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
-|    | |    |      |
-|    | |    |      |
-|    | |    |      |
-| | |**Day 3: Wednesday 21 July** | |
+
+## Day 3: Wednesday 21 July
+
 | | |*13:00–15:30 Session 1 (possible for all) Chair: Guy*| |
 | 13:00-13:45| Long presentation | [LKB-FOS update](https://github.com/delph-in/docs/raw/main/summits/2021/lkb-fos-update-21.pdf) | John Carroll |
 | 13:45-14:00|  | **break** | |
@@ -66,10 +65,9 @@
 |2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
 | 2:45-2:50|  | **break** | |
 | 2:50-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
-|    | |    |      |
-|    | |    |      |
-|    | |    |      |
-| | |**Day 4: Thursday 22 July** | |
+
+## Day 4: Thursday 22 July
+
 | | |*13:00–15:00 Session 1 (possible for all) Chair: Not required*| |
 | 13:00-15:00| | **Main Social: Trivia game** (and hanging out afterwards) | |
 |    | |    |      |
@@ -83,10 +81,9 @@
 |2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
 | 2:45-3:00|  | **break** | |
 | 3:00-4:00| Discussion |  Implemented grammars for pursuing linguistic research questions (starting a project on Sahaptin)| Olga Zamaraeva, Sharon Hargus|
-|    | |    |      |
-|    | |    |      |
-|    | |    |      |
-| | |**Day 5: Friday 23 July** | |
+
+## Day 5: Friday 23 July
+
 | | |*13:00–16:00 Session 1 (possible for all; though end not so good for Asia) Chair: Michael*| |
 | 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
 | 14:00-14:15|  | **break** | |
