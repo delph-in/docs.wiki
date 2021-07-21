@@ -8,9 +8,8 @@
 
 **Zoom and gathertown links** are in the [private Participants discussion area](https://github.com/orgs/delph-in/teams/participants). Let Dan and Olga know if you cannot find them.
 
-|    | |    |      |
-|------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
-| | |**Day 1: Monday 19 July** | |
+## Day 1: Monday 19 July
+
 | | |*13:00–15:30 Session 1 (possible\* for all) Chair: Dan*| |
 |13:00-13:10 | |[Opening remarks](https://github.com/delph-in/docs/raw/main/summits/2021/2021OpeningRemarks.pdf) | Dan, Olga |
 |13:10-13:55 | |site updates: [NTU](https://github.com/delph-in/docs/raw/main/summits/2021/ntu-update-2021.pdf), [Brazil](https://github.com/delph-in/docs/raw/main/summits/2021/update-br-2021.pdf), [Cambridge](https://github.com/delph-in/docs/raw/main/summits/2021/cambridge.pdf), [UW](https://github.com/delph-in/docs/raw/main/summits/2021/UW-site-update.pdf), [Korea](https://github.com/delph-in/docs/raw/main/summits/2021/korea2021.pdf), [Trondheim](https://github.com/delph-in/docs/raw/main/summits/2021/Trondheim2021.pdf), [Stanford](https://github.com/delph-in/docs/raw/main/summits/2021/Stanford2021.pdf) |  Alexandre, Sanghoun, Francis, Guy, Lars, Dan, Emily |
@@ -28,7 +27,8 @@
 | (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required*| |
 | 2:00-3:00 | Tutorial | [fftb, chart mapping, generic entries](https://github.com/delph-in/docs/raw/main/summits/2021/2021_delphin_fftb-repp-chartmap-discussion-notes.pdf) | Requestor: Luis; Host: Dan |
 |    | |    |      |
-|    | |    |      |
+
+
 |    | |    |      |
 | | |**Day 2: Tuesday 20 July** | |
 | | |*13:00–15:30 Session 1 (possible for all) Chair: Francis*| |
