@@ -56,7 +56,7 @@
 | | |*13:00–15:30 Session 1 (possible for all) Chair: Guy*| |
 | 13:00-13:45| Long presentation | [LKB-FOS update](https://github.com/delph-in/docs/raw/main/summits/2021/lkb-fos-update-21.pdf) | John Carroll |
 | 13:45-14:00|  | **break** | |
-| 14:00-15:00| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules  | Requestor: Alexandre; Hosts: Emily/Liz (AGG), **TBD** (rest) |
+| 14:00-15:00| Tutorial | Large lexicons (obtaining them with AGG tools, maintaining them), reusing lexical resources, handling productive word formation rules ([notes](Virtual2021Lexicon))  | Requestor: Alexandre; Hosts: Emily/Liz (AGG), **TBD** (rest) |
 | 15:00-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Not required*| |
