@@ -10,6 +10,7 @@
 
 ## Day 1: Monday 19 July
 
+
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |*13:00–15:30 Session 1 (possible\* for all) Chair: Dan*| |
 |13:00-13:10 | |[Opening remarks](https://github.com/delph-in/docs/raw/main/summits/2021/2021OpeningRemarks.pdf) | Dan, Olga |
