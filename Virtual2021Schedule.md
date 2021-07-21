@@ -70,7 +70,7 @@
 |    | |    |      |
 |    | |    |      |
 | | |**Day 4: Thursday 22 July** | |
-| | |*13:00–15:00 Session 1 (possible for all) Chair: TBD*| |
+| | |*13:00–15:00 Session 1 (possible for all) Chair: Not required*| |
 | 13:00-15:00| | **Main Social: Trivia game** (and hanging out afterwards) | |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
