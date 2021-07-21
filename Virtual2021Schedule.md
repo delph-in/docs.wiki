@@ -79,7 +79,7 @@
 | | |*13:00–15:00 Session 1 (possible for all) Chair: Not required*| |
 | 13:00-15:00| | **Main Social: Trivia game** (and hanging out afterwards) | |
 |    | |    |      |
-| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: TBD*| |
+| | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Sanghoun*| |
 | 16:00-16:20| Short presentation| WQL/WSI web interface for querying profiles | Alexandre Rademaker |
 | 16:20-17:05| Long presentation | [RepGraph](https://repgraph.vercel.app/): A Tool for Visualising and Analysing Meaning Representation Graphs  | Jaron Cohen, Roy Cohen, Edan Toledo, Jan Buys|
 | 17:05-17:10|  | **break** | |
