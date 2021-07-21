@@ -39,7 +39,7 @@
 | 15:10-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Emily*| |
-|16:00-16:20 | Short presentation |Master's thesis report: AGG morphology| Liz Conrad |
+|16:00-16:20 | Short presentation |[Master's thesis report: AGG morphology](https://github.com/delph-in/docs/blob/main/summits/2021/Conrad_DELPH-IN_thesis_presentation.pdf)| Liz Conrad |
 |16:20-17:05 | Long presentation |[Lexical threading in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2021/Zamaraeva_DELPH_IN2021_lexthread.pdf) | Olga Zamaraeva |
 | 17:05-17:10| | **break** | |
 | 17:10-18:10 | Discussion | Linking plural features to semantic plurality [(slides)](https://github.com/delph-in/docs/raw/main/summits/2021/ann2021plurals.pdf) [(notes)](https://github.com/delph-in/docs/wiki/Virtual2021PluralSemantics) | Ann Copestake |
