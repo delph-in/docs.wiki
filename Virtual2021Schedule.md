@@ -62,7 +62,7 @@
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Not required*| |
 | 16:00-17:00| Discussion | [Parsing prospects for and with HPSG](https://github.com/delph-in/docs/blob/main/summits/2021/Zamaraeva_DELPH-IN2021-parsing.pdf) | Olga Zamaraeva |
 |    | |    |      |
-| (+1 day; Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: TBD*| |
+| (+1 day; Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Alexandre*| |
 |2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
 | 2:45-2:50|  | **break** | |
 | 2:50-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
