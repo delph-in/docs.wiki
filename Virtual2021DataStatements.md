@@ -166,6 +166,8 @@ Dan: Maybe it’s a religious question. Maybe a treebank is a collection of tree
 
 Emily: Well there is a fact of the matter re the artifact we are describing. So description should just be faithful to it. So, if some sentences are missing, should talk about that.
 
+Tuan Anh (in the chat): In our document, we mentioned the devices used to record the sessions (hand-held recorder, laptop+lav mic, etc.), the output format, raw output bit rate, and environment info (in the lab, at home, via Zoom, etc.). we also include comments from transcribers for things like noisy background or unstable video call connections.
+
 Dan: Emily was asking about interference in creation of the resource. Verbmobil: the transcription was not perfect, introducing errors which weren’t present in the original recorded speech. Especially with “there’s five people coming to the party” versus “there is five people coming to the party”, which is what the transcribers introduced, because they didn’t want any contracted forms. So that’s an example of a systematic error. Loss in translation.
 
 Emily: Can go either in capture quality or limitation.
