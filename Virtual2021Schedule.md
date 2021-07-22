@@ -43,15 +43,15 @@
 | 15:10-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Emily*| |
-|16:00-16:20 | Short presentation |[Master's thesis report: AGG morphology](https://github.com/delph-in/docs/blob/main/summits/2021/Conrad_DELPH-IN_thesis_presentation.pdf)| Liz Conrad |
-|16:20-17:05 | Long presentation |[Lexical threading in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2021/Zamaraeva_DELPH_IN2021_lexthread.pdf) | Olga Zamaraeva |
+|16:00-16:20 | Short presentation |[Master's thesis report: AGG morphology](https://github.com/delph-in/docs/raw/main/summits/2021/Conrad_DELPH-IN_thesis_presentation.pdf)| Liz Conrad |
+|16:20-17:05 | Long presentation |[Lexical threading in the Grammar Matrix](https://github.com/delph-in/docs/raw/main/summits/2021/Zamaraeva_DELPH_IN2021_lexthread.pdf) | Olga Zamaraeva |
 | 17:05-17:10| | **break** | |
 | 17:10-18:10 | Discussion | Linking plural features to semantic plurality [(slides)](https://github.com/delph-in/docs/raw/main/summits/2021/ann2021plurals.pdf) [(notes)](https://github.com/delph-in/docs/wiki/Virtual2021PluralSemantics) | Ann Copestake |
 |    | |    |      |
 |(+1 day; Wed 21st in Asia) | |*2:00–3:30 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Dan*| |
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
 | 2:45-2:50| | **break** | |
-| 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/blob/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
+| 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/raw/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
 
 ## Day 3: Wednesday 21 July
@@ -65,7 +65,7 @@
 | 15:00-15:30| |**Social in gathertown** |  |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Not required*| |
-| 16:00-17:00| Discussion | [Parsing prospects for and with HPSG](https://github.com/delph-in/docs/blob/main/summits/2021/Zamaraeva_DELPH-IN2021-parsing.pdf) ([notes](Virtual2021ParsingProspects))| Olga Zamaraeva |
+| 16:00-17:00| Discussion | [Parsing prospects for and with HPSG](https://github.com/delph-in/docs/raw/main/summits/2021/Zamaraeva_DELPH-IN2021-parsing.pdf) ([notes](Virtual2021ParsingProspects))| Olga Zamaraeva |
 |    | |    |      |
 | (+1 day; Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Alexandre*| |
 |2:00-2:45 | Long presentation | [Evaluating error detection in parsing second-language learner data using mal-rules](https://github.com/delph-in/docs/raw/main/summits/2021/ErrorsDPF2021.pdf)| Dan Flickinger |
@@ -77,13 +77,13 @@
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |*13:00–15:00 Session 1 (possible for all) Chair: Not required*| |
-| 13:00-15:00| | **Main Social:** [Trivia game](https://github.com/delph-in/docs/blob/main/summits/2021/2021_Trivia.pdf) (and hanging out afterwards) | |
+| 13:00-15:00| | **Main Social:** [Trivia game](https://github.com/delph-in/docs/raw/main/summits/2021/2021_Trivia.pdf) (and hanging out afterwards) | |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Sanghoun*| |
 | 16:00-16:20| Short presentation| WQL/WSI web interface for querying profiles | Alexandre Rademaker |
 | 16:20-17:05| Long presentation | [RepGraph](https://repgraph.vercel.app/): A Tool for Visualising and Analysing Meaning Representation Graphs  | Jaron Cohen, Roy Cohen, Edan Toledo, Jan Buys|
 | 17:05-17:10|  | **break** | |
-| 17:10-18:10| Tutorial | Functional Distributional Semantics | Requestor: Alexandre; Host: Guy |
+| 17:10-18:10| Tutorial | [Functional Distributional Semantics](https://github.com/delph-in/docs/raw/main/summits/2021/func-dist-sem-tutorial.pdf) | Requestor: Alexandre; Host: Guy |
 |    | |    |      |
 | (+1 day; Fri 23d in Asia)| |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Luis*| |
 |2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
