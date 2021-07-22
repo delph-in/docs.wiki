@@ -97,7 +97,7 @@
 | | |*13:00–16:00 Session 1 (possible for all; though end not so good for Asia) Chair: Michael*| |
 | 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
 | 14:00-14:15|  | **break** | |
-| 14:15-14:45| | Business meeting | Chair: **TBD** |
+| 14:15-14:45| | Business meeting | Chair: John |
 | 14:45-15:00| | Closing remarks | Dan and Olga |
 | 15:00-15:30| |**Social in gathertown** |  |
 
