@@ -70,7 +70,7 @@
 | (+1 day; Thu 22nd in Asia) | |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Alexandre*| |
 |2:00-2:45 | Long presentation |Evaluating error detection precision and recall in parsing second-language learner data using mal-rules | Dan Flickinger |
 | 2:45-2:50|  | **break** | |
-| 2:50-4:00| Discussion/SIG |  Data statements for treebanks| Emily Bender and Angie McMillan-Major|
+| 2:50-4:00| Discussion/SIG |  Data statements for treebanks ([notes](Virtual2021DataStatements))| Emily Bender and Angie McMillan-Major|
 
 ## Day 4: Thursday 22 July
 
