@@ -77,7 +77,7 @@
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |*13:00–15:00 Session 1 (possible for all) Chair: Not required*| |
-| 13:00-15:00| | **Main Social: Trivia game** (and hanging out afterwards) | |
+| 13:00-15:00| | **Main Social:** [Trivia game](https://github.com/delph-in/docs/blob/main/summits/2021/2021_Trivia.pdf) (and hanging out afterwards) | |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Sanghoun*| |
 | 16:00-16:20| Short presentation| WQL/WSI web interface for querying profiles | Alexandre Rademaker |
