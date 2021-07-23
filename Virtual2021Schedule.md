@@ -56,7 +56,7 @@
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
 | 2:45-2:50| | **break** | |
 | 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/raw/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
-|3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
+|3:10-3:30| Short presentation | [MRS-based generation using transformers](https://github.com/delph-in/docs/blob/57218f62230466780c89de0d44f555a4dd3bbf2c/summits/2021/Lee%20-%20MRS-based%20Generation%20Using%20Transformer_v2.pdf) | Gyu-min Lee|
 </details>
 
 ## Day 3: Wednesday 21 July
