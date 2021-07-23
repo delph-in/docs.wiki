@@ -9,6 +9,8 @@
 **Zoom and gathertown links** are in the [private Participants discussion area](https://github.com/orgs/delph-in/teams/participants). Let Dan and Olga know if you cannot find them.
 
 ## Day 1: Monday 19 July
+<details>
+  <summary>Click to expand table</summary>
 
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
@@ -29,7 +31,7 @@
 | (+1 day; Tue 20th in Asia) | |*2:00–3:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Not required*| |
 | 2:00-3:00 | Tutorial | [fftb, chart mapping, generic entries](https://github.com/delph-in/docs/raw/main/summits/2021/2021_delphin_fftb-repp-chartmap-discussion-notes.pdf) | Requestor: Luis; Host: Dan |
 
-
+</details>
 
 ## Day 2: Tuesday 20 July
 
