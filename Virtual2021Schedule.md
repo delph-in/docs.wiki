@@ -89,13 +89,13 @@
 | 13:00-15:00| | **Main Social:** [Trivia game](https://github.com/delph-in/docs/raw/main/summits/2021/2021_Trivia.pdf) (and hanging out afterwards) | |
 |    | |    |      |
 | | |*16:00–18:10 Session 2 (good for Europe/Africa and the Americas) Chair: Sanghoun*| |
-| 16:00-16:20| Short presentation| WQL/WSI web interface for querying profiles | Alexandre Rademaker |
+| 16:00-16:20| Short presentation| WQL/WSI web interface for querying profiles [note](https://github.com/delph-in/docs/raw/main/summits/2021/arademaker-wsi-wql.pdf) | Alexandre Rademaker |
 | 16:20-17:05| Long presentation | [RepGraph](https://repgraph.vercel.app/): A Tool for Visualising and Analysing Meaning Representation Graphs  | Jaron Cohen, Roy Cohen, Edan Toledo, Jan Buys|
 | 17:05-17:10|  | **break** | |
 | 17:10-18:10| Tutorial | [Functional Distributional Semantics](https://github.com/delph-in/docs/raw/main/summits/2021/func-dist-sem-tutorial.pdf) | Requestor: Alexandre; Host: Guy |
 |    | |    |      |
 | (+1 day; Fri 23d in Asia)| |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Luis*| |
-|2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations  | Alexandre Rademaker |
+|2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations [note](https://github.com/delph-in/docs/raw/main/summits/2021/arademaker-glosstag.pdf)  | Alexandre Rademaker |
 | 2:45-3:00|  | **break** | |
 | 3:00-4:00| Discussion |  Implemented grammars for pursuing linguistic research questions (starting a project on Sahaptin)| Olga Zamaraeva, Sharon Hargus|
 
