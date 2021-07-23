@@ -59,10 +59,10 @@
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
 </details>
 
+## Day 3: Wednesday 21 July
+
 <details>
   <summary>Click to expand table</summary>
-
-## Day 3: Wednesday 21 July
 
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
