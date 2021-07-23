@@ -41,7 +41,7 @@ This list provides an incomplete mapping from MoinMoin usernames to GitHub usern
 -   [AlexLascarides](/lascarid)
 -   [TuấnAnhLê](/letuananh)
 -   [TuanAnhLe](/letuananh)
--   Gyu-minLee
+-   [Gyu-minLee](/gyulukeyi)
 -   [NedLetcher](/ned2)
 -   MatthiasLindemann
 -   MontserratMarimon
@@ -75,5 +75,5 @@ This list provides an incomplete mapping from MoinMoin usernames to GitHub usern
 -   [OlgaZamaraeva](/olzama)
 -   ClaudeZhang
 -   YiZhang
--   ChowSiewYeng
+-   [ChowSiewYeng](/siewyeng)
 -   TestUser
