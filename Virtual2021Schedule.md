@@ -34,6 +34,8 @@
 </details>
 
 ## Day 2: Tuesday 20 July
+<details>
+  <summary>Click to expand table</summary>
 
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
@@ -55,6 +57,10 @@
 | 2:45-2:50| | **break** | |
 | 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/raw/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
 |3:10-3:30| Short presentation | MRS-based generation using transformers | Gyu-min Lee|
+</details>
+
+<details>
+  <summary>Click to expand table</summary>
 
 ## Day 3: Wednesday 21 July
 
@@ -73,6 +79,7 @@
 |2:00-2:45 | Long presentation | [Evaluating error detection in parsing second-language learner data using mal-rules](https://github.com/delph-in/docs/raw/main/summits/2021/ErrorsDPF2021.pdf)| Dan Flickinger |
 | 2:45-2:50|  | **break** | |
 | 2:50-4:00| Discussion/SIG |  Data statements for treebanks ([notes](Virtual2021DataStatements))| Emily Bender and Angie McMillan-Major|
+</details>
 
 ## Day 4: Thursday 22 July
 
