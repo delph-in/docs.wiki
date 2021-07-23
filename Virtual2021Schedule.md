@@ -56,7 +56,7 @@
 |2:00-2:45 | Long presentation |PorGram| Alexandre Rademaker and Leonel Figueiredo de Alencar  |
 | 2:45-2:50| | **break** | |
 | 2:50-3:10| Short presentation | [Adjective-headed sentences in Singlish](https://github.com/delph-in/docs/raw/main/summits/2021/Chow2021SinglishAdj.pdf) | Siew Yeng Chow|
-|3:10-3:30| Short presentation | [MRS-based generation using transformers](https://github.com/delph-in/docs/blob/57218f62230466780c89de0d44f555a4dd3bbf2c/summits/2021/Lee%20-%20MRS-based%20Generation%20Using%20Transformer_v2.pdf) | Gyu-min Lee|
+|3:10-3:30| Short presentation | [MRS-based generation using transformers](https://github.com/delph-in/docs/raw/main/summits/2021/Lee%20-%20MRS-based%20Generation%20Using%20Transformer_v2.pdf) | Gyu-min Lee|
 </details>
 
 ## Day 3: Wednesday 21 July
@@ -100,7 +100,7 @@
 | (+1 day; Fri 23d in Asia)| |*2:00–4:00 Session 3 (good for Asia and West Coast America; start OK for the Americas) Chair: Luis*| |
 |2:00-2:45 | Long presentation | Merging WordNet gloss DRMSs with sense annotations [note](https://github.com/delph-in/docs/raw/main/summits/2021/arademaker-glosstag.pdf)  | Alexandre Rademaker |
 | 2:45-3:00|  | **break** | |
-| 3:00-4:00| Discussion |  [Implemented grammars for pursuing linguistic research questions (starting a project on Sahaptin)](https://github.com/delph-in/docs/blob/main/summits/2021/ZamaraevaHargusDELPHIN2021Sahaptin.pdf) [notes](https://github.com/delph-in/docs/wiki/Virtual2021Sahaptin)| Olga Zamaraeva, Sharon Hargus|
+| 3:00-4:00| Discussion |  [Implemented grammars for pursuing linguistic research questions (starting a project on Sahaptin)](https://github.com/delph-in/docs/raw/main/summits/2021/ZamaraevaHargusDELPHIN2021Sahaptin.pdf) [notes](https://github.com/delph-in/docs/wiki/Virtual2021Sahaptin)| Olga Zamaraeva, Sharon Hargus|
 </details>
 
 ## Day 5: Friday 23 July
@@ -108,7 +108,7 @@
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |*13:00–16:00 Session 1 (possible for all; though end not so good for Asia) Chair: Michael*| |
-| 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL | Emily Bender and Guy Emerson |
+| 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL [Proposal](https://github.com/delph-in/docs/raw/main/summits/2021/defeasible-proposal.pdf) | Emily Bender and Guy Emerson |
 | 14:00-14:15|  | **break** | |
 | 14:15-14:45| | Business meeting | Chair: John |
 | 14:45-15:00| | Closing remarks | Dan and Olga |
