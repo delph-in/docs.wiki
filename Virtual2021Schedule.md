@@ -108,7 +108,7 @@
 |    | |    |      |
 |------------|---------------------|--------------------------------------------------------------------------------|-------------------------------------|
 | | |*13:00–16:00 Session 1 (possible for all; though end not so good for Asia) Chair: Michael*| |
-| 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL<br>[Proposal](https://github.com/delph-in/docs/raw/main/summits/2021/defeasible-proposal.pdf) | Emily Bender and Guy Emerson |
+| 13:00-14:00| Discussion/SIG| Defeasible identity constraints in TDL<br>[Problem statement](https://github.com/delph-in/docs/raw/main/summits/2021/Virtual2021DefeasibleIdentity.pdf) [Proposal](https://github.com/delph-in/docs/raw/main/summits/2021/defeasible-proposal.pdf) | Emily Bender and Guy Emerson |
 | 14:00-14:15|  | **break** | |
 | 14:15-14:45| | Business meeting | Chair: John |
 | 14:45-15:00| | Closing remarks | Dan and Olga |
