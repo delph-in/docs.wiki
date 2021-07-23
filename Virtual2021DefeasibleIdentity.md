@@ -30,11 +30,11 @@ x := [A /#1, B /#1, C +].
 y := [A -, B /#1, /#].
 ```
 
-YADU says _*top*_.
+YADU says _\*top\*_.
 
 Glenn: That seems like throwing away info, which is also hard to reason about.
 
-Guy: It would actually say _bool_ -- the most specific thing that is consistent (more general than those things that are given). Opposite to credulous. I'm suggesting doing one more flip, a series of mini-max operations.
+Guy: Or maybe I should say _bool_ -- the most specific thing that is consistent with (more general than) what we get from credulous default unification.  It's a kind of mini-max operation.  And credulous default unification is somewhat like that, but the other way round.  And I'm suggesting applying YADU backwards, so an even longer series of mini-max operations.
 
 Glenn: Do the grammar engineers think this would be workable?
 
@@ -56,7 +56,7 @@ Dan: We do lots of things in those tdl files... might be willing to do the exper
 
 Woodley: Does this exist in implementation, and when does it happen?
 
-Guy: [Scribed missed answer to 'when' as in when in processing]. Not implemented yet. Not a lisp programmer :)  Don't really know where to start in terms of implementing this.
+Guy: It happens at compile time. After type constraints are expanded, when instances are defined, YADU is applied to resolve the default constraints. Not implemented yet. Not a lisp programmer :)  Don't really know where to start in terms of implementing this.
 
 Glenn: Does John or someone else remember unfilling? Your reverse YADU step reminds me of that. Does anyone else remember the details? It's present in PET, I know.
 
@@ -118,7 +118,7 @@ Guy: It means you could have e.g. a different MRS at the end.
 
 MWG: This is all convenience to the grammar writer and not increasing the power of the grammar. Seems like we're getting caught up on edge cases. What if we were able to detect edge cases and warn the grammar engineer about things that aren't supported. The difficult things are also difficult for the grammar engineer to reason about and that defeats the purpose.
 
-Guy: I guess you could compile the grammar and then check back through the feature structure to the root and then see whether those have further subtypes and then say these are things that might potentially go wrong.
+Guy: I guess you could compile the grammar and then check back through the feature structure to where the default identity constraint was introduced and then see whether any of the types along the way have further subtypes -- and then say these are things that might potentially go wrong.
 
 EMB: I think the edge cases are ones where the grammarian hasn't provided enough info to get what they want. So hard to check for at the level of sorry we won't compile that grammar, but maybe helpful as Guy says to flag where there might be more to think about.
 
