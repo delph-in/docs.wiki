@@ -1,6 +1,6 @@
 ## Installation
 
-See [here](http://moin.delph-in.net/LkbLui#Obtaining_and_Running_LUI)
+See [here](Obtaining_and_Running_LUI)
 for how to get the LUI binaries.
 
 ## Debugging Features in LUI mode
