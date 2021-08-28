@@ -1,4 +1,3 @@
-# Overview
 
 ACE (the Answer Constraint Engine) is a processor for DELPH-IN grammars,
 supporting both parsing and generation. ACE was written by and is
