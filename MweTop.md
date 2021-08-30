@@ -5,6 +5,8 @@ DELPH-IN research on Multiword Expressions (MWE).
 -   Discussion at Saarland Summit:
     [SaarlandMweDiscussion](SaarlandMweDiscussion)
 
+- [[VirtualMwe]]
+
 ## References
 
 -   Ann Copestake, Fabre Lambeau, Aline Villavicencio, Francis Bond,
