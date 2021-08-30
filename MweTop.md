@@ -7,6 +7,8 @@ DELPH-IN research on Multiword Expressions (MWE).
 
 - [[VirtualMwe]]
 
+- [[SingaporeRepresentingMwes]]
+
 ## References
 
 -   Ann Copestake, Fabre Lambeau, Aline Villavicencio, Francis Bond,
