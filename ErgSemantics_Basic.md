@@ -14,9 +14,8 @@ specialized constructions). Role values are variables. Predicates can be
 optionally parameterized by a constant argument, and these parameters
 are at times noted as a CARG pseudo-role.
 
-There are three types of variables in MRS, *eventualities* (of type
-*e*<sub>''i''</sub>), instances (of type *x*<sub>''j''</sub>) and labels
-or handles (of type *h*<sub>''k''</sub>).
+There are three types of variables in MRS, *eventualities* (of type e<sub>i</sub>), instances (of type x<sub>j</sub>) and labels
+or handles (of type h<sub>k</sub>).
 
 # Intrinsic Arguments
 
