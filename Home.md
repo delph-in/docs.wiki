@@ -21,8 +21,7 @@ researchers from the following institutions, among others:
 -   [DFKI Saarbrücken GmbH](http://www.dfki.de/) (Germany), [Language
     Technology Lab (co-founder)](http://www.dfki.de/lt/)
 -   [Kyung Hee University](http://www.kyunghee.ac.kr/) (Korea),
-    [http://web.khu.ac.kr/\~english School of
-    English](http://web.khu.ac.kr/~english%20School%20of%20English)
+    [School of English](http://khenglish.khu.ac.kr/)
 -   [Melbourne University](http://www.unimelb.edu.au/) (Australia),
     [Language Technology Group](http://www.cs.mu.oz.au/research/lt/)
 -   [NTT Communication Science
