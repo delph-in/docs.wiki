@@ -1,4 +1,3 @@
-# ACE Command-line Options
 
 Below are the most common command-line usages of [ACE](AceTop), followed
 by a complete reference for all the command-line options.
