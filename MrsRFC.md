@@ -1,17 +1,5 @@
 # Request For Comments: MRS
 
-Contents
-
-1.  [Request For Comments: MRS](#Request_For_Comments:_MRS)
-    1.  [Overview](#overview)
-    2.  [Formal Properties](#formal-properties)
-    3.  [General Remarks](#general-remarks)
-    4.  [Serialization Formats](#serialization-formats)
-        1.  [Simple](#simple)
-        2.  [XML](#XML)
-        3.  [JSON](#JSON)
-        4.  [Indexed](#Indexed)
-
 ## Overview
 
 Minimal Recursion Semantics (MRS; see Copestake et al., 2005) is a
@@ -46,29 +34,25 @@ road rises from there."
 
 ## Formal Properties
 
-As defined by [Copestake et al.
-2005](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf), MRS objects are
-partly composed of Elementary Predications (EPs), which are defined as
-the following 4-tuple:
+As defined by [Copestake et al. 2005](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf), MRS objects are partly composed of Elementary Predications (EPs), which are defined as the following 4-tuple:
 
-EP : &lt; h, p, a, s &gt;
+```
+EP : < h, p, a, s >
+```
 
 Where:
-
 -   h is the handle, or label, of the EP
-
 -   p is the relation, or ["predicate"](PredicateRfc)
-
 -   a is a list of 0 or more variable arguments of the relation
-
 -   s is a list of 0 or more scopal arguments of the relation
 
-A MRS structure is the following triple:
+An MRS structure is the following triple:
 
-MRS : &lt; gt, r, c &gt;
+```
+MRS : < gt, r, c >
+```
 
 Where:
-
 -   gt is the top handle (the label of the highest EP)
 -   r is a bag of EPs
 -   c is a bag of handle constraints
@@ -77,16 +61,19 @@ Modern usage of MRS, however, introduces several other elements that
 were not discussed in Copestake et al. 2005, leading to these expanded
 definitions:
 
-EP : &lt; h, p, a, s, c &gt;
+```
+EP : < h, p, a, s, c >
+```
 
 Where:
 
 -   c is a constant value (e.g. a string, for numbers, names, etc.)
 
-MRS : &lt; gt, ind, r, c, i &gt;
+```
+MRS : < gt, ind, r, c, i >
+```
 
 Where:
-
 -   ind is an index (i.e. the top individual as opposed to the top
     handle)
 -   i is a bag of individual constraints (i.e. ICONS)
