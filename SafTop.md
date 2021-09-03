@@ -33,7 +33,7 @@ Properties of each **annot**:
         typed, and the format is compatible with the TEI/ISO standard
         (FSR)
 
-    -   complex **rmrs** elements: following the [RmrsDtd](RmrsDtd)
+    -   complex **rmrs** elements: following the [RmrsDtd](https://github.com/delph-in/docs/tree/main/schemas)
 
 # SAMPLE token EDGE
 
