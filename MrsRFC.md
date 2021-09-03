@@ -50,12 +50,13 @@ An MRS structure is the following triple:
 
 ```
 MRS : < gt, r, c >
-```
+```
 
 Where:
 -   gt is the top handle (the label of the highest EP)
 -   r is a bag of EPs
 -   c is a bag of handle constraints
+
 
 Modern usage of MRS, however, introduces several other elements that
 were not discussed in Copestake et al. 2005, leading to these expanded
