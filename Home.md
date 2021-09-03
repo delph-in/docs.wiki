@@ -57,6 +57,9 @@ researchers from the following institutions, among others:
     Research Group](http://www.sussex.ac.uk/dsrg/)
 -   [University of Washington](http://www.washington.edu/) (US),
     [Computational Linguistics Laboratory](http://www.washington.edu/)
+-   [Western Norway University of Applied Sciences](https://www.hvl.no/en) (Norway), [Department of Language, Literature, Mathematics and Interpreting](https://www.hvl.no/en/about/management/faculty-of-education-arts-and-sports/department-of-language-literature-mathematics-and-interpreting/)
+
+
 
 The DELPH-IN collaboration is open to additional partners who share our
 ambitious goals and commitments and who can dedicate the necessary
