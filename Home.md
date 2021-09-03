@@ -27,9 +27,7 @@ researchers from the following institutions, among others:
     [Language Technology Group](http://www.cs.mu.oz.au/research/lt/)
 -   [NTT Communication Science
     Laboratories](http://www.kecl.ntt.co.jp/) (Japan),
-    [http://www.kecl.ntt.co.jp/icl/lirg/index.html Linguistic
-    Intelligence Research
-    Group](http://www.kecl.ntt.co.jp/icl/lirg/index.html%20Linguistic%20Intelligence%20Research%20Group)
+    [Interaction Research Group](http://www.kecl.ntt.co.jp/icl/icl/interaction_research.html)
 -   [Nanyang Technological University](http://www.ntu.edu.sg/)
     (Singapore), [Division of Linguistics and Multilingual
     Studies](http://www.ntu.edu.sg/HSS/Linguistics/)
