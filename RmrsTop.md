@@ -32,9 +32,10 @@ link RMRS to other annotations, including RMRS from different sources.
 
 -   [DMRS](RmrsDmrs): Dependencies which may be interconverted with MRS.
 
-And some [Frequently Asked Questions](RmrsFaq).
+-  [Frequently Asked Questions](RmrsFaq)
+-  A compilation of [discussions](RmrsDiscussions).
+- and [[SofiaMrsRfc]] [[MrsRFC]]
 
-And a compilation of [discussions](RmrsDiscussions).
 
 For computing equivalence (i.e. isomorphism) of two MRSs (note, not
 accounting for RMRS), please see [MrsIsomorphism](MrsIsomorphism).
