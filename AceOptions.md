@@ -2,13 +2,24 @@
 Below are the most common command-line usages of [ACE](AceTop), followed
 by a complete reference for all the command-line options.
 
-Parsing (input is one sentence per line): *ace -g grammar.dat
-\[input-file\] \[-1 \| -n count\]*
+Parsing (input is one sentence per line): 
 
-Generating (input is one MRS per line): *ace -g grammar.dat -e
-\[input-file\] \[-1 \| -n count\]*
+```
+ace -g grammar.dat [input-file] [-1 | -n count]
+```
 
-Compiling a grammar: *ace -G grammar.dat -g path-to-config.tdl*
+Generating (input is one MRS per line): 
+
+```
+ace -g grammar.dat -e [input-file] [-1 | -n count]
+```
+
+Compiling a grammar: 
+
+```
+ace -G grammar.dat -g path-to-config.tdl
+```
+
 
 Complete Reference:
 
