@@ -1,1 +1,0 @@
-<http://richard.bergmair.eu/>
