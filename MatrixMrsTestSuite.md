@@ -9,35 +9,21 @@ The original set of 107 sentences are in
 the following languages (included in the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
--   [English](MatrixMrsTestSuiteEn)
-
--   [Japanese](MatrixMrsTestSuiteJa)
-
--   [Norwegian](MatrixMrsTestSuiteNo)
-
--   [Greek](MatrixMrsTestSuiteGr)
-
--   [French](MatrixMrsTestSuiteFr)
-
--   [Spanish](/MatrixMrsTestSuiteEs)
-
--   [German](MatrixMrsTestSuiteDe)
-
--   [Swedish](MatrixMrsTestSuiteSv)
-
--   [Mandarin](MatrixMrsTestSuiteZhTw) (Taiwan; Traditional characters)
-
--   [Mandarin](MatrixMrsTestSuiteMandarin) (Simplified characters)
-
--   [Cantonese](MatrixMrsTestSuiteCantonese)
-
--   [Russian](MatrixMrsTestSuiteRu)
-
--   [Bulgarian](MatrixMrsTestSuiteBg)
-
--   [Portuguese](MatrixMrsTestSuitePt)
-
--   [Indonesian](MatrixMrsTestSuiteIndonesian)
+- [English](MatrixMrsTestSuiteEn)
+- [Japanese](MatrixMrsTestSuiteJa)
+- [Norwegian](MatrixMrsTestSuiteNo)
+- [Greek](MatrixMrsTestSuiteGr)
+- [French](MatrixMrsTestSuiteFr)
+- [Spanish](/MatrixMrsTestSuiteEs)
+- [German](MatrixMrsTestSuiteDe)
+- [Swedish](MatrixMrsTestSuiteSv)
+- [Mandarin](MatrixMrsTestSuiteZhTw) (Taiwan; Traditional characters)
+- [Mandarin](MatrixMrsTestSuiteMandarin) (Simplified characters)
+- [Cantonese](MatrixMrsTestSuiteCantonese)
+- [Russian](MatrixMrsTestSuiteRu)
+- [Bulgarian](MatrixMrsTestSuiteBg)
+- [Portuguese](MatrixMrsTestSuitePt)
+- [Indonesian](MatrixMrsTestSuiteIndonesian)
 
 See also [MatrixMrsTestSuiteTatoeba](MatrixMrsTestSuiteTatoeba).
 
