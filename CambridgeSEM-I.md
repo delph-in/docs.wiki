@@ -1,6 +1,6 @@
-= Semi-Useful Models; or, Do We Even Care About Fixed Arity Anymore? =
+# Semi-Useful Models; or, Do We Even Care About Fixed Arity Anymore?
 
-Discussion at the [[CambridgeTop|Cambridge Summit]] led by Michael Goodman; scribed by Kristen Howell (2019).
+Discussion at the [[CambridgeTop]] led by Michael Goodman; scribed by Kristen Howell (2019).
 
 Participants: Michael Goodman (MG), Emily Bender (EB), Dan Flickinger (DF), Woodley Packard (WP), David Inman (DI), Francis Bond (FB), Guy Emmerson (GE), Anne Copestake (AC)
 
@@ -8,7 +8,7 @@ MG: For some tasks, MRSs must conform to the semantic model to be useful. The mo
 
 MG: Automatic generation of the SEM-I is not bug-free
 
-MG: The wiki includes a list of open issues: http://moin.delph-in.net/SemiRfc
+MG: The wiki includes a list of open issues: [[SemiRfc]]
 
 EB: (Re the issue: "Use SEM-I to encode order of roles") Why does order matter? Notionally it doesn't.
 
@@ -107,7 +107,7 @@ DF: Constructive take away: we should change the way we check for quantifiers
 
 BC: Caveat, utool is also used for additional well formedness, so we might need to change that too
 
-''A few extra notes from Emily, after the fact:''
+## A few extra notes from Emily, after the fact:
 
 I think we came around to the notion that the well-formedness check (Ann noted, this is a short lisp function, intended to be grammar-specific) could be slightly more sophisticated. Rather than checking that every x is the ARG0 of some quantifier, it could instead e.g. check that every x that is the ARG0 of anything should (also) be the ARG0 of some quantifier. The idea here is that if there are no predicates that belong in the restrictor of the quantifier, we can assume existential quantification for unbound xes without loss of information. This would obviate the need for the use of i as underspecified x to avoid scope check.
 
