@@ -247,7 +247,7 @@ is probably only partial, and additional links are welcome.
         specific questions (i.e. clauses) in the MRS, follow up to
         [OsloQuestionRepresentation](OsloQuestionRepresentation)
 
-    -   CambridgeSEM-I: Do We Even Care About Fixed Arity Anymore?
+    -   [[CambridgeSEM-I]]: Do We Even Care About Fixed Arity Anymore?
 
     -   [CambridgeNominalization](CambridgeNominalization): Semantics of
         nominalization
