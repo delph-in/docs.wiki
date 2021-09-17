@@ -1,4 +1,3 @@
-## Paper Cuts
 
 In the Ubuntu Linux-based operating system a paper cut bug is defined as
 "a trivially fixable usability bug that the average user would encounter
