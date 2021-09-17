@@ -23,7 +23,7 @@ researchers from the following institutions, among others:
 -   [Getulio Vargas Foundation](https://portal.fgv.br) (Brazil), [Applied
     Mathematics Department](https://emap.fgv.br)
 -   [IBM Research](https://www.research.ibm.com/) (Brazil), [Brazil
-     Research Lab I](https://www.ibm.com/blogs/research/category/ibmres-bra/)
+     Research Lab](https://www.ibm.com/blogs/research/category/ibmres-bra/)
 -   [Kyung Hee University](http://www.kyunghee.ac.kr/) (Korea),
     [School of English](http://khenglish.khu.ac.kr/)
 -   [Melbourne University](http://www.unimelb.edu.au/) (Australia),
