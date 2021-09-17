@@ -20,6 +20,10 @@ researchers from the following institutions, among others:
     of Computer Science and Technology](http://www.cst.cam.ac.uk/)
 -   [DFKI Saarbrücken GmbH](http://www.dfki.de/) (Germany), [Language
     Technology Lab (co-founder)](http://www.dfki.de/lt/)
+-   [Getulio Vargas Foundation](https://portal.fgv.br) (Brazil), [Applied
+    Mathematics Department](https://emap.fgv.br)
+-   [IBM Research](https://www.research.ibm.com/) (Brazil), [Brazil
+     Research Lab I](https://www.ibm.com/blogs/research/category/ibmres-bra/)
 -   [Kyung Hee University](http://www.kyunghee.ac.kr/) (Korea),
     [School of English](http://khenglish.khu.ac.kr/)
 -   [Melbourne University](http://www.unimelb.edu.au/) (Australia),
