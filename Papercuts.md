@@ -31,7 +31,7 @@ experience of using our wonderful software slightly more pleasant.
         -   (rsa) will load some grammars
         -   a little snippet for loading a grammar (and setting home,
             skeletons and languages)
-            -   [[JacyInstallation#Calling_Jacy_from_Emacs]]
+            -   [[JacyInstallation#calling-jacy-from-emacs]]
         -   Trollet avoids this
     -   Num Lock On interferes with the LKB/tsdb++ GUI
     -   Asian fonts in LKB top window with DELPH-IN build
