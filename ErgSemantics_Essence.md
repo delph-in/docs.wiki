@@ -232,7 +232,7 @@ page when it is available.</span>
 
 The second primary way in which English syntax places constraints on
 scope involves what we call scopal operators (see
-[ErgSemantics/Basics](/ErgSemantics/Basics#Convenience)). Here, we
+[ErgSemantics Basics](ErgSemantics_Basics#Convenience)). Here, we
 illustrate this with *say*, *probably*, and *not*, all analyzed in ERS
 as predications that take scopal (i.e. handle-valued) arguments. Their
 scope relative to each other (and to the main predication with which
