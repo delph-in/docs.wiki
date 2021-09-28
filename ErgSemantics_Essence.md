@@ -15,7 +15,7 @@ parsing and generation, because it abstracts from semantically
 irrelevant surface variation, is rich and detailed, yet avoids semantic
 distinctions that are not constrained by the grammar of English. For a
 semi-formal summary of the ERS meaning representation language, please
-see [ErgSemantics/Basics](ErgSemantics_Basics).
+see [ErgSemantics Basics](ErgSemantics_Basics).
 
 In the following sections, we walk through several core aspects (or
 ‘layers’) of ERS meaning representation, provide motivating examples and
