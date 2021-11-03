@@ -11,7 +11,7 @@ An on-line demo of the ERG is available [here](http://erg.delph-in.net).
 
 <!-- -->
 
-    $ svn checkout http://svn.delph-in.net/erg/tags/2018
+    $ svn checkout http://svn.delph-in.net/erg/tags/2020
 
 -   The latest ERG grammar files can be obtained via SVN:
 
