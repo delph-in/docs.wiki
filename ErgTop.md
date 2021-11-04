@@ -5,19 +5,18 @@ general-purpose computational grammar that, in combination with
 specialized processing tools, can map running English text to highly
 normalized logical-form representations of meaning.
 
-An on-line demo of the ERG is available [here](http://erg.delph-in.net).
+An on-line demos of the ERG is available:
+
+ - http://erg.delph-in.net
+ - http://delph-in.github.io/delphin-viz/demo/
 
 -   The most recent stable version of the ERG can be obtained via SVN:
 
-<!-- -->
-
-    $ svn checkout http://svn.delph-in.net/erg/tags/2020
+         $ svn checkout http://svn.delph-in.net/erg/tags/2020
 
 -   The latest ERG grammar files can be obtained via SVN:
 
-<!-- -->
-
-    $ svn checkout http://svn.delph-in.net/erg/trunk
+         $ svn checkout http://svn.delph-in.net/erg/trunk
 
 Following are pointers to existing documentation on how to use the ERG,
 make sense of the syntactic and semantic analyses it provides, and
