@@ -10,7 +10,7 @@ On-line demos of the ERG are available:
  - http://erg.delph-in.net
  - http://delph-in.github.io/delphin-viz/demo/
 
-You can get started quickly with a local compiled copy of the ERG and the ACE parser via [these instructions](https://github.com/delph-in/docs/wiki/QuickStart).  For more detailed investigation and experimentation with the grammar, you can obtain a local copy of the grammar source via SVN:
+You can get started quickly with a local compiled copy of the ERG and the ACE parser via [these instructions](QuickStart).  For more detailed investigation and experimentation with the grammar, you can obtain a local copy of the grammar source via SVN:
 
 -   The most recent stable version of the ERG:
 
@@ -20,7 +20,7 @@ You can get started quickly with a local compiled copy of the ERG and the ACE pa
 
          $ svn checkout http://svn.delph-in.net/erg/trunk
 
-You can also obtain a more complete grammar and processing development environment to help with customization and application development using one or more parsers and generators, via the [ERG Processing](https://github.com/delph-in/docs/wiki/ErgProcessing) page.
+You can also obtain a more complete grammar and processing development environment to help with customization and application development using one or more parsers and generators, via the [ERG Processing](ErgProcessing) page.
 
 Following are pointers to existing documentation on how to use the ERG,
 make sense of the syntactic and semantic analyses it provides, and
