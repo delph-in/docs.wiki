@@ -1,11 +1,11 @@
 # ERG User Documentation
 
-The [English Resource Grammar](http://www.delph-in.net/erg) (ERG) is a
+The English Resource Grammar (ERG) is a
 general-purpose computational grammar that, in combination with
 specialized processing tools, can map running English text to highly
-normalized logical-form representations of meaning.
+normalized logical-form representations of meaning.  A broad-coverage, linguistically precise [HPSG](https://en.wikipedia.org/wiki/Head-driven_phrase_structure_grammar)-based grammar of English, the ERG is semantically grounded in [Minimal Recursion Semantics](https://en.wikipedia.org/wiki/Minimal_recursion_semantics) (MRS), which is a form of flat semantic representation capable of supporting underspecification.  The ERG is developed as part of the international [Deep Linguistic Processing with HPSG Initiative](https://github.com/delph-in/docs/wiki) (DELPH-IN) and can be processed by a number of parsing and realization systems, including the [LKB](https://github.com/delph-in/docs/wiki/LkbTop) grammar engineering environment, as well as the more efficient [PET](https://github.com/delph-in/docs/wiki/PetTop) and [ACE](http://sweaglesw.org/linguistics/ace/) run-time parsers, for applications.
 
-An on-line demos of the ERG is available:
+On-line demos of the ERG are available:
 
  - http://erg.delph-in.net
  - http://delph-in.github.io/delphin-viz/demo/
