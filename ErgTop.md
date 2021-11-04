@@ -74,6 +74,8 @@ Bond, F., Oepen, S., Nichols, E., Flickinger, D., Velldal, E., &
 Haugereid, P. (2011). Deep open-sourc emachine translation. Machine
 Translation , 25 , 87-105. doi: 10.1007/s10590-011-9099-4
 
+Copestake, A. and Flickinger, D. (2000). An open-source grammar development environment and broad-coverage English grammar using HPSG.  Proceedings of the Second conference on Language Resources and Evaluation (LREC-2000), Athens.
+
 Copestake, A., Flickinger, D., Pollard, C., & Sag, I. A. (2005). Minimal
 Recursion Semantics. An introduction. Research on Language and
 Computation, 3(4), 281-332.
