@@ -25,23 +25,20 @@ information.
 
 # Details
 
--   [Matrix web site](http://www.delph-in.net/matrix), includes
+-   [Matrix web site](https://matrix.ling.washington.edu), includes
     publications and a list of languages
 
 -   [MatrixGettingStarted](MatrixGettingStarted): Some pointers to where
     to get started when using the Grammar Matrix for the first time
 
 -   [Customization
-    page](http://www.delph-in.net/matrix/customize/matrix.cgi), to
+    page](https://matrix.ling.washington.edu/customize/matrix.cgi), to
     customize and download a current copy of the Matrix
-
--   <http://www.delph-in.net/matrix/#where>, for instructions on
-    obtaining the customization system source code
 
 -   [Matrix mailing
     list](http://lists.delph-in.net/mailman/listinfo/matrix/)
 
--   [trac site](http://lemur.ling.washington.edu/trac/matrix): Submit
+-   [Matrix repository](https://github.com/delph-in/matrix): Submit
     bug reports here!
 
 -   [Matrix-based multilingual grammar engineering
@@ -62,8 +59,6 @@ information.
 -   [VersionControlForGrammarDevelopment](VersionControlForGrammarDevelopment)
     is a wiki page detailing how to use version control systems (e.g.
     SVN, Mercurial) with a grammar.
-
-<!-- -->
 
 -   We have some examples in the short and sweet [MRS Test
     Suite](MatrixMrsTestSuite)s, which now exist for multiple languages.
