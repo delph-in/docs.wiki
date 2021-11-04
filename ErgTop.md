@@ -10,19 +10,21 @@ On-line demos of the ERG are available:
  - http://erg.delph-in.net
  - http://delph-in.github.io/delphin-viz/demo/
 
--   The most recent stable version of the ERG can be obtained via SVN:
+You can get started quickly with a local compiled copy of the ERG and the ACE parser via [these instructions](https://github.com/delph-in/docs/wiki/QuickStart).  For more detailed investigation and experimentation with the grammar, you can obtain a local copy of the grammar source via SVN:
+
+-   The most recent stable version of the ERG:
 
          $ svn checkout http://svn.delph-in.net/erg/tags/2020
 
--   The latest ERG grammar files can be obtained via SVN:
+-   The latest version of the ERG grammar files:
 
          $ svn checkout http://svn.delph-in.net/erg/trunk
+
+You can also obtain a more complete grammar and processing development environment to help with customization and application development using one or more parsers and generators, via the [ERG Processing](https://github.com/delph-in/docs/wiki/ErgProcessing) page.
 
 Following are pointers to existing documentation on how to use the ERG,
 make sense of the syntactic and semantic analyses it provides, and
 interface to it for parsing or generation:
-
--   [Getting Started with Using the ERG](ErgProcessing)
 
 -   [The Semantics Produced by the ERG](ErgSemantics)
 
