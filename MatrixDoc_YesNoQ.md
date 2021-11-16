@@ -17,7 +17,7 @@ The standard reference for the Matrix Yes/No Questions Library and its
 implementations is [Bender & Flickinger,
 2005](http://faculty.washington.edu/ebender/papers/modules05.pdf). The
 full reference and .bib entry can be found
-[here](/MatrixDoc/YesNoQ#References).
+[here](https://github.com/delph-in/docs/wiki/MatrixDoc_YesNoQ#references).
 
 # Options
 
