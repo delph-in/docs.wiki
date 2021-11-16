@@ -8,8 +8,8 @@ compilers, runtime environments or code libraries. The source code is in
 the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[67.4
-MB\]. A Windows binary should be available in late 2020.
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[67.8
+MB\]. A Windows binary may be available at some point in the future.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
 *McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI
@@ -21,11 +21,13 @@ Contents
 1.  [The Fully Open Source version of the
     LKB](#The_Fully_Open_Source_version_of_the_LKB)
     1.  [Installation](#Installation)
-    2.  [Features and Enhancements](#Features_and_Enhancements)
+    2.  [Features and Enhancements](#features-and-enhancements)
     3.  [Practical Hints and Tips](#Practical_Hints_and_Tips)
-        1.  [Fonts](#Fonts)
-        2.  [Text Size](#Text_Size)
-        3.  [Problems](#Problems)
+        1.  [Text Entry](#Text_Entry)
+        2.  [Fonts](#Fonts)
+        3.  [Interface Size](#Interface_Size)
+        4.  [Copying Text](#Copying_Text)
+    3.  [Problems](#Problems)
 
 ## Installation
 
@@ -62,7 +64,7 @@ process inside *emacs*.
 
 On Linux, LKB-FOS requires the Unix application *xclip*, which is not
 installed by default in all Linux distributions. In Ubuntu, to download
-and install it you can run the command sudo apt-get install xclip. The
+and install it you can run the command `sudo apt-get install xclip`. The
 LKB-FOS binary for Linux is lkb.linux\_x86\_64.
 
 To run LKB-FOS inside *emacs*, put the following block of lines in the
@@ -92,7 +94,7 @@ Improved features include:
     over-running the chart edge limit. A couple of minor
     packing/unpacking issues have been resolved and packing is now
     turned on by default. To revert to the previous behaviour, execute
-    (setq \*chart-packing-p\* nil)
+    `(setq *chart-packing-p* nil)`
 -   Multilingual support: SBCL has excellent support for Unicode and
     McCLIM works well for Unicode output, so LKB-FOS can work with
     grammars using any language script.
@@ -122,23 +124,25 @@ Experienced LKB users might notice further refinements:
 
 -   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
 
--   Adds a handy command 'Evaluate lisp expression...' to the Lkb Top
+-   Adds a handy command 'Evaluate Lisp expression...' to the Lkb Top
     Advanced menu.
 
 LKB-FOS supports the Linguistic User Interface (LUI): see the
 [LkbLui](LkbLui) pages for information on installing and using the LUI.
-Execute the Lisp expressions (lui-initialize) and (lui-shutdown) to
+Execute the Lisp expressions `(lui-initialize)` and `(lui-shutdown)` to
 enable and disable it, respectively; alternatively set the environment
 variable LUI. The LUI executable is expected to be on the user's PATH.
 
 On Linux, LKB-FOS includes [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb). To open the 'podium' window,
-execute the Lisp expression (tsdb:tsdb :podium).
+execute the Lisp expression `(tsdb:tsdb :podium)`.
 
 Refer to the README file for a detailed, up-to-date list of bug fixes
 and new features.
 
 ## Practical Hints and Tips
+
+### Text Entry
 
 Text fields in dialogs do not respond to mouse or trackpad gestures
 (clicking / dragging), but expect keyboard commands using the arrow
@@ -211,7 +215,7 @@ You can then start up the LKB and it will use these fonts. Note that if
 you want to input or output non-ASCII characters, you should make sure
 you are using a Unicode *locale* such as en\_US.UTF-8.
 
-### Text Size
+### Interface Size
 
 If you are using the LKB on a high-DPI display, you might want to
 increase the size of text in menus and in dialog buttons and labels. You
@@ -219,12 +223,21 @@ can do this by putting the following in your \~/.lkbrc file:
 
     (setq clim:*default-text-style* (clim:make-text-style :sans-serif :roman 18))
 
-### Problems
+### Copying Text
+
+To copy from a 'text-like' window such as Lkb Top or Scoped MRS, shift-drag
+across the text (or alternatively shift-left-click at one end of the text and
+shift-right-click at the other end). On macOS, you will then need to type
+Command-C – or select Copy from the XQuartz Edit menu – to get the text into
+the system clipboard. On Linux, all you need to do to paste the highlighted
+text is to click the middle mouse button.
+
+## Problems
 
 In macOS 10.12 and upwards, the 'App Translocation' security feature
 prevents LKB.app from working properly the first time it is launched. To
 fix this, drag LKB.app to the Desktop and then back again. You may also
-need to authorise it in the General tab of Security and Privacy in
+need to authorise it in the General tab of Security & Privacy in
 System Preferences. These two steps should be enough to allow it to run.
 
 Unanticipated errors may cause the LKB graphical interface to become
@@ -232,7 +245,7 @@ unresponsive. This is because the underlying Lisp system is expecting
 the user to enter the debugger for that thread. If you are running the
 LKB inside *emacs*, a debugger buffer should open automatically.
 Otherwise, to enter the debugger manually, execute
-(sb-thread::release-foreground) at the Lisp prompt. You can then type
+`(sb-thread:release-foreground)` at the Lisp prompt. You can then type
 backtrace to inspect the context of the error, and Ctrl-D to kill the
 thread. The interface should then start responding again.
 
