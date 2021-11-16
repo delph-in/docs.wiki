@@ -16,18 +16,16 @@ LKB-FOS has been developed using the tools and libraries *SBCL*,
 respectively). See the following sections for installation and usage
 instructions.
 
-Contents
+## Contents
 
-1.  [The Fully Open Source version of the
-    LKB](#The_Fully_Open_Source_version_of_the_LKB)
-    1.  [Installation](#Installation)
-    2.  [Features and Enhancements](#features-and-enhancements)
-    3.  [Practical Hints and Tips](#Practical_Hints_and_Tips)
-        1.  [Text Entry](#Text_Entry)
-        2.  [Fonts](#Fonts)
-        3.  [Interface Size](#Interface_Size)
-        4.  [Copying Text](#Copying_Text)
-    3.  [Problems](#Problems)
+1.  [Installation](#Installation)
+2.  [Features and Enhancements](#Features-and-Enhancements)
+3.  [Practical Hints and Tips](#Practical-Hints-and-Tips)
+    1.  [Text Entry](#Text-Entry)
+    2.  [Fonts](#Fonts)
+    3.  [Interface Size](#Interface-Size)
+    4.  [Copying Text](#Copying-Text)
+3.  [Problems](#Problems)
 
 ## Installation
 
@@ -43,7 +41,7 @@ you should set this variable in your \~/.bash\_profile file, not in
 \~/.bashrc. If you use the precompiled binary version of LKB-FOS, you do
 not need to install SBCL, McCLIM or SLIME.
 
-In order to use [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+In order to use [\[incr tsdb()\]](ItsdbTop)
 functionality (only on Linux at present), the environment variable
 LD\_LIBRARY\_PATH must include the LKB-FOS shared library directory
 $DELPHINHOME/lkb\_fos/lib/linux.x86.64. The following Unix command
@@ -103,27 +101,19 @@ Experienced LKB users might notice further refinements:
 
 -   Responsive window resizing (file selector dialogs and parse trees
     windows reformat their contents when they are resized).
-
 -   More informative window titles, able to display any Unicode
     character.
-
 -   Info line in tree windows, showing details of the currently selected
     tree or tree node.
-
 -   Type hierarchy display that includes a target type's ancestors as
     well as descendants, can be zoomed in and out, and can also show
     type constraints.
-
 -   Much faster GLB computation for large type hierarchies.
-
 -   Major speed improvements in the user interface, and also in parsing
     and generation.
-
 -   Fixes the type hierarchy processing bug in [LkbBugs](LkbBugs), and
     incorporates some of the suggestions in [LkbWishlist](LkbWishlist).
-
 -   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
-
 -   Adds a handy command 'Evaluate Lisp expression...' to the Lkb Top
     Advanced menu.
 
@@ -131,11 +121,10 @@ LKB-FOS supports the Linguistic User Interface (LUI): see the
 [LkbLui](LkbLui) pages for information on installing and using the LUI.
 Execute the Lisp expressions `(lui-initialize)` and `(lui-shutdown)` to
 enable and disable it, respectively; alternatively set the environment
-variable LUI. The LUI executable is expected to be on the user's PATH.
+variable `LUI`. The LUI executable is expected to be on the user's PATH.
 
-On Linux, LKB-FOS includes [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb). To open the 'podium' window,
-execute the Lisp expression `(tsdb:tsdb :podium)`.
+On Linux, LKB-FOS includes [\[incr tsdb()\]](ItsdbTop). To open the
+'podium' window, execute the Lisp expression `(tsdb:tsdb :podium)`.
 
 Refer to the README file for a detailed, up-to-date list of bug fixes
 and new features.
