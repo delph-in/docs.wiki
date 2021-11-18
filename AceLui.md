@@ -22,9 +22,11 @@ additional debugging features are available as "colon" commands:
 ## Getting the yzlui binary on your PATH
 
 On Linux, you can get the yzlui binary from within the LOGON tree.
-You'll need to copy it to somewhere like /usr/local/bin/ or else modify
+You'll need to copy it to somewhere like /usr/bin/ or else modify
 your PATH environment variable to point to the directory containing
-yzlui. You can also download a (relatively recent but not necessarily
+yzlui. You will probably need to change permissions for the executable (in particular, give it permission to be executed).
+This can be done on linux and OSX e.g. by `chmod +x /usr/bin/yzlui`
+You can also download a (relatively recent but not necessarily
 maximally up to date) yzlui binary from
 [here](http://sweaglesw.org/linguistics/yzlui.x86-64) (again, it will
 need to be renamed 'yzlui' and put somewhere visible to PATH).
