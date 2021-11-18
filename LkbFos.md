@@ -249,7 +249,8 @@ thread. The interface should then start responding again.
 
 If you see a message like the following
 
-    error finding frame source: Bogus form-number: the source file has probably changed too much to cope with.
+    error finding frame source: Bogus form-number: the source file has probably changed too much to
+    cope with.
 
 this means that there was a previous error, and the error handler was
 not able to locate the LKB source code file containing the function that
@@ -257,8 +258,8 @@ signalled that error (perhaps because you are running a precompiled
 binary). Ignore this error and look back in the system output for the
 original error message, e.g.
 
-    Syntax error at line 25204, character 2: In X_-_BRIDGE_LE, expected a documentation string after double quote character, but did not
-    find two further double quotes
+    Syntax error at line 25204, character 2: In X_-_BRIDGE_LE, expected a documentation string after
+    double quote character, but did not find two further double quotes
     Ignoring (part of) entry for X_-_BRIDGE_LE
 
 If you encounter unexpected problems using LKB-FOS, please email the
