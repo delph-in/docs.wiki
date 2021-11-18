@@ -72,9 +72,9 @@ The LKB-FOS binary for macOS Intel architecture is lkb.darwin\_x86\_64, and for 
 architecture it is lkb.darwin\_arm64. You can run the appropriate binary by typing
 its name in the *Terminal* application or in an *xterm* hosted by *XQuartz*.
 Alternatively, to start the LKB without going through the Unix command line,
-you can just double click the LKB.app application -- but see the 'Problems'
-section below. *Aquamacs* http://aquamacs.org works well for running LKB-FOS as a
-process inside *emacs*.
+you can just double click the LKB.app application – if that gives an error message
+then check the 'Problems' section below. *Aquamacs* http://aquamacs.org works well
+fo running LKB-FOS as a process inside *emacs*.
 
 To run LKB-FOS inside *emacs*, put the following block of lines in the
 file \~/.emacs in your home directory.
