@@ -29,41 +29,52 @@ instructions.
 
 ## Installation
 
-To install LKB-FOS, download the binary archive (link above) and follow
-the 'Manual Installation' instructions on the
-[LkbInstallation](LkbInstallation) page; in particular, note the
-instructions there on setting the the environment variable DELPHINHOME
-and creating a directory for temporary files. You should unpack the
-files inside your directory $DELPHINHOME, which will create a new
-directory $DELPHINHOME/lkb\_fos. Note that on macOS, for DELPHINHOME to
-be correctly set when you start *emacs* or the LKB by double clicking,
-you should set this variable in your \~/.bash\_profile file, not in
-\~/.bashrc. If you use the precompiled binary version of LKB-FOS, you do
-not need to install SBCL, McCLIM or SLIME.
+To install LKB-FOS:
 
-In order to use [\[incr tsdb()\]](ItsdbTop)
+1. Create a top-level directory to hold the DELPH-IN software and resources. Good
+choices for this directory are ~/delphin on Linux or ~/Documents/delphin on macOS.
+So that DELPH-IN software can find the associated resources, set the environment
+variable DELPHINHOME to this directory; you can do this with a command such as
+`export DELPHINHOME=~/delphin`. Also add this command to your shell initialization
+file. On Linux this file is ~/.bashrc if you are using the default, *bash* shell.
+On macOS, for DELPHINHOME to be correctly set when you start the LKB via emacs or
+by double clicking, you should set this variable in your ~/.bash_profile file,
+not in ~/.bashrc.
+
+2. The LKB needs a writable directory to store its temporary files. On Linux,
+this is ~/tmp/, and on macOS ~/Documents/tmp/. Create this directory if it does
+not already exist.
+
+3. Download the LKB-FOS binary archive (link above) and unpack the files inside
+your directory $DELPHINHOME, which will create a new directory $DELPHINHOME/lkb\_fos.
+If you use this precompiled binary version of LKB-FOS, you do not need to install
+SBCL, McCLIM or SLIME.
+
+4. In order to use [\[incr tsdb()\]](ItsdbTop)
 functionality (only on Linux at present), the environment variable
 LD\_LIBRARY\_PATH must include the LKB-FOS shared library directory
 $DELPHINHOME/lkb\_fos/lib/linux.x86.64. The following Unix command
 should accomplish this (it can go in your \~/.bash\_profile file or
 \~/.profile file, as appropriate).
 
-    export LD_LIBRARY_PATH=$DELPHINHOME/lkb_fos/lib/linux.x86.64:$LD_LIBRARY_PATH
+    `export LD_LIBRARY_PATH=$DELPHINHOME/lkb_fos/lib/linux.x86.64:$LD_LIBRARY_PATH`
 
-On macOS, LKB-FOS requires the open source application *XQuartz*. If you
+5. [Linux only] LKB-FOS requires the Unix application *xclip*, which is not
+installed by default in all Linux distributions; in Ubuntu, to download
+and install it you can run the command `sudo apt-get install xclip`.\
+[macOS only] LKB-FOS requires the open source application *XQuartz*; if you
 don't already have *XQuartz*, download it from <https://www.xquartz.org>
-and install it. The LKB-FOS binary for macOS is lkb.darwin\_x86\_64. You
-can run this binary by typing its name in the *Terminal* application or
-in an *xterm* hosted by *XQuartz*. Alternatively, to start the LKB
-without going through the Unix command line, you can just double click
-the LKB.app application -- but see the 'Problems' section below.
-*Aquamacs* <http://aquamacs.org> works well for running LKB-FOS as a
-process inside *emacs*.
+and install it.
 
-On Linux, LKB-FOS requires the Unix application *xclip*, which is not
-installed by default in all Linux distributions. In Ubuntu, to download
-and install it you can run the command `sudo apt-get install xclip`. The
-LKB-FOS binary for Linux is lkb.linux\_x86\_64.
+The LKB-FOS binary for Linux is lkb.linux\_x86\_64.
+
+The LKB-FOS binary for macOS Intel architecture is lkb.darwin\_x86\_64, and for M1
+architecture it is lkb.darwin\_arm64. You can run the appropriate binary by typing
+its name in the *Terminal* application or in an *xterm* hosted by *XQuartz*.
+Alternatively, to start the LKB without going through the Unix command line,
+you can just double click the LKB.app application -- but see the 'Problems'
+section below. *Aquamacs* http://aquamacs.org works well for running LKB-FOS as a
+process inside *emacs*.
 
 To run LKB-FOS inside *emacs*, put the following block of lines in the
 file \~/.emacs in your home directory.
@@ -72,9 +83,7 @@ file \~/.emacs in your home directory.
       (load (format "%s/lkb_fos/emacs/dot.emacs" root) nil t t))
 
 Then, when *emacs* has started up, the following keystrokes will start
-LKB-FOS.
-
-      Meta-x lkb RET
+LKB-FOS: `Meta-x lkb RET`
 
 ## Features and Enhancements
 
@@ -248,7 +257,8 @@ signalled that error (perhaps because you are running a precompiled
 binary). Ignore this error and look back in the system output for the
 original error message, e.g.
 
-    Syntax error at line 25204, character 2: In X_-_BRIDGE_LE, expected a documentation string after double quote character, but did not find two further double quotes
+    Syntax error at line 25204, character 2: In X_-_BRIDGE_LE, expected a documentation string after double quote character, but did not
+    find two further double quotes
     Ignoring (part of) entry for X_-_BRIDGE_LE
 
 If you encounter unexpected problems using LKB-FOS, please email the
