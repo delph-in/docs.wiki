@@ -8,7 +8,7 @@ compilers, runtime environments or code libraries. The source code is in
 the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[101.8
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[102.6
 MB\]. A Windows binary may be available at some point in the future.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
@@ -74,7 +74,7 @@ its name in the *Terminal* application or in an *xterm* hosted by *XQuartz*.
 Alternatively, to start the LKB without going through the Unix command line,
 you can just double click the LKB.app application – if that gives an error message
 then check the 'Problems' section below. *Aquamacs* http://aquamacs.org works well
-fo running LKB-FOS as a process inside *emacs*.
+for running LKB-FOS as a process inside *emacs*.
 
 To run LKB-FOS inside *emacs*, put the following block of lines in the
 file \~/.emacs in your home directory.
