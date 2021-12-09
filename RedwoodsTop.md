@@ -129,11 +129,11 @@ follows:
 
 -   |                 |
     |-----------------|
-    | **test**        |
-    | **also test**   |
-    | **development** |
-    | **training**    |
-    | **ignored**     |
+    | **test** (yellow)      |
+    | **also test** (green)  |
+    | **development** (orange)|
+    | **training** (white)   |
+    | **ignored** (red)    |
 
 (Source:
 <http://lists.delph-in.net/archives/developers/2017/002491.html>)
