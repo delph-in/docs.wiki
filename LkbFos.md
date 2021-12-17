@@ -262,6 +262,7 @@ original error message, e.g.
     double quote character, but did not find two further double quotes
     Ignoring (part of) entry for X_-_BRIDGE_LE
 
-If you encounter unexpected problems using LKB-FOS, please email the
-support address for the LKB (and other LinGO resources):
-lingo@delph-in.net.
+If you encounter an unexpected problem using LKB-FOS, please check
+[DELPH-IN Discourse](https://delphinqa.ling.washington.edu/about) to see if
+a solution has already been posted there; if it hasn't then create a new topic.
+
