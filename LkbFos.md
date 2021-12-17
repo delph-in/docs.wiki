@@ -87,8 +87,8 @@ LKB-FOS: `Meta-x lkb RET`
 
 ## Features and Enhancements
 
-Porting the LKB to an open source foundation has provided an opportunity
-to make some improvements to its code base. In addition, the use of a
+Porting the LKB to an open source foundation has inspired further
+efforts to overhaul the code base. In addition, the use of a
 different underlying Lisp system (SBCL with McCLIM rather than Allegro
 CL and its native CLIM implementation) gives advantages in the areas of
 speed of processing, multilingual support, and visual appearance.
@@ -120,10 +120,10 @@ Experienced LKB users might notice further refinements:
 -   Much faster GLB computation for large type hierarchies.
 -   Major speed improvements in the user interface, and also in parsing
     and generation.
--   Fixes the type hierarchy processing bug in [LkbBugs](LkbBugs), and
-    incorporates some of the suggestions in [LkbWishlist](LkbWishlist).
--   Implements the new [TdlRfc](TdlRfc) specification of TDL syntax.
--   Adds a handy command 'Evaluate Lisp expression...' to the Lkb Top
+-   Bug fixes and enhancements, as suggested in [LkbBugs](LkbBugs) and
+    [LkbWishlist](LkbWishlist).
+-   Support for the revised DELPH-IN TDL format, as specified in [TdlRfc](TdlRfc).
+-   A new handy command 'Evaluate Lisp expression...' in the Lkb Top
     Advanced menu.
 
 LKB-FOS supports the Linguistic User Interface (LUI): see the
@@ -151,13 +151,13 @@ for text fields are:
     Esc-B / Esc-F: go backwards / forwards one word
     Esc-Backspace / Esc-D: delete previous / next word
     Ctrl-A Ctrl-K: a quick two-command combination to clear the text field
+    Ctrl-Z: undo the last change
 
 In addition, the following commands access the OS clipboard:
 
     Ctrl-C: copy to clipboard the text between cursor and mark
     Ctrl-X: cut to clipboard the text between cursor and mark
     Ctrl-V: paste from clipboard at cursor
-    Ctrl-Z: undo the last change
 
 ### Fonts
 
@@ -227,8 +227,8 @@ To copy from a 'text-like' window such as Lkb Top or Scoped MRS, shift-drag
 across the text (or alternatively shift-left-click at one end of the text and
 shift-right-click at the other end). On macOS, you will then need to type
 Command-C – or select Copy from the XQuartz Edit menu – to get the text into
-the system clipboard. On Linux, all you need to do to paste the highlighted
-text is to click the middle mouse button.
+the system clipboard. On Linux, the highlighted text goes straight into the
+clipboard; to paste it, click the middle mouse button.
 
 ## Problems
 
