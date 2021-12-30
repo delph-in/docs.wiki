@@ -1,8 +1,9 @@
 # The Fully Open Source version of the LKB
 
-A new, fully open source version of the LKB ('LKB-FOS' for short) is now
-available. This is based on the 'classic' version of the LKB that has
-been developed over the past several years in Franz Allegro CL, but with
+The Fully Open Source version of the
+[LKB](https://github.com/delph-in/docs/wiki/LkbTop)
+('LKB-FOS' for short) is based on the 'classic' version of the LKB that
+was developed for many years in Franz Allegro CL – but with
 the major difference that it is not dependent on any proprietary
 compilers, runtime environments or code libraries. The source code is in
 the DELPH-IN public repository
