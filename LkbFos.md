@@ -152,13 +152,14 @@ for text fields are:
     Esc-B / Esc-F: go backwards / forwards one word
     Esc-Backspace / Esc-D: delete previous / next word
     Ctrl-A Ctrl-K: a quick two-command combination to clear the text field
-    Ctrl-Z: undo the last change
 
-In addition, the following commands access the OS clipboard:
+The following keyboard commands have been added for the convenience of users
+who are more familiar with Common User Access (CUA) interfaces:
 
     Ctrl-C: copy to clipboard the text between cursor and mark
     Ctrl-X: cut to clipboard the text between cursor and mark
     Ctrl-V: paste from clipboard at cursor
+    Ctrl-Z: undo the last change
 
 ### Fonts
 
