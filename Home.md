@@ -56,8 +56,8 @@ researchers from the following institutions, among others:
 -   [University of Oslo](http://www.uio.no/) (Norway), [Language
     Technology
     Group](http://www.mn.uio.no/ifi/english/research/groups/ltg/)
--   [University of Sussex](http://www.sussex.ac.uk/) (UK), [Data Science
-    Research Group](http://www.sussex.ac.uk/dsrg/)
+-   [University of Sussex](http://www.sussex.ac.uk/) (UK), [AI
+    Research Group](https://www.sussex.ac.uk/research/centres/ai-research-group/)
 -   [University of Washington](http://www.washington.edu/) (US),
     [Computational Linguistics Laboratory](http://www.washington.edu/)
 -   [Western Norway University of Applied Sciences](https://www.hvl.no/en) (Norway), [Department of Language, Literature, Mathematics and Interpreting](https://www.hvl.no/en/about/management/faculty-of-education-arts-and-sports/department-of-language-literature-mathematics-and-interpreting/)
@@ -152,7 +152,7 @@ preserved on the following pages, for historical interest:
 
 ## Further Information
 
-There is a collection of [DELPH-IN mailings
+There is a collection of [DELPH-IN mailing
 lists](http://lists.delph-in.net/) to which users can subscribe on-line
 and browse archives of previous postings through the [DELPH-IN mailing
 list](http://lists.delph-in.net/) manager. If you click on a list, there
