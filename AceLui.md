@@ -34,7 +34,8 @@ need to be renamed 'yzlui' and put somewhere visible to PATH).
 On MacOSX, the situation is slightly more complex and much less tested.
 Download yzlui for OSX
 [here](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz), and follow
-the INSTALL instructions. Good luck!
+the INSTALL instructions. Good luck! Note also that, to use the LUI mode on Mac OSX, you need to run ACE interactively and type the sentences:
+`./ace -g path/to-grammar -l`. If you try to feed it a file, the LUI app will not stay open.
 
 A few further tips for those not too familiar with Unix systems and
 terminal commands:
