@@ -65,6 +65,8 @@ including an access date:
 
 -   [Case](MatrixDoc_Case)
 
+-   [Adnominal Possession](MatrixDoc_AdnominalPossession)
+
 -   [Direct Inverse](MatrixDoc_DirectInverse)
 
 -   [Tense Aspect and Mood](MatrixDoc_TenseAspectMood)
