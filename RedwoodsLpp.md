@@ -1,9 +1,6 @@
 # Data/Software Companion for Layers of Interpretation: On Grammar and Compositionality
 
-*Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard and
-Ann Copestake. 2015. [Layers of Interpretation: On Grammar and
-Compositionality](/FIXME). In Proceedings of the 11th International
-Conference on Computational Semantics (IWCS 2015), London.*
+Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard and Ann Copestake. 2015. [Layers of Interpretation: On Grammar and Compositionality](https://aclanthology.org/W15-0128/). In Proceedings of the 11th International Conference on Computational Semantics (IWCS 2015), London.
 
 ## Data
 
@@ -72,23 +69,12 @@ initially developed in the course of this study; the other guidelines
 predate this study and have been developed in the context of
 [ErgTreebanking](ErgTreebanking) more generally.
 
--   [General heuristics for ERG
-    Treebanking](http://moin.delph-in.net/ErgTreebankingGuidelines?action=recall&rev=2)
-    (updated after sample adjudication without bridges)
+-   [General heuristics for ERG Treebanking](/delph-in/docs/wiki/ErgTreebankingGuidelines) (updated after sample adjudication without bridges)
 
--   [Notes on rule
-    distinctions](http://moin.delph-in.net/ErgTreebankingRules?action=recall&rev=1)
-    (not updated during this study)
+-   [Notes on rule distinctions](/delph-in/docs/wiki/ErgTreebankingRules) (not updated during this study)
 
--   [Heuristics for treebanking with
-    bridges](http://moin.delph-in.net/ErgTreebankingBridges?action=recall&rev=5)
-    (updated after sample adjudication with bridges)
+-   [Heuristics for treebanking with bridges](/delph-in/docs/wiki/ErgTreebankingBridges) (updated after sample adjudication with bridges)
 
--   [Lexical type
-    database](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/ltypes.cgi)
-    (not updated during this study; automatically generated from
-    ERG 1214)
+-   [Lexical type database](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/ltypes.cgi) (not updated during this study; automatically generated from ERG 1214)
 
--   [Notes on lexical
-    types](http://moin.delph-in.net/ErgLeTypes?action=recall&rev=11)
-    (not updated during this study)
+-   [Notes on lexical types](/delph-in/docs/wiki/ErgLeTypes) (not updated during this study)
