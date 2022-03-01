@@ -31,7 +31,7 @@ and feature structures etc. Therefore, it is recommended that you still
 use \[incr tsdb()\] to inspect the gold profiles before adding new
 tests.
 
-[Click here](/MatrixRegressionTesting#original) to see the information
+[Click here](MatrixRegressionTesting#original) to see the information
 on the original regression testing framework.
 
 <a name="run"/>
