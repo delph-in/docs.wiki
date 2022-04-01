@@ -22,7 +22,7 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2022 - 18th Summit: [Bellingham/Fairhaven](FairhavenTop) (July 18-22)
+-   2022 — 18th Summit: [Bellingham/Fairhaven](FairhavenTop) (July 18-22)
 -   2021 — 17th Summit: [Virtual](Virtual2021Top) (July 19-23)
 -   2020 — 16th Summit: [Bellingham/Virtual Summit](BellinghamTop) (July 13-17)
 -   2019 — 15th Summit: [Cambridge](CambridgeTop) (July 15-19)
