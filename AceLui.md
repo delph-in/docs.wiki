@@ -21,47 +21,36 @@ additional debugging features are available as "colon" commands:
 
 ## Getting the yzlui binary on your PATH
 
-On Linux, you can get the yzlui binary from within the LOGON tree.
-You'll need to copy it to somewhere like /usr/bin/ or else modify
-your PATH environment variable to point to the directory containing
-yzlui. You will probably need to change permissions for the executable (in particular, give it permission to be executed).
-This can be done on linux and OSX e.g. by `chmod +x /usr/bin/yzlui`
-You can also download a (relatively recent but not necessarily
-maximally up to date) yzlui binary from
-[here](http://sweaglesw.org/linguistics/yzlui.x86-64) (again, it will
-need to be renamed 'yzlui' and put somewhere visible to PATH).
+On Linux, you can get the yzlui binary from within the LOGON tree. You'll need to copy it to somewhere like `/usr/bin/` or else modify
+your `PATH` environment variable to point to the directory containing yzlui. You will probably need to change permissions for the executable (in particular, give it permission to be executed). This can be done on linux and OSX e.g. by `chmod +x /usr/bin/yzlui`
+You can also download a (relatively recent but not necessarily maximally up to date) yzlui binary from [here](http://sweaglesw.org/linguistics/yzlui.x86-64) (again, it will need to be renamed 'yzlui' and put somewhere visible to PATH).
 
-On MacOSX, the situation is slightly more complex and much less tested.
-Download yzlui for OSX
-[here](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz), and follow
-the INSTALL instructions. Good luck! Note also that, to use the LUI mode on Mac OSX, you need to run ACE interactively and type the sentences:
-`./ace -g path/to-grammar -l`. If you try to feed it a file, the LUI app will not stay open.
+On MacOSX, the situation is slightly more complex and much less tested. Download yzlui for OSX [here](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz), and follow the INSTALL instructions. Good luck! Note also that, to use the LUI mode on Mac OSX, you need to run ACE interactively and type the sentences: 
 
-A few further tips for those not too familiar with Unix systems and
+    ./ace -g path/to-grammar -l 
+
+If you try to feed it a file, the LUI app will not stay open. A few further tips for those not too familiar with Unix systems and
 terminal commands:
 
-Suppose you downloaded the archive to your Desktop. You can typically
-expand it by double-clicking on it, but an alternative way is to open
-the Terminal application (use Search if you can't locate it immediately:
-the looking glass icon in the upper right corner) and type:
+Suppose you downloaded the archive to your Desktop. You can typically expand it by double-clicking on it, but an alternative way is to open the Terminal application (use Search if you can't locate it immediately: the looking glass icon in the upper right corner) and type:
 
-cd \~/Desktop
-
+```bash
+cd ~/Desktop
 tar xzf yzlui-for-osx.tgz
-
 cd yzlui-for-osx
+```
 
 Then to follow the instructions:
 
+```bash
 sudo cp yzlui /usr/local/bin
+```
 
-(it will prompt you to enter your administrator's passowrd)
+(it will prompt you to enter your administrator's password)
 
-sudo cp \*.dylib /usr/local/lib
-
+```bash
+sudo cp *.dylib /usr/local/lib
 sudo cp -r yzlui.app /Applications
+```
 
-If the last stop doesn't work, this maybe because Mac hides the
-extension of the file. In this case, note which file appears in the
-Finder as type "Application" and move it to the Applications folder
-manually.
+If the last stop doesn't work, this maybe because Mac hides the extension of the file. In this case, note which file appears in the Finder as type "Application" and move it to the Applications folder manually.
