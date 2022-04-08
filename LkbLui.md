@@ -33,7 +33,7 @@ only) as part of [Trollet](LkbTrollet), developed by
 -   [LuiUnification](LuiUnification)
 -   [LuiMrs](LuiMrs)
 -   [LuiRc](LuiRc)
--   [AceLui](AceLui) --- Interacting with \[[AceTop](AceTop)\|Ace\]
+-   [AceLui](AceLui) --- Interacting with [[AceTop]]
 
 # Existing LUI Browsers
 
