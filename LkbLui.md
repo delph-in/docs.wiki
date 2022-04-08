@@ -1,28 +1,8 @@
 # Overview
 
-The *Linguistic User Interface* (LUI) is an on-going project to build a
-visualization tool for the most common object types in constraint-based
-grammars, i.e. trees, feature structures, MRSs, charts, et al. While the
-LKB comes with built-in browsers for all of these, the current use of
-the CLIM (Common-Lisp Interface Manager) toolkit in the LKB severely
-limits portability and ease of use (and programmatic extension). Thus,
-portability and royalty-free delivery are among the primary motivations
-for the LUI project; at the same time, LUI attempts to \`conservatively'
-improve over the existing LKB tools, for example in terms of layout
-options, scalability, user parameterization, display effiency. While
-preserving all existing LKB display functionality, LUI adds some new
-facilities, including drag-and-drop interactive unification, display of,
-and navigation through multiple feature structure incompatibilities, and
-creation of screen dumps in (for now) PostScript or LaTeX formats.
+The *Linguistic User Interface* (LUI) is an on-going project to build a visualization tool for the most common object types in constraint-based grammars, i.e. trees, feature structures, MRSs, charts, et al. While the LKB comes with built-in browsers for all of these, the current use of the CLIM (Common-Lisp Interface Manager) toolkit in the LKB severely limits portability and ease of use (and programmatic extension). Thus, portability and royalty-free delivery are among the primary motivations for the LUI project; at the same time, LUI attempts to \`conservatively' improve over the existing LKB tools, for example in terms of layout options, scalability, user parameterization, display effiency. While preserving all existing LKB display functionality, LUI adds some new facilities, including drag-and-drop interactive unification, display of, and navigation through multiple feature structure incompatibilities, and creation of screen dumps in (for now) PostScript or LaTeX formats.
 
-The standard implementation of LUI is an application of the [YZ
-Windows](http://yz-windows.sourceforge.net/) API, developed mainly by
-[WoodleyPackard](/WoodleyPackard), who is also the main LUI developer
-(with LKB-side support by [StephanOepen](StephanOepen)). An alternate
-LUI binary compiled with Pango (which gives better font support for
-various international character sets) is available (albeit in binary
-only) as part of [Trollet](LkbTrollet), developed by
-[PavelMihaylov](PavelMihaylov); see below.
+The standard implementation of LUI is an application of the [YZ Windows](http://yz-windows.sourceforge.net/) API, developed mainly by [WoodleyPackard](/WoodleyPackard), who is also the main LUI developer (with LKB-side support by [StephanOepen](StephanOepen)). An alternate LUI binary compiled with Pango (which gives better font support for various international character sets) is available (albeit in binary only) as part of [Trollet](LkbTrollet), developed by [PavelMihaylov](PavelMihaylov); see below.
 
 
 # LUI Documentation at a Glance
@@ -33,20 +13,14 @@ only) as part of [Trollet](LkbTrollet), developed by
 -   [LuiUnification](LuiUnification)
 -   [LuiMrs](LuiMrs)
 -   [LuiRc](LuiRc)
--   [AceLui](AceLui) --- Interacting with [[AceTop]]
+-   [AceLui](AceLui)
 
 # Existing LUI Browsers
 
-LUI currently provides browsers for four types of linguistic structures,
-viz. constituent trees ([LuiTree](LuiTree)), feature structures
-([LuiAvm](LuiAvm)), MRSs ([LuiMrs](LuiMrs)), and parse charts
-([LuiChart](LuiChart)). For other types of linguistic objects, a
-LUI-enabled LKB session will just fall back on the default, built-in
-display methods from the LKB.
+LUI currently provides browsers for four types of linguistic structures, viz. constituent trees ([LuiTree](LuiTree)), feature structures
+([LuiAvm](LuiAvm)), MRSs ([LuiMrs](LuiMrs)), and parse charts ([LuiChart](LuiChart)). For other types of linguistic objects, a LUI-enabled LKB session will just fall back on the default, built-in display methods from the LKB.
 
-LUI browsers exhibit certain common interface characteristics, described
-on the [LuiUi](LuiUi) page. [LuiUi](LuiUi) a introductory keyboard
-shortcut list.
+LUI browsers exhibit certain common interface characteristics, described on the [LuiUi](LuiUi) page. [LuiUi](LuiUi) a introductory keyboard shortcut list.
 
 # Obtaining and Running LUI
 
@@ -177,18 +151,16 @@ The first public LUI release is in August 2005. For a few months prior
 to the release date, the new tools have only been tested by one active
 LKB grammarian (our thanks go to [DanFlickinger](DanFlickinger)).
 Unexpected behavior may comprise a bug. LUI maintains a log file
-describing your session in the file /tmp/yzlui.debug.username (where
+describing your session in the file `/tmp/yzlui.debug.username` (where
 *username* corresponds to your own user id). Please report bugs to the
 DELPH-IN *developers* mailing list and always attach a corresponding LUI
-log file from the \`/tmp/' directory.
+log file from the `/tmp/` directory.
 
 Please add wishlist requests to [LuiWishlist](LuiWishlist).
 
-# Ongoing Development
-
 # Comparison with CLIM
 
--   Interactive unification is easier with LUI (drg and drop)
+-   Interactive unification is easier with LUI (drag and drop)
 -   LUI currently lacks the following functionality
     -   Show Hierarchy
     -   Show Generation Chart
@@ -196,9 +168,7 @@ Please add wishlist requests to [LuiWishlist](LuiWishlist).
 
 # Trouble Shooting
 
-On Ubuntu 10.04, LUI currently will not run (2010-09) on a default
-install. The solution is to install nscd (the Network services Cache
-Daemon) and enable the hosts cache:
+On Ubuntu 10.04, LUI currently will not run (2010-09) on a default install. The solution is to install nscd (the Network services Cache Daemon) and enable the hosts cache:
 
     sudo apt-get install nscd
 
@@ -210,6 +180,4 @@ Change "no" to "yes", save and exit the editor, then restart
 
     sudo service nscd restart
 
-LUI should then run fine. Thanks to [StephanOepen](StephanOepen) for
-finding the fix at
-http://bugs.launchpad.net/ubuntu/+source/eglibc/+bug/574726
+LUI should then run fine. Thanks to Stephan Oepen for finding the fix at http://bugs.launchpad.net/ubuntu/+source/eglibc/+bug/574726
