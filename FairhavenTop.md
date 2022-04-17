@@ -2,10 +2,15 @@
 
 The 18th DELPH-IN [Summit](SummitTop) will be held in Bellingham,
 Washington, from Monday, 18 July, to Friday, 22 July 2022 (the week
-after NAACL in Seattle). The meeting will take place at the Chrysalis Inn
-and Spa in the Fairhaven area of Bellingham.
+after NAACL in Seattle). 
 
-The Chrysalis is an eight minute walk from the downtown Fairhaven area
+Please register at the [2022 participants page](Fairhaven2022Participants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
+
+## Location
+
+The meeting will take place at the [Chrysalis Inn
+and Spa in the Fairhaven area of Bellingham](https://www.hilton.com/en/hotels/blittqq-the-chrysalis-inn-and-spa-bellingham/). The Chrysalis is 
+an eight minute walk from the downtown Fairhaven area
 featuring restaurants and coffee shops in one direction, and a 12
 minute walk along the waterfront to another nice coffee shop in the
 other direction.
@@ -26,3 +31,9 @@ The Chrysalis (conference venue) is currently holding 8 guest rooms for check-in
 Additionally, the [Fairhaven Village Inn](https://www.fairhavenvillageinn.com) is holding a block of 10 somewhat less expensive rooms which can be reserved using group name DELPH-IN by calling (877) 733-1100.  It's unclear whether the group name can be applied effectively through the online reservation system.  The Fairhaven Village Inn is a seven minute walk from the conference venue.
 
 There may also be opportunities for housing through Western Washington University's summer [guest housing program](https://housing.wwu.edu/guest-housing), but at the moment it is unclear due to COVID policies.
+
+# Program
+
+The program will be linked to here when it is ready.
+
+The program committee this year consists of Luis Morgado da Costa and Francis Bond.
