@@ -1,0 +1,22 @@
+The following is a list of participants registered for the **2022 Summit**, to be held
+in Fairhaven, Washington (USA) during the week of July 18-22, 2022. 
+
+Any member of the DELPHIN organization is invited and is encouraged to register here.
+
+Please register your planned participation by editing this table to indicate which dates you'll 
+be attending, your mode of participation (i.e. Virtual or In-Person) and, if virtual, during which hours on those dates you can attend.
+The in-person program will likely happen between 13:00 and 22:00 UTC (9:00 and 18:00 in Fairhaven). 
+
+Please add times **in UTC**:
+[worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=18&Mon=7&Y=2022&L1=US-WA&L2=SG&L3=BR-RJ&L4=&L5=&L6=&L7=)
+
+We will try to accommodate the program around participants' schedules/restrictions as much as possible (e.g., hold plenary sessions between 14:00-17:00 UTC, repeating important sessions if there is enough virtual demand, etc).
+
+
+
+| Name | Dates | Mode (Virtual/In-Person) | Comments |
+-------|------ | ----- | ---------|
+|Francis Bond | July 18-22 | In-Person |  |
+|Luis Morgado da Costa | July 18-22 | In-Person | |
+| ... | ... | ... |
+| "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a a virtual participant |
