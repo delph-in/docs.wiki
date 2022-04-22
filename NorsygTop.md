@@ -7,7 +7,7 @@ is an open source dictionary for Norwegian with argument frame
 specifications for verbs.
 
 The latest version of the Norsyg grammar can be downloaded from
-[here](https://www.dropbox.com/s/ooc096mrn3gpb1l/norsyg.2017-09-16.tgz?dl=0).
+[here](https://github.com/petterha/norsyg).
 
 There is a [demo](http://clarino.uib.no/demophin/norsyg/).
 
