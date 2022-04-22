@@ -2,7 +2,7 @@
 
 Norsyg is an LKB grammar for Norwegian. It is published under the MIT
 license. It both parses and generates. Its lexicon (75,000 entries) is
-mainly generated from the [NorKompLeks](/NorKompLeks) dictionary, which
+mainly generated from the NorKompLeks dictionary, which
 is an open source dictionary for Norwegian with argument frame
 specifications for verbs.
 
