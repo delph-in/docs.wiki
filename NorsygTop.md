@@ -9,7 +9,7 @@ specifications for verbs.
 The latest version of the Norsyg grammar can be downloaded from
 [here](https://github.com/petterha/norsyg).
 
-There is a [demo](http://clarino.uib.no/demophin/norsyg/).
+There is a [demo](http://eple.hib.no/~phau/).
 
 [This
 site](http://www.hf.ntnu.no/isk/petterha/www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/norsyg.html)
