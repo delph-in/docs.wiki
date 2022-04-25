@@ -73,24 +73,27 @@ as the grammar. Currently you have to segment the sentences yourself.
 
 ##### Canonical Citation
 
--   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [An HPSG-based
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond (2015) [An HPSG-based
     Shared-Grammar for the Chinese Languages: Zhong
     \[∣\]](http://www.aclweb.org/anthology/W15-3303), Grammar
     Engineering Across Frameworks 2015 (in conjunction with ACL 2015).
-    Beijing, China. 2015.
+    Beijing, China.
 
 ##### Other Publications
 
--   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [Building Zhong
+-   Fan, Zhenzhen (2019) [Building an HPSG Chinese grammar (Zhong)](https://dr.ntu.edu.sg/handle/10356/87331) 
+    Doctoral thesis, Nanyang Technological University, Singapore.
+
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. (2015) [Building Zhong
     \[∣\], a Chinese HPSG
     Meta-Grammar](http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/fsb.pdf),
     The 22nd International Conference on Head-Driven Phrase Structure
-    Grammar. 2015.
+    Grammar.
 
--   Wang, Wenjie, Sanghoun Song, and Francis Bond. A Constraint-based
+-   Wang, Wenjie, Sanghoun Song, and Francis Bond. (2015) A Constraint-based
     Analysis of A-NOT-A Questions in Mandarin Chinese, The 22nd
     International Conference on Head-Driven Phrase Structure
-    Grammar. 2015.
+    Grammar.
 
 ## Contributors
 
