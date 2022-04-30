@@ -146,7 +146,7 @@ is used, some of the ancillary steps, such as preparing a full-forest
 profile to use with FFTB, may be quite different when the LOGON tree is
 not used. Such methods are experimental and not (yet) discussed here.
 
-Download source from <http://sweaglesw.org/linguistics/osx-fftb.tar.gz> 
+Download from <http://sweaglesw.org/linguistics/osx-fftb.tar.gz> 
 
 ```bash
 $ cd osx-fftb
