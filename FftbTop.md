@@ -146,13 +146,13 @@ is used, some of the ancillary steps, such as preparing a full-forest
 profile to use with FFTB, may be quite different when the LOGON tree is
 not used. Such methods are experimental and not (yet) discussed here.
 
--   Download <http://sweaglesw.org/linguistics/osx-fftb.tar.gz>
+Download source from <http://sweaglesw.org/linguistics/osx-fftb.tar.gz> 
 
--   $ cd osx-fftb
-
--   $ export DYLD\_LIBRARY\_PATH=./dependencies/
-
--   $ ./fftb -g erg-1214.dat --browser path/to/profile
+```bash
+$ cd osx-fftb
+$ export DYLD_LIBRARY_PATH=./dependencies/
+$ ./fftb -g erg-1214.dat --browser path/to/profile
+```
 
 The adventurous can attempt to compile and run a standalone fftb on
 linux from the SVN repository: <http://sweaglesw.org/svn/treebank/trunk>
