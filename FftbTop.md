@@ -13,30 +13,6 @@ Woodley Packard (2015) *[Full Forest
 Treebanking](https://digital.lib.washington.edu/researchworks/handle/1773/33194)*,
 MA Thesis, University of Washington
 
-Contents
-
-1.  [FFTB: the full forest
-    treebanker](#FFTB:_the_full_forest_treebanker)
-    1.  [Obtaining it](#Obtaining_it)
-    2.  [Selecting the trees](#Selecting_the_trees)
-    3.  [Using the acetools](#Using_the__acetools)
-    4.  [Updating the treebank](#Updating_the_treebank)
-    5.  [Training a ranking model](#Training_a_ranking_model)
-2.  [Miscellaneous Notes](#Miscellaneous_Notes)
-    1.  [FFTB on OSX](#FFTB_on_OSX)
-    2.  [FFTB for bridging analyses (self-help robust
-        treebanking)](#FFTB_for_bridging_analyses_.28self-help_robust_treebanking.29)
-    3.  [FFTB on remote machine](#FFTB_on_remote_machine)
-3.  [Trouble Shooting](#Trouble_Shooting)
-    1.  [Error Messages](#Error_Messages)
-        1.  [404 no stored forest found for this
-            item](#A404_no_stored_forest_found_for_this_item)
-        2.  [404 not found](#A404_not_found)
-        3.  [500 unable to read TSDB home
-            directory](#A500_unable_to_read_TSDB_home_directory)
-    2.  [Span](#Span)
-    3.  [LOGNAME](#LOGNAME)
-
 ## Obtaining it
 
 The last binary versions of all ACE-dependent tools are here:
