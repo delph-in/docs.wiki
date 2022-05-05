@@ -1,4 +1,4 @@
-The following is a list of participants registered for the **2022 Summit**, to be held
+The following is a list of participants registered for the [**2022 DELPH-IN Summit**](https://github.com/delph-in/docs/wiki/FairhavenTop) , to be held
 in Fairhaven, Washington (USA) during the week of July 18-22, 2022. 
 
 Any member of the DELPHIN organization is invited and is encouraged to register here.
