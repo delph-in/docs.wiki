@@ -20,5 +20,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Luis Morgado da Costa | July 18-22 | In-Person | |
 |John Carroll | July 18-22 | In-Person | |
 |Michael Goodman | July 18&ndash;22 | In-Person | |
+|Dan Flickinger | July 18&ndash;22 | In-Person | |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a a virtual participant |
