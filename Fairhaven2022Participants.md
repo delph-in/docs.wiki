@@ -23,5 +23,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Michael Goodman | July 18-22 | In-Person | |
 |Glenn Slayden | July 18-22 | In-Person | I expect so. |
 |Olga Zamaraeva | July 18-22 | In-Person | |
+|Tom Liu | July 18-20 | In-Person | |
 | ... | ... | ... |
-| "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a a virtual participant |
+| "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
