@@ -25,5 +25,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Olga Zamaraeva | July 18-22 | In-Person | |
 |Tom Liu | July 18-20 | In-Person | |
 |Emily M. Bender | July 18-22 | In-Person | Looking forward :) |
+|Petter Haugereid | July 18-22 | In-Person | |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
