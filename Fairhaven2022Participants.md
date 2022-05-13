@@ -1,5 +1,4 @@
-The following is a list of participants registered for the [**2022 DELPH-IN Summit**](https://github.com/delph-in/docs/wiki/FairhavenTop) , to be held
-in Fairhaven, Washington (USA) during the week of July 18-22, 2022. 
+The following is a list of participants registered for the [**2022 DELPH-IN Summit**](https://github.com/delph-in/docs/wiki/FairhavenTop), to be held in Fairhaven, Washington (USA) during the week of July 18-22, 2022. 
 
 Any member of the DELPHIN organization is invited and is encouraged to register here.
 
@@ -16,6 +15,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 
 | Name | Dates | Mode (Virtual/In-Person) | Comments |
 -------|------ | ----- | ---------|
+|Alexandre Rademaker | July 18-22 | Remote | VISA is not valid... Trying to get new one. |
 |Francis Bond | July 18-22 | In-Person |  |
 |John Carroll | July 18-22 | In-Person | |
 |Luis Morgado da Costa | July 18-22 | In-Person | |
