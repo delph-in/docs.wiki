@@ -27,5 +27,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Emily M. Bender | July 18-22 | In-Person | Looking forward :) |
 |Petter Haugereid | July 18-22 | In-Person | |
 |Kristen Howell | | In-Person | I plan to attend 1 or 2 days, but I'm not sure which |
+|Ann Copestake | July 18-22 | Virtual, 13:00-19:00 UTC | Sorry not to be in-person |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
