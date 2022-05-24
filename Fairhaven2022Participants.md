@@ -26,6 +26,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Tom Liu | July 18-20 | In-Person | |
 |Emily M. Bender | July 18-22 | In-Person | Looking forward :) |
 |Petter Haugereid | July 18-22 | In-Person | |
+|Eric Zinda | July 18-20 | In-Person, possible online attendance on the 21st and 22nd | |
 |Kristen Howell | | In-Person | I plan to attend 1 or 2 days, but I'm not sure which |
 |Ann Copestake | July 18-22 | Virtual, 13:00-19:00 UTC | Sorry not to be in-person |
 |Liz Conrad | July 18-22 | In-Person ||
