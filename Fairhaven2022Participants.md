@@ -21,7 +21,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Luis Morgado da Costa | July 18-22 | In-Person | |
 |Dan Flickinger | July 18-22 | In-Person | |
 |Michael Goodman | July 18-22 | In-Person | |
-|Glenn Slayden | July 18-22 | In-Person | I expect so. |
+|Glenn Slayden | July 18-22 | In-Person | |
 |Olga Zamaraeva | July 18-22 | In-Person | |
 |Tom Liu | July 18-20 | In-Person | |
 |Emily M. Bender | July 18-22 | In-Person | Looking forward :) |
