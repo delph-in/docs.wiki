@@ -31,5 +31,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Ann Copestake | July 18-22 | Virtual, 13:00-19:00 UTC | Sorry not to be in-person |
 |Liz Conrad | July 18-22 | In-Person ||
 |Yi-Chien Lin | July 18-22 | In-Person |
+|Tara Wueger | July 18-22 | In-Person | |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
