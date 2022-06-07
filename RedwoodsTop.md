@@ -65,7 +65,7 @@ grammar regression cycle with each new release of the ERG.
 | ws* | Wikipedia| Encyclopaedic texts about computational linguistics?.. | | anything more we know about them? |
 | wlb03 |  | | http://www.lrec-conf.org/proceedings/lrec2012/pdf/774_Paper.pdf||
 | wnb03 | | | http://www.lrec-conf.org/proceedings/lrec2012/pdf/774_Paper.pdf||
-peted | "Evaluation By Textual Entailment (Development)" | https://link.springer.com/article/10.1007/s10579-012-9200-5 | | |
+peted | "Evaluation By Textual Entailment (Development)" | |https://link.springer.com/article/10.1007/s10579-012-9200-5  | |
 petet | "Evaluation By Textual Entailment (Test)" |  |https://link.springer.com/article/10.1007/s10579-012-9200-5 | |
 | ntucle | Corpus of learner English collected at NTU | | | |
 | omw | Open Multilingual Wordnet | |  | http://compling.hss.ntu.edu.sg/omw/ |
