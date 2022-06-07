@@ -49,11 +49,11 @@ Here's the same table updated with the info from `index.lisp`. For some items, I
 |control | "Control examples from literature" | Constructed examples |  clear enough I guess  | though some provenance would be nice|
 |esd | "ERG Semantic Documentation Test Suite" | Constructed |  |https://github.com/delph-in/docs/wiki/ErgSemantics|
 |fracas |  "FraCaS Semantics Test Suite" | textual inference problem set? | Cooper et al. 1996 | https://gu-clasp.github.io/multifracas/D16.pdf |
-|handp12 | The Cambridge grammar of the English language, Ch12 | ??? |   Huddleston and Pullum 2005 | Not available online; What is the relationship of the chapter and the test suite?|
+|handp12 | The Cambridge grammar of the English language, Ch12 |  |   Huddleston and Pullum 2005 | |
 |mrs | MRS test suite | Constructed examples| | https://github.com/delph-in/docs/wiki/MatrixMrsTestSuite|
 |pest | | | | |
 |sh-spec | Sherlock Holmes | late 19th century fiction | Conan Doyle, 1892 | https://www.gutenberg.org/files/1661/1661-h/1661-h.htm#chap08 |
-|sh-spec-r | | | what's this second one?|
+|sh-spec-r | | | ?|
 |trec | "TREC QA Questions (Ninth conference" | Constructed examples? | | Can't find this specific event |
 |cb | The Cathedral and the Bazaar | technical essay |Raymond, 1999 | http://www.catb.org/~esr/writings/cathedral-bazaar/ |
 |ec* | E-commerce email (YY) | email (customer service etc) | | |
@@ -62,17 +62,17 @@ Here's the same table updated with the info from `index.lisp`. For some items, I
 | tg* | LOGON| travel brochures | | |
 |ps* | LOGON| travel brochures | | |
 | rondane | LOGON| travel brochures | | |
-| rtc* | ??? | ???|??? |??? |
+| rtc* | | | | |
 | bcs | "Brown Corpus Sampler (SDP 2015 Task)" |  | Oepen et al. 2015  | https://aclanthology.org/S15-2153.pdf |
-| scm | "SemCor Melbourne Sampler (Disjoint from BCS)" | | same as above?.. | |
+| scm | "SemCor Melbourne Sampler (Disjoint from BCS)" | |  | |
 |vm* | Verbmobil| scheduling dialogues| Is Wahlster 1993 the citation?.. |http://verbmobil.dfki.de/ww.html |
 | ws* | Wikipedia| Encyclopaedic texts about computational linguistics?.. | | anything more we know about them? |
 | wlb03 |  | | http://www.lrec-conf.org/proceedings/lrec2012/pdf/774_Paper.pdf||
 | wnb03 | | | http://www.lrec-conf.org/proceedings/lrec2012/pdf/774_Paper.pdf||
 peted | "Evaluation By Textual Entailment (Development)" | https://link.springer.com/article/10.1007/s10579-012-9200-5 | | |
 petet | "Evaluation By Textual Entailment (Test)" |  |https://link.springer.com/article/10.1007/s10579-012-9200-5 | |
-| ntucle | Something to do with NTU but what? | | | |
-| omw | Open Multilingual Wordnet | | ? | http://compling.hss.ntu.edu.sg/omw/ |
+| ntucle | Corpus of learner English collected at NTU | | | |
+| omw | Open Multilingual Wordnet | |  | http://compling.hss.ntu.edu.sg/omw/ |
 | wsj* | Wall Street Journal| News articles | | https://catalog.ldc.upenn.edu/LDC93S6A |  
 
 
