@@ -51,7 +51,7 @@ Here's the same table updated with the info from `index.lisp`. For some items, I
 |fracas |  "FraCaS Semantics Test Suite" | textual inference problem set? | Cooper et al. 1996 | https://gu-clasp.github.io/multifracas/D16.pdf |
 |handp12 | The Cambridge grammar of the English language, Ch12 | ??? |   Huddleston and Pullum 2005 | Not available online; What is the relationship of the chapter and the test suite?|
 |mrs | MRS test suite | Constructed examples| | https://github.com/delph-in/docs/wiki/MatrixMrsTestSuite|
-|pest | ??? | ???| ???| ???|
+|pest | | | | |
 |sh-spec | Sherlock Holmes | late 19th century fiction | Conan Doyle, 1892 | https://www.gutenberg.org/files/1661/1661-h/1661-h.htm#chap08 |
 |sh-spec-r | | | what's this second one?|
 |trec | "TREC QA Questions (Ninth conference" | Constructed examples? | | Can't find this specific event |
