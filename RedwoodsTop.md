@@ -50,8 +50,8 @@ The below table lists all the datasets that were released with the ERG 2020, wit
 |mrs | MRS test suite | Constructed examples| | https://github.com/delph-in/docs/wiki/MatrixMrsTestSuite|
 |pest | | | | |
 |sh-spec | Sherlock Holmes | late 19th century fiction | Conan Doyle, 1892 | https://www.gutenberg.org/files/1661/1661-h/1661-h.htm#chap08 |
-|sh-spec-r | | | ?|
-|trec | "TREC QA Questions (Ninth conference" | Constructed examples? | | Can't find this specific event |
+|sh-spec-r | double of the above? | | |
+|trec | "TREC QA Questions (Ninth conference" |  | |  |
 |cb | The Cathedral and the Bazaar | technical essay |Raymond, 1999 | http://www.catb.org/~esr/writings/cathedral-bazaar/ |
 |ec* | E-commerce email (YY) | email (customer service etc) | | |
 | hike | LOGON | travel brochures | | |
@@ -62,8 +62,8 @@ The below table lists all the datasets that were released with the ERG 2020, wit
 | rtc* | | | | |
 | bcs | "Brown Corpus Sampler (SDP 2015 Task)" |  | Oepen et al. 2015  | https://aclanthology.org/S15-2153.pdf |
 | scm | "SemCor Melbourne Sampler (Disjoint from BCS)" | |  | |
-|vm* | Verbmobil| scheduling dialogues| Is Wahlster 1993 the citation?.. |http://verbmobil.dfki.de/ww.html |
-| ws* | Wikipedia| Encyclopaedic texts about computational linguistics?.. | | anything more we know about them? |
+|vm* | Verbmobil| scheduling dialogues| Is Wahlster 1993 the citation? |http://verbmobil.dfki.de/ww.html |
+| ws* | Wikipedia| Encyclopaedic texts about computational linguistics | | |
 | wlb03 |  | | |http://www.lrec-conf.org/proceedings/lrec2012/pdf/774_Paper.pdf|
 | wnb03 | | | |http://www.lrec-conf.org/proceedings/lrec2012/pdf/774_Paper.pdf|
 peted | "Evaluation By Textual Entailment (Development)" | |  | https://link.springer.com/article/10.1007/s10579-012-9200-5|
