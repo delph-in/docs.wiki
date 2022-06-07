@@ -37,6 +37,7 @@ corpus analysed with the revised grammar. As a methodological results,
 part of the Redwoods data are now regularly maintained as part of the
 grammar regression cycle with each new release of the ERG.
 
+The below table lists all the datasets that were released with the ERG 2020, with some information related to them, such as the genre/citation.
 
 | | | | | |
 |---------|-------------------------|-------------------------|------------------------|-------------------------------------|
