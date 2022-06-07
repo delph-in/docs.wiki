@@ -41,7 +41,7 @@ grammar regression cycle with each new release of the ERG.
 | | | | | |
 |---------|-------------------------|-------------------------|------------------------|-------------------------------------|
 |csli | "CSLI testsuite" | Constructed examples |  | https://www.let.rug.nl/nerbonne/papers/Old-Scans/Toward-Eval-NLP-1987.pdf |
-|ccs | "Collab Compuational Semantics" | Constructed examples | http://moin.delph-in.net/wiki/WeSearch/Ccs| |
+|ccs | "Collab Compuational Semantics" | Constructed examples | | http://moin.delph-in.net/wiki/WeSearch/Ccs|
 |control | "Control examples from literature" | Constructed examples |   | |
 |esd | "ERG Semantic Documentation Test Suite" | Constructed |  |https://github.com/delph-in/docs/wiki/ErgSemantics|
 |fracas |  "FraCaS Semantics Test Suite" | textual inference problem set | Cooper et al. 1996 | https://gu-clasp.github.io/multifracas/D16.pdf |
