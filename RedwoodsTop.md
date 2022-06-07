@@ -37,16 +37,12 @@ corpus analysed with the revised grammar. As a methodological results,
 part of the Redwoods data are now regularly maintained as part of the
 grammar regression cycle with each new release of the ERG.
 
-Thank you, @oepen !
-
-Here's the same table updated with the info from `index.lisp`. For some items, I am still missing an adequate description though...
-
 
 | | | | | |
-|---------|----------------------------|----------------------------|------------------------|-------------------------------------|
+|---------|-------------------------|-------------------------|------------------------|-------------------------------------|
 |csli | "CSLI testsuite" | Constructed examples | https://www.let.rug.nl/nerbonne/papers/Old-Scans/Toward-Eval-NLP-1987.pdf |  |
 |ccs | "Collab Compuational Semantics" | Constructed examples | http://moin.delph-in.net/wiki/WeSearch/Ccs| |
-|control | "Control examples from literature" | Constructed examples |  clear enough I guess  | though some provenance would be nice|
+|control | "Control examples from literature" | Constructed examples |   | |
 |esd | "ERG Semantic Documentation Test Suite" | Constructed |  |https://github.com/delph-in/docs/wiki/ErgSemantics|
 |fracas |  "FraCaS Semantics Test Suite" | textual inference problem set? | Cooper et al. 1996 | https://gu-clasp.github.io/multifracas/D16.pdf |
 |handp12 | The Cambridge grammar of the English language, Ch12 |  |   Huddleston and Pullum 2005 | |
