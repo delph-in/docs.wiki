@@ -35,5 +35,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Rosetta Pendleton | July 18,19 (maybe 20) | In-Person | Will attend 2 possibly 3 days |
 |Allison Dods | July 18-20 | In-Person | |
 |Joanna Sio | July 18-22 | In-Person | |
+|Weiwei Sun | July 18-22 | every day | |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
