@@ -15,7 +15,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 
 | Name | Dates | Mode (Virtual/In-Person) | Comments |
 -------|------ | ----- | ---------|
-|Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA is not valid... Trying to get new one. |
+|Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA will not be ready. |
 |Francis Bond | July 18-22 | In-Person |  |
 |John Carroll | July 18-22 | In-Person | |
 |Luis Morgado da Costa | July 18-22 | In-Person | |
