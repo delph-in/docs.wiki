@@ -17,7 +17,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 -------|------ | ----- | ---------|
 |Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA will not be ready. |
 |Francis Bond | July 18-22 | In-Person |  |
-|John Carroll | July 18-22 | In-Person | |
+|John Carroll | July 18-22 | In-Person | Will need to leave at noon on the 22nd to catch shuttle to Seattle airport |
 |Luis Morgado da Costa | July 18-22 | In-Person | |
 |Dan Flickinger | July 18-22 | In-Person | |
 |Michael Goodman | July 18-22 | In-Person | |
