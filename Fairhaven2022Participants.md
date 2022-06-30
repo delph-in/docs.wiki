@@ -36,5 +36,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Allison Dods | July 18-20 | In-Person | |
 |Joanna Sio | July 18-22 | In-Person | |
 |Weiwei Sun | July 18-22 | Virtual, every day | |
+|Guy Emerson | July 18-22 | In-Person | Possibly distracted by a new baby |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
