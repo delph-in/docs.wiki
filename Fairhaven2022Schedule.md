@@ -53,3 +53,35 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |16:00--17:30 | **1.4 Documentation** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
 || 🗪 Improving the ERG Semantic Documentation for users (60) | Eric |
+
+
+## Wednesday
+
+| Time | Content | Presenter (Scribe) |
+| :--- | :---    | :--- |
+| 9:30--10:30: Chair TBD | **3.1 Lexical Semantics** | 
+|| 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre |
+|11:00--11:30| *Break* ||
+|11:30--12:30 | **2.2 Business Meeting and Planning SIGs*||
+| |  Business meeting (30)  | All |
+| |  Planning SIGs*   (30) | Francis & Luis |
+|12:30--14:00 | *Lunch* ||
+|14:00--22:00 | **Excursion* ||
+|| Cruise, Explore, Dinner on the boat & Whale Watching (600)| Woodley |
+
+## Thursday & Friday
+
+SIGS:
+* Integrating my new neural supertagger into ACE:	Olga
+* Interaction between Information Structure, Word Order, and WH-Questions in The Grammar Matrix:	Liz
+* ERG Semantic Documentation: How to involve more contributors: 	Emily, Dan
+* Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
+* Building, Formatting and Sharing Treebanks (w/FFTB):	Luis
+
+Tutorials: 
+
+* Aggregation:	Liz,	tutorial offer
+* FFTB:	Liz, Alexandre,	tutorial request
+* Tutorial for Grammar writers about “after MATRIX bootstrap”:  Alexandre, tutorial requester
+* Linguistic Type Database:	Francis	tutorial offer, help setting up
+
