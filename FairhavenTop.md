@@ -6,6 +6,12 @@ after NAACL in Seattle).
 
 Please register at the [2022 participants page](Fairhaven2022Participants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
 
+## Program
+
+The [Preliminary Program](Fairhaven2022Schedule) is up. Monday to Wednesday is plenary talks and discussions, with the excursion on Wednesday afternoon.   SIGs and tutorials will be on the final two days.
+
+The program committee this year consists of Luis Morgado da Costa and Francis Bond.
+
 ## Location
 
 The meeting will take place at the [Chrysalis Inn
@@ -32,8 +38,4 @@ Additionally, the [Fairhaven Village Inn](https://www.fairhavenvillageinn.com) i
 
 There may also be opportunities for housing through Western Washington University's summer [guest housing program](https://housing.wwu.edu/guest-housing), but at the moment it is unclear due to COVID policies.
 
-# Program
 
-The program will be linked to here when it is ready.
-
-The program committee this year consists of Luis Morgado da Costa and Francis Bond.
