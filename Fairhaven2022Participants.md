@@ -15,7 +15,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 
 | Name | Dates | Mode (Virtual/In-Person) | Comments |
 -------|------ | ----- | ---------|
-|Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA will not be ready. |
 |Francis Bond | July 18-22 | In-Person |  |
 |John Carroll | July 18-22 | In-Person | Will need to leave at noon on the 22nd to catch shuttle to Seattle airport |
 |Luis Morgado da Costa | July 18-22 | In-Person | |
@@ -28,15 +27,18 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Petter Haugereid | July 18-22 | In-Person | |
 |Eric Zinda | July 18-20 | In-Person, possible online attendance on the 21st and 22nd | |
 |Kristen Howell | | In-Person | I plan to attend 1 or 2 days, but I'm not sure which |
-|Ann Copestake | July 18-22 | Virtual, 13:00-19:00 UTC | Sorry not to be in-person |
 |Liz Conrad | July 18-22 | In-Person ||
 |Yi-Chien Lin | July 18-22 | In-Person |
 |Tara Wueger | July 18-22 | In-Person | |
 |Rosetta Pendleton | July 18,19 (maybe 20) | In-Person | Will attend 2 possibly 3 days |
 |Allison Dods | July 18-20 | In-Person | |
 |Joanna Sio | July 18-22 | In-Person | |
-|Weiwei Sun | July 18-22 | Virtual, every day | |
 |Guy Emerson | July 18-22 | In-Person | Possibly distracted by a new baby |
+| | | |
+|Ann Copestake | July 18-22 | Virtual, 13:00-19:00 UTC | Sorry not to be in-person |
+|Weiwei Sun | July 18-22 | Virtual, every day | |
 |Andrew Briand | | Virtual, as work permits, probably 19:00-22:00 UTC ||
+|Berthold Crysmann | July 18-22 | Virtual, every day | |
+|Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA will not be ready. |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
