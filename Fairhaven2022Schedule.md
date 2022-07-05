@@ -20,7 +20,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |11:30--13:00 | **1.2 English Resource Grammar**||
 | |  ERG 2022 release plans  (10+10)  | Dan |
 | | 🗪 Linking ERG lexicon and English WordNet  (60) | Dan (TBD)
-|13:00--14:10 | *Lunch* ||
+|13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning** ||
 || Learner Treebanks (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (TBD)|
@@ -29,3 +29,27 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 || LKB-FOS Update (20+20) | John |
 || Neural Supertagging for ERG (10+10) | Olga |
 || Bernoulli Fields: probability distributions for vague semantics and pragmatics (10+10)| Guy |
+
+
+## Tuesday
+
+| Time | Content | Presenter (Scribe) |
+| :--- | :---    | :--- |
+| 9:00--10:30: Chair TBD | **2.1 Matrix** | 
+||Inference for Adnominal Possession (10+10)| Allison |
+||Inference for valence changing morphology (10+10)|Yi-Chien|
+||Improving morphotactic inference when roots aren't identified (10+10)|Tara |
+||Templates for Test by Generation on the Matrix page (10+10)|Rosetta|
+|11:00--11:30| *Break* ||
+|11:30--13:00 | **2.2 Matrix Reloaded**||
+| |  Improving Inter-libraries Interactions  (10+10)  | Tom |
+| | 🗪 Speeding up the Web Questionnaire   (60) | Emily (TBD)
+|13:00--14:00 | *Lunch* ||
+|14:00--15:30 | **1.3 Linguistic Phenomena** ||
+|| Ground Promotion in Norwegian (10+10)| Petter |
+|| Issues with Cantonese (10+10)| Joanna|
+|| --- | ---|
+|15:30--16:00 | *Break* ||
+|16:00--17:30 | **1.4 Documentation** || 
+|| Linguistic Type Database (new and improved) (10+10) | Francis |
+|| 🗪 Improving the ERG Semantic Documentation for users (60) | Eric |
