@@ -21,7 +21,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Dan Flickinger | July 18-22 | In-Person | |
 |Michael Goodman | July 18-22 | In-Person | |
 |Glenn Slayden | July 18-22 | In-Person | |
-|Olga Zamaraeva | July 18-22 | In-Person | |
+|Olga Zamaraeva | July 18-22 | In-Person |Yay, delphin/whale watching!!! |
 |Tom Liu | July 18-20 | In-Person | |
 |Emily M. Bender | July 18-22 | In-Person | Looking forward :) |
 |Petter Haugereid | July 18-22 | In-Person | |
