@@ -43,7 +43,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |11:00--11:30| *Break* ||
 |11:30--13:00 | **2.2 Matrix Reloaded**||
 | |  Improving Inter-libraries Interactions  (10+10)  | Tom |
-| | 🗪 Speeding up the Web Questionnaire   (60) | Emily, Tom (TBD)
+| | 🗪 Speeding up the Web Questionnaire   (60) | Emily & Tom (TBD)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Linguistic Phenomena** ||
 || Ground Promotion in Norwegian (10+10)| Petter |
