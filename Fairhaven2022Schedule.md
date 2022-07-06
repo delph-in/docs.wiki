@@ -6,7 +6,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:00--10:30: Chair TBD | **1.1 Welcome and Site Updates** | 
+| 9:00--10:30 | **1.1 Welcome and Site Updates (Chair: TBD)** | 
 ||Welcome & Introductions | Francis, Luis & All |
 ||Final site report for Stanford (8)|Dan|
 ||UW (8)|Emily|
@@ -17,15 +17,15 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 ||Diderot (8)|Berthold|
 ||Perplexity Game Engine (8)|Eric|
 |11:00--11:30| *Break* ||
-|11:30--13:00 | **1.2 English Resource Grammar**||
+|11:30--13:00 | **1.2 English Resource Grammar (Chair: TBD)**||
 | |  ERG 2022 release plans  (10+10)  | Dan |
 | | 🗪 Linking ERG lexicon and English WordNet  (60) | Dan (TBD)
 |13:00--14:00 | *Lunch* ||
-|14:00--15:30 | **1.3 Language Learning** ||
+|14:00--15:30 | **1.3 Language Learning (Chair: TBD)** ||
 || CHILL (Chinese Intelligent Language Learning) (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (TBD)|
 |15:30--16:00 | *Break* ||
-|16:00--17:30 | **1.4 New stuff** || 
+|16:00--17:30 | **1.4 New stuff (Chair: TBD)** || 
 || LKB-FOS Update (20+20) | John |
 || Neural Supertagging for ERG (10+10) | Olga |
 || Bernoulli Fields: probability distributions for vague semantics and pragmatics (10+10)| Guy |
@@ -35,22 +35,22 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:00--10:30: Chair TBD | **2.1 Matrix** | 
+| 9:00--10:30 | **2.1 Matrix (Chair: TBD)** | 
 ||Inference for Adnominal Possession (10+10)| Allison |
 ||Inference for valence changing morphology (10+10)|Yi-Chien|
 ||Improving morphotactic inference when roots aren't identified (10+10)|Tara |
 ||Templates for Test by Generation on the Matrix page (10+10)|Rosetta|
 |11:00--11:30| *Break* ||
-|11:30--13:00 | **2.2 Matrix Reloaded**||
+|11:30--13:00 | **2.2 Matrix Reloaded (Chair: TBD)**||
 | |  Improving Inter-libraries Interactions  (10+10)  | Tom |
 | | 🗪 Speeding up the Web Questionnaire   (60) | Emily & Tom (TBD)
 |13:00--14:00 | *Lunch* ||
-|14:00--15:30 | **1.3 Linguistic Phenomena** ||
+|14:00--15:30 | **2.3 Linguistic Phenomena (Chair: TBD)** ||
 || Ground Promotion in Norwegian (10+10)| Petter |
 || Issues with Cantonese (10+10)| Joanna|
 || --- | ---|
 |15:30--16:00 | *Break* ||
-|16:00--17:30 | **1.4 Documentation** || 
+|16:00--17:30 | **2.4 Documentation (Chair: TBD)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
 || 🗪 Improving the ERG Semantic Documentation for users (60) | Eric |
 
@@ -59,14 +59,14 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:30--10:30: Chair TBD | **3.1 Lexical Semantics** | 
-|| 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre |
+| 9:30--10:30 | **3.1 Lexical Semantics (Chair: TBD)** | 
+|| 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre (TBD) |
 |11:00--11:30| *Break* ||
-|11:30--12:30 | **2.2 Business Meeting and Planning SIGs*||
+|11:30--12:30 | **3.2 Business Meeting and Planning SIGs (Chair: TBD)**||
 | |  Business meeting (30)  | All |
-| |  Planning SIGs*   (30) | Francis & Luis |
+| |  Planning SIGs   (30) | Francis & Luis |
 |12:30--14:00 | *Lunch* ||
-|14:00--22:00 | **Excursion* ||
+|14:00--22:00 | **Excursion** ||
 || Cruise, Explore, Dinner on the boat & Whale Watching (600)| Woodley |
 
 ## Thursday & Friday
