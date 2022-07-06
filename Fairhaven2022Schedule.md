@@ -8,21 +8,21 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 | :--- | :---    | :--- |
 | 9:00--10:30: Chair TBD | **1.1 Welcome and Site Updates** | 
 ||Welcome & Introductions | Francis, Luis & All |
-||Final site report for Stanford|Dan|
-||UW |Emily|
-||Bergen |Petter|
-||Cambridge|Guy|
-||IBM and FGV|Alexandre|
-||NTT, NICT, NTU, Palacký |Francis|
-||Diderot |Berthold|
-||Perplexity Game Engine|Eric|
+||Final site report for Stanford (8)|Dan|
+||UW (8)|Emily|
+||Bergen (8)|Petter|
+||Cambridge (8)|Guy|
+||IBM and FGV (8)|Alexandre|
+||NTT, NICT, NTU, Palacký (8)|Francis|
+||Diderot (8)|Berthold|
+||Perplexity Game Engine (8)|Eric|
 |11:00--11:30| *Break* ||
 |11:30--13:00 | **1.2 English Resource Grammar**||
 | |  ERG 2022 release plans  (10+10)  | Dan |
 | | 🗪 Linking ERG lexicon and English WordNet  (60) | Dan (TBD)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning** ||
-|| Learner Treebanks (10+10)| Luis |
+|| CHILL (Chinese Intelligent Language Learning) Updates (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (TBD)|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **1.4 New stuff** || 
