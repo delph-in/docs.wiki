@@ -22,7 +22,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 | | 🗪 Linking ERG lexicon and English WordNet  (60) | Dan (TBD)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning** ||
-|| CHILL (Chinese Intelligent Language Learning) Updates (10+10)| Luis |
+|| CHILL (Chinese Intelligent Language Learning) (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (TBD)|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **1.4 New stuff** || 
