@@ -52,7 +52,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **2.4 Documentation (Chair: TBD)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
-|| 🗪 Improving the ERG Semantic Documentation for users (60) | Eric |
+|| 🗪 Improving the ERG Semantic Documentation for users (60) | Eric (TBD) |
 
 
 ## Wednesday
