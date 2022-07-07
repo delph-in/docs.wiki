@@ -63,7 +63,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 || 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre (TBD) |
 |11:00--11:30| *Break* ||
 |11:30--12:30 | **3.2 Business Meeting and Planning SIGs (Chair: TBD)**||
-| |  Business meeting (30)  | All |
+| |  Business meeting (30-60)  | All |
 | |  Planning SIGs   (30) | Francis & Luis |
 |12:30--14:00 | *Lunch* ||
 |14:00--22:00 | **Excursion** ||
