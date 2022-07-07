@@ -1,4 +1,5 @@
 # ERG Reference Documentation Working Group Open Issues
+[ERDW Charter](ERDWCharter)
 - Where does the documentation live?
 - What form are the docs written in?
 - How do you search?
