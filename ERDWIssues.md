@@ -1,5 +1,11 @@
 # ERG Reference Documentation Working Group Open Issues
 
+- What "documentation" work has already been done. Need to do a survey
+   - Francis work with web interface to browse grammar
+   - Annontations in the source
+   - The Wiki
+   - Existing papers 
+   - etc.
 - Where does the documentation live?
 - What form are the docs written in?
 - How do you search?
