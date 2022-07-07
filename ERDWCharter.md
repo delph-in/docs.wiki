@@ -1,3 +1,4 @@
+# ERG Reference Documentation Working Group Charter
 This reflects what we think we are doing. Currently a draft, will be updated as we go.
 
 Current working group members: Olga Zamaraeva, Dan Flickinger, Luis Morgado da Costa, Alexandre Rademaker, Francis Bond, Eric Zinda
