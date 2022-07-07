@@ -1,5 +1,7 @@
 This reflects what we think we are doing. Currently a draft, will be updated as we go.
 
+Current working group members: Olga Zamaraeva, Dan Flickinger, Luis Morgado da Costa, Alexandre Rademaker, Francis Bond, Eric Zinda
+
 ## Goal
 Increase ERG usage by providing documentation that allows a broader set of users to understand and use the MRS output of the ERG
 - Broad community (non-linguists and linguists)
