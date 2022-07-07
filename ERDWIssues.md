@@ -5,4 +5,7 @@
 - How do you search?
 - Who can help write content?
 - Are there two sets of some docs?
+   - One set for folks who just need practical how to stuff (including Grad Students)?
+   - One set for grammarians, Grad Students?
+   - We will see how far we can get unifying these in our prototyping
 - How does the community feel about erase existing wiki content? Feels destructive. Do we have a history that we can revert to? Or are we always writing new docs?
