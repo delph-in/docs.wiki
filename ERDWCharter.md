@@ -34,6 +34,11 @@ Inventory
 - Variant of:  https://github.com/delph-in/docs/wiki/ErgSemantics_Inventory
 - Look at the forum for gaps 
 
+Grammar
+- Nuts and bolts of how to edit the grammar
+- Documenting the syntax so you can add your own rule would be very helpful, most eventually need this
+- This is on Dan's plate, with this group (and others) as reviewers
+
 Tools and Processes
 - How to use ACE?
 - How to get a build?
