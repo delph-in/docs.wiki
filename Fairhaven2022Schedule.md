@@ -82,6 +82,7 @@ Tutorials:
 
 * Aggregation:	Liz,	tutorial offer
 * FFTB:	Liz, Alexandre,	tutorial request
+* Treebanking over the net with semantic discriminators, Berthold, tutorial request
 * Tutorial for Grammar writers about “after MATRIX bootstrap”:  Alexandre, tutorial requester
 * Linguistic Type Database:	Francis	tutorial offer, help setting up
 
