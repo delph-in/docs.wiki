@@ -6,7 +6,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:00--10:30 | **1.1 Welcome and Site Updates (Chair: TBD)** | 
+| 9:30--11:00 | **1.1 Welcome and Site Updates (Chair: TBD)** | 
 ||Welcome & Introductions | Francis, Luis & All |
 ||Final site report for Stanford (8)|Dan|
 ||UW (8)|Emily|
@@ -35,7 +35,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:00--10:30 | **2.1 Matrix (Chair: TBD)** | 
+| 9:30--11:00 | **2.1 Matrix (Chair: TBD)** | 
 ||Inference for Adnominal Possession (10+10)| Allison |
 ||Inference for valence changing morphology (10+10)|Yi-Chien|
 ||Improving morphotactic inference when roots aren't identified (10+10)|Tara |
@@ -59,7 +59,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:30--10:30 | **3.1 Lexical Semantics (Chair: TBD)** | 
+| 10:00--11:00 | **3.1 Lexical Semantics (Chair: TBD)** | 
 || 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre (TBD) |
 |11:00--11:30| *Break* ||
 |11:30--12:30 | **3.2 Business Meeting and Planning SIGs (Chair: TBD)**||
