@@ -2,7 +2,7 @@
 
 - What "documentation" work has already been done. Need to do a survey
    - Francis work with web interface to browse grammar
-   - Annontations in the source
+   - Annotations in the source
    - The Wiki
    - Existing papers 
    - etc.
