@@ -15,3 +15,6 @@
    - One set for grammarians, Grad Students?
    - We will see how far we can get unifying these in our prototyping
 - How does the community feel about erase existing wiki content? Feels destructive. Do we have a history that we can revert to? Or are we always writing new docs?
+- Figure out how to do release notes with the grammar
+   - Changes to grammar rule names: irritating but inevitable. Give some thought to the fact that underlying things will change.  Find a way to alert people that changes have happened.  
+
