@@ -18,7 +18,6 @@
 - Understand how to exploit the mechanism that francis and colleges have built to to tie examples with example sentences better for grammarians
    - Having the doc strings in the grammar has worked well in principle but in practice we can't share the burden beyond Dan.  Is there a branch of the ERG where people can put in docs and it gets reviewed?
    - How large is the pool of people that can document the semantics of the ERG?
-
 - Figure out how to do release notes with the grammar
    - Changes to grammar rule names: irritating but inevitable. Give some thought to the fact that underlying things will change.  Find a way to alert people that changes have happened.  
-
+- How to getting visibility into the current plan for the ERG?
