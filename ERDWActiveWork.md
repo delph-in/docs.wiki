@@ -1,0 +1,21 @@
+# Current work taken on by members of the working group
+Names in _italic_ are the owners for that item.
+
+(for 7/14) Deliver 1st Prototype of:
+- (_eric_ – alexandre - olga) Conceptual Doc
+- (_eric_ – alexandre - olga) Inventory Doc
+- (_alexandre_)  Review Perplexity Case Study Doc and give feedback on it as a Case Study Prototype
+- (_francis_ > 7/14): Deliver another case study prototype for: machine translation 
+
+(for 7/14) (_Dan_/Luis/Francis/Olga) Deliver a list of what we already have for:
+- Conceptual Docs
+- Inventory Docs
+- Case Study Docs
+- Tools Docs
+
+(_Luis_): Send pointers to docs for full forest tree bank (and what to do with it)
+
+(_Eric_): Set up a meeting for next Thurs: 11am. Agenda:
+- Go through prototypes from above
+- Discuss what approach to take at the conference
+- Survey of existing stuff
