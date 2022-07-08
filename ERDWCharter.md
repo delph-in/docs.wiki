@@ -48,6 +48,11 @@ Tools and Processes
 - How to get a build?
 - Who owns what in Delphin-land?
 
+## Modernizing Tools
+This group is going to collect and help prioritize enhancements that should help a broader set of users use the technology
+- Falls out naturally as we survey, write about them, etc
+- Need to figure out how to drive the fixes, maybe case-by-case
+
 ## Process
 The ERG Reference Documentation Working Group (ERDG) is the “steering committee” and ensures:
 - We are making progress
