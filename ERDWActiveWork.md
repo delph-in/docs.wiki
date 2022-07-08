@@ -15,7 +15,7 @@ Names in _italic_ are the owners for that item.
 
 (_Luis_): Send pointers to docs for full forest tree bank (and what to do with it)
 
-(_Eric_): Set up a meeting for next Thurs: 11am. Agenda:
+(_Eric_: Done): Set up a meeting for next Thurs: 11am. Agenda:
 - Go through prototypes from above
 - Discuss what approach to take at the conference
 - Survey of existing stuff
