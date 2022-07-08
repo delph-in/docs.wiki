@@ -39,6 +39,10 @@ Grammar
 - Documenting the syntax so you can add your own rule would be very helpful, most eventually need this
 - This is on Dan's plate, with this group (and others) as reviewers
 
+Extension Points
+- Parts of the architecture broadly that are ripe for enhancement and exploration by users
+- parse ranking, lexical filtering for improving efficiency, etc
+
 Tools and Processes
 - How to use ACE?
 - How to get a build?
