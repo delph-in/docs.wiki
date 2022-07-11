@@ -4,7 +4,7 @@ English has a variety of expressions which express the location of an entity or 
 
 # Examples
     Where is the stick? -> no relationship other than the stick "is" somewhere
-    The stick is there. -> ditto
+    The stick is there. -> no relationship other than the stick "is" somewhere
 
     # From the [ESD Test Suite]()
     The dog barks every day. -> No relationship to day other than it "happens" every day
