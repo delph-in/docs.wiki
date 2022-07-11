@@ -8,6 +8,11 @@ Names in _italic_ are the owners for that item.
    - Starting with https://github.com/delph-in/docs/wiki/ErgSemantics_ImplicitLocatives
 - (_alexandre_)  Review Perplexity Case Study Doc and give feedback on it as a Case Study Prototype
 - (_francis_ > 7/14): Deliver another case study prototype for: machine translation 
+  - Perhaps a good example of the current problems
+  - we have a tutorial: https://github.com/delph-in/docs/wiki/MachineTranslationTutorial
+  - which should but does not link to the detailed setup: https://github.com/delph-in/docs/wiki/MtSetup
+  - and none of these link to the Ace transfer page: https://github.com/delph-in/docs/wiki/AceTransfer
+    - I think the problem is no one has seriously done MT using DELPH-IN for a while, which is why there is no effort to keep the pages up-to-date, ...
 
 (for 7/14) (_Dan_/Luis/Francis/Olga) Deliver a list of what we already have for:
 - Conceptual Docs
