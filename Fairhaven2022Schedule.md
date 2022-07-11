@@ -48,7 +48,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |14:00--15:30 | **2.3 Linguistic Phenomena (Chair: TBD)** ||
 || Ground Promotion in Norwegian (10+10)| Petter |
 || Issues with Cantonese (10+10)| Joanna|
-|| --- | ---|
+|| Semantic vs Syntactic Treebanking (20+20) | Berthold |
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **2.4 Documentation (Chair: TBD)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
