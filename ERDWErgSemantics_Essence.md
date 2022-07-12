@@ -28,7 +28,7 @@ Variable sharing is used to link together the predications in an MRS document. T
 ~~~
 _yellow_a_1 ARG0: e9 ARG1: x4 
 ~~~
-The fact that `ARG1` uses the same `x4` indicates that it is further refining what `x4` represents to be a "yellow dog". Its first argument (`ARG0`) is of type "event" which is introduced in [ERG Basics]() and is not used here. Argument sharing can happen in many situations, it isn't important to understand the linguistics reasoning for this to use the ERG, it is included only as background.
+The fact that `ARG1` uses the same `x4` indicates that it is further refining what `x4` represents to be a "yellow dog". Its first argument (`ARG0`) is of type "event" which is introduced in [ERG Basics]() and is not used here. Argument sharing can happen in many situations throughout the ERG.
 
 > Linguistics background: Some examples of argument sharing are in [non-scopal modification](ErgSemantics_Design#non-scopal-modification), [control constructions](ErgSemantics_ControlRelations), [coordinate  structures](ErgSemantics_Coordination), as well as others (like relative clauses and certain types of comparatives). 
 
