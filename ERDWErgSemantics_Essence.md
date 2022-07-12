@@ -32,7 +32,7 @@ The fact that `ARG1` uses the same `x4` indicates that it is further refining wh
 
 > Linguistics background: Some examples of argument sharing are in [non-scopal modification](ErgSemantics_Design#non-scopal-modification), [control constructions](ErgSemantics_ControlRelations), [coordinate  structures](ErgSemantics_Coordination), as well as others (like relative clauses and certain types of comparatives). 
 
-Each predication in an MRS document is also assigned to a variable of type "Handle", so that the entire predication can be passed as an argument to another predication. This is very similar to how lambda functions in some languages allow functions to be passed to other functions.  This is represented in the MRS document by an extra first argument named `LBL` which is always included, like this:
+Each predication in an MRS document is also assigned to a variable of type "Handle", so that the entire predication can be passed as an argument to another predication. This is very similar to how lambda functions in some programming languages allow functions to be passed to other functions.  This is represented in the MRS document by an extra first argument named `LBL` which is always included, like this:
 ~~~
 _yellow_a_1 LBL: h8 ARG0: e9 ARG1: x4
 _dog_n_1 LBL: h8 ARG0: x4
