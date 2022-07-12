@@ -51,7 +51,7 @@ _yellow_a_1 LBL: h10 ARG0: e2 ARG1: x4
 
 The MRS document represents all of the meanings with one set of predications by "underspecifying" which predicates "are on top" or "have scope over" other predicates.  It does this by leaving empty handle variables (i.e. "holes" like `h1`) in predication arguments. The "holes" represent the places where alternatives could be filled it. It then provides constraints for plugging the predications together "legally" (i.e. maintaining the semantics of the sentence).
 
-You can see this at work in the MRS document for "every dog chases a cat":
+You can see this at work in the MRS document fragment for "every dog chases a cat":
 ~~~
 _every_q LBL: h4 ARG0: x3 RSTR: h5 BODY: h6
 _dog_n_1 LBL: h7 ARG0: x3 
