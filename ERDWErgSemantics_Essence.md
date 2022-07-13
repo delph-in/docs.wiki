@@ -14,7 +14,7 @@ The following sections describe, at a high level, the abstract representation ge
 Understanding these explanations are not important for understanding and using the ERG, they are there to help those with a linguistics background to understand some of the subtleties of the grammar.
 
 # Predications
-The heart of the ERG representation is its predicate–argument structure. This is a collection of predicate-logic-like terms with arguments (or functions with arguments in a classic programming language) called "predications" or sometimes, "relations". The collection produced for a given sentence is called a "Multiple Recursion Semantics (MRS)" document (or simply "the MRS"). 
+The heart of the ERG representation is its predicate–argument structure. This is a collection of predicate-logic-like terms with arguments (or functions with arguments in a classic programming language) called "predications" or sometimes, "relations". The collection produced for a given sentence is called a "Minimal Recursion Semantics (MRS)" document (or simply "the MRS"). 
 
 The terms generated go well beyond common representations in, for example, a semantic role labeling (SRL) system or classification in a machine learning type system.  The ERG accounts for the contributions of all words in the phrase, including information that is mostly syntactic. For example, "garden dog" is represented by a term for "garden", "dog" and an additional term to indicate it is a compound word. "If it is sunny, I'll go" has an extra term to indicate that this is a conditional sentence, etc.
 
