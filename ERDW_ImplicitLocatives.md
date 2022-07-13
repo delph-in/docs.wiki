@@ -1,6 +1,6 @@
 # Implicit Locatives
 
-English has a variety of expressions which express the location of an entity or event in time or space but don't specify any particular relationship between the entity/event and the location.  These expressions include expressions of time, such as _now_, _when_, _every day_, _the day after you met Sandy_ as well as ones that indicate location including here, _there_ and _where_.
+English has a variety of expressions that express the location of an entity or event in time or space but don't specify any particular relationship between the entity/event and the location.  These expressions include expressions of time, such as _now_, _when_, _every day_, _the day after you met Sandy_ as well as ones that indicate location including _here_, _there_ and _where_.
 
 # Examples
     Where is the stick? -> no relationship other than the stick "is" somewhere
