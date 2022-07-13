@@ -2,10 +2,10 @@
 Names in _italic_ are the owners for that item.
 
 (for 7/14) Deliver 1st Prototype of:
-- (_eric_ – alexandre - olga) Conceptual Doc
+- (done) (_eric_ – alexandre - olga) Conceptual Doc
    - Starting with https://github.com/delph-in/docs/wiki/ErgSemantics_Essence
    - [Here's a post](https://github.com/orgs/delph-in/teams/erdw/discussions/2) describing the prototype
-- (_eric_ – alexandre - olga) Inventory Doc
+- (done) (_eric_ – alexandre - olga) Inventory Doc
    - Starting with https://github.com/delph-in/docs/wiki/ErgSemantics_ImplicitLocatives
    - [Here's a post](https://github.com/orgs/delph-in/teams/erdw/discussions/1) describing the prototype
 - (_alexandre_)  Review [Perplexity Case Study Doc](https://blog.inductorsoftware.com/blog/PerplexityOverview) and give feedback on it as a Case Study Prototype
