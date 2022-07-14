@@ -42,8 +42,15 @@ Names in _italic_ are the owners for that item.
     - ShapeWorld         https://github.com/delph-in/docs/wiki/OsloShapeWorld
 
 - Tools Docs
+  - Full-Forest Treebanking         https://github.com/delph-in/docs/wiki/FftbTop 
+  - [see also] an attempt at documenting some of the process (incomplete)        https://www.luismc.com/home/notes/delphin_fftb
+       - [inspired by] INDRA        https://github.com/delph-in/docs/wiki/IndraTreebanking
+  - [related-not tool] treebanking guidelines         https://github.com/delph-in/docs/wiki/ErgTreebankingGuidelines
+  - [related-not tool] treebanking rules         https://github.com/delph-in/docs/wiki/ErgTreebankingRules 
+  - truly missing: how to train a new parse-ranking model; how to train a PCFG; 
+ 
+(_Luis_: Done): Send pointers to docs for full forest tree bank (and what to do with it)
 
-(_Luis_): Send pointers to docs for full forest tree bank (and what to do with it)
 
 (_Eric_: Done): Set up a meeting for next Thurs: 11am. Agenda:
 - Go through prototypes from above
