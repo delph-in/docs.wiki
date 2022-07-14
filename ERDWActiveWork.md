@@ -18,8 +18,29 @@ Names in _italic_ are the owners for that item.
 
 (for 7/14) (_Dan_/Luis/Francis/Olga) Deliver a list of what we already have for:
 - Conceptual Docs
-- Inventory Docs
+  - Formalisms	https://github.com/delph-in/docs/wiki/DelphinTutorial_Formalisms
+  - EDS		https://github.com/delph-in/docs/wiki/EdsTop
+  - SEM-I (discuss)	https://github.com/delph-in/docs/wiki/CambridgeSEM-I
+  - RMRS  		https://github.com/delph-in/docs/wiki/RmrsTop
+
+- Inventory docs
+  - Current:    https://github.com/delph-in/docs/wiki/ErgSemantics_Inventory
+  - Older list: https://github.com/delph-in/docs/wiki/PhenomenaTop
+  - Discussion pages on specific phenomena
+    - Apposition 	 https://github.com/delph-in/docs/wiki/AbbeyApposition
+    - Tense/aspect	 https://github.com/delph-in/docs/wiki/BarcelonaSemantics
+    - Nominalization	 https://github.com/delph-in/docs/wiki/CambridgeNominalization
+		         https://github.com/delph-in/docs/wiki/TheAbbey_Chrysalis2014Nominalization
+    - Questions	         https://github.com/delph-in/docs/wiki/OsloQuestionRepresentation
+    - Modification	 https://github.com/delph-in/docs/wiki/OsloScopalNonScopal
+    - Sentencial Arg	 https://github.com/delph-in/docs/wiki/SaarlandSententialArgument
+    - Valence	   	 https://github.com/delph-in/docs/wiki/SaarlandValence
+		         https://github.com/delph-in/docs/wiki/TheAbbey_Chrysalis2014Arity
 - Case Study Docs
+  - Partial list:        https://github.com/delph-in/docs/wiki/DelphinApplications
+  - Individual apps
+    - ShapeWorld         https://github.com/delph-in/docs/wiki/OsloShapeWorld
+
 - Tools Docs
 
 (_Luis_): Send pointers to docs for full forest tree bank (and what to do with it)
