@@ -23,7 +23,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning (Chair: TBD)** ||
 || CHILL (Chinese Intelligent Language Learning) (10+10)| Luis |
-|| 🗪 Spanish Grammar Checking with SRG (60)| Olga (TBD)|
+|| 🗪 Spanish Grammar Checking with SRG (60)| Olga (Luis)|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **1.4 New stuff (Chair: TBD)** || 
 || LKB-FOS Update (20+20) | John |
@@ -52,7 +52,7 @@ Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **2.4 Documentation (Chair: TBD)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
-|| 🗪 Improving the ERG Semantic Documentation for users (60) | Eric (TBD) |
+|| 🗪 Improving the ERG Semantic Documentation for users (60) | Eric (Olga) |
 
 
 ## Wednesday
