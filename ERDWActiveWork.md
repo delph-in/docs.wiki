@@ -1,21 +1,25 @@
 # Current work taken on by members of the working group
 Names in _italic_ are the owners for that item.
 
-(for 7/14) Deliver 1st Prototype of:
+- (_alexandre_)  Review [Perplexity Case Study Doc](https://blog.inductorsoftware.com/blog/PerplexityOverview) and give feedback on it as a 
+- (_all_) To move forward Since we're still ruminating on this notion of Tutorial vs. Reference it may make sense to have the group loop back and look at it with this perspective and see how the [Conceptual Prototype](https://github.com/delph-in/docs/wiki/ERDWErgSemantics_Essence) holds up. It may help with some of the objections or point to a version 2 of the prototype that gets it more cleanly in the tutorial camp.
+- (_eric_) Dan proposed that we should do a second page on another phenomenon: eric will find one.  Dan suggested Relative clauses? 
+- (? _francis_ ?) Need a mockup of what our dream reference page *could* look like if we leveraged all the automated tools, databases, treebanks available to us.  It can use fake data, just needs to give us an idea of what we could do with a little work
+
+# ---- Done work below here ----
 - (done) (_eric_ – alexandre - olga) Conceptual Doc
    - Starting with https://github.com/delph-in/docs/wiki/ErgSemantics_Essence
    - [Here's a post](https://github.com/orgs/delph-in/teams/erdw/discussions/2) describing the prototype
 - (done) (_eric_ – alexandre - olga) Inventory Doc
    - Starting with https://github.com/delph-in/docs/wiki/ErgSemantics_ImplicitLocatives
    - [Here's a post](https://github.com/orgs/delph-in/teams/erdw/discussions/1) describing the prototype
-- (_alexandre_)  Review [Perplexity Case Study Doc](https://blog.inductorsoftware.com/blog/PerplexityOverview) and give feedback on it as a Case Study Prototype
+Case Study Prototype
 - (_francis_ > 7/14): Deliver another case study prototype for: machine translation 
   - Perhaps a good example of the current problems
   - we have a tutorial: https://github.com/delph-in/docs/wiki/MachineTranslationTutorial
   - which should but does not link to the detailed setup: https://github.com/delph-in/docs/wiki/MtSetup
   - and none of these link to the Ace transfer page: https://github.com/delph-in/docs/wiki/AceTransfer
     - I think the problem is no one has seriously done MT using DELPH-IN for a while, which is why there is no effort to keep the pages up-to-date, ...
-
 (for 7/14) (_Dan_/Luis/Francis/Olga) Deliver a list of what we already have for:
 - Conceptual Docs
   - Formalisms	https://github.com/delph-in/docs/wiki/DelphinTutorial_Formalisms
@@ -48,11 +52,3 @@ Names in _italic_ are the owners for that item.
   - [related-not tool] treebanking guidelines         https://github.com/delph-in/docs/wiki/ErgTreebankingGuidelines
   - [related-not tool] treebanking rules         https://github.com/delph-in/docs/wiki/ErgTreebankingRules 
   - truly missing: how to train a new parse-ranking model; how to train a PCFG; 
- 
-(_Luis_: Done): Send pointers to docs for full forest tree bank (and what to do with it)
-
-
-(_Eric_: Done): Set up a meeting for next Thurs: 11am. Agenda:
-- Go through prototypes from above
-- Discuss what approach to take at the conference
-- Survey of existing stuff
