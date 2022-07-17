@@ -38,7 +38,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Ann Copestake | July 18-22 | Virtual, 13:00-19:00 UTC | Sorry not to be in-person |
 |Weiwei Sun | July 18-22 | Virtual, every day | |
 |Andrew Briand | | Virtual, as work permits, probably 19:00-22:00 UTC ||
-|Berthold Crysmann | July 18-22 | Virtual, every day | |
+|Berthold Crysmann | July 18-22 | Virtual, every day, morning sessions only | |
 |Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA will not be ready. |
 | Chris Curtis | July 18-22 | Virtual, as much as possible | Was hoping to be in-person but \[WORK-DEADLINES +\] |
 | ... | ... | ... |
