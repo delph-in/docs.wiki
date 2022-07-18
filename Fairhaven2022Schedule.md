@@ -22,7 +22,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 | 9:30--11:00 | **1.1 Welcome and Site Updates (Chair: TBD)** | 
 ||Welcome & Introductions | Francis, Luis & All |
-||Final site report for Stanford (8)|Dan|
+||[Final site report for Stanford](https://github.com/delph-in/docs/blob/main/summits/2022/stanfordsite.pdf) (8)|Dan|
 ||IBM and FGV (8)|Alexandre|
 ||[UW](https://github.com/delph-in/docs/blob/main/summits/2022/UW-site-update-2022.pdf) (8)|Emily|
 ||[Bergen](https://github.com/delph-in/docs/blob/main/summits/2022/BergenUpdate.pdf) (8)|Petter|
@@ -33,7 +33,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 |11:00--11:30| *Break* ||
 |11:30--13:00 | **1.2 English Resource Grammar (Chair: TBD)**||
 | |  [ERG 2022 release plans](https://github.com/delph-in/docs/blob/main/summits/2022/erg2022.pdf)  (10+10)  | Dan |
-| | 🗪 [Linking ERG lexicon and English WordNet](https://github.com/delph-in/docs/blob/main/summits/2022/erg2022.pdf)  (60) | Dan (TBD)
+| | 🗪 [Linking ERG lexicon and English WordNet](https://github.com/delph-in/docs/blob/main/summits/2022/ergwordnet.pdf)  (60) | Dan (TBD)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning (Chair: TBD)** ||
 || [CHILL (Chinese Intelligent Language Learning)](https://github.com/delph-in/docs/blob/main/summits/2022/lmc-delphin2022-chill.pdf) (10+10)| Luis |
