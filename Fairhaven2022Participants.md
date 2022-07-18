@@ -42,5 +42,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Alexandre Rademaker | July 18-22 | Virtual, every day 6AM-23PM Brazil | VISA will not be ready. |
 | Chris Curtis | July 18-22 | Virtual, as much as possible | Was hoping to be in-person but \[WORK-DEADLINES +\] |
 | David Moeljadi | July 18-22 | Virtual, as much as possible | |
+| Justin Chunlei Yang | July 18-22 | Virtual, as much as possible | |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
