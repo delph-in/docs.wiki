@@ -37,7 +37,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning (Chair: Joanna)** ||
 || [CHILL (Chinese Intelligent Language Learning)](https://github.com/delph-in/docs/blob/main/summits/2022/lmc-delphin2022-chill.pdf) (10+10)| Luis |
-|| 🗪 Spanish Grammar Checking with SRG (60)| Olga (Luis)|
+|| 🗪 [Spanish Grammar Checking with SRG](https://github.com/delph-in/docs/blob/main/summits/2022/OZ-DELPH_IN_2022_SRG.pdf) (60)| Olga (Luis)|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **1.4 New stuff (Chair: Dan)** || 
 || [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2022/lkb-fos-update-22.pdf) (20+20) | John |
