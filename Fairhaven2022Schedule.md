@@ -2,6 +2,15 @@
 
 Preliminary Program for the [Bellingham/Fairhaven](FairhavenTop) Summit (July 18-22).
 
+## Zoom Details
+
+Join Zoom Meeting
+[https://zoom.us/j/97619491173?pwd=K29hRlMvUExZSEtnQVRDVW9yV3dZZz09](https://zoom.us/j/97619491173?pwd=K29hRlMvUExZSEtnQVRDVW9yV3dZZz09)
+
+Meeting ID: 976 1949 1173
+
+Passcode: 046827
+
 ## Monday
 
 | Time | Content | Presenter (Scribe) |
