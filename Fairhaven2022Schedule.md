@@ -26,7 +26,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 ||IBM and FGV (8)|Alexandre|
 ||[UW](https://github.com/delph-in/docs/blob/main/summits/2022/UW-site-update-2022.pdf) (8)|Emily|
 ||[Bergen](https://github.com/delph-in/docs/blob/main/summits/2022/BergenUpdate.pdf) (8)|Petter|
-||Cambridge (8)|Guy|
+||[Cambridge](https://github.com/delph-in/docs/blob/main/summits/2022/cambridge.pdf) (8)|Guy|
 ||NTT, NICT, NTU, Palacký (8)|Francis|
 ||Diderot (8)|Berthold|
 ||Perplexity Game Engine (8)|Eric|
@@ -42,7 +42,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 |16:00--17:30 | **1.4 New stuff (Chair: TBD)** || 
 || LKB-FOS Update (20+20) | John |
 || Neural Supertagging for ERG (10+10) | Olga |
-|| Bernoulli Fields: probability distributions for vague semantics and pragmatics (10+10)| Guy |
+|| [Bernoulli Fields: probability distributions for vague semantics and pragmatics](https://github.com/delph-in/docs/blob/main/summits/2022/bernoulli.pdf) (10+10)| Guy |
 
 
 ## Tuesday
