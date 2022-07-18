@@ -57,7 +57,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 |11:00--11:30| *Break* ||
 |11:30--13:00 | **2.2 Matrix Reloaded (Chair: TBD)**||
 | |  Improving Inter-libraries Interactions  (10+10)  | Tom |
-| | 🗪 Speeding up the Web Questionnaire   (60) | Emily & Tom (TBD)
+| | 🗪 Speeding up the Web Questionnaire   (60) | Emily & Tom (Rosy)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **2.3 Linguistic Phenomena (Chair: TBD)** ||
 || Ground Promotion in Norwegian (10+10)| Petter |
