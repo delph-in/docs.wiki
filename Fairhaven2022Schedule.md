@@ -23,10 +23,10 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 9:30--11:00 | **1.1 Welcome and Site Updates (Chair: TBD)** | 
 ||Welcome & Introductions | Francis, Luis & All |
 ||Final site report for Stanford (8)|Dan|
+||IBM and FGV (8)|Alexandre|
 ||UW (8)|Emily|
 ||Bergen (8)|Petter|
 ||Cambridge (8)|Guy|
-||IBM and FGV (8)|Alexandre|
 ||NTT, NICT, NTU, Palacký (8)|Francis|
 ||Diderot (8)|Berthold|
 ||Perplexity Game Engine (8)|Eric|
