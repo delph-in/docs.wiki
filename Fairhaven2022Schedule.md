@@ -35,7 +35,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | |  [ERG 2022 release plans](https://github.com/delph-in/docs/blob/main/summits/2022/erg2022.pdf)  (10+10)  | Dan |
 | | 🗪 [Linking ERG lexicon and English WordNet](https://github.com/delph-in/docs/blob/main/summits/2022/ergwordnet.pdf)  (60) | Dan (Mike)
 |13:00--14:00 | *Lunch* ||
-|14:00--15:30 | **1.3 Language Learning (Chair: TBD)** ||
+|14:00--15:30 | **1.3 Language Learning (Chair: Joanna)** ||
 || [CHILL (Chinese Intelligent Language Learning)](https://github.com/delph-in/docs/blob/main/summits/2022/lmc-delphin2022-chill.pdf) (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (Luis)|
 |15:30--16:00 | *Break* ||
