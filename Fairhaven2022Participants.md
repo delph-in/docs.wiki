@@ -31,7 +31,7 @@ We will try to accommodate the program around participants' schedules/restrictio
 |Yi-Chien Lin | July 18-22 | In-Person |
 |Tara Wueger | July 18-22 | In-Person | |
 |Rosetta Pendleton | July 18,19 (maybe 20) | In-Person | Will attend 2 possibly 3 days |
-|Allison Dods | July 18-20 | In-Person | |
+|Allison Dods | July 18-22 | virtual, all day | |
 |Joanna Sio | July 18-22 | In-Person | |
 |Guy Emerson | July 18-22 | In-Person | Possibly distracted by a new baby |
 | | | |
