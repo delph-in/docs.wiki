@@ -43,5 +43,6 @@ We will try to accommodate the program around participants' schedules/restrictio
 | Chris Curtis | July 18-22 | Virtual, as much as possible | Was hoping to be in-person but \[WORK-DEADLINES +\] |
 | David Moeljadi | July 18-22 | Virtual, as much as possible | |
 | Justin Chunlei Yang | July 18-22 | Virtual, as much as possible | |
+| T.J. Trimble| July 18-22 | Virtual, as childcare duties allow | We might find an event and time to arrive in person |
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
