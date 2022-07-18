@@ -74,7 +74,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
 | 10:00--11:00 | **3.1 Lexical Semantics (Chair: TBD)** | 
-|| 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre (TBD) |
+|| 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre (Yi-Chien) |
 |11:00--11:30| *Break* ||
 |11:30--12:30 | **3.2 Business Meeting and Planning SIGs (Chair: TBD)**||
 | |  Business meeting (30-60)  | All |
