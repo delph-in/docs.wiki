@@ -39,7 +39,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [CHILL (Chinese Intelligent Language Learning)](https://github.com/delph-in/docs/blob/main/summits/2022/lmc-delphin2022-chill.pdf) (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (Luis)|
 |15:30--16:00 | *Break* ||
-|16:00--17:30 | **1.4 New stuff (Chair: TBD)** || 
+|16:00--17:30 | **1.4 New stuff (Chair: Dan)** || 
 || [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2022/lkb-fos-update-22.pdf) (20+20) | John |
 || Neural Supertagging for ERG (10+10) | Olga |
 || [Bernoulli Fields: probability distributions for vague semantics and pragmatics](https://github.com/delph-in/docs/blob/main/summits/2022/bernoulli.pdf) (10+10)| Guy |
@@ -49,13 +49,13 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:30--11:00 | **2.1 Matrix (Chair: TBD)** | 
+| 9:30--11:00 | **2.1 Matrix (Chair: Glenn)** | 
 ||Inference for Adnominal Possession (10+10)| Allison |
 ||Inference for valence changing morphology (10+10)|Yi-Chien|
 ||Improving morphotactic inference when roots aren't identified (10+10)|Tara |
 ||Templates for Test by Generation on the Matrix page (10+10)|Rosetta|
 |11:00--11:30| *Break* ||
-|11:30--13:00 | **2.2 Matrix Reloaded (Chair: TBD)**||
+|11:30--13:00 | **2.2 Matrix Reloaded (Chair: Olga)**||
 | |  Improving Inter-libraries Interactions  (10+10)  | Tom |
 | | 🗪 Speeding up the Web Questionnaire   (60) | Emily & Tom (Rosy)
 |13:00--14:00 | *Lunch* ||
@@ -64,7 +64,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Issues with Cantonese (10+10)| Joanna|
 || Semantic vs Syntactic Treebanking (20+20) | Berthold |
 |15:30--16:00 | *Break* ||
-|16:00--17:30 | **2.4 Documentation (Chair: TBD)** || 
+|16:00--17:30 | **2.4 Documentation (Chair: Woodley)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
 || 🗪 Improving the ERG Semantic Documentation for users (60) | Eric (Olga) |
 
