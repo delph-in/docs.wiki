@@ -27,7 +27,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 ||[UW](https://github.com/delph-in/docs/blob/main/summits/2022/UW-site-update-2022.pdf) (8)|Emily|
 ||[Bergen](https://github.com/delph-in/docs/blob/main/summits/2022/BergenUpdate.pdf) (8)|Petter|
 ||[Cambridge](https://github.com/delph-in/docs/blob/main/summits/2022/cambridge.pdf) (8)|Guy|
-||NTT, NICT, NTU, Palacký (8)|Francis|
+||[NTT, NICT, NTU, Palacký](https://github.com/delph-in/docs/blob/main/summits/2022/ntu-update-2022.pdf) (8)|Francis|
 ||Diderot (8)|Berthold|
 ||Perplexity Game Engine (8)|Eric|
 |11:00--11:30| *Break* ||
