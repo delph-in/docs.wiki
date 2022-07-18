@@ -162,3 +162,6 @@
 -   “He continues to blame China on the virus front.” —-- Chuck Todd
 
 -   🐦⊄🐧 --- Alex L.
+
+-   "Let me rephrase your question as the question I would like to answer." --- Dan
+
