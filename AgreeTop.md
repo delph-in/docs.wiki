@@ -11,8 +11,7 @@ testing with [Jacy](JacyTop).*
 
 *agree* is open-source software released under the MIT license.
 
-For SVN access and project information, please visit
-<https://agree.codeplex.com>.
+For SVN access and project information, please visit http://www.agree-grammar.com.
 
 ## Abstract
 
