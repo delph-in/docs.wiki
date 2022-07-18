@@ -40,7 +40,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (Luis)|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **1.4 New stuff (Chair: TBD)** || 
-|| LKB-FOS Update (20+20) | John |
+|| [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2022/lkb-fos-update-22.pdf) (20+20) | John |
 || Neural Supertagging for ERG (10+10) | Olga |
 || [Bernoulli Fields: probability distributions for vague semantics and pragmatics](https://github.com/delph-in/docs/blob/main/summits/2022/bernoulli.pdf) (10+10)| Guy |
 
