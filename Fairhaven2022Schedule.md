@@ -31,7 +31,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 ||Diderot (8)|Berthold|
 ||Perplexity Game Engine (8)|Eric|
 |11:00--11:30| *Break* ||
-|11:30--13:00 | **1.2 English Resource Grammar (Chair: TBD)**||
+|11:30--13:00 | **1.2 English Resource Grammar (Chair: Francis)**||
 | |  [ERG 2022 release plans](https://github.com/delph-in/docs/blob/main/summits/2022/erg2022.pdf)  (10+10)  | Dan |
 | | 🗪 [Linking ERG lexicon and English WordNet](https://github.com/delph-in/docs/blob/main/summits/2022/ergwordnet.pdf)  (60) | Dan (Mike)
 |13:00--14:00 | *Lunch* ||
