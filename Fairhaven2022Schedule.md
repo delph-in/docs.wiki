@@ -11,6 +11,11 @@ Meeting ID: 976 1949 1173
 
 Passcode: 046827
 
+## Uploading Presentations
+
+Please upload your presentations [here](https://github.com/delph-in/docs/tree/main/summits/2022) and then link them to your session. 
+
+
 ## Monday
 
 | Time | Content | Presenter (Scribe) |
@@ -31,7 +36,7 @@ Passcode: 046827
 | | 🗪 Linking ERG lexicon and English WordNet  (60) | Dan (TBD)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **1.3 Language Learning (Chair: TBD)** ||
-|| CHILL (Chinese Intelligent Language Learning) (10+10)| Luis |
+|| [CHILL (Chinese Intelligent Language Learning)](https://github.com/delph-in/docs/blob/main/summits/2022/lmc-delphin2022-chill.pdf) (10+10)| Luis |
 || 🗪 Spanish Grammar Checking with SRG (60)| Olga (Luis)|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **1.4 New stuff (Chair: TBD)** || 
