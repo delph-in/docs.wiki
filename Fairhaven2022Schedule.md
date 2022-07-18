@@ -25,7 +25,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 ||Final site report for Stanford (8)|Dan|
 ||IBM and FGV (8)|Alexandre|
 ||[UW](https://github.com/delph-in/docs/blob/main/summits/2022/UW-site-update-2022.pdf) (8)|Emily|
-||(Bergen)(https://github.com/delph-in/docs/blob/main/summits/2022/BergenUpdate.pdf) (8)|Petter|
+||[Bergen](https://github.com/delph-in/docs/blob/main/summits/2022/BergenUpdate.pdf) (8)|Petter|
 ||Cambridge (8)|Guy|
 ||NTT, NICT, NTU, Palacký (8)|Francis|
 ||Diderot (8)|Berthold|
