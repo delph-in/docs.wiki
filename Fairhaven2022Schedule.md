@@ -87,7 +87,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 SIGS:
 * Integrating the new supertagger into ACE:	Olga
-* Interaction between Information Structure, Word Order, and WH-Questions in The Grammar Matrix:	Liz
+* MRS templates for generating referring expressions:	Liz (changed the topic, more prepared for this one)
 * ERG Semantic Documentation: How to involve more contributors: 	Emily, Dan
 * Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
 * Building, Formatting and Sharing Treebanks (w/FFTB):	Luis
