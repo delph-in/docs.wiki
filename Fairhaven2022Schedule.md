@@ -91,6 +91,7 @@ SIGS:
 * ERG Semantic Documentation: How to involve more contributors: 	Emily, Dan
 * Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
 * Building, Formatting and Sharing Treebanks (w/FFTB):	Luis
+* Doc-strings for Matrix types: Francis, Emily
 
 Tutorials: 
 
