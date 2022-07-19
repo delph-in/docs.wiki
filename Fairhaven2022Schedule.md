@@ -60,9 +60,9 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | | 🗪 Speeding up the Web Questionnaire   (60) | Emily & Tom (Rosy)
 |13:00--14:00 | *Lunch* ||
 |14:00--15:30 | **2.3 Linguistic Phenomena (Chair: TBD)** ||
+|| Semantic vs Syntactic Treebanking (20+20) | Berthold |
 || Ground Promotion in Norwegian (10+10)| Petter |
 || Issues with Cantonese (10+10)| Joanna|
-|| Semantic vs Syntactic Treebanking (20+20) | Berthold |
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **2.4 Documentation (Chair: Woodley)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
