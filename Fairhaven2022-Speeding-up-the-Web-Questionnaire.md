@@ -62,3 +62,11 @@
 - Tom: Should we display when the choices file was saved and the version of choices file being used? It is common to have several different version of the choices file while developing on it.
 - Tom: Can we have a last modified field in the choices file? It can display at the top of the choices file for example.
 - Emily: Yes and maybe it is useful to have a field to name the choices file. So you can title your versions. But you can not repurpose the "version" field already in there because that is the version of the system.
+- Tom: * Was demoing saving something but it didn't save, tried it again and it did*
+- Olga: Save doesn't always work for some cases. Unclear why. 
+- Emily: This is a good reason for why last saved should be displayed somewhere so it is clear when it saved.
+- Glenn: There is a concept of weak & strong we can apply to save and autosave. We can have a strong version of save where anytime there is a difference between last saved and current state of the choices file then we can notify that there are unsaved changes. The weaker version of that is there is a flag somewhere indicating unsaved changes. (RP: I think that was the suggestion?)
+- Eric: How large is the code for all this? How difficult would it be to rewrite the code to a more modern framework.
+- Olga & Emily: * mentioned some specific files that would be more challenging to change but not impossible *
+
+- Emily: Thanks everyone! Hopefully we have a more responsive matrix. And perhaps more modern. (:
