@@ -22,7 +22,7 @@
 
 ### Discussion on Rendering & Redesigning
 
-- Luis: Should we keep the file to be loaded on the user side or should we transform the matrix to a grammar development space where each user has their own version of the choices file saved already where they can edit it.
+- Luis: Should we keep the file to be loaded on the user side or should we transform the matrix to a grammar development space where each user has their own version of the choices file saved already where they can edit it?
 - Emily: That would involve account management which could be a lot of work.
 - Tom: The choices file itself is very small (~100kb) the slowness is from the javascript loading the page. It has algorithms to load the front end features (drop boxes, textboxes, etc.)
 - Luis: Every lexical entry has to be saved. If we can have asynchronous fetching of lexical entry using a database on UW side to grab the lexicon this may help.
@@ -50,3 +50,15 @@
 - Liz: I found the outdated-ness of the website turns students away from wanted to use the platform or join the class so I think even if we invest in react and making the appearance nicer and have to do it again 5 years later it may be worth doing.
 
 ### Discussion on Save & Stay
+- Dan: Auto-saving is very frustrating because I will make some changes by hitting a few characters without noticing and it saved them. I prefer the confirmation about saving before navigating away intuitive and common. I also found "save & stay" counter intuitive because I actually want to save & leave essentially. It's a question about how comfortable you are with interacting with the web interface. 
+- Glenn: Since the page validates on save every time you make changes if its invalid you will get a bunch of error messages constantly which may be annoying to debug.
+- Emily: We don't want auto save in the same page because of all the changes being made. But auto-save between changing pages should be done.
+- Emily: When we talk about save we're talking about two different things. It's actually save & validate.
+- Tara: I actually used the navigation to make "clear" my changes knowing that what I was messing with on the page is not saved.
+- Eric: Auto save works best when there is robust undo.
+- Emily: Summary: We can add a button for Validate now, moving between pages should have a dialogue box for saving.
+- Francis: I'm not a fan of shorten names of the sections and it is not clear what "NMZ" means.
+- Olga: There are actually short and long forms of the section names and it depends on the size of the window which is used but the full name of the section would be displayed if the window was expanded to the full screen.
+- Tom: Should we display when the choices file was saved and the version of choices file being used? It is common to have several different version of the choices file while developing on it.
+- Tom: Can we have a last modified field in the choices file? It can display at the top of the choices file for example.
+- Emily: Yes and maybe it is useful to have a field to name the choices file. So you can title your versions. But you can not repurpose the "version" field already in there because that is the version of the system.
