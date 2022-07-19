@@ -86,7 +86,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 ## Thursday & Friday
 
 SIGS:
-* Integrating my new neural supertagger into ACE:	Olga
+* Integrating the new supertagger into ACE:	Olga
 * Interaction between Information Structure, Word Order, and WH-Questions in The Grammar Matrix:	Liz
 * ERG Semantic Documentation: How to involve more contributors: 	Emily, Dan
 * Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
