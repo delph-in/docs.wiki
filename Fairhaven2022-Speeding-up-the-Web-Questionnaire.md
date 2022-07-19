@@ -1,8 +1,8 @@
 # Discussion: Speeding up Matrix Customization
 
-**Presenters:** Emily M. Bender & Tom Liu
+**Moderator:** Emily M. Bender & Tom Liu
 
-**Moderator:** Rosetta Pendleton; I paraphrased a bunch.
+**Scriber:** Rosetta Pendleton; I paraphrased a bunch.
 
 **Slides:** [Speeding up the web Questionnaire.pdf](https://github.com/delph-in/docs/blob/main/summits/2022/Speeding%20up%20the%20Web%20Questionnaire.pdf)
 
