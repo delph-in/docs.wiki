@@ -20,7 +20,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:30--11:00 | **1.1 Welcome and Site Updates (Chair: TBD)** | 
+| 9:30--11:00 | **1.1 Welcome and Site Updates (Chair: Francis)** | 
 ||Welcome & Introductions | Francis, Luis & All |
 ||[Final site report for Stanford](https://github.com/delph-in/docs/blob/main/summits/2022/stanfordsite.pdf) (8)|Dan|
 ||IBM and FGV (8)|Alexandre|
