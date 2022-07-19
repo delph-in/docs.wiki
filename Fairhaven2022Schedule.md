@@ -52,7 +52,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 9:30--11:00 | **2.1 Matrix (Chair: Glenn)** | 
 ||Inference for Adnominal Possession (10+10)| Allison |
 ||Inference for valence changing morphology (10+10)|Yi-Chien|
-||Improving morphotactic inference when roots aren't identified (10+10)|Tara |
+||[Improving morphotactic inference when roots aren't identified](https://github.com/delph-in/docs/blob/main/summits/2022/morphotactic-inference-roots.pdf) (10+10)|Tara |
 ||[Templates for Test by Generation on the Matrix page](https://github.com/delph-in/docs/blob/main/summits/2022/Reviving%20Test%20by%20Generation.pdf) (10+10) |Rosetta|
 |11:00--11:30| *Break* ||
 |11:30--13:00 | **2.2 Matrix Reloaded (Chair: Olga)**||
