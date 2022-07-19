@@ -1,6 +1,6 @@
 # Program
 
-Preliminary Program for the [[Bellingham/Fairhaven|FairhavenTop]] Summit (July 18-22).
+Working program for the [[Bellingham/Fairhaven|FairhavenTop]] Summit (July 18-22).
 
 ## Zoom Details
 
