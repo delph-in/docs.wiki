@@ -20,7 +20,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:30--11:00 | **1.1 Welcome and Site Updates (Chair: Francis)** | 
+| 9:30--11:00 | **1.1 Welcome and Site Updates** | 
 ||Welcome & Introductions | Francis, Luis & All |
 ||[Final site report for Stanford](https://github.com/delph-in/docs/blob/main/summits/2022/stanfordsite.pdf) (8)|Dan|
 ||IBM and FGV (8)|Alexandre|
@@ -73,15 +73,15 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 10:00--11:00 | **3.1 Lexical Semantics (Chair: TBD)** | 
+| 10:00--11:00 | **3.1 Lexical Semantics (Chair: Petter)** | 
 || 🗪 Glosstag -- parsing wordnet definitions and linking to senses (60)| Alexandre (Yi-Chien) |
 |11:00--11:30| *Break* ||
-|11:30--12:30 | **3.2 Business Meeting and Planning SIGs (Chair: TBD)**||
+|11:30--12:30 | **3.2 Business Meeting and Planning SIGs (Chair: John)**||
 | |  Business meeting (30-60)  | All |
 | |  Planning SIGs   (30) | Francis & Luis |
 |12:30--14:00 | *Lunch* ||
 |14:00--22:00 | **Excursion** ||
-|| Cruise, Explore, Dinner on the boat & Whale Watching (600)| Woodley |
+|| Cruise, Explore, Dinner on the boat & Whale Watching (600) <br> Trip leaves from the ferry terminal| Woodley |
 
 ## Thursday & Friday
 
