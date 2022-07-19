@@ -34,12 +34,14 @@
 - Guy: We may be able to implement our own search (such as a predicate name) and we can search through the lexicon in the choices file which is typically less than 1000 words.
 - Olga: TJ is bringing up the fact that we are using a relatively old framework for the ui (cgi) maybe we can use more modern front end frameworks.
 - Emily: Do people have wisdom about react, angular, etc.?
+- Chris: (from chat) yeah, I keep thinking of that too. React for example works by detaching rendering from data population.
 - Michael: We can use react but it is a learning curve.
 - Eric: It goes in and out of style pretty easily.
-- Luis: Everything is a call back in react
+- Luis: Everything is a call back in react.
 - Eric: Is it really common to load in the grammar file and search for things? We could have a UI for loading display on the page and see the page fill in and you can start interacting with it as it fills in.
 - Luis: You can use cgi to not render the full page. But you essentially need more callback functions. The problem is the HTML is there right now and it is slow to render on the browser. You could have it so that when you click on some button a cgi program could load a side panel that users could then interact with.
 - Eric: I would be surprised if React will be around for 5 more years as javascript new frameworks get developed constantly. But despite this framework being old it still stands the test of time.
+- TJ: (from chat) In general, I think most library developers aren't doing a lot of front end work. If the front end was ported to React in part or whole, I think it would continue that most library developers wouldn't do a lot of front end work.
 - Michael: It would be nice to parse the choices file in a javascript presentation and the presentation is a filter of whats there and render the objects that are needed for the page on the customization., It can clear the objects and generate the ones that are needed. We can move all the python to javascript as well so it is not a mix of javascript and python.
 - Emily: Should we be doing DART?
 - Luis: NTU moved to using flask because there are things that are easier to do there than cgi and if we are losing the ability to change things easily in cgi it may be helpful to change to flask. But the people maintaining the system may have a hard time with the learning curve again.
@@ -54,6 +56,12 @@
 - Glenn: Since the page validates on save every time you make changes if its invalid you will get a bunch of error messages constantly which may be annoying to debug.
 - Emily: We don't want auto save in the same page because of all the changes being made. But auto-save between changing pages should be done.
 - Emily: When we talk about save we're talking about two different things. It's actually save & validate.
+- TJ: (from chat) There's currently basically two services from the backend: save+validate and customize. So, saving could be just in the frontend, on your local machine (as suggested previously) and then customize would stay the same. And I guess there's another service for test by generation 😛
+- Emily M. Bender (from chat) So save is local, but it has to be transmitted to the backend for validation?
+- T.J. Trimble (from chat) That's what I'm suggesting, yes, but that's not how it currently works
+- Emily M. Bender (from chat) What's the benefit of saving locally if you have to send the file anyway?
+- T.J. Trimble (from chat) You can save as often as required with minimal latency.
+- Emily M. Bender (from chat) Ah got it.
 - Tara: I actually used the navigation to make "clear" my changes knowing that what I was messing with on the page is not saved.
 - Eric: Auto save works best when there is robust undo.
 - Emily: Summary: We can add a button for Validate now, moving between pages should have a dialogue box for saving.
@@ -68,5 +76,7 @@
 - Glenn: There is a concept of weak & strong we can apply to save and autosave. We can have a strong version of save where anytime there is a difference between last saved and current state of the choices file then we can notify that there are unsaved changes. The weaker version of that is there is a flag somewhere indicating unsaved changes. (RP: I think that was the suggestion?)
 - Eric: How large is the code for all this? How difficult would it be to rewrite the code to a more modern framework.
 - Olga & Emily: * mentioned some specific files that would be more challenging to change but not impossible *
+- T.J. Trimble (from chat): I think there's a couple options that could be updated: literally just the JS isn't very big (<500 lines), the questionnaire rendering is pretty big, then the choices file is all wrapped in there and you have the whole repo :-)
+- T.J. Trimble (from chat): We could theoretically keep matrixdef depending on how much we want to change :-) but deffile.py would need to change
 
 - Emily: Thanks everyone! Hopefully we have a more responsive matrix. And perhaps more modern. (:
