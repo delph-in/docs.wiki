@@ -92,6 +92,8 @@ SIGS:
 * Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
 * Building, Formatting and Sharing Treebanks (w/FFTB):	Luis
 * Doc-strings for Matrix types: Francis, Emily
+* Expanding Doc-strings Format: Dan, Francis Luis  (should precede "Doc-strings for Matrix types") 
+
 
 Tutorials: 
 
