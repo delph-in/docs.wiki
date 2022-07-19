@@ -18,7 +18,7 @@
 - Tom: Suggests a dialogue box to save & stay before navigating away to another page in the questionnaire.
 - Tom: Suggests If we should automatically save the questionnaire choices when the user navigates to different pages.
 - Tom: Suggests displaying when the choices file was last saved (although even this may be a blurry indicator of what is saved because users can make multiple changes in seconds).
-- Tom: Suggests Improving 
+- Tom: Suggests Improving the aesthetics of the page or modernizing the front end framework
 
 ### Discussion on Rendering & Redesigning
 
