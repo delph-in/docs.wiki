@@ -108,6 +108,13 @@ Some of this work is surveyed in section 4 of:
     on Natural Language Generation (INLG). [Paper
     (pdf)](http://www.aclweb.org/anthology/W17-3533)
 
+-   Valerie Hajdik, Jan Buys, Michael Wayne Goodman, and Emily M. Bender.
+    2019. Neural Text Generation from Rich Semantic Representations.
+    Proceedings of the 2019 Conference of the North American Chapter of
+    the Association for Computational Linguistics: Human Language
+    Technologies (NAACL-HLT).
+    [Paper (pdf)](https://www.aclweb.org/anthology/N19-1235)
+
 ## Glossary Sentence Extraction
 
 -   Reiplinger, Melanie, Schäfer, Ulrich, & Wolska, Magdalena. (2012).
