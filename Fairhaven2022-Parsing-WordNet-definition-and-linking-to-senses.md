@@ -57,7 +57,7 @@
 - Alexandre: How to differentiate some senses that are highly similar
 - Luis: We need to allow ambiguity and to select the core senses
 - Alexandre: An IBM work proposed a method to map the WN to gloss (using some hash map).
-- Guy: comment on the 1 pt. How are you going to determine where to draw the distinction. How many extra meanings to you want to get from compound nouns.
+- Guy: comment on the 1st pt. How are you going to determine where to draw the distinction. How many extra meanings to you want to get from compound nouns.
 - Luis: If we have one sense that perfectly matches the MRS of one of the word in the compositional, we use that sense
 - Francis: How to not tag "hot dog" as "a dog that is hot"
 - Eric: If we get the different representations in MRS (i.e. the WN sense that is different from the MRS), we can't have that representation. So "red deer" can be interpreted as "a deer that is red" (mapping to the sense "red" and "deer" in WN). But "hot dog" cannot be interpreted as "a dog that is hot" (mapping to the sense "hot" and "dog" in WN).
