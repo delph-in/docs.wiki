@@ -66,7 +66,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **2.4 Documentation (Chair: Woodley)** || 
 || Linguistic Type Database (new and improved) (10+10) | Francis |
-|| 🗪 Improving the ERG Semantic Documentation for users (60) | Eric (Olga) |
+|| 🗪 Improving the ERG Semantic Documentation for users (60) ([minutes](https://github.com/delph-in/docs/wiki/Fairhaven2022-ERG-docs)) | Eric (Olga) |
 
 
 ## Wednesday
