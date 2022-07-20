@@ -12,27 +12,27 @@
 - Nice to have translations for
 
 - ERG Processing:
-1. How to map the annotation? Mapping annotation to syntactic tree, MRS, or DMRS?
-2. PSOS tagging mismatches
-3. Tokenization mismatches with ERG (RPP)
-4. Difference between versions -- which version to use?
+  - How to map the annotation? Mapping annotation to syntactic tree, MRS, or DMRS?
+  - PSOS tagging mismatches
+  - Tokenization mismatches with ERG (RPP)
+  - Difference between versions -- which version to use?
 
 - Problems in tokenization: extra/missing punctuations; How to deal with the punctuation formatting
 - Multiword expressions: How to deal with multiword expressions:
-1. Multiple words in proper nouns (e.g. San Diego)
-2. MWT to single predicates (e.g. speed up)
-3. NN compounds are not always MWE in WN
-4. adj-nouns are sometimes MWE in WN
+  - Multiple words in proper nouns (e.g. San Diego)
+  - MWT to single predicates (e.g. speed up)
+  - NN compounds are not always MWE in WN
+  - adj-nouns are sometimes MWE in WN
 
 - Annotation:
-1. Emacs
-2. Deginitions and examples are parsed and mapped to MRS predicates to tokens/senses. Mismatches can be heuristically, trained or manually solved.
-3. Make data available for browsing
-4. Possible directions:
-a. how can sense annotations help parsing selection?
-b. continuous treebanking and sense annotation alignment?
-5. version difference between PWN
-6. ERG enhanced lexicon
+  - Emacs
+  - Deginitions and examples are parsed and mapped to MRS predicates to tokens/senses. Mismatches can be heuristically, trained or manually solved.
+  - Make data available for browsing
+  - Possible directions:
+    - how can sense annotations help parsing selection?
+    - continuous treebanking and sense annotation alignment?
+  - version difference between PWN
+  - ERG enhanced lexicon
 
 - Ideas  
 ### Discussion
