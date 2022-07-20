@@ -100,7 +100,7 @@ S6: Expanding Doc-strings Format: Dan, Francis Luis  (should precede "Doc-string
 
 S7: Doc-strings for Matrix types: Francis, Emily
 
-
+S8: *LOGOFF and Git On* &ndash; Migrating our legacy SVN projects into GitHub: Mike
 
 ### Tutorials:
 
