@@ -52,6 +52,7 @@ larger meetings.
     discussion;
 -   One or more other rooms for smaller meetings and breakout sessions;
 -   Good internet connectivity (there is a lot of live wikiing);
+-   Good microphone (Meeting Owl or similar) to pick up audio from in-person session for remote participants;
 -   In hot or sticky environments, air conditioning preferred;
 -   Access to nice coffee preferred.
 
@@ -84,6 +85,8 @@ generally agreed on the following suggestions for future years:
     afterwards) for less formal time (with format varying depending on
     whether the Summit is co-located with a conference)
 -   Split program chair and local host roles
+-   Local host can either manage virtual hosting or appoint a virtual
+    host for online participants
 -   Program chair solicit proposals for three categories:
     presentations/updates, discussion, requests for tutorials, allowing
     time for those agreeing to give tutorials to prepare ahead of the
