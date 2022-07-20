@@ -84,21 +84,35 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 ## Thursday & Friday
 
-SIGS:
-1. Integrating the new supertagger into ACE:	Olga
-2. MRS templates for generating referring expressions:	Liz (changed the topic, more prepared for this one)
-3. ERG Semantic Documentation: How to involve more contributors: 	Emily, Dan
-4. Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
-5. Building, Formatting and Sharing Treebanks (w/FFTB):	Luis
-6. Doc-strings for Matrix types: Francis, Emily
-7. Expanding Doc-strings Format: Dan, Francis Luis  (should precede "Doc-strings for Matrix types") 
+### SIGS:
+
+S1: Integrating the new supertagger into ACE:	Olga
+
+S2: MRS templates for generating referring expressions:	Liz (changed the topic, more prepared for this one)
+
+S3: ERG Semantic Documentation: How to involve more contributors: 	Emily, Dan
+
+S4: Hackathon to close https://delphinqa.ling.washington.edu/  questions:	Alexandre
+
+S5: Building, Formatting and Sharing Treebanks (w/FFTB):	Luis
+
+S6: Expanding Doc-strings Format: Dan, Francis Luis  (should precede "Doc-strings for Matrix types") 
+
+S7: Doc-strings for Matrix types: Francis, Emily
 
 
-Tutorials:
-1. Aggregation:	Liz,	tutorial offer
-1. FFTB:	Liz, Alexandre,	tutorial request
-3. Tutorial for Grammar writers about “after MATRIX bootstrap”:  Alexandre, tutorial requester
-4. Linguistic Type Database:	Francis	tutorial offer, help setting up
-5. Wrapper & computation types ("Emerson-Turing types"):	Guy, tutorial offer
-6. Treebanking over the net with semantic discriminators, Berthold, tutorial request (there is no system, so hard to do a tutorial).
+
+### Tutorials:
+
+T1: Aggregation:	Liz,	tutorial offer
+
+T2: FFTB:	Liz, Alexandre,	tutorial request
+
+T3: Tutorial for Grammar writers about “after MATRIX bootstrap”:  Alexandre, tutorial requester
+
+T4: Linguistic Type Database:	Francis	tutorial offer, help setting up
+
+T5: Wrapper & computation types ("Emerson-Turing types"):	Guy, tutorial offer
+
+T6: Treebanking over the net with semantic discriminators, Berthold, tutorial request (there is no system, so hard to do a tutorial).
 
