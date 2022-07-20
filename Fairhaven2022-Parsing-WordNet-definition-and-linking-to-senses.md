@@ -48,16 +48,16 @@
   - Add senses to enhanced MRS/DMRS
   - Tag ERG output
 ### Discussion
-- Francis: Need to decide whether we want to tag all the multiword expressions. Add idiomatic to ERG. Tag compositional as single words.
-- Eric: Can I take the MRS and get the possible links to the WN?
+- Francis: Need to decide whether we want to tag all the multiword expressions. Add idiomatic to ERG? Tag compositional as single words?
+- Eric: Does the mapping mean I take the MRS and get the possible links to the WN?
 - Francis: Yes, will be a model to determine which one is the most likely one
 - Luis: How many unique senses are actually unique? How many senses do we need to use since it might be keep growing?
 - Eric: Is there a GUI for us to tell the that links to the MRS are the ones newly added?
-- Francis: There is tools that tell link of the same sense between different version
+- Francis: There is a tool that tell that a specific link is one sense in a version and the other in another version
 - Alexandre: How to differentiate some senses that are highly similar
 - Luis: We need to allow ambiguity and to select the core senses
 - Alexandre: An IBM work proposed a method to map the WN to gloss (using some hash map).
-- Guy: comment on the 1 pt. How are you going to determine where to draw the distinguishment. How much extra meaning to you want to get from compound nouns.
-- Luis: Is we have one sense that matches one of the word in the word, we use that sense
-- Francis: How to not tag "hot dog" that is "a dog that is hot"
-- Eric: If we get the different representations in MRS, we can't have that representation so "red deer" can be interpreted as "a deer that is red" (mapping to the sense "red" and "deer" in WN). But "hot dog" cannot be interpreted as "a dog that is hot" (mapping to the sense "hot" and "dog" in WN).
+- Guy: comment on the 1 pt. How are you going to determine where to draw the distinction. How many extra meanings to you want to get from compound nouns.
+- Luis: If we have one sense that perfectly matches the MRS of one of the word in the compositional, we use that sense
+- Francis: How to not tag "hot dog" as "a dog that is hot"
+- Eric: If we get the different representations in MRS (i.e. the WN sense that is different from the MRS), we can't have that representation. So "red deer" can be interpreted as "a deer that is red" (mapping to the sense "red" and "deer" in WN). But "hot dog" cannot be interpreted as "a dog that is hot" (mapping to the sense "hot" and "dog" in WN).
