@@ -3,13 +3,12 @@
 Working program for the [[Bellingham/Fairhaven|FairhavenTop]] Summit (July 18-22).
 
 ## Zoom Details
-[https://zoom.us/j/92472022296?pwd=SFhUSjJLT3NHaUJFRjc0UUlFUnRVZz09](https://zoom.us/j/92472022296?pwd=SFhUSjJLT3NHaUJFRjc0UUlFUnRVZz09)
+Join Zoom here: [https://zoom.us/j/95109189661?pwd=S3ovQ0dhenhvNG1WeTh6M3NUWThxZz09](https://zoom.us/j/95109189661?pwd=S3ovQ0dhenhvNG1WeTh6M3NUWThxZz09)
 
-Join Zoom Meeting
+Meeting ID: 951 0918 9661
 
-Meeting ID: 924 7202 2296
+Passcode: 469427
 
-Passcode: 566472
 
 ## Uploading Presentations
 
