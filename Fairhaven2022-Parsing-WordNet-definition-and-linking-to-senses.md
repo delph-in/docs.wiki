@@ -9,13 +9,19 @@
 ## Minutes
 
 ### Overview
-- Nice to have translations for
+- Purpose: The definitions and examples of WN can be themselves sense tagged with the senses of WN.
+
+- Motivation:
+  - The annotation of the definitions and examples provides some "certificate of completeness and correctness" for PWN
+  - Definitions provide semantic information about the concept. Including semantic representation makes PWN kind of ontology.
+  - Mappings between lexical resources are useful.
+  - Translation of glosses to the OWN-PT.
 
 - ERG Processing:
   - How to map the annotation? Mapping annotation to syntactic tree, MRS, or DMRS?
-  - PSOS tagging mismatches
+  - POS tagging mismatches
   - Tokenization mismatches with ERG (RPP)
-  - Difference between versions -- which version to use?
+  - Differences between versions. Definitions and examples are not in the exact same format -- which version to use/how to fix it?
 
 - Problems in tokenization: extra/missing punctuations; How to deal with the punctuation formatting
 - Multiword expressions: How to deal with multiword expressions:
@@ -24,9 +30,9 @@
   - NN compounds are not always MWE in WN
   - adj-nouns are sometimes MWE in WN
 
-- Annotation:
+- Annotation (directions and tools):
   - Emacs
-  - Deginitions and examples are parsed and mapped to MRS predicates to tokens/senses. Mismatches can be heuristically, trained or manually solved.
+  - Definitions and examples are parsed and mapped to MRS predicates to tokens/senses. Mismatches can be heuristically, trained or manually solved.
   - Make data available for browsing
   - Possible directions:
     - how can sense annotations help parsing selection?
@@ -34,7 +40,13 @@
   - version difference between PWN
   - ERG enhanced lexicon
 
-- Ideas  
+- Ideas from Francis:
+  - Distinguish idiomatic (hot dog ) and compositional (guard dog) MWES.
+    - Possible solutions:
+      - Add idiomatic to MRS
+      - Tag compositional words as single words
+  - Add senses to enhanced MRS/DMRS
+  - Tag ERG output
 ### Discussion
 - Francis: Need to decide whether we want to tag all the multiword expressions. Add idiomatic to ERG. Tag compositional as single words.
 - Eric: Can I take the MRS and get the possible links to the WN?
