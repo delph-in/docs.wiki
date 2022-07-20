@@ -168,6 +168,10 @@ European Language Resources Association (ELRA). Marseille, France.
     realization](http://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-913.pdf).
     PhD thesis, University of Cambridge.
 
+-   Michael Wayne Goodman. 2018. [Semantic Operations for Transfer-based
+    Machine Translation](https://goodmami.org/static/goodman-dissertation.pdf).
+    PhD thesis, University of Washington.
+
 ## MRS Alignment
 
 -   Glenn Slayden. 2013. Singular value decomposition (SVD) for MRS
