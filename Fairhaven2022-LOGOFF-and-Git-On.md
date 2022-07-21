@@ -73,7 +73,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |      7 | jbernd | |
 |      8 | dag | |
 |      9 | ccb | |
-|      9 | gslayden@ | |
+|      9 | gslayden@ | glenn-slayden |
 |     17 | jbeavers | |
 |     18 | ericn | |
 |     18 | olasba | |
