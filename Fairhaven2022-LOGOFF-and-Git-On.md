@@ -152,3 +152,9 @@ GitHub, being a free service, has size limits on individual files and on full re
   - Those that are hard to reproduce but change infrequently may be included, provided they are < 100MB
   - Consider creating a "release" on GitHub and attaching binaries to it
 - Very large repositories may need to be split into multiple
+
+## Backups
+
+We believe that for codebases, the fact that people have things checked out locally will serve as a backup, but need other plans for things like the wiki, the discussions on the `participants' team.
+
+GitHub suggests owners of organization can do a `github migration' --- prepare to do that, get a full dump. This can be backed up. EMB worries this would be an expensive way to create backups to store on the patas cluster. Maybe better to create a cron job that does a `git pull' for the docs repo (aka the wiki) and whatever the appropriate API call is to pull the info on issues for some list of projects (at least Matrix, maybe orphan projects).
