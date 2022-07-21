@@ -9,7 +9,7 @@ Meeting ID: 937 3580 4226
 
 Passcode: 002257
 
-
+For the "small breakout" https://washington.zoom.us/j/99516058559
 
 
 ## Uploading Presentations
