@@ -82,7 +82,31 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 |14:00--22:00 | **Excursion** ||
 || Cruise, Explore, Dinner on the boat & Whale Watching (600) <br> Trip leaves from the ferry terminal| Woodley |
 
-## Thursday & Friday
+## Thursday
+
+| Time | Content | Leader|
+| :--- | :---    | :--- |
+|  9:30--11:00|  |  |
+| 11:00--11:30| *Break* ||
+| 11:30--13:00|  |  |
+| 13:00--15:00| *Lunch* ||
+| 15:00--16:30|   |   |
+| 16:30--17:00| *Break* ||
+| 17:00--18:30|   |   |
+
+## Friday
+
+| Time | Content | Leader|
+| :--- | :---    | :--- |
+|  9:30--11:00|  |  |
+| 11:00--11:30| *Break* ||
+| 11:30--13:00|  |  |
+| 13:00--15:00| *Lunch* ||
+| 15:00--16:30|   |   |
+| 16:30--17:00| *Break* ||
+| 17:00--18:30|   |   |
+
+
 
 ### SIGS:
 
