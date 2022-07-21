@@ -92,7 +92,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |     42 | ebender@ | |
 |     49 | ilianas | |
 |     50 | dan | |
-|     50 | sweaglesw | |
+|     50 | sweaglesw | sweaglesw |
 |     55 | rdrid | |
 |     56 | mingwen | |
 |     63 | petterha | |
