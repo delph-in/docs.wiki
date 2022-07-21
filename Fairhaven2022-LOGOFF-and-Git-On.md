@@ -90,7 +90,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |    109 | bond | |
 |    117 | milen | |
 |    127 | erikve | |
-|    131 | j.a.carroll@ | |
+|    131 | j.a.carroll@ | john-a-carroll |
 |    142 | lluisp | |
 |    152 | angelii | |
 |    158 | rdridan | |
@@ -99,7 +99,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |    235 | malouf | |
 |    242 | arnskj | |
 |    266 | crysmann | |
-|    280 | johnca | |
+|    280 | johnca | john-a-carroll |
 |    905 | bmw | |
 |    948 | aac | |
 |   1068 | danf | |
