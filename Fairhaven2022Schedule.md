@@ -86,25 +86,27 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader|
 | :--- | :---    | :--- |
-|  9:30--11:00|  |  |
+|  9:30--11:00| T5: Introduction to Emerson-Turing Types | Guy  |
 | 11:00--11:30| *Break* ||
-| 11:30--13:00|  |  |
+| 11:30--13:00| S8: Logoff and Git it On: moving DELPH-IN Resources to Github | Mike |
 | 13:00--15:00| *Lunch* ||
-| 15:00--16:30|   |   |
+| 15:00--16:30| S2: Generating Referring Expressions using MRS | Liz  |
+|             | S6: Expanding the Doc Strings Format (small room)| Dan & Francis & Luis |
 | 16:30--17:00| *Break* ||
-| 17:00--18:30|   |   |
+| 17:00--18:30| S7: Documenting Matrix Types  | Francis & Emily |
 
 ## Friday
 
-| Time | Content | Leader|
+| Time | Content | Leader (Requester)|
 | :--- | :---    | :--- |
-|  9:30--11:00|  |  |
+|  9:30--11:00| S3: How to continue the ERS documentation | Dan & Emily |
 | 11:00--11:30| *Break* ||
-| 11:30--13:00|  |  |
+| 11:30--13:00| T2: FFTB Tutorial | Dan & Woodley (Alexandre)|
 | 13:00--15:00| *Lunch* ||
-| 15:00--16:30|   |   |
+| 15:00--16:30| T3: How to expand your grammar post-matrix | Olga & Luis (Alexandre)   |
 | 16:30--17:00| *Break* ||
-| 17:00--18:30|   |   |
+| 17:00--18:30| S1: Running the supertagger  | Olga & Woodley & Dan  |
+
 
 
 
