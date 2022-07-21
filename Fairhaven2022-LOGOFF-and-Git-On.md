@@ -93,7 +93,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |     31 | bart | |
 |     33 | murhaff | |
 |     39 | liljao | |
-|     42 | ebender@ | |
+|     42 | ebender@ | emilymbender |
 |     49 | ilianas | |
 |     50 | dan | |
 |     50 | sweaglesw | sweaglesw |
