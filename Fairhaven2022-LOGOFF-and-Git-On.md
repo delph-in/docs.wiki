@@ -93,7 +93,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |     49 | ilianas | |
 |     50 | dan | |
 |     50 | sweaglesw | sweaglesw |
-|     55 | rdrid |  becdridan (awaiting consent) |
+|     55 | rdrid |  becdridan |
 |     56 | mingwen | |
 |     63 | petterha | |
 |     71 | marsuk | |
@@ -111,7 +111,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |    131 | j.a.carroll@ | john-a-carroll |
 |    142 | lluisp | |
 |    152 | angelii | |
-|    158 | rdridan | becdridan (awaiting consent) |
+|    158 | rdridan | becdridan |
 |    210 | emanuel | |
 |    215 | sweagles | sweaglesw |
 |    235 | malouf | |
