@@ -6,11 +6,13 @@
 
 ## Background
 
-The long-running Oslo Subversion and related servers, including the LOGON repository, are being phased out.
-In order to preserve the projects and their history, we are looking for new hosts for the repositories.
+The long-running Oslo SVN server, including the LOGON repository, remains functional for the foreseeable future.
+However, support to active developer communities has been limited in recent years (e.g. user creation and management of access rights).
+Developer communities may consider migrating to other services.
 As DELPH-IN has largely moved to GitHub, this is the default choice, however individual maintainers may choose to find their own hosting arrangement.
 There was a similar discussion in the previous year (see [[VirtualInfrastructure]]), which covered many more topics, such as the migration of the wiki (which is complete, or very nearly so), and the mailing lists (which are now inaccessible; communication now happens on GitHub and the [DELPH-IN Discourse](https://delphinqa.ling.washington.edu/) site).
 This discussion is about code migration.
+For currently inactive projects, or ones that do not require much support, Stephan Oepen expects to maintain the SVN infrastructure at Oslo for years to come, if in part for archival purposes and to keep valid download addresses and URLs that have been published.
 
 ## Identifying Projects
 
@@ -19,7 +21,7 @@ http://svn.delph-in.net/
 * BURGER: http://svn.delph-in.net/burger/
 * ERG: http://svn.delph-in.net/erg/
 * KRG: http://svn.delph-in.net/krg/
-* LKB: http://svn.delph-in.net/lkb/ OR http://svn.delph-in.net/trunk/lingo/lkb/ (?)
+* LKB: http://svn.delph-in.net/lkb/
 * LKB-FOS: http://svn.delph-in.net/lkb/branches/fos/ (spin off as separate project rather than a branch?)
 * LUI: http://svn.delph-in.net/lui/
 * REPP: http://svn.delph-in.net/repp/
@@ -30,19 +32,13 @@ Candidates:
 
 - REPP (MWG will move)
 - NorSource
-- Non-FOS LKBs (Jon will talk to oe)
+- Non-FOS LKB (Jon will talk to oe)
 - SRG (Olga will ask Montse, strong intention to move)
-- wsi (+WeSearch?) (EMB will talk to oe)
 - Jigsaw (unclear; ask Yi)
 - GG (ask Berthold)
 - HaG (ask Berthold)
 - BURGER (Francis will ask Petya)
 - KRG (Francis will ask Sanghoun)
-- WeSearch?
-- WikiWoods?
-- Ask oe about other stuff under UiO
-  - Machinery for exporting to EDS?
-  - Machinery for calculating EDM?
 - Emily to move current transfer matrix stuff (ace-enabled) from UW-local to GitHub
 - SDSU TADM -- ask if anyone is using
 
@@ -127,6 +123,9 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |   1068 | danf | |
 |   8333 | oe | |
 |  14205 | (no author) | |
+
+_oe: I am surprised at the large number of anonymous commits – how is that possible?_
+
 
 ## Migrating From Subversion To Git
 
