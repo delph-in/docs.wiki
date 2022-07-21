@@ -26,6 +26,22 @@ http://svn.delph-in.net/
 
 Others?
 
+Candidates:
+
+- REPP (MWG will move)
+- NorSource
+- Non-FOS LKBs (Jon will talk to oe)
+- SRG (Olga will ask Montse, strong intention to move)
+- wsi (+WeSearch?) (EMB will talk to oe)
+- Jigsaw (unclear; ask Yi)
+- GG (ask Berthold)
+- HaG (ask Berthold)
+- BURGER (ask Petya)
+- KRG (Francis will ask Sanghoun)
+- WeSearch?
+- WikiWoods?
+
+
 ## Identifying Authors
 
 ```console
