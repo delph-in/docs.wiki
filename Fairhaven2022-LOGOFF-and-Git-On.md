@@ -95,7 +95,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |    152 | angelii | |
 |    158 | rdridan | |
 |    210 | emanuel | |
-|    215 | sweagles | |
+|    215 | sweagles | sweaglesw |
 |    235 | malouf | |
 |    242 | arnskj | |
 |    266 | crysmann | |
