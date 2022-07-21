@@ -36,12 +36,16 @@ Candidates:
 - Jigsaw (unclear; ask Yi)
 - GG (ask Berthold)
 - HaG (ask Berthold)
-- BURGER (ask Petya)
+- BURGER (Francis will ask Petya)
 - KRG (Francis will ask Sanghoun)
 - WeSearch?
 - WikiWoods?
 - Ask oe about other stuff under UiO
+  - Machinery for exporting to EDS?
+  - Machinery for calculating EDM?
 - Emily to move current transfer matrix stuff (ace-enabled) from UW-local to GitHub
+- SDSU TADM -- ask if anyone is using
+
 
 
 ## Identifying Authors
