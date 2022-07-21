@@ -40,6 +40,8 @@ Candidates:
 - KRG (Francis will ask Sanghoun)
 - WeSearch?
 - WikiWoods?
+- Ask oe about other stuff under UiO
+- Emily to move current transfer matrix stuff (ace-enabled) from UW-local to GitHub
 
 
 ## Identifying Authors
