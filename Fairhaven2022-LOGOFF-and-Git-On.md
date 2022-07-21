@@ -85,7 +85,7 @@ $ svn log --quiet http://svn.delph-in.net/ \
 |     18 | olasba | |
 |     19 | cj | |
 |     20 | frermann | |
-|     22 | bender | |
+|     22 | bender | emilymbender|
 |     22 | biehl | |
 |     22 | gisle | |
 |     22 | test | |
