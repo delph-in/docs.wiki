@@ -28,6 +28,15 @@ Others?
 
 ## Identifying Authors
 
+```console
+$ svn log --quiet http://svn.delph-in.net/ \
+  | grep '^r[0-9]' | cut -d'|' -f2 | sed -e 's/^ *//' -e 's/ *$//' \
+  | sort | uniq -c | sort -nk1 \
+  > authors.txt
+```
+
+(email addresses have been partially redacted)
+
 | Commit Count | SVN User | GitHub Username |
 | ------------ | -------- | --------------- |
 |      2 | adolphs | |
