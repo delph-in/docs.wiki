@@ -87,7 +87,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 |  9:30--11:00| T5: Introduction to Emerson-Turing Types ([supporting documents](https://delphinqa.ling.washington.edu/t/slow-processing-with-append-lists/600)) | Guy  |
 | 11:00--11:30| *Break* ||
-| 11:30--13:00| S8: Logoff and Git it On: moving DELPH-IN Resources to Github | Mike |
+| 11:30--13:00| S8: [[LOGOFF and Git On\|Fairhaven2022-LOGOFF-and-Git-On]]: moving DELPH-IN Resources to Github | Mike |
 | 13:00--15:00| *Lunch* ||
 | 15:00--16:30| S2: Generating Referring Expressions using MRS | Liz  |
 |             | S6: Expanding the Doc Strings Format (small room)| Dan & Francis & Luis |
