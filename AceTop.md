@@ -20,6 +20,10 @@ following pages:
 -   [AceLui](AceLui) shows how to run ACE with LUI for interactive
     grammar debugging.
 
+-   [FftbTop](FftbTop) shows how to use the full forest treebanker 
+    to treebank, and then how to build a statistical model using the
+    treebank.
+
 -   [AceCsaw](AceCsaw) describes an extension to back off to a pcfg
     approximation.
 
@@ -34,6 +38,9 @@ following pages:
 
 -   [libtsdb and art](http://sweaglesw.org/linguistics/libtsdb/) can be
     used to process [TsdbTop](TsdbTop) profiles with ACE.
+
+-   [Ace Tools](http://sweaglesw.org/linguistics/acetools/) can be
+    used to treebank and train statistical models for ACE.
 
 Read-only public SVN access to the ACE source code is available to
 interested parties, e.g. the (unstable) development trunk:
