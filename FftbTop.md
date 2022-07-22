@@ -52,9 +52,13 @@ Fill it with a *packed* parse (this is done with the **-f** and **-O**)
 
     $ art -f -a 'ace --disable-generalization -g grm.dat -O' new/profile
 
+Suggested best practice is to also store the roots and lexical types:
+
+    $ art -f -a 'ace --rooted-derivations --udx --disable-generalization -g grm.dat -O' new/profile
+
 Launch the **fftb**:
 
-    $fftb -g grm.dat --browser --webdir ~/bin/acetools-x86-0.9.31/assets/ new/profile
+    $ fftb -g grm.dat --browser --webdir ~/bin/acetools-x86-0.9.31/assets/ new/profile
 
 A browser window should pop up with a list of sentences, now you can
 treebank!
