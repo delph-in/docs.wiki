@@ -35,3 +35,7 @@ Again more quantifier confusion here. I don't know how many phenomena we could b
 - https://delphinqa.ling.washington.edu/t/open-all-of-the-drawers-and-generic-entity/697
 
 "part of" "some of", "generic_entity", etc.
+
+- https://delphinqa.ling.washington.edu/t/difference-between-look-v-for-and-look-v-1-for-p/744
+
+This is one where we just need descriptions of what the different senses are since they can all be generated as alternatives from the same sentence, so you can't tell from context.  I assume there are a lot of these in the ERG somewhere.
