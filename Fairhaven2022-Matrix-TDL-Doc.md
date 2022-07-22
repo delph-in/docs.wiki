@@ -1,7 +1,6 @@
 ```
 subjh := type & tip & tope &
-"""
-<name lang='en'>Subject-Head Rule<EOL>
+"""<name lang='en'>Subject-Head Rule<EOL>
 
 This is the description which can go across several
 lines, but don't expect monospace graphics to
@@ -18,7 +17,6 @@ MYFEAT: does this
 FEAT1: does that
 FEAT2:
 
-
 <notes>
 blah 
 blah
@@ -34,5 +32,6 @@ right node raising
 <supersedes>    /// one per line
 subject_head
 subject-head
-""".
+"""
+[FEATURE value].
 ```
