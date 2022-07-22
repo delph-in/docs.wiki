@@ -1,5 +1,6 @@
 ```
 subjh := type & tip & tope &
+[FEATURE value]
 """<name lang='en'>Subject-Head Rule<EOL>
 
 This is the description which can go across several
@@ -31,7 +32,5 @@ right node raising
 
 <supersedes>    /// one per line
 subject_head
-subject-head
-"""
-[FEATURE value].
+subject-head""".
 ```
