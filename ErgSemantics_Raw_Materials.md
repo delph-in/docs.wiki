@@ -6,7 +6,7 @@ The need here is for the reference docs to include *some* description of what th
 
 - https://delphinqa.ling.washington.edu/t/interpretation-of-on-p-state-for-drop-the-diamond-on-the-table/483
 
-as per Dan in that thread "I don’t see the description we should have on the ERS pages explaining the difference between stative and directional preposition senses"
+as per Dan in that thread "I don’t see the description we should have on the ERS pages explaining the difference between stative and directional preposition senses".  [Another example](https://delphinqa.ling.washington.edu/t/understanding-drop-put-swipe-x-on-the-floor-and-the-final-scopal-argument-for-the-verb/748) of this.
 
 - https://delphinqa.ling.washington.edu/t/how-to-think-about-mrs-structures-that-use-a-non-verb-as-the-mrs-top-like-where-are-you/491
 
