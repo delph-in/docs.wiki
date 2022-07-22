@@ -1,0 +1,1 @@
+This is a page for us to keep links to questions on the delphinqa site, ERG issue tracker, etc that could help further populate the ErgSemantics pages. This might include nice answers elaborated on one of those fora, but also just questions that should be answered even if not yet.
