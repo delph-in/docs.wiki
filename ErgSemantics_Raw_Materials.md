@@ -50,3 +50,6 @@ This is one where we just need descriptions of what the different senses are sin
 - https://delphinqa.ling.washington.edu/t/mal-rules-for-adding-articles/776
 
 Seems like there are some "popular" mal rules that are included in the ERG, and then a larger set that get turned on manually if you choose.  Seems like we should have this somewhere
+
+- https://github.com/delph-in/erg/issues/29 explains compound as an underspecified preposition and why it does not share labels with all its components. 
+
