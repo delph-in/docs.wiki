@@ -15,3 +15,6 @@ MRS constructs where something like "blue" is treated as the verb (i.e. index?) 
 - https://delphinqa.ling.washington.edu/t/what-is-the-discourse-predicate-trying-to-say/548
 
 Need a discussion of the discourse predication.
+
+- https://delphinqa.ling.washington.edu/t/how-to-consistently-get-a-parse-of-quoted-phrases-that-uses-fw-seq-with-quoted-predicates/553
+I know `fw_seq` and friends have been updated by Dan since that post, but I suspect there is a valuable discussion about when they get used, if there is *always* an `fw_seq` interpretation from ACE if something is quoted (I hope there is!), etc.
