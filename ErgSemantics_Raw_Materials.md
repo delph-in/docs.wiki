@@ -2,7 +2,13 @@ This is a page for us to keep links to questions on the delphinqa site, ERG issu
 
 - https://delphinqa.ling.washington.edu/t/converting-mrs-output-to-a-logical-form/413
 
-The need here is for the reference docs to include *some* description of what they are implying in terms of logical evaluation. I'll use all the wrong terminology here but I hope my point comes through: For example, `_car_n_1(x)` logically means "restrict x to those nouns that are a car". `neg(eh)` logically means...I'm not even sure how to explain it, but there must be a logical model we have in mind for determining the truth condition of the predicate since we wrote it. I really think we need to explain it. `_which_q(xhh)` the two scopal arguments share a "logical evaluation" model with many predicates, but I suspect there is something special going on.  And I know there is for `d_number_q(xhh)`  because Dan described it [here](https://delphinqa.ling.washington.edu/t/where-is-page-3-unnecessarily-ambiguous-quantifier/641/3).  It would be *extraordinarily* helpful if we described the logical model that is being used for different predicates. Especially those with scopal args.
+The need here is for the reference docs to include *some* description of what they are implying in terms of logical evaluation. I'll use all the wrong terminology here but I hope my point comes through: For example:
+   - `_car_n_1(x)` logically means "restrict x to those nouns that are a car". 
+   - `neg(eh)` logically means...I'm not even sure how to explain it, but there must be a logical model we have in mind for determining the truth condition of the predicate since we wrote it. I really think we need to explain it. 
+   - `_which_q(xhh)` the two scopal arguments share a "logical evaluation" model with many predicates, but I suspect there is something special going on.  
+   - And I know there is for `d_number_q(xhh)` because Dan described it [here](https://delphinqa.ling.washington.edu/t/where-is-page-3-unnecessarily-ambiguous-quantifier/641/3).  
+   - `muchdashmany_a(exh)` does something very different with its scopal argument than `neg(eh)` does, obviously. 
+It would be *extraordinarily* helpful if we described the logical model that is being used for different predicates. Especially those with scopal args.
 
 - https://delphinqa.ling.washington.edu/t/interpretation-of-on-p-state-for-drop-the-diamond-on-the-table/483
 
