@@ -18,7 +18,7 @@ Need a discussion of the discourse predication.
 
 - https://delphinqa.ling.washington.edu/t/how-to-consistently-get-a-parse-of-quoted-phrases-that-uses-fw-seq-with-quoted-predicates/553
 
-I know `fw_seq` and friends have been updated by Dan since that post, but I suspect there is a valuable discussion about when they get used, if there is *always* an `fw_seq` interpretation from ACE if something is quoted ([I hope there is!](https://delphinqa.ling.washington.edu/t/how-to-consistently-get-a-parse-of-quoted-phrases-that-uses-fw-seq-with-quoted-predicates/553/3), etc.
+I know `fw_seq` and friends have been updated by Dan since that post, but I suspect there is a valuable discussion about when they get used, if there is *always* an `fw_seq` interpretation from ACE if something is quoted (I hope there is!), etc.
 
 - https://delphinqa.ling.washington.edu/t/is-the-light-on-off-which-parse-is-right/605/9
 
@@ -27,3 +27,7 @@ Not sure what the answer is here, but how words like "on" and "off" get handled 
 - https://delphinqa.ling.washington.edu/t/desk-is-countable-generates-proper-q/638
 
 Might just need a reference page on proper_q since it can be used in ways that weren't obvious (to me at least) from the name.
+
+- https://delphinqa.ling.washington.edu/t/where-is-page-3-unnecessarily-ambiguous-quantifier/641
+
+Again more quantifier confusion here. I don't know how many phenomena we could break quantifiers into, but it is a question I'd love to see answered
