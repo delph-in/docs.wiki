@@ -23,3 +23,7 @@ I know `fw_seq` and friends have been updated by Dan since that post, but I susp
 - https://delphinqa.ling.washington.edu/t/is-the-light-on-off-which-parse-is-right/605/9
 
 Not sure what the answer is here, but how words like "on" and "off" get handled in the ERG were not obvious to me as seen in that thread
+
+- https://delphinqa.ling.washington.edu/t/desk-is-countable-generates-proper-q/638
+
+Might just need a reference page on proper_q since it can be used in ways that weren't obvious (to me at least) from the name.
