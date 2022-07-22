@@ -10,7 +10,7 @@ as per Dan in that thread "I don’t see the description we should have on the E
 
 - https://delphinqa.ling.washington.edu/t/how-to-think-about-mrs-structures-that-use-a-non-verb-as-the-mrs-top-like-where-are-you/491
 
-MRS constructs where something like "blue" is treated as the verb (i.e. index?) of the phrase. 
+MRS constructs where something like "blue" is treated as the verb (i.e. top?) of the phrase. 
 
 - https://delphinqa.ling.washington.edu/t/what-is-the-discourse-predicate-trying-to-say/548
 
