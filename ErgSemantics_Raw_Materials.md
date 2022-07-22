@@ -39,3 +39,7 @@ Again more quantifier confusion here. I don't know how many phenomena we could b
 - https://delphinqa.ling.washington.edu/t/difference-between-look-v-for-and-look-v-1-for-p/744
 
 This is one where we just need descriptions of what the different senses are since they can all be generated as alternatives from the same sentence, so you can't tell from context.  I assume there are a lot of these in the ERG somewhere.
+
+- https://delphinqa.ling.washington.edu/t/mal-rules-for-adding-articles/776
+
+Seems like there are some "popular" mal rules that are included in the ERG, and then a larger set that get turned on manually if you choose.  Seems like we should have this somewhere
