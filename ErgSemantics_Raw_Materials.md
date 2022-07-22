@@ -31,3 +31,7 @@ Might just need a reference page on proper_q since it can be used in ways that w
 - https://delphinqa.ling.washington.edu/t/where-is-page-3-unnecessarily-ambiguous-quantifier/641
 
 Again more quantifier confusion here. I don't know how many phenomena we could break quantifiers into, but it is a question I'd love to see answered
+
+- https://delphinqa.ling.washington.edu/t/open-all-of-the-drawers-and-generic-entity/697
+
+"part of" "some of", "generic_entity", etc.
