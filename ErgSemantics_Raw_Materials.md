@@ -8,6 +8,7 @@ The need here is for the reference docs to include *some* description of what th
    - `_which_q(xhh)` the two scopal arguments share a "logical evaluation" model with many predicates, but I suspect there is something special going on.  
    - And I know there is for `d_number_q(xhh)` because Dan described it [here](https://delphinqa.ling.washington.edu/t/where-is-page-3-unnecessarily-ambiguous-quantifier/641/3).  
    - `muchdashmany_a(exh)` does something very different with its scopal argument than `neg(eh)` does, obviously. 
+
 It would be *extraordinarily* helpful if we described the logical model that is being used for different predicates. Especially those with scopal args.
 
 - https://delphinqa.ling.washington.edu/t/interpretation-of-on-p-state-for-drop-the-diamond-on-the-table/483
