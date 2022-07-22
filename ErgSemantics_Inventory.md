@@ -205,6 +205,10 @@ vacuous lexical items in the ERG. Examples include:
 
 -   Fillers (*um*, *uh*, *like*)
 
+# Sources of inspiration
+
+-   [ErgSemantics_Raw_Materials](ErgSemantics_Raw_Materials) links to discussions and questions answered that could be used to further populate these pages.
+
 # More Information
 
 -   [ErgSemantics](ErgSemantics) Main Page
