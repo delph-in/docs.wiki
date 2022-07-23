@@ -25,6 +25,8 @@ http://svn.delph-in.net/
 * LKB-FOS: http://svn.delph-in.net/lkb/branches/fos/ (spin off as separate project rather than a branch?)
 * LUI: http://svn.delph-in.net/lui/
 * REPP: http://svn.delph-in.net/repp/
+* über tagging: http://svn.delph-in.net/ut/trunk/
+
 
 Others?
 
