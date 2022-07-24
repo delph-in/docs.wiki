@@ -7,5 +7,9 @@ The original email communication remains available for archival purposes.
 # Historic Archives
 
 + [developers](http://lists.delph-in.net/archives/developers/) (all DELPH-IN contributors and active users)
-+ [erg](http://lists.delph-in.net/archives/developers/) (the English Resource Grammar)
-+ [marix](http://lists.delph-in.net/archives/matrix/) (the LinGO Grammar MatriX)
++ [erg](http://lists.delph-in.net/archives/erg/) (the English Resource Grammar)
++ [itsdb](http://lists.delph-in.net/archives/itsdb/) (the [incr tsdb()] Profiling Environment)
++ [lkb](http://lists.delph-in.net/archives/lkb/) (the Linguistic Knowledge Builder)
++ [logon](http://lists.delph-in.net/archives/logon/) (the integrated [LOGON](https://github.com/delph-in/docs/wiki/LogonTop) distribution)
++ [matrix](http://lists.delph-in.net/archives/matrix/) (the LinGO Grammar MatriX)
++ [pet](http://lists.delph-in.net/archives/pet/) (the LinGO Grammar MatriX)
