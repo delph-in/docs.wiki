@@ -5,3 +5,6 @@ Between 2003 and 2022, the DELPH-IN consortium operated a range of subscription-
 
 # Historic Archives
 
++ [developers](http://lists.delph-in.net/archives/developers/) (all DELPH-IN contributors and active users)
++ [erg](http://lists.delph-in.net/archives/developers/) (the English Resource Grammar)
++ [marix](http://lists.delph-in.net/archives/matrix/) (the LinGO Grammar MatriX)
