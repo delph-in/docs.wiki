@@ -303,3 +303,6 @@ European Language Resources Association (ELRA). Marseille, France.
 -   Alexander Kuhnle and Ann Copestake. 2017. Deep learning evaluation
     using deep linguistic processing. [Paper
     (pdf)](https://arxiv.org/pdf/1706.01322.pdf)
+
+## Microworld Interaction
+- Zinda, Eric. The 'Perplexity' Natural Language Prototype. InductorSoftware.com, 4 Aug, 2020, https://blog.inductorsoftware.com/blog/PerplexityOverview.
