@@ -6,6 +6,6 @@ The original email communication remains available for archival purposes.
 
 # Historic Archives
 
-+ [developers](http://lists.delph-in.net/archives/developers/){:target="_blank" rel="noopener"} (all DELPH-IN contributors and active users)
++ [developers](http://lists.delph-in.net/archives/developers/) (all DELPH-IN contributors and active users)
 + [erg](http://lists.delph-in.net/archives/developers/) (the English Resource Grammar)
 + [marix](http://lists.delph-in.net/archives/matrix/) (the LinGO Grammar MatriX)
