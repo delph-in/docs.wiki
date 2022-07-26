@@ -4,8 +4,8 @@
 Montserrat Marimon developed the Spanish Resource Grammar (see References).
 
 ## Setting up SRG
-0. For now: Linux only
-1. Check out a copy of SRG: `svn co http://svn.emmtee.net/trunk/upf/srg` (TODO: update to github)
+0. For now: Linux only, due to the FreeLing dependency, which is tricky to set up for a Mac OS.
+1. Check out a copy of SRG from github: https://github.com/delph-in/srg. (Note: Do not use the older SVN copy because that would require extra steps.)
 2. Install [freeling](https://nlp.lsi.upc.edu/freeling/index.php/node/30), picking the correct deb package for your ubuntu version
 3. TBC
 
