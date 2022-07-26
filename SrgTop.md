@@ -18,6 +18,9 @@ duerme dormir VMIP3S0 0.989241
 ```  
 4. An integrated mode of using SRG with Freling is work in progress. It will probably rely on a script which maps tags from Freeling with rules in the SRG using [YY input mode](https://github.com/delph-in/docs/wiki/PetInput#yy-input-mode). 
 
+5. Make sure you have a recent version of [ACE](https://github.com/delph-in/docs/wiki/AceInstall) installed.
+
+6. [Compile](https://github.com/delph-in/docs/wiki/AceUse#compiling-the-grammar) the grammar using ACE.
 
 ## References
 [Marimon 2010. The Spanish Resource Grammar.](https://aclanthology.org/L10-1411/)
