@@ -1,6 +1,8 @@
+<img src="https://user-images.githubusercontent.com/5589855/180908536-28427430-6dc4-40c7-936c-38ff01722b96.jpg" />
+
 # Overview
 
-The 18th DELPH-IN [Summit](SummitTop) will be held in Bellingham,
+The 18th DELPH-IN [Summit](SummitTop) was held in Bellingham,
 Washington, from Monday, 18 July, to Friday, 22 July 2022 (the week
 after NAACL in Seattle). 
 
