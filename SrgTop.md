@@ -16,6 +16,7 @@ gato gato NCMS000 1
 duerme dormir VMIP3S0 0.989241
 . . Fp 1
 ```  
+4. An integrated mode of using SRG with Freling is work in progress. It will probably rely on a script which maps tags from Freeling with rules in the SRG using [YY input mode](https://github.com/delph-in/docs/wiki/PetInput#yy-input-mode). 
 
 
 ## References
