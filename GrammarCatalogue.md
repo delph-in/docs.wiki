@@ -189,14 +189,14 @@ generating metadata.
 | maintainer                   | [MontserratMarimon](/MontserratMarimon)                                                                      |
 | contributors                 | [NúriaBel](/N%C3%BAriaBel)                                                                                   |
 | latest release               |                                                                                                              |
-| website                      | <http://www.delph-in.net/srg>                                                                                |
+| website                      | <https://github.com/delph-in/docs/wiki/SrgTop>                                                                                |
 | vcs                          | svn co <http://svn.emmtee.net/trunk/upf/srg>                                                                 |
 | demo                         | <http://srg.delph-in.net>                                                                                    |
 | documentation                |                                                                                                              |
 | canonical citation           | Marimon, 2010 "The Spanish Resource Grammar", In European Language Resources Association, ISBN 2-9517408-4-0 |
 | license                      | LGPL-LR                                                                                                      |
 | grammar type                 | resource grammar                                                                                             |
-| required external components | [FreeLing](/FreeLing)                                                                                        |
+| required external components | [FreeLing](https://nlp.lsi.upc.edu/freeling/index.php/node/30)                                                                                        |
 | associated resources         | parse ranking model, Tibidabo treebank                                                                       |
 | lexical items                | 54,503                                                                                                       |
 | lexical rules                | 497                                                                                                          |
