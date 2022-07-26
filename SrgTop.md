@@ -22,7 +22,7 @@ duerme dormir VMIP3S0 0.989241
 
 6. [Compile](https://github.com/delph-in/docs/wiki/AceUse#compiling-the-grammar) the grammar using ACE.
 
-7. To try parsing one specific sentence (simply as an example), start ACE: `ace -g srg.dat -1lTf -y --yy-rules` and try the following input:
+7. To try parsing one specific sentence (simply as an example), start ACE: `ace -g srg.dat -1Tf -y --yy-rules` and try the following input:
 
 ```
 (42, 0, 1, <0:2>, 1, "mi" "mi", 0, "dp1css") (43, 1, 2, <4:8>, 1, "perro" "perro", 0, "ncms000") (44, 2, 3, <9:15>, 1, "dormir" "duerme", 0, "vmip3s0")
