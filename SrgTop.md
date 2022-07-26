@@ -16,19 +16,21 @@ gato gato NCMS000 1
 duerme dormir VMIP3S0 0.989241
 . . Fp 1
 ```  
-4. An integrated mode of using SRG with Freling is work in progress. It will probably rely on a script which maps tags from Freeling with rules in the SRG using [YY input mode](https://github.com/delph-in/docs/wiki/PetInput#yy-input-mode). 
+4. There is a script, under `util/`, which maps tags from Freeling with rules in the SRG using [YY input mode](https://github.com/delph-in/docs/wiki/PetInput#yy-input-mode). See intended usage in `util/srg-yy.sh`
 
 5. Make sure you have a recent version of [ACE](https://github.com/delph-in/docs/wiki/AceInstall) installed.
 
 6. [Compile](https://github.com/delph-in/docs/wiki/AceUse#compiling-the-grammar) the grammar using ACE.
 
-7. To try parsing one specific sentence (simply as an example), start ACE: `ace -g srg.dat -1Tf -y --yy-rules` and try the following input:
+7. Run the script with the sample sentence file, making sure the `srg-yy.sh` script has the correct path to the ACE-compiled grammar. Note: You may want to create your own copy of the script (e.g. `my-srg-yy.sh`); do not then check it into the repository.
+
+8. Without the script, to try parsing one specific sample sentence directly (simply as an example), start ACE: `ace -g srg.dat -1Tf -y --yy-rules` and try the following input:
 
 ```
 (42, 0, 1, <0:2>, 1, "mi" "mi", 0, "dp1css") (43, 1, 2, <4:8>, 1, "perro" "perro", 0, "ncms000") (44, 2, 3, <9:15>, 1, "dormir" "duerme", 0, "vmip3s0")
 ```
 
-8. To use the graphical interface for the output, [install LUI](https://github.com/delph-in/docs/wiki/AceLui) and use the flag sequence -1Tlf instead of -1Tf in step 7 above.
+9. To use the graphical interface for the output, [install LUI](https://github.com/delph-in/docs/wiki/AceLui) and use the flag sequence -1Tlf instead of -1Tf in step 7 above.
 
 ## References
 [Marimon 2010. The Spanish Resource Grammar.](https://aclanthology.org/L10-1411/)
