@@ -1,7 +1,7 @@
 # Current work taken on by members of the working group
 Names in _italic_ are the owners for that item.
 
--(_eric_) Propose a structure and home for the documentation, including how search works
+- (_eric_) Propose a structure and home for the documentation, including how search works
 - (_liz_) Post some examples of good docs?
 - (_alexandre_)  Review [Perplexity Case Study Doc](https://blog.inductorsoftware.com/blog/PerplexityOverview) and give feedback on it as a 
 - (_all_) To move forward Since we're still ruminating on this notion of Tutorial vs. Reference it may make sense to have the group loop back and look at it with this perspective and see how the [Conceptual Prototype](https://github.com/delph-in/docs/wiki/ERDWErgSemantics_Essence) holds up. It may help with some of the objections or point to a version 2 of the prototype that gets it more cleanly in the tutorial camp.
