@@ -10,7 +10,7 @@ Please register at the [2022 participants page](Fairhaven2022Participants).  We 
 
 ## Program
 
-The [Preliminary Program](Fairhaven2022Schedule) is up. Monday to Wednesday is plenary talks and discussions, with the excursion on Wednesday afternoon.   SIGs and tutorials will be on the final two days.
+The [final program](Fairhaven2022Schedule) is up. Monday to Wednesday were plenary talks and discussions, with the excursion on Wednesday afternoon.   SIGs and tutorials were on the final two days.
 
 The program committee this year consists of Luis Morgado da Costa and Francis Bond.
 
