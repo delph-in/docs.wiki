@@ -24,17 +24,19 @@ Contents
 6.  [Discussions](#Discussions)
 
 ## TDL File Syntax
+The following describes the TDL language in [Lark](https://lark-parser.readthedocs.io/en/latest/index.html) 
+syntax. Productions are separated into thematic sections. ALL-CAPS rule names are for non-content terminals, which appear 
+at the bottom of the description.
 
-Productions are separated into thematic sections. ALL-CAPS rule names
-are for non-content terminals, which appear at the bottom of the
-description.
+Note that in Lark, forward-slash delimiters `/[Mm]atch me/` are used to designate regular expressions, and are not
+themselves part of the matched text.
 
 ```lark
 // File Contents
 //
 // Note: The LKB does not parse environments (:begin ... :end), nor does it
-//       support :include statements, so the following is only applicable for
-//       PET, ACE, and perhaps agree.
+//       support :include statements, so the following are only applicable for
+//       PET, ACE, and agree.
 
 tdl_file      : ( environment | statement | SPACING )* EOF
 environment   : BEGIN TYPE DOT type_env END TYPE DOT
@@ -485,8 +487,17 @@ grammar developers may want to use this flexibility sparingly.
    thread](http://lists.delph-in.net/archives/developers/2009/thread.html#1082)
    on the 'developers' mailing list)
 
-2. Are instances distinguishable from types? Are they (other other
+2. Are <strike>instances</strike> entries distinguishable from types? Are they (or other
    entities) restricted to having exactly one supertype?
+
+   There is a detailed discussion of this in §4.4.5 of "Implementing Typed Feature 
+   Strucutre Grammars" (Copestake 2002, p.106; also footnote 18 on p.37). Grammar "entries" 
+   are not present as types in the computed type hierarchy. The reason for the "one supertype" 
+   recommendation is that if there is no such single type, then the authored rule is inherently 
+   invalid due to unification failure. Having said this, the suggested implementation is that an 
+   entry description _shall_ be allowed to specify multiple conjoined parent types, and the 
+   entry will be accepted if and only if those types successfully unify when the grammar is 
+   loaded.
 
 3. Can we use 'status' to identify roots and labels (parsenodes)?
    Something like
