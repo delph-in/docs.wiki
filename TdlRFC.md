@@ -1,22 +1,19 @@
-Type Description Language and other aspects of DELPH-IN Joint Reference
-Formalism
+Type Description Language and other aspects of DELPH-IN Joint Reference Formalism
 
 Contents
 
 1.  [TDL File Syntax](#TDL_File_Syntax)
 2.  [Deprecated TDL Features](#Deprecated_TDL_Features)
     1.  [Subtyping Operator (:&lt;)](#Subtyping_Operator_.28:.3C.29)
-    2.  [Single-quoted Symbols
-        ('symbol)](#Single-quoted_Symbols_.28.27symbol.29)
-3.  [TDL File Interpretation and
-    Conventions](#TDL_File_Interpretation_and_Conventions)
+    2.  [Single-quoted Symbols ('symbol)](#Single-quoted_Symbols_.28.27symbol.29)
+3.  [TDL File Interpretation and Conventions](#TDL_File_Interpretation_and_Conventions)
     1.  [Layout of a type definition](#Layout_of_a_type_definition)
     2.  [Types versus instances](#Types_versus_instances)
-    3.  [Specifying the text encoding](#Specifying_the_text_encoding)
-    4.  [Feature interpretation of
-        lists](#Feature_interpretation_of_lists)
-    5.  [Type documentation](#Type_documentation)
-    6.  [Case sensitivity](#Case_sensitivity)
+    3.  [Type addenda](#Type_addenda)
+    4.  [Specifying the text encoding](#Specifying_the_text_encoding)
+    5.  [Feature interpretation of lists](#Feature_interpretation_of_lists)
+    6.  [Type documentation](#Type_documentation)
+    7.  [Case sensitivity](#Case_sensitivity)
 4.  [Notes for implementation](#Notes_for_implementation)
     1.  [DocStrings](#DocStrings)
     2.  [Comments](#Comments)
@@ -318,6 +315,27 @@ info-str := icons
 
 ### Types versus instances
 
+Are <strike>instances</strike> entries distinguishable from types? Are they (or other
+entities) restricted to having exactly one supertype?
+
+There is a detailed discussion of this in §4.4.5 of "Implementing Typed Feature 
+Strucutre Grammars" (Copestake 2002, p.106; also footnote 18 on p.37). Grammar "entries" 
+are not present as types in the computed type hierarchy. The reason for the "one supertype" 
+recommendation is that if there is no such single type, then the authored rule is inherently 
+invalid due to unification failure. Having said this, the suggested implementation is that an 
+entry description _shall_ be allowed to specify multiple conjoined parent types, and the 
+entry will be accepted if and only if those types successfully unify when the grammar is 
+loaded.
+
+### Type addenda
+
+A single type definition can be split across multiple TDL files by using the type addendum `:+` operator. The final 
+type definition includes the union of all the gathered TDL. For the identifiers and constraint AVMs, this implies 
+unification, so any duplication amongst disparate parts is vacuous and any conflicts are resolved by unification.
+DocStrings and other metadata should be merged (concatenated) under `:+`.
+
+Note that `:+` can only be used with types, and not grammar entries ("instances").
+
 ### Specifying the text encoding
 
 The text encoding of TDL files can be specified using a special comment
@@ -487,19 +505,7 @@ grammar developers may want to use this flexibility sparingly.
    thread](http://lists.delph-in.net/archives/developers/2009/thread.html#1082)
    on the 'developers' mailing list)
 
-2. Are <strike>instances</strike> entries distinguishable from types? Are they (or other
-   entities) restricted to having exactly one supertype?
-
-   There is a detailed discussion of this in §4.4.5 of "Implementing Typed Feature 
-   Strucutre Grammars" (Copestake 2002, p.106; also footnote 18 on p.37). Grammar "entries" 
-   are not present as types in the computed type hierarchy. The reason for the "one supertype" 
-   recommendation is that if there is no such single type, then the authored rule is inherently 
-   invalid due to unification failure. Having said this, the suggested implementation is that an 
-   entry description _shall_ be allowed to specify multiple conjoined parent types, and the 
-   entry will be accepted if and only if those types successfully unify when the grammar is 
-   loaded.
-
-3. Can we use 'status' to identify roots and labels (parsenodes)?
+2. Can we use 'status' to identify roots and labels (parsenodes)?
    Something like
 
    ```scheme
