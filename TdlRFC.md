@@ -113,7 +113,7 @@ addendum_body : doc_conj DOCSTRING? | DOCSTRING
 //       for LALR parsing); if ambiguity is allowed, doc_conj may be used.
 
 typed_conj    : ( feature_conj AND )? DOCSTRING? type_name ( AND doc_conj )?
-feature_conj  : DOCSTRING? feature_term ( AND DOCSTRING? feature_term )* ;
+feature_conj  : DOCSTRING? feature_term ( AND DOCSTRING? feature_term )*
 doc_conj      : DOCSTRING? term ( AND DOCSTRING? term )*
 
 // Note: The DOCSTRING pattern may span multiple lines
@@ -166,7 +166,7 @@ CHARACTERS    : /([^)\\]|\\.)+/
 //       should be the same number of LETTERSETVARs in both, but this is not
 //       captured in the syntax.
 
-affix         : affix_class affix_pattern+ SPACING ;
+affix         : affix_class affix_pattern+ SPACING
 affix_class   : "%prefix" | "%suffix"
 affix_pattern : SPACE? "(" affix_match SPACE affix_sub ")"
 affix_match   : NULLCHAR | char_list
