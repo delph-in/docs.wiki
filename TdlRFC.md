@@ -2,19 +2,19 @@ Type Description Language and other aspects of DELPH-IN Joint Reference Formalis
 
 Contents
 
-1.  [TDL File Syntax](#TDL_File_Syntax)
-2.  [Deprecated TDL Features](#Deprecated_TDL_Features)
-    1.  [Subtyping Operator (:&lt;)](#Subtyping_Operator_.28:.3C.29)
-    2.  [Single-quoted Symbols ('symbol)](#Single-quoted_Symbols_.28.27symbol.29)
-3.  [TDL File Interpretation and Conventions](#TDL_File_Interpretation_and_Conventions)
-    1.  [Layout of a type definition](#Layout_of_a_type_definition)
-    2.  [Types versus instances](#Types_versus_instances)
-    3.  [Type addenda](#Type_addenda)
-    4.  [Specifying the text encoding](#Specifying_the_text_encoding)
-    5.  [Feature interpretation of lists](#Feature_interpretation_of_lists)
-    6.  [Type documentation](#Type_documentation)
-    7.  [Case sensitivity](#Case_sensitivity)
-4.  [Notes for implementation](#Notes_for_implementation)
+1.  [TDL File Syntax](#TDL-File-Syntax)
+2.  [TDL File Interpretation and Conventions](#TDL-File-Interpretation-and-Conventions)
+    1.  [Layout of a type definition](#Layout-of-a-type-definition)
+    2.  [Types versus instances](#Types-versus-instances)
+    3.  [Type addenda (:+)](#Type-addenda-)
+    4.  [Specifying the text encoding](#Specifying-the-text-encoding)
+    5.  [Feature interpretation of lists](#Feature-interpretation-of-lists)
+    6.  [Type documentation](#Type-documentation)
+    7.  [Case sensitivity](#Case-sensitivity)
+3.  [Deprecated TDL Features](#Deprecated-TDL-Features)
+    1.  [Subtyping Operator (:&lt;)](#subtyping-operator-)
+    2.  [Single-quoted Symbols ('symbol)](#Single-quoted-Symbols-symbol)
+4.  [Notes for implementation](#Notes-for-implementation)
     1.  [DocStrings](#DocStrings)
     2.  [Comments](#Comments)
 5.  [Open Questions](#Open_Questions)
@@ -211,62 +211,6 @@ ELLIPSIS      : "..." SPACING
 EOF           : ""  // end-of-file
 ```
 
-## Deprecated TDL Features
-
-The following are deprecated features of DELPH-IN TDL. They are no
-longer considered part of the format, but implementers of TDL parsers
-may want to include them for backward compatibility. If so, they are
-encouraged to print warnings upon encountering the deprecated forms so
-grammar developers know to change them.
-
-### Subtyping Operator (`:<`)
-
-The `:<` operator was originally used only for declaring a type's
-position in the type hierarchy (i.e., features could not be specified,
-unlike with `:=`), but eventually this constraint was relaxed and it
-became equivalent to `:=`. As of Autumn 2018, the form has been removed
-and is no longer considered part of DELPH-IN TDL, but the change to TDL
-syntax to support the operator is minimal:
-
-```lark
-DEFOP         : ( ":=" | ":<" ) SPACING
-```
-
-### Single-quoted Symbols (`'symbol`)
-
-Double-quoted strings and identifiers are both type names, but there
-used to be Lisp-like single-quoted symbols as well. These still exist in
-some grammars, such as those using an old version of
-[[matrix.tdl|MatrixTop]], which has the following:
-
-```scheme
-implicit-coord-rel := coordination-relation &
-  [ PRED 'implicit_coord_rel ].
-null-coord-rel := coordination-relation &
-  [ PRED 'null_coord_rel ].
-```
-
-There is no difference between using quoted symbols and regular strings
-or identifiers (although identifiers would need to be defined as types
-somewhere), so recent versions of matrix.tdl have this instead:
-
-```scheme
-implicit-coord-rel := coordination-relation &
-  [ PRED "implicit_coord_rel" ].
-null-coord-rel := coordination-relation &
-  [ PRED "null_coord_rel" ].
-```
-
-The change to the syntax to support quoted symbols is as follows:
-
-```lark
-type_term     : type_name
-              | DQSTRING
-              | REGEX
-              | QSYMBOL
-QSYMBOL       : "'" IDENTIFIER SPACING
-```
-
 ## TDL File Interpretation and Conventions
 
 ### Layout of a type definition
@@ -327,7 +271,7 @@ entry description _shall_ be allowed to specify multiple conjoined parent types,
 entry will be accepted if and only if those types successfully unify when the grammar is 
 loaded.
 
-### Type addenda
+### Type addenda (`:+`)
 
 A single type definition can be split across multiple TDL files by using the type addendum `:+` operator. The final 
 type definition includes the union of all the gathered TDL. For the identifiers and constraint AVMs, this implies 
@@ -476,6 +420,62 @@ case-p-lex-np-to := case-p-lex-np &
 Notes: Arguments for case insensitive include shouting (call caps);
 Arguments for case sensitive include the use of upper case vowels in
 vowel harmony languages (linguistic representations, not orthography)
+
+## Deprecated TDL Features
+
+The following are deprecated features of DELPH-IN TDL. They are no
+longer considered part of the format, but implementers of TDL parsers
+may want to include them for backward compatibility. If so, they are
+encouraged to print warnings upon encountering the deprecated forms so
+grammar developers know to change them.
+
+### Subtyping Operator (`:<`)
+
+The `:<` operator was originally used only for declaring a type's
+position in the type hierarchy (i.e., features could not be specified,
+unlike with `:=`), but eventually this constraint was relaxed and it
+became equivalent to `:=`. As of Autumn 2018, the form has been removed
+and is no longer considered part of DELPH-IN TDL, but the change to TDL
+syntax to support the operator is minimal:
+
+```lark
+DEFOP         : ( ":=" | ":<" ) SPACING
+```
+
+### Single-quoted Symbols (`'symbol`)
+
+Double-quoted strings and identifiers are both type names, but there
+used to be Lisp-like single-quoted symbols as well. These still exist in
+some grammars, such as those using an old version of
+[[matrix.tdl|MatrixTop]], which has the following:
+
+```scheme
+implicit-coord-rel := coordination-relation &
+  [ PRED 'implicit_coord_rel ].
+null-coord-rel := coordination-relation &
+  [ PRED 'null_coord_rel ].
+```
+
+There is no difference between using quoted symbols and regular strings
+or identifiers (although identifiers would need to be defined as types
+somewhere), so recent versions of matrix.tdl have this instead:
+
+```scheme
+implicit-coord-rel := coordination-relation &
+  [ PRED "implicit_coord_rel" ].
+null-coord-rel := coordination-relation &
+  [ PRED "null_coord_rel" ].
+```
+
+The change to the syntax to support quoted symbols is as follows:
+
+```lark
+type_term     : type_name
+              | DQSTRING
+              | REGEX
+              | QSYMBOL
+QSYMBOL       : "'" IDENTIFIER SPACING
+```
 
 ## Notes for implementation
 
