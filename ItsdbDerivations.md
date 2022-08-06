@@ -186,3 +186,7 @@ internal nodes with only one field of information. The current theory is
 that both bugs are related to the same chart edge being used both as the
 root of one analysis, and simultaneously as an internal node in another
 derivation. This problem was resolved in early 2012.
+
+# Pending 
+
+- comments about ACE related to UDF and UDX.
