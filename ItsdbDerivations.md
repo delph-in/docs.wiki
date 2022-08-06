@@ -23,13 +23,11 @@ This page documents the format used internally by [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) to record derivations (this
 specification is sometimes half-jokingly referred to as *Unified
 Derivation Format* or UDF). This page was predominantly authored by
-[StephanOepen](StephanOepen), who jointly with
-[UlrichCallmeier](/UlrichCallmeier) developed the original UDF 1.0
+@oepen, who jointly with Ulrich Callmeier developed the original UDF 1.0
 specification. Please do not make substantial changes unless you (a) are
 reasonably sure of the technical correctness of your revisions and (b)
 believe strongly that your changes are compatible with the general
-design and recommended use patterns for [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb), and of course with the goals
+design and recommended use patterns for [\[incr tsdb()\]](http://www.delph-in.net/itsdb), and of course with the goals
 of this page.
 
 # An Example
