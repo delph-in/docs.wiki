@@ -91,7 +91,9 @@ in the actual token feature structures.
 All regular nodes of derivation trees provide five fields of
 information, in the format
 
--   ( *id* *entity* *score* *start* *end* *daughter*<sup>+</sup> )
+```
+(id entity score start end daughter+)
+```
 
 The *id* is an integer uniquely identifying the corresponding edge (i.e.
 tree node or other corresponding object, in non-chart universes), When
@@ -118,11 +120,11 @@ example chart vertices. Strictly speaking, this information is
 redundant, as it could be derived from the nesting of nodes, relative to
 the sequence of preterminals.
 
-For the purpose of recording the exact 'recipe' used in deriving an
+To record the exact 'recipe' used in deriving an
 analysis, all but the *entity* fields are optional. However, the UDF
 syntax requires all five fields to be instantiated on each (non-top and
 non-leaf) node. By convention, numeric fields (especially the *score*)
-can be underspecified by virtue of a value of '-1'.
+can be underspecified under a value of '-1'.
 
 # Export Format for Derivation
 
@@ -140,11 +142,11 @@ As of mid-2013, the two extra elements in UDX are
 -   indicating head daughters (according to the head percolation table
     of the original grammar) in all branching syntactic constructions;
     the *entity* identifier of a head daughter is prefixed with a caret
-    symbol (‘^’).
+    symbol (`^`).
 
 -   annotating preterminal nodes (i.e. lexical entries) with their
     lexical type; here, the *entity* identifier will be suffixed with a
-    type name, separated from the *entity* with an at sign (‘@’).
+    type name, separated from the *entity* with an at sign (`@`).
 
 In UDX, and using current identifiers from the 1212 release of the ERG,
 our running example will look like the following:
