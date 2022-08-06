@@ -14,10 +14,10 @@ exact same structure as was associated with the original result.
 
 In principle, the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 derivation format is applicable to any kind of processing client (be it
-the LKB, PET, TRALE, or the XLE) and all types of processing (e.g.
-parsing, generation, transfer, or translation). However, in practice (as
-of early 2009) only parsing and generation derivations produced by
-either the LKB or PET are fully supported.
+the LKB, PET, TRALE, XLE or ACE) and all types of processing (e.g.
+parsing, generation, transfer, or translation). However, in practice
+only parsing and generation derivations produced by
+either the LKB, PET, or ACE are fully supported yet.
 
 This page documents the format used internally by [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) to record derivations (this
