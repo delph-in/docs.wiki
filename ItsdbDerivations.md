@@ -91,9 +91,8 @@ in the actual token feature structures.
 All regular nodes of derivation trees provide five fields of
 information, in the format
 
-```
-(id entity score start end daughter+)
-```
+`(` *id* *entity* *score* *start* *end* *daughter*<sup>+</sup> `)`
+
 
 The *id* is an integer uniquely identifying the corresponding edge (i.e.
 tree node or other corresponding object, in non-chart universes), When
