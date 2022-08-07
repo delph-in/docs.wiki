@@ -3,13 +3,15 @@
 **A project to develop a system for processing DELPH-IN style TDL
 grammars within the .NET and Mono managed runtime environments.**
 
-*[UW CLMA](http://www.compling.uw.edu/) thesis work of
-[GlennSlayden](GlennSlayden), supervised by [EmilyBender](EmilyBender).
-Thesis reader [StephanOepen](StephanOepen).*  
-*Spencer Rarrick helps with MaxEnt parse selection, generation, and
-testing with [Jacy](JacyTop).*
+[UW CLMS](http://www.compling.uw.edu/) thesis work of *[GlennSlayden](GlennSlayden)*.<br/>
+&nbsp; &nbsp; M.S. and Ph.C. advisor *[EmilyBender](EmilyBender)*.<br/>
+&nbsp; &nbsp; Thesis reader *[StephanOepen](StephanOepen)*.<br/>
+&nbsp; &nbsp; *Spencer Rarrick* helped with MaxEnt parse selection, generation, and testing with [Jacy](JacyTop).<br/>
 
-*agree* is open-source software released under the MIT license.
+citation:<br>
+&nbsp; &nbsp; Slayden, Glenn. “Array TFS storage for unification grammars.” (2012). &nbsp;[[pdf]](https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/20770/Slayden_washington_0250O_10255.pdf)<br/>
+
+*agree* is open-source software released under the MIT license. 
 
 For SVN access and project information, please visit http://www.agree-grammar.com.
 
