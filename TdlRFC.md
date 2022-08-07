@@ -490,6 +490,20 @@ strings as they see fit. Docstrings on type-addenda should be
 concatenated with a newline to the previous docstring(s), or appended to
 a list of docstrings, associated with the type.
 
+In accordance with the BNF description above, an example maximal (_but not 
+recommended_) use case for DocStrings would be as follows:
+
+```scheme
+some_rule := """ds1""" headed & """ds2""" clause & """ds3"""
+  [ SYNSEM [ LOCAL.CAT.MC +,
+    NONLOC [ SLASH 0-dlist,
+             QUE 0-dlist ] ] ] """ds4""" .
+```
+
+Of course, whitespace choices, such as the placement of DocStrings and 
+other TDL elements inline, versus on new lines of their own, are free to 
+vary.
+
 ### Comments
 
 The syntax description above allows for comments anywhere that
