@@ -10,15 +10,13 @@ Contents
     4.  [Specifying the text encoding](#Specifying-the-text-encoding)
     5.  [Feature interpretation of lists](#Feature-interpretation-of-lists)
     6.  [Type documentation](#Type-documentation)
-    7.  [Case sensitivity](#Case-sensitivity)
+    7.  [Comments](#Comments)
+    8.  [Case sensitivity](#Case-sensitivity)
 3.  [Deprecated TDL Features](#Deprecated-TDL-Features)
     1.  [Subtyping Operator (:&lt;)](#subtyping-operator-)
     2.  [Single-quoted Symbols ('symbol)](#Single-quoted-Symbols-symbol)
-4.  [Notes for implementation](#Notes-for-implementation)
-    1.  [DocStrings](#DocStrings)
-    2.  [Comments](#Comments)
-5.  [Open Questions](#Open_Questions)
-6.  [Discussions](#Discussions)
+4.  [Open Questions](#Open_Questions)
+5.  [Discussions](#Discussions)
 
 ## TDL File Syntax
 The following describes the TDL language in [Lark](https://lark-parser.readthedocs.io/en/latest/index.html) [EBNF](https://en.wikipedia.org/wiki/Extended_Backus–Naur_form)
@@ -382,8 +380,30 @@ n_-_c_le := n_intr_lex_entry
 <nex>Much dog bark.""".
 ```
 
-Before docstrings became well-supported, [[LTDB|LkbLtdb]] supported documentation in
-comments (normally preceding the documented type):
+Multiple docstrings may be present on a single definition, but only the
+first one encountered on a definition is considered its primary
+docstring, and implementers are free to store or discard the other doc
+strings as they see fit. Docstrings on type-addenda should be
+concatenated with a newline to the previous docstring(s), or appended to
+a list of docstrings, associated with the type.
+
+In accordance with the BNF description above, an example maximal (_but not 
+recommended_) use case for DocStrings would be as follows:
+
+```scheme
+some_rule := """ds1""" headed & """ds2""" clause & """ds3"""
+  [ SYNSEM [ LOCAL.CAT.MC +,
+    NONLOC [ SLASH 0-dlist,
+             QUE 0-dlist ] ] ] """ds4""" .
+```
+
+Of course, whitespace choices, such as the placement of DocStrings and 
+other TDL elements inline, versus on new lines of their own, are free to 
+vary.
+
+Before the DocString specification was established, some [[LTDB|LkbLtdb]] users
+deployed type documentation by a convention of structured text in a comment
+immediately preceding the documented type:
 
 ```scheme
 ; <type val="case-p-lex-np-to">
@@ -396,6 +416,18 @@ comments (normally preceding the documented type):
 case-p-lex-np-to := case-p-lex-np &
   [SYNSEM.LOCAL.CAT.HEAD.CASE to].
 ```
+
+### Comments
+
+The syntax description above allows for block comments anywhere that
+separating whitespace is allowed (not including those within strings,
+regular expressions, letter sets, etc.). This includes within a dotted
+attribute path (e.g.,
+`[ SYNSEM #| comment |# . #| comment |# LOCAL ... ]`), although
+grammar developers may want to use this flexibility sparingly.
+
+This is as opposed to `;`-style comments, since the latter are inherently 
+associated with exactly one line of TDL.
 
 ### Case sensitivity
 
@@ -478,40 +510,6 @@ type_term     : type_name
               | QSYMBOL
 QSYMBOL       : "'" IDENTIFIER SPACING
 ```
-
-## Notes for implementation
-
-### DocStrings
-
-Multiple docstrings may be present on a single definition, but only the
-first one encountered on a definition is considered its primary
-docstring, and implementers are free to store or discard the other doc
-strings as they see fit. Docstrings on type-addenda should be
-concatenated with a newline to the previous docstring(s), or appended to
-a list of docstrings, associated with the type.
-
-In accordance with the BNF description above, an example maximal (_but not 
-recommended_) use case for DocStrings would be as follows:
-
-```scheme
-some_rule := """ds1""" headed & """ds2""" clause & """ds3"""
-  [ SYNSEM [ LOCAL.CAT.MC +,
-    NONLOC [ SLASH 0-dlist,
-             QUE 0-dlist ] ] ] """ds4""" .
-```
-
-Of course, whitespace choices, such as the placement of DocStrings and 
-other TDL elements inline, versus on new lines of their own, are free to 
-vary.
-
-### Comments
-
-The syntax description above allows for comments anywhere that
-separating whitespace is allowed (not including those within strings,
-regular expressions, letter sets, etc.). This includes within a dotted
-attribute path (e.g.,
-`[ SYNSEM #| comment |# . #| comment |# LOCAL ... ]`), although
-grammar developers may want to use this flexibility sparingly.
 
 ## Open Questions
 
