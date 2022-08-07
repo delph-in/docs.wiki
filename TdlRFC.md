@@ -21,7 +21,7 @@ Contents
 6.  [Discussions](#Discussions)
 
 ## TDL File Syntax
-The following describes the TDL language in [Lark](https://lark-parser.readthedocs.io/en/latest/index.html) 
+The following describes the TDL language in [Lark](https://lark-parser.readthedocs.io/en/latest/index.html) [EBNF](https://en.wikipedia.org/wiki/Extended_Backus–Naur_form)
 syntax. Productions are separated into thematic sections. ALL-CAPS rule names are for non-content terminals, which appear 
 at the bottom of the description.
 
@@ -265,7 +265,7 @@ entities) restricted to having exactly one supertype?
 There is a detailed discussion of this in §4.4.5 of "Implementing Typed Feature 
 Strucutre Grammars" (Copestake 2002, p.106; also footnote 18 on p.37). Grammar "entries" 
 are not present as types in the computed type hierarchy. The reason for the "one supertype" 
-recommendation is that if there is no such single type, then the authored rule is inherently 
+recommendation is that if there is no such single type, then the authored rule is _a priori_
 invalid due to unification failure. Having said this, the suggested implementation is that an 
 entry description _shall_ be allowed to specify multiple conjoined parent types, and the 
 entry will be accepted if and only if those types successfully unify when the grammar is 
@@ -278,7 +278,9 @@ type definition includes the union of all the gathered TDL. For the identifiers 
 unification, so any duplication amongst disparate parts is vacuous and any conflicts are resolved by unification.
 DocStrings and other metadata should be merged (concatenated) under `:+`.
 
-Note that `:+` can only be used with types, and not grammar entries ("instances").
+Note that `:+` may only be used with types, and not grammar entries ("instances"). This is by spec only,
+and thus could accordingly be changed. Since the usage is unexplored by known grammars, the behavior 
+across lkb/ace/pet/agree may differ here.
 
 ### Specifying the text encoding
 
