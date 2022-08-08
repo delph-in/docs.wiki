@@ -9,7 +9,7 @@ grammars within the .NET and Mono managed runtime environments.**
 &nbsp; &nbsp; *Spencer Rarrick* helped with MaxEnt parse selection, generation, and testing with [Jacy](JacyTop).<br/>
 
 citation:<br>
-&nbsp; &nbsp; Slayden, Glenn. “Array TFS storage for unification grammars.” (2012). &nbsp;[[pdf]](https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/20770/Slayden_washington_0250O_10255.pdf)<br/>
+&nbsp; &nbsp; *Slayden, Glenn. “Array TFS storage for unification grammars.” (2012).* &nbsp;[[pdf]](https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/20770/Slayden_washington_0250O_10255.pdf)<br/>
 
 *agree* is open-source software released under the MIT license. 
 
