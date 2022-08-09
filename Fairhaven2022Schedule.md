@@ -66,7 +66,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Chinese Nominal Phrases (Mandarin, Cantonese)](https://github.com/delph-in/docs/blob/main/summits/2022/DELPH-IN%20SIO.pdf) (10+10)| Joanna|
 |15:30--16:00 | *Break* ||
 |16:00--17:30 | **2.4 Documentation (Chair: Woodley)** || 
-|| Linguistic Type Database (new and improved) (10+10) | Francis |
+|| [Linguistic Type Database (new and improved)](https://github.com/delph-in/docs/blob/main/summits/2022/ltdb-update-2022.pdf) (10+10) | Francis |
 || 🗪 Improving the ERG Semantic Documentation for users (60) ([minutes](https://github.com/delph-in/docs/wiki/Fairhaven2022-ERG-docs)) | Eric (Olga) |
 
 
