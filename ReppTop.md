@@ -519,8 +519,8 @@ bridging solutions.
 
 # Implementations
 
--   As part of <http://moin.delph-in.net/PyDelphinTop> library. See
-    <https://pydelphin.readthedocs.io/en/latest/api/delphin.repp.html>
+-   As part of [[PyDelphinTop]] library. See
+    https://pydelphin.readthedocs.io/en/latest/api/delphin.repp.html
 
 -   By Woodley, link at <http://sweaglesw.org/linguistics/ace/> to REPP
     version 0.2.2.
