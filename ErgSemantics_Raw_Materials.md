@@ -12,6 +12,7 @@ The need here is for the reference docs to include *some* description of what th
 It would be *extraordinarily* helpful if we described the logical model that is being used for different predicates. Especially those with scopal args.
 
 - https://delphinqa.ling.washington.edu/t/interpretation-of-on-p-state-for-drop-the-diamond-on-the-table/483
+- https://delphinqa.ling.washington.edu/t/scopal-and-non-scopal-modifiers/589/11
 
 as per Dan in that thread "I don’t see the description we should have on the ERS pages explaining the difference between stative and directional preposition senses".  [Another example](https://delphinqa.ling.washington.edu/t/understanding-drop-put-swipe-x-on-the-floor-and-the-final-scopal-argument-for-the-verb/748) of this.
 
