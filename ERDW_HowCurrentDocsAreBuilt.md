@@ -10,4 +10,10 @@ The "official docs" are created using [Github Pages](https://pages.github.com/) 
 
 One "trick" that happens on the https://delph-in.github.io/docs/ page is the search box. This is actually wired up via javascript to search the wiki pages and return them in a list.
 
-?? It is unclear how this javascript gets inserted since it doesn't appear to be in the source in delph-in/docs anywhere
+?? It is unclear how this javascript gets inserted since it doesn't appear to be in the source in delph-in/docs anywhere ??
+
+
+# Thoughts about using this approach for the "new official docs"
+The search box is nice, but you can only use it when you first go to https://delph-in.github.io/docs/.  If you use it and click on a page that is returned, you end up in the wiki. The search box in the wiki works differently and doesn't do a "full text search" like the one on https://delph-in.github.io/docs/. This is kind of confusing.
+
+
