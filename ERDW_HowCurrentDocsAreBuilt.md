@@ -1,7 +1,7 @@
 When done, this page should describe how the current (as of 8/15/22) docs are built so we can decide what to do next.
 
 # Delph-in Wiki
-The "official" Delph-in wiki uses the [Github wiki feature](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).  That means that it is a special wiki repository tied to a "regular" github repository: https://github.com/delph-in/docs. 
+The ["official" Delph-in wiki](https://github.com/delph-in/docs/wiki) uses the [Github wiki feature](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).  That means that it is a special wiki repository tied to a "regular" github repository: https://github.com/delph-in/docs. 
 
 If you go to the docs repository and look at the source in it, there is very little. To see the actual source for the wiki pages, you have to find the wiki repository: Click on the "wiki" link on top of the docs repository, look at the bottom of the right hand column on that new page. You'll see UI for "Clone this wiki locally". If you clone it, you'll see all the wiki pages there. I haven't found a way to actually browse the source using the normal github repository browser, I think you just have to clone it.
 
