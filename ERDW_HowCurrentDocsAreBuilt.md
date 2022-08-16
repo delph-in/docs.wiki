@@ -8,8 +8,6 @@ If you go to the docs repository and look at the source in it, there is very lit
 # delph-in.github.io/docs/
 The "official docs" are created using [Github Pages](https://pages.github.com/) and are hosted at https://delph-in.github.io/docs/. If you go to that page, you'll see the (small number of) pages from the https://github.com/delph-in/docs repository there. These get built and pushed to https://delph-in.github.io/docs/ by Github automatically whenever anyone pushes a change to the delph-in/docs repository. 
 
-One "trick" that happens on the https://delph-in.github.io/docs/ page is the search box. This is actually wired up via javascript to search the wiki pages and return them in a list.
-
-?? It is unclear how this javascript gets inserted since it doesn't appear to be in the source in delph-in/docs anywhere ??
+One "trick" that happens on the https://delph-in.github.io/docs/ page is the search box. This is set up to post to the same URL the wiki uses for its search.
 
 
