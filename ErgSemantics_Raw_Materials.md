@@ -54,3 +54,9 @@ Seems like there are some "popular" mal rules that are included in the ERG, and 
 
 - https://github.com/delph-in/erg/issues/29 explains compound as an underspecified preposition and why it does not share labels with all its components. 
 
+- https://delphinqa.ling.washington.edu/t/variables-and-variable-types/424/4
+- https://delphinqa.ling.washington.edu/t/new-uses-of-underspecified-variables-in-the-erg-2018/299/9
+
+As shown in those two posts: Variable and variable types are way more subtle and complicated than the simple explanation given in the docs now:
+> “i (for individual) is a generalization over eventualities and instances; p (the half-way mark in the alphabet between h > and x) is a generalization over labels and instances; and u (for unspecific or maybe unbound) generalizes over all of the > above. Note that Copestake et al. (2001) use individual for what is called instance here.”
+
