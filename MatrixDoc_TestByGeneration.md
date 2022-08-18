@@ -86,6 +86,7 @@ Each template will have the option to generate even more sentences with the sele
 - Add the ability to navigate to the Test by Generation Page from the Navigation panel on the right of the customization questionnaire
 - Make the sentences look more clickable on the Test by Generation Page
 - Add graceful error message handling when there are issues compiling, parsing or generating. And possibly other potential sources of failure.
+- Add the ability to generate sentences from EDS
 
 # References
 
