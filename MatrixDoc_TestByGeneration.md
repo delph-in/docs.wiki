@@ -5,7 +5,7 @@
 The Test By Generation facility is partially described in [Bender et al
 2010](http://aclweb.org/anthology-new/P/P10/P10-4001.pdf).
 
-In summary, this feature enables users to quickly get feedback about the range of strings the grammar can generate according to the specifications in the Test by Generation Options below. The Test by Generation page will display sentences generated with ACE or LKB for each kind of sentence template selected in the Test by Generation Options as well as the parse tree and MRS string.
+In summary, this feature enables users to quickly get feedback about the range of strings the grammar can generate according to the specifications in the Test by Generation Options below. The Test by Generation page will display sentences generated with ACE for each kind of sentence template selected in the Test by Generation Options as well as the parse tree and MRS string.
 
 ```
 # Example Generated Sentence
@@ -48,6 +48,8 @@ RELS: <
   ARG1: x4 ] >
 HCONS: < h5 qeq h7 > ]
 ```
+
+Note: The "owners" of the other Grammar Matrix libraries (eg. Adnominal Possession library) are responsible for adding templates relevant to their library that they would like to make available in Test by Generation.
 
 # Options
 
