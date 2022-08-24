@@ -37,3 +37,15 @@ It uses (waving hands) Github Actions and static Jekyll extensions to do the fol
 
 This gives us a free hosting service, with as much interesting indexing as we are willing to code up (as long as it can run in javascript on the client), and the ability to pull content from different sources into a curated doc system. The goal will be to keep it *simple* so it is maintainable.
 
+# Structure
+The documentation should consist of different "sites" that are unified by some simple navigation that gets you between them at the top of the page.  
+
+Each "site" represents a "main area of documentation that is related" and has its own TOC tree on the page that lets you navigate between the different pages in that site and shows you its structure. It will actually get built as a "site" in the Jekyll sense.  It could have its own different layout if we so choose (or even not have a TOC navigation).  Sites basically get to choose the look they need based on what they are covering.
+
+Each version of the grammar will have its own site for its reference documentation. The template we choose for any of the versioned reference docs sites will also include a way to select other versions.
+
+# Search
+Searching will search across all unversioned sites and the *latest* version of any versioned sites.  The results will get returned in a giant list. It should be able to be filtered by site.
+
+
+
