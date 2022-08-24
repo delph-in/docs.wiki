@@ -47,5 +47,7 @@ Each version of the grammar will have its own site for its reference documentati
 # Search
 Searching will search across all unversioned sites and the *latest* version of any versioned sites.  The results will get returned in a giant list. It should be able to be filtered by site.
 
+# Template
+Starting with https://mmistakes.github.io/minimal-mistakes/ since it has been used by others for docs. We can change as needed
 
 
