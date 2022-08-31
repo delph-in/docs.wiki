@@ -25,12 +25,18 @@ On Linux, you can get the yzlui binary from within the LOGON tree. You'll need t
 your `PATH` environment variable to point to the directory containing yzlui. You will probably need to change permissions for the executable (in particular, give it permission to be executed). This can be done on linux and OSX e.g. by `chmod +x /usr/bin/yzlui`
 You can also download a (relatively recent but not necessarily maximally up to date) yzlui binary from [here](http://sweaglesw.org/linguistics/yzlui.x86-64) (again, it will need to be renamed 'yzlui' and put somewhere visible to PATH).
 
-On MacOSX, the situation is slightly more complex and much less tested. Download yzlui for OSX [here](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz), and follow the INSTALL instructions. Good luck! Note also that, to use the LUI mode on Mac OSX, you need to run ACE interactively and type the sentences: 
+On macOS, you can either:
+* download `yzlui` directly from [here](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz) and follow the INSTALL instructions
+* install `ace` and `maclui` via homebrew: `brew install delph-in/delphin/ace delph-in/delphin/maclui`
+
+Note also that, to use the LUI mode on macOS, you need to run ACE interactively and type the sentences: 
 
     ./ace -g path/to-grammar -l 
 
-If you try to feed it a file, the LUI app will not stay open. A few further tips for those not too familiar with Unix systems and
-terminal commands:
+If you try to feed it a file, the LUI app will not stay open.
+
+
+A few further tips for those not too familiar with Unix systems and terminal commands:
 
 Suppose you downloaded the archive to your Desktop. You can typically expand it by double-clicking on it, but an alternative way is to open the Terminal application (use Search if you can't locate it immediately: the looking glass icon in the upper right corner) and type:
 
