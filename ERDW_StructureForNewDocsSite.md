@@ -44,6 +44,23 @@ Each "site" represents a "main area of documentation that is related" and has it
 
 Each version of the grammar will have its own site for its reference documentation. The template we choose for any of the versioned reference docs sites will also include a way to select other versions.
 
+# Site Structure
+- Home Page
+- Getting Started
+- Tools
+- Conceptual
+   - Linguists
+   - Grad Student
+   - Engineering
+- Grammar References (with dropdowns for version)
+   - ERG
+      - Reference for grammar version XXX
+      - Reference for grammar version XXY
+      - ...
+   - SRG
+   - ...
+- etc.
+
 # Search
 Searching will search across all unversioned sites and the *latest* version of any versioned sites.  The results will get returned in a giant list. It should be able to be filtered by site.
 
