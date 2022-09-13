@@ -16,7 +16,7 @@ semantic entities or constructions. Examples of predicates in the
 These predicates are used in **predications** (a predicate with its
 semantic arguments and other constraints), as in the following MRS for
 *Kim's cake was eaten by a dog* (see the MRS specification at
-[MrsRfc](MrsRfc) for more explanation of MRS semantics):
+[MrsRfc](MrsRFC) for more explanation of MRS semantics):
 
     [ LTOP: h0
       INDEX: e2 [ e SF: prop TENSE: past MOOD: indicative PROG: - PERF: - ]
