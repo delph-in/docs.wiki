@@ -57,7 +57,7 @@ NOTE: parsed 1 / 1 sentences, avg 1415k, time 0.00952s
 
 ## Install PyDelphin
 
-[PyDelphin](PyDelphin) is available from
+[PyDelphin](PyDelphinTop) is available from
 [PyPI](https://pypi.python.org/pypi)
 
 ```
@@ -66,7 +66,7 @@ NOTE: parsed 1 / 1 sentences, avg 1415k, time 0.00952s
 
 If you want the [latest
 features](https://github.com/delph-in/pydelphin/blob/master/CHANGELOG.md)
-of [PyDelphin](PyDelphin), you might try getting it from its [GitHub
+of [PyDelphin](PyDelphinTop), you might try getting it from its [GitHub
 repository](https://github.com/delph-in/pydelphin) (you'll need to have
 git installed) and switching to the develop branch:
 
