@@ -74,7 +74,7 @@ is probably only partial, and additional links are welcome.
 
 -   From the [Sofia Summit](SofiaTop), July 2012:
 
-    -   [ICONS and Information Structure](SofiaIcons)
+    -   [ICONS and Information Structure](SofiaICONS)
 
     -   [More on ICONS](SofiaIconsImplementation)
 
