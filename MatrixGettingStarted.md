@@ -73,7 +73,7 @@ available on the [project home page](http://www.delph-in.net/matrix/).
 ## What else might be helpful?
 
 Once you are working with tdl editing, the
-[GrammarEngineeringFaq](GrammarEngineeringFaq) pages may be helpful.
+[GrammarEngineeringFaq](GrammarEngineeringFAQ) pages may be helpful.
 The feature geometry cheat sheets at the bottom of
 [GeFaqFeatureGeometry](GeFaqFeatureGeometry) are particularly popular.
 
