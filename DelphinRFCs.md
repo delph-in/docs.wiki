@@ -4,7 +4,7 @@ DELPH-IN specifications.
 See the following for motivation:
 <http://moin.delph-in.net/FormatSpecifications>
 
-1.  [MrsRfc](MrsRfc) (MRS; Minimal Recursion Semantics)
+1.  [MrsRfc](MrsRFC) (MRS; Minimal Recursion Semantics)
 
 2.  [PredicateRfc](PredicateRfc) (Semantic Predicates)
 
