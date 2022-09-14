@@ -206,7 +206,7 @@
 
 ### Policy
 
--   This is the News page for [DELPH-IN](FrontPage). Please use it to
+-   This is the News page for [DELPH-IN](Home). Please use it to
     add relevant new items which you think will be of general interest.
 
 -   In general, please only add new entries and update and add comments
