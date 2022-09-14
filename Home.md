@@ -120,7 +120,7 @@ resources to the common task.
         based on an Open Source Essay (\~800 sentences)
 -   [Grammar discussions](GrammarDiscussionsTop): Discussions for
     grammar developers (analyses, terminology, harmonization, …)
--   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
+-   [DELPH-IN RFCs](DelphinRFCs) (Requests For Comments; formal
     specifications)
 
 ### Applications
