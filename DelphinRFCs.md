@@ -8,7 +8,7 @@ See the following for motivation:
 
 2.  [PredicateRfc](PredicateRfc) (Semantic Predicates)
 
-3.  [TdlRfc](TdlRfc) (TDL; Type Description Language)
+3.  [TdlRfc](TdlRFC) (TDL; Type Description Language)
 
 4.  [TsqlRfc](TsqlRfc) (TSQL; Test Suite Query Language)
 
