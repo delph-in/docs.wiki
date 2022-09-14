@@ -99,7 +99,7 @@ parsing service with Python and using only the standard library:
   11 '_have_v_cause'
 ```
 
-[PyDelphin](PyDelphin) provides a slightly smoother experience for
+[PyDelphin](PyDelphinTop) provides a slightly smoother experience for
 Python:
 
 ```
@@ -123,9 +123,9 @@ Python:
     tree. See [LogonOnline](LogonOnline) for more information.
 
 -   [Bottlenose](https://github.com/delph-in/bottlenose) is a WSGI
-    application based on [PyDelphin](PyDelphin) and [ACE](AceTop).
+    application based on [PyDelphin](PyDelphinTop) and [ACE](AceTop).
 
--   [PyDelphin](PyDelphin) includes a client compatible with either of
+-   [PyDelphin](PyDelphinTop) includes a client compatible with either of
     the above servers. See the
     [documentation](https://pydelphin.readthedocs.io/en/latest/api/delphin.interfaces.rest.html)
     for more information.
