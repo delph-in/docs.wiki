@@ -35,11 +35,11 @@ Candidates:
 - REPP (MWG will move)
 - NorSource
 - Non-FOS LKB (Jon will talk to oe)
-- SRG (Olga will ask Montse, strong intention to move)
+- SRG ~~(Olga will ask Montse, strong intention to move)~~ (https://github.com/delph-in/srg/)
 - Jigsaw (unclear; ask Yi)
 - GG (ask Berthold)
 - HaG (ask Berthold)
-- BURGER (Francis will ask Petya)
+- BURGER ~~(Francis will ask Petya)~~ (https://github.com/delph-in/burger)
 - KRG (Francis will ask Sanghoun)
 - Emily to move current transfer matrix stuff (ace-enabled) from UW-local to GitHub
 - SDSU TADM -- ask if anyone is using
