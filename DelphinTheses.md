@@ -7,6 +7,15 @@ A page for theses written with some connection to the DELPH-IN collaborative eff
 
  * Luis Morgado Da Costa (2021)	[Using rich models of language in grammatical error detection](https://hdl.handle.net/10356/155214) Doctoral Dissertation, Nanyang Technical University, Singapore.
 
+### 2020
+
+ * Alexander Kuhnle (2020)
+   [Evaluating visually grounded language capabilities using microworlds](https://www.repository.cam.ac.uk/handle/1810/302101),
+   Doctoral Dissertation, University of Cambridge
+ * Ewa Muszynska (2020)
+   [Semantic chunking](https://www.repository.cam.ac.uk/handle/1810/312207),
+   Doctoral Dissertation, University of Cambridge
+
 ### 2019
 
  * Fan Zhenzhen (2019)
@@ -24,6 +33,15 @@ A page for theses written with some connection to the DELPH-IN collaborative eff
    An Indonesian resource grammar (INDRA) : and its application to a treebank (JATI) Doctoral Dissertation, Nanyang Technical University, 
    Singapore.
    <br>Grammar: https://github.com/davidmoeljadi/INDRA
+ * Guy Emerson (2018)
+   [Functional Distributional Semantics: Learning Linguistically Informed Representations from a Precisely Annotated Corpus](https://www.repository.cam.ac.uk/handle/1810/284882),
+   Doctoral Dissertation, University of Cambridge
+
+### 2017
+
+ * Matic Horvat (2017)
+   [Hierarchical statistical semantic translation and realization](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-913.html),
+   Doctoral Dissertation, University of Cambridge
 
 ### 2015
  * Jia Qian Ho (2015)
