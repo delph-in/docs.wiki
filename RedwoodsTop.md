@@ -12,7 +12,7 @@ Contents
 # Overview
 
 The LinGO Redwoods Treebank is a collection of hand-annotated corpora
-analysed with the [LinGO ERG](http://www.delph-in.net/erg). For each
+analysed with the [LinGO ERG](ErgTop). For each
 utterance from a corpus, the treebank records (in principle) all
 analyses hypothesized by the grammar, together with an annotator
 decision as to which reading is preferred in context.
