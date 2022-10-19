@@ -88,7 +88,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader|
 | :--- | :---    | :--- |
-|  9:30--11:00| T5: Introduction to Emerson-Turing Types ([supporting documents](https://delphinqa.ling.washington.edu/t/slow-processing-with-append-lists/600)) | Guy  |
+|  9:30--11:00| T5: Introduction to Emerson-Turing Types ([[summary\|Fairhaven2022-Emerson-Turing-types]]) | Guy  |
 | 11:00--11:30| *Break* ||
 | 11:30--13:00| S8: [[LOGOFF and Git On\|Fairhaven2022-LOGOFF-and-Git-On]]: moving DELPH-IN Resources to Github | Mike |
 | 13:00--15:00| *Lunch* ||
