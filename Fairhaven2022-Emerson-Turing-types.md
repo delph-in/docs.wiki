@@ -135,11 +135,11 @@ the values of Y and Z will be not be just `bool`,
 but actually `bool-with-bool-pair-1st` and `bool-with-bool-pair-2nd`.
 See demo grammar for details.)
 
-(Aside: in the Delph-in joint reference formalism,
-there is no "gravity", i.e. no distinction is made between feature structures and so-called "feature descriptions",
+(Aside, for those familiar with other flavours of HPSG:
+in the Delph-in joint reference formalism, there is no "gravity",
+i.e. no distinction is made between feature structures and so-called "feature descriptions",
 and there is nothing formally special about leaf types.
-Other flavours of HPSG do make a distinction,
-but given that the formalism is Turing-complete,
+Since the formalism is Turing-complete,
 it is in general undecideable what feature structures are compatible with a given feature description.)
 
 ## Backwards compatibility
