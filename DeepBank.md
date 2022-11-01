@@ -117,7 +117,7 @@ multiple formats. The combination of the raw [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) profiles with a corresponding
 version of the ERG enables automatic reconstruction of all detailed
 analyses. The HPSG [derivations](ItsdbDerivations) and the
-[MRSes](MrsRfc) are recorded in these profiles and can be extracted
+[MRSes](MrsRFC) are recorded in these profiles and can be extracted
 directly.
 
 For convenience of usage, [DeepBank](DeepBank) is also available in
