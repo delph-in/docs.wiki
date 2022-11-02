@@ -20,7 +20,7 @@ decision as to which reading is preferred in context.
 The key innovative aspect of the Redwoods approach to treebanking is the
 anchoring of all linguistic data captured in the treebank to the HPSG
 framework and a generally-available broad-coverage grammar of English,
-viz. the [LinGO English Resource Grammar](ErgTop).
+viz. the [LinGO English Resource Grammar](/delph-in/docs/wiki/ErgTop).
 Unlike existing treebanks, there is no need to define a (new) form of
 grammatical representation specific to the treebank (and, consequently,
 less dissemination effort in establishing this representation). Instead,
