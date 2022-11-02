@@ -100,7 +100,7 @@ its own. One standard task is SNLI (predicting entailment). Another is
 question answering (finding the answer in a long text).
 
 [DanFlickinger](DanFlickinger): [Robot
-control](/DelphinApplications#Robot_Control) –
+control](DelphinApplications#Robot_Control) –
 [WoodleyPackard](/WoodleyPackard) entered a competition, and crucially
 used MRS as a bottleneck as you described.
 
