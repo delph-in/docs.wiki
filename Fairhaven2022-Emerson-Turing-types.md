@@ -246,8 +246,8 @@ it's possible to avoid maintaining longer history:
 
 The above code is more verbose, requiring [ LIST #X ] boilerplate.
 So we could rewrite the append-list type to expect a list of lists rather than a list of list wrappers, as shown below.
-This would however make it impossible to apply wrapper types recursively
-as illustrated in the intended use case at the top of this page.
+This would however make it impossible to apply wrapper types recursively within a single type definition
+(as illustrated by the combination of `REVERSE` and `APPEND` in the intended use case section at the top of this page).
 
 ```
 [ SYNSEM.NON-LOCAL.SLASH.APPEND-LISTS < #1, #2 >,
