@@ -42,7 +42,8 @@ is a verb.
 
 # Documentation
 
-Tutorial: <http://www.delph-in.net/2009/cm.pdf>
+- Tutorial slides: <http://www.delph-in.net/2009/cm.pdf>
+- [Practical notes](ChartMappingSetup)
 
 # Publications
 
