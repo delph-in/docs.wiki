@@ -11,6 +11,6 @@ Please add times **in UTC**:
 
 | Name | Dates | Mode (Virtual/In-Person) | Comments |
 -------|------ | ----- | ---------|
-|Olga Zamaraeva | July 26-30 and July 23 workshop | every day | Looking forward to seeing everyone in A Coruña!|
+|Olga Zamaraeva | July 26-30 and July 23 workshop | in person, every day all day | Looking forward to seeing everyone in A Coruña!|
 | ... | ... | ... |
 | "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
