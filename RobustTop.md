@@ -1,5 +1,12 @@
 # Overview
 
+This page has some, probably out-of-date discussions about how to make parsing in DELPH-IN more robust.  
+
+Here are some other discussions:
+* [Discussion at Tomar](TomarRobustParsing)
+* [Discussion at Squamish](SuquamishRobustParsing)
+
+
 # PCFG Parsing
 
 the two-stage parser starts with conventional HPSG parsing, until a
