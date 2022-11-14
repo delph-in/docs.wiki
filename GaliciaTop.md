@@ -14,7 +14,7 @@ TBA
 
 The program committee this year consists of TBA.
 
-Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running till 19:19:30. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. It will be similar to what was done in [Barcelona]().
+Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running till 19:19:30. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. It will be similar to what was done in [Barcelona](BarcelonaSchedule).
 
 ## Location
 
