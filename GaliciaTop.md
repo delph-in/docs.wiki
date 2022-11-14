@@ -20,15 +20,6 @@ Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running ti
 
 The meeting will take place at TBA.
 
-## Social Activities
-
-Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](GaliciaLocalGuide#EatingOut)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
-
-### Pre-summit San Juan party
-
-The San Juan party is the biggest holiday in A Coruña, when the whole town is out for the whole night, particularly on the (huge) beach, [hanging out around bonfires]() and grilling sardines. It's very impressive. It is on June 23, and in 2023, this means the Friday before the summit. Some of us will try to be there before the summit in order to see the party, or maybe even to have our own bonfire (though that is easier said than done, as some people camp overnight to secure a spot). In any case, the party is worth seeing, so consider coming early if you can! 
-
-
 # Travel
 
 A Coruña has a local airport (LCG) which services mostly Madrid and Barcelona but also a couple of international destinations such as Paris, London, and Frankfurt, though the latter flights don't fly every day. This airport is nice and small, you can get in and out very quickly, and it is only 30-minute bus ride from the city center. The bus costs 1.20 euros. If you find a convenient enough flight that arrives there, this is the best option.
@@ -44,6 +35,14 @@ From Madrid, you also have an option of taking a high-speed train which leaves f
 Hotel recommendations TBA.
 
 NB: Spain is a loud country, and people here do not go to bed early and spend a lot of time out. If your AirBnB or hotel faces a street with bars, be prepared for loud noise until 3-4 AM during weekends (and sometimes until 1AM or so during the week as well). Many buildings have good windows but bring earplugs nonetheless. 
+
+## Social Activities
+
+Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](GaliciaLocalGuide#EatingOut)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
+
+### Pre-summit San Juan party
+
+The San Juan party is the biggest holiday in A Coruña, when the whole town is out for the whole night, particularly on the (huge) beach, [hanging out around bonfires](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/) and grilling sardines. It's very impressive. It is on June 23, and in 2023, this means the Friday before the summit. Some of us will try to be there before the summit in order to see the party, or maybe even to have our own bonfire (though that is easier said than done, as some people camp overnight to secure a spot). In any case, the party is worth seeing, so consider coming early if you can! 
 
 
 # Local Guide
