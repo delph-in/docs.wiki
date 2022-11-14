@@ -39,6 +39,7 @@ is a verb.
 -   Chart mapping is part of the PET main branch since August 2010.
 -   Chart mapping is not yet implemented in LKB.
 -   Chart mapping is supported by ACE.
+-   Chart mapping is supported in _agree_.
 
 # Documentation
 
