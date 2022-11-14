@@ -18,7 +18,7 @@ Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running ti
 
 ## Location
 
-The meeting will take place at TBA.
+The meeting will take place at the University's Rectorate, which is a nice building near the old town. The old town has some options for coffee and lunch, with lots more options for dinner available in the newer city center, 15-20-minute walk from the venue. The details about coffee and lunch breaks are TBA.
 
 # Travel
 
