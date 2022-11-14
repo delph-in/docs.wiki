@@ -6,7 +6,7 @@ Please register at the [2023 participants page](Galicia2023Participants).  We wi
 
 ## Optional pre-summit workshop
 
-A pre-summit workshop on TBD is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
+A pre-summit workshop on Lexical Resources is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
 
 ## Program
 
