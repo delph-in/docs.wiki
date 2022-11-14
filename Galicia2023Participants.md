@@ -8,6 +8,7 @@ be attending, your mode of participation (i.e. Virtual or In-Person) and, if vir
 Please add times **in UTC**:
 [worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=18&Mon=7&Y=2022&L1=US-WA&L2=SG&L3=BR-RJ&L4=&L5=&L6=&L7=)
 
+8:00-17:00 UTC is 10:00-19:00 Spanish time.
 
 | Name | Dates | Mode (Virtual/In-Person) | Comments |
 -------|------ | ----- | ---------|
