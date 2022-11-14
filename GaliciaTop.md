@@ -1,0 +1,51 @@
+# Overview
+
+The 19th DELPH-IN [Summit](SummitTop) will take place on June 26--30 2023 in A Coruña, Galicia, Spain. 
+
+Please register at the [2023 participants page](Galicia2023Participants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
+
+## Optional pre-summit workshop
+
+A pre-summit workshop on TBD is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
+
+## Program
+
+TBA
+
+The program committee this year consists of TBA.
+
+Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running till 19:19:30. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. It will be similar to what was done in [Barcelona]().
+
+## Location
+
+The meeting will take place at TBA.
+
+## Social Activities
+
+Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](GaliciaLocalGuide#EatingOut)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
+
+### Pre-summit San Juan party
+
+The San Juan party is the biggest holiday in A Coruña, when the whole town is out for the whole night, particularly on the (huge) beach, [hanging out around bonfires]() and grilling sardines. It's very impressive. It is on June 23, and in 2023, this means the Friday before the summit. Some of us will try to be there before the summit in order to see the party, or maybe even to have our own bonfire (though that is easier said than done, as some people camp overnight to secure a spot). In any case, the party is worth seeing, so consider coming early if you can! 
+
+
+# Travel
+
+A Coruña has a local airport (LCG) which services mostly Madrid and Barcelona but also a couple of international destinations such as Paris, London, and Frankfurt, though the latter flights don't fly every day. This airport is nice and small, you can get in and out very quickly, and it is only 30-minute bus ride from the city center. The bus costs 1.20 euros. If you find a convenient enough flight that arrives there, this is the best option.
+
+The nearby Santiago de Compostela airport (SCQ) services more international destinations. Santiago is only 28 minutes by train from A Coruña, though you will of course need to get to the train station from the Santiago airport. A taxi is recommended in this case, as the bus can take up to 50 minutes (for no good reason). The taxi is going to cost 22 euros. The train from Santiago to Coruña can be 8-15 euros, depending on time of day etc.
+
+Another good option in some cases is the Porto (Portugal) airport followed by a comfortable and cheap (7-10 euros) 4.5-hour bus ride (the bus leaves right from the airport; you can reserve the tickets [here]()). If you have a direct flight to Porto, this is a great option, as it doesn't involve traveling between airports and train stations. 
+
+From Madrid, you also have an option of taking a high-speed train which leaves from the Chamartin train station and takes 3.5 hours to arrive to A Coruña. The Chamartin station is accessible by subway (including from the airport which is directly connected to the subway). This train can cost 60-80 euros.
+
+# Accommodations
+
+Hotel recommendations TBA.
+
+NB: Spain is a loud country, and people here do not go to bed early and spend a lot of time out. If your AirBnB or hotel faces a street with bars, be prepared for loud noise until 3-4 AM during weekends (and sometimes until 1AM or so during the week as well). Many buildings have good windows but bring earplugs nonetheless. 
+
+
+# Local Guide
+
+Please take a look at the [Local Guide](GaliciaLocalGuide) for some info about the weather, sightseeing, eating out etc.
