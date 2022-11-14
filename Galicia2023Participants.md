@@ -1,0 +1,16 @@
+The following is a list of participants registered for the [**2023 DELPH-IN Summit**](GaliciaTop), to be held in A Coruña, Galicia, Spain, during the week of June 26-30, 2023. 
+
+Any member of the DELPHIN organization is invited and is encouraged to register here.
+
+Please register your planned participation by editing this table to indicate which dates you'll 
+be attending, your mode of participation (i.e. Virtual or In-Person) and, if virtual, during which hours on those dates you can attend.
+
+Please add times **in UTC**:
+[worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?&L0=UTC&Day=18&Mon=7&Y=2022&L1=US-WA&L2=SG&L3=BR-RJ&L4=&L5=&L6=&L7=)
+
+
+| Name | Dates | Mode (Virtual/In-Person) | Comments |
+-------|------ | ----- | ---------|
+|Olga Zamaraeva | July 26-30 and July 23 workshop | every day | Looking forward to seeing everyone in A Coruña!|
+| ... | ... | ... |
+| "Virtual-Tarou" | July 18-22 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
