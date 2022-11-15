@@ -8,11 +8,11 @@ Swimming in the ocean is possible (there are ample beaches all around the city, 
 
 # Sightseeing and other activities
 
-In my opinion, the main attraction in town is the [large seaside park]() where the landmark Torre de Hercules is located. Make sure you try to go there (we can plan this as a social activity on one of the evenings). Other than that, this is the town with [Europe's longest seaside walk](), entry points to which can be found in many places in the city, including the conference venue. 
+In my opinion, the main attraction in town is the large seaside park where the landmark [Torre de Hercules](https://g.page/torredehercules?share) is located. Make sure you try to go there (we can plan this as a social activity on one of the evenings). Other than that, this is the town with one of [Europe's longest seaside walks](https://goo.gl/maps/yhtPhvqfwpZqXth58), entry points to which can be found in many places in the city, including the conference venue. 
 
 Those coming with children will probably enjoy a visit to the local Aquarium. It doesn't have too many animals; instead it mainly features interesting educational models. The Aquarium is located very close to the Torre de Hercules.
 
-A Coruña prides itself for its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
+A Coruña prides itself on its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
 
 
 # Eating out 
@@ -25,7 +25,7 @@ You have probably heard about the Spanish _tapa_ culture. A tapa (meaning litera
 
 ### Tortilla
 
-Tortilla in Spain refers to a dish made of potatoes and eggs. It's excellent. It's the most popular thing to eat here casually. They eat it any time of day. It's available in most restaurants and in many cafes/coffee shops. You can usually order a tapa or a whole thing (serves 4-6 people), though sometimes only one of these options is available. Tortilla comes in different styles, which differ by the degree to which the eggs are cooked (from pretty much fully cooked to really runny). Every cafe will serve it in some style; you can't normally choose, it's [like a box of chocolates](). There is such a thing as a [tortilla sandwich]().
+Tortilla in Spain refers to a dish made of potatoes and eggs. It's excellent. It's the most popular thing to eat here casually. They eat it any time of day. It's available in most restaurants and in many cafes/coffee shops. You can usually order a tapa or a whole thing (serves 4-6 people), though sometimes only one of these options is available. Tortilla comes in different styles, which differ by the degree to which the eggs are cooked (from pretty much fully cooked to really runny). Every cafe will serve it in some style; you can't normally choose, it's [like a box of chocolates](https://en.wikipedia.org/wiki/Forrest_Gump). There is such a thing as a [tortilla sandwich](https://www.tasteatlas.com/bocadillo-de-tortilla).
 
 
 ## Beer, wines, and other drinks
