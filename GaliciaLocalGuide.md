@@ -1,1 +1,53 @@
-To appear soon!
+# Weather
+
+Galicia is a cool and rainy region. A Coruña in particular is surrounded by the ocean, and this means strong and cold winds. Summer temperatures here rarely raise above 26-28C (80F), and if you go for a walk along the coast, you might want to have a jacket with you even on a warm day. It doesn't rain *that* much (despite what the locals might say) but do bring something for the rain. Do not expect stereotypical "Spanish" weather. 
+
+## Swimming
+
+Swimming in the ocean is possible (there are ample beaches all around the city, and people do swim) but the water is going to be very cold (think [Fairhaven summit dip]()). Enjoying the beach is recommended in any case!
+
+# Sightseeing and other activities
+
+In my opinion, the main attraction in town is the [large seaside park]() where the landmark Torre de Hercules is located. Make sure you try to go there (we can plan this as a social activity on one of the evenings). Other than that, this is the town with [Europe's longest seaside walk](), entry points to which can be found in many places in the city, including the conference venue. 
+
+Those coming with children will probably enjoy a visit to the local Aquarium. It doesn't have too many animals; instead it mainly features interesting educational models. The Aquarium is located very close to the Torre de Hercules.
+
+A Coruña prides itself for its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
+
+
+# Eating out 
+
+Galician cuisine is based mainly on meat and seafood. Vegetarian options are quite limited though there are at least some restaurants in town featuring vegetarian dishes. Generally, most Galician restaurants will offer the exact same range of traditional options (some of the traditional Galician dishes are very interesting but again, they are all meat/seafood). On the plus side, eating out can be very affordable---it is possible to eat something and have a drink for 6-7 euros. There are also non-Galician restaurants (including Italian, Chinese, Thai...) but those are not that common and I cannot vouch for the quality. Closer to the summit date, I will prepare a specific list of recommendations, including for vegetarians and vegans. Otherwise, if you like seafood you'll think you are in paradise. Try the zamburiñas. 
+
+## About the tapas
+
+You have probably heard about the Spanish _tapa_ culture. A tapa (meaning literally "a cover/lid") historically was a small plate of food which would be put on your mug when you order a drink. The purpose of that was for you to eat something along with your drink and thus not become drunk too quickly. This culture lives today, and in some places in Spain, you can just order a drink and get a sandwich with it for free. But cultures in Spain are very different, and in Coruña, free tapas aren't really a thing, so do not expect them. You have to order "tapas" (small dishes) from the menu, in an ordinary fashion. A larger portion of the same thing would be called "racion" (those can be really big, depending on the restaurant). So you are basically just choosing what you want and how much, and then order either a "tapa" or a "racion" of that thing. They _will_ bring you a small plate of nut mixture or olives or chips, instead of more hearty tapas, for free, if you order any drink. Occasionally, depending on the restaurant or if the barman likes you, you might get something else but don't count on that.
+
+### Tortilla
+
+Tortilla in Spain refers to a dish made of potatoes and eggs. It's excellent. It's the most popular thing to eat here casually. They eat it any time of day. It's available in most restaurants and in many cafes/coffee shops. You can usually order a tapa or a whole thing (serves 4-6 people), though sometimes only one of these options is available. Tortilla comes in different styles, which differ by the degree to which the eggs are cooked (from pretty much fully cooked to really runny). Every cafe will serve it in some style; you can't normally choose, it's [like a box of chocolates](). There is such a thing as a [tortilla sandwich]().
+
+
+## Beer, wines, and other drinks
+
+Despite the stereotype, people here do not drink much wine and really prefer beer. They have a local beer, called Estrella Galicia, which is going to be the default option anywhere you go. It is just a lager. If you want to order that (like a true local), order a "caña". That means a glass of the default draft. If you say "Estrella", they will bring you a bottle (for some reason). If you want some other beer, ask the barman about the specific thing you want, and good luck. In principle, places called "cervecerias" might have a better selection of beers, including some german and belgian ones, but don't get your hopes too high. Here's a couple of suggestions: TODO.s
+
+Galicia has excellent local white wines: albariño and godello. If you like white wines, you will probably really enjoy them. The local red is called mencia, and it tastes like a young wine, so, not everyone will like it. The default Spanish red is rioja (always available everywhere). Non-Spanish wines are not usually found in regular, affordable local eateries.
+
+It is very common to not order alcohol in bars. People very often order water (sparkling or not), coffee, or tea (infusion) late in the evening. You will never feel pressured to order something alcoholic. Estrella Galicia has a non-alcoholic version which in my opinion is actually drinkable. For some reason, the "dark" version of this (tostada) is found more easily (everywhere) than the lager version (rubia).
+
+## Coffee, tea, and breakfast.
+
+People do not eat breakfast here, and no hot food of any kind is usually available at cafes till 11 am or so (some exceptions are listed below). Things like croissant etc. are of course available but sometimes a cafe will just have a plate of croissants and nothing else. 
+
+Some recommendations for where to get breakfast:
+
+TODO.
+
+## Paying
+
+You will be able to pay with a credit card pretty much anywhere. That being said, barmen do like cash (but still won't say anything and won't usually make a face about the card). Some places have a 3-euro minimum for the card, or something like that.
+
+### Tipping
+
+Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro is typically considered more than enough. For _very_ large tables, where the waiters and the kitchen have to do a lot of coordination work, it can be appropriate to tip more, such as 5-10% of the bill. I'd say, if you are 10 people or more, tip 5-10%, otherwise just leave a euro. Do not tip for drinks/coffee.
