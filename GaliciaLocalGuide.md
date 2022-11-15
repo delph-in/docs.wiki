@@ -59,3 +59,18 @@ You will be able to pay with a credit card pretty much anywhere. That being said
 ### Tipping
 
 Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro is typically considered more than enough. For _very_ large tables, where the waiters and the kitchen have to do a lot of coordination work, it can be appropriate to tip more, such as 5-10% of the bill. I'd say, if you are 10 people or more, tip 5-10%, otherwise just leave a euro. Do not tip for drinks/coffee.
+
+## Restaurant suggestions
+
+NB: You can eat pretty much anywhere and it'll be great. Below are just some of my and my colleagues and friends' favorites. The list starts in the Old Town and then moves West along the map, through the main plaza and the city center.
+
+- [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - Traditional Galician, Old Town. Closed on weekends.
+- [A Boca do Lobo](https://goo.gl/maps/oV4cQNNy1uXXmmkNA) - Traditional Galician, Old Town. Closed on Mondays.
+- [Malpica](https://goo.gl/maps/jc3QX1rJvU9Y46s77) - Traditional Galician, Old Town/María Pita.
+- [El Tequeño](https://goo.gl/maps/pXeQ7L2Bt9XSVeUL7) - Very cheap Galician tapas. Located at the main city plaza. No table service (order at the bar).
+- [The Breen's Tavern](https://goo.gl/maps/VWRJ7UGb9zmowrVk8) - Cheap tapas, located at the main city plaza.
+- [A Pulperia de Melide](https://goo.gl/maps/TbUFfv16LikKHjSt5) - Plaza de España. Traditional Galician pulperia (featuring octopus) with small but excellent menu. Considered one of the best restaurants in town (I agree). Reservations highly recommended.
+- [Meson do pulpo](https://goo.gl/maps/XUUWqccrW8hy618R8) - Near the María Pita plaza. Traditional Galician pulperia featuring octopus and many other seafood dishes.
+- [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
+- [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
+- ...and many, many more! 
