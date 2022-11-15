@@ -10,7 +10,7 @@ There may be a registration fee (especially if we will end up having coffee and 
 
 ## Optional pre-summit workshop
 
-A pre-summit workshop on Lexical Resources is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
+A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
 
 ## Program
 
