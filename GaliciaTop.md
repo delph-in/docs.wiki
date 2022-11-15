@@ -2,7 +2,11 @@
 
 The 19th DELPH-IN [Summit](SummitTop) will take place on June 26--30 2023 in A Coruña, Galicia, Spain. 
 
+## Registration
+
 Please register at the [2023 participants page](Galicia2023Participants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
+
+There may be a registration fee (especially if we will end up having coffee and lunches on site); I will try to keep it small.
 
 ## Optional pre-summit workshop
 
@@ -18,7 +22,7 @@ Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running ti
 
 ## Location
 
-The meeting will take place at the University's [Rectorate](https://goo.gl/maps/erV9Jsdfr3YUJ22f9), which is a nice building near the old town. The old town has some options for coffee and lunch, with lots more options for dinner available in the newer city center, 15-20-minute walk from the venue. The details about coffee and lunch breaks are TBA.
+The meeting will take place at the University's [Rectorate](https://goo.gl/maps/erV9Jsdfr3YUJ22f9), which is a nice building near the old town. The old town has some options for coffee and lunch, with lots more options for dinner available in the newer city center, 15-20-minute walk from the venue. The details about coffee and lunch breaks are TBA. We will mainly be in Sala del Consello de Goberno, and on Thursday and Friday we will also have Sala Xosé Portela, for some of the SIGs.
 
 # Travel
 
