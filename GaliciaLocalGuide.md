@@ -46,7 +46,10 @@ A latte is called "café con leche" (it is going to be much smaller than the Ame
 
 Some recommendations for where to get breakfast:
 
-TODO.
+- [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (TODO: what do they have there at 7 am?).
+- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; eggs available, opens at 8 (closed on weekends).
+- [WACO cofee](https://g.page/waco-coffee?share) -- for those staying in the city center rather than the Old Town.
+- [Bonilla A La Vista](https://goo.gl/maps/PkDNewF1tDxL7GfT9) -- traditional churros with hot chocolate, for those unopposed to a rich, sweet breakfast (opens at 8 am). You order "chocolate" and some number of churros, e.g. 4 or 8 or 12 or... You won't be able to finish the chocolate, so don't order a large one :).
 
 ## Paying
 
