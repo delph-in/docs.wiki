@@ -62,9 +62,9 @@ Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro 
 
 ## Restaurant suggestions
 
-NB: You can eat pretty much anywhere and it'll be great. Below are just some of my and my colleagues and friends' favorites. The list starts in the Old Town and then moves West along the map, through the main plaza and the city center.
-
 ### Galician
+
+NB: You can eat pretty much anywhere and it'll be great. Below are just some of my and my colleagues and friends' favorites. The list starts in the Old Town and then moves West along the map, through the main plaza and the city center.
 
 - [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - Traditional Galician, Old Town. Closed on weekends.
 - [A Boca do Lobo](https://goo.gl/maps/oV4cQNNy1uXXmmkNA) - Traditional Galician, Old Town. Closed on Mondays.
@@ -78,7 +78,13 @@ NB: You can eat pretty much anywhere and it'll be great. Below are just some of 
 - ...and many, many more! 
 
 ### Non-Galician
+
+NB: Go to non-Galician restaurants if you must; the ones below are I think OK! But unlike with Galician restaurants, these are hit and miss.
+
 - [Giova](https://goo.gl/maps/gWSBGP2N995oAbW86) Cheap pizza, City center.
 - [La Pepita](https://g.page/LaPepitaCoruna?share) - Decent burgers. City center/Juan Florez.
 - [QuarantaTrecentoParma](https://goo.gl/maps/EDmnsPtZ4ggQcLQ96) - Italian, City Center/Juan Florez.
 - [Terra Mia](https://goo.gl/maps/8FZEUnTwf2a4vh547) - Italian, Pizza Napolitana, recommended by my Italian friend (City Center/Juan Florez).
+- [FU](https://goo.gl/maps/nHW7uGEZB8KZr3Tr8) - Chinese, city center
+- [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
+- [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
