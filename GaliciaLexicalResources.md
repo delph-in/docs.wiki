@@ -1,1 +1,1 @@
-A pre-summit workshop on lexical resources (including wordnets) will be held on June 23 (Friday) 2023 in A Coruña, Spain. Details TBA. Please indicate interest when [registering for the summit](GaliciaParticipants).
+A [pre-summit](GaliciaTop) workshop on lexical resources (including wordnets) will be held on June 23 (Friday) 2023 in A Coruña, Spain. Details TBA. Please indicate interest when [registering for the summit](GaliciaParticipants).
