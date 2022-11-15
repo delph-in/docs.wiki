@@ -42,6 +42,8 @@ It is very common to not order alcohol in bars. People very often order water (s
 
 People do not eat breakfast here, and no hot food of any kind is usually available at cafes till 11 am or so (some exceptions are listed below). Things like croissant etc. are of course available but sometimes a cafe will just have a plate of croissants and nothing else. 
 
+A latte is called "café con leche" (it is going to be much smaller than the American latte; order a "grande", and what you get is still relatively small). An espresso without milk is called "café solo". I believe you can also order an "Americano" though I am not really sure what that is here (I'll find out). You can usually order "para llevar" (to go), though perhaps not all places do this.
+
 Some recommendations for where to get breakfast:
 
 TODO.
