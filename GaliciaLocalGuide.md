@@ -64,6 +64,8 @@ Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro 
 
 NB: You can eat pretty much anywhere and it'll be great. Below are just some of my and my colleagues and friends' favorites. The list starts in the Old Town and then moves West along the map, through the main plaza and the city center.
 
+### Galician
+
 - [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - Traditional Galician, Old Town. Closed on weekends.
 - [A Boca do Lobo](https://goo.gl/maps/oV4cQNNy1uXXmmkNA) - Traditional Galician, Old Town. Closed on Mondays.
 - [Malpica](https://goo.gl/maps/jc3QX1rJvU9Y46s77) - Traditional Galician, Old Town/María Pita.
@@ -74,3 +76,9 @@ NB: You can eat pretty much anywhere and it'll be great. Below are just some of 
 - [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
 - ...and many, many more! 
+
+### Non-Galician
+- [Giova](https://goo.gl/maps/gWSBGP2N995oAbW86) Cheap pizza, City center.
+- [La Pepita](https://g.page/LaPepitaCoruna?share) - Decent burgers. City center/Juan Florez.
+- [QuarantaTrecentoParma](https://goo.gl/maps/EDmnsPtZ4ggQcLQ96) - Italian, City Center/Juan Florez.
+- [Terra Mia](https://goo.gl/maps/8FZEUnTwf2a4vh547) - Italian, Pizza Napolitana, recommended by my Italian friend (City Center/Juan Florez).
