@@ -72,6 +72,7 @@ Some recommendations for where to get breakfast:
 - [WACO cofee](https://g.page/waco-coffee?share) -- for those staying in the city center rather than the Old Town.
 - [Bonilla A La Vista](https://goo.gl/maps/PkDNewF1tDxL7GfT9) -- traditional churros with hot chocolate, for those unopposed to a rich, sweet breakfast (opens at 8 am). You order "chocolate" and some number of churros, e.g. 4 or 8 or 12 or... You won't be able to finish the chocolate, so don't order a large one :).
 - [Cafe Vecchio](https://g.page/VecchioRR?share) -- for those wanting more of a "Starbucks" experience (including Starbucks prices...). Larger cups, a certain style of drinks, smoothies... Only croissant etc., for food.
+- [Vazva](https://goo.gl/maps/L2V5PmvywfneT4si8) - somewhat out of the way, but has vegan options.
 
 ## Paying
 
@@ -99,6 +100,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 - [Meson do pulpo](https://goo.gl/maps/XUUWqccrW8hy618R8) - Near the María Pita plaza. Traditional Galician pulperia featuring octopus and many other seafood dishes.
 - [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap (1.5 euros per tapa) and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
+- [El Rincón de Alba](https://goo.gl/maps/Dgd2nVpeNURanKAm7) - City center. Vegetarian menu(!!). Asian fusion.
 - ...and many, many more! 
 
 ### Non-Galician
