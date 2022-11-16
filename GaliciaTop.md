@@ -42,7 +42,7 @@ NB: Spain is a loud country, and people here do not go to bed early and spend a 
 
 ## Social Activities
 
-Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](GaliciaLocalGuide#EatingOut)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
+Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#eating-out)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
 
 ### Pre-summit San Juan party
 
