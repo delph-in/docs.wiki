@@ -88,7 +88,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 - [The Breen's Tavern](https://goo.gl/maps/VWRJ7UGb9zmowrVk8) - Cheap tapas, located at the main city plaza.
 - [A Pulperia de Melide](https://goo.gl/maps/TbUFfv16LikKHjSt5) - Plaza de España. Traditional Galician pulperia (featuring octopus) with small but excellent menu. Considered one of the best restaurants in town (I agree). Reservations highly recommended.
 - [Meson do pulpo](https://goo.gl/maps/XUUWqccrW8hy618R8) - Near the María Pita plaza. Traditional Galician pulperia featuring octopus and many other seafood dishes.
-- [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
+- [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap (1.5 euros per tapa) and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
 - ...and many, many more! 
 
