@@ -17,7 +17,7 @@ A Coruña prides itself on its fashion industry and I would agree that the shopp
 
 # Eating out 
 
-The highest density of restaurants and bars is probably in [Rúa Franja](https://goo.gl/maps/QPErehtqH6g95AUcA) and [Rúa Galera](https://goo.gl/maps/F7JTLaKx12nKDCuw9). These streets (which are 15 minutes or so by foot from the summit venue) are nice to visit but can get really packed, especially on Fridays/Saturdays. The Old Town (where the summit venue is located) has only a few restaurants, but they are quite good. A list of recommendations is [at the end of this guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#restaurant-suggestions) and will be amended between now and the summit date.  
+The highest density of restaurants and bars is probably in [Rúa Franja](https://goo.gl/maps/QPErehtqH6g95AUcA) and [Rúa Galera](https://goo.gl/maps/F7JTLaKx12nKDCuw9). These streets (which are 15 minutes or so by foot from the summit venue) are nice to visit but can get really packed, especially on Fridays/Saturdays. The Old Town (where the summit venue is located) has only a few restaurants (some of which have peculiar schedules which I can't even figure out; I did not include such places in the list of recommendations), but they are quite good. A list of recommendations is [at the end of this guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#restaurant-suggestions) and will be amended between now and the summit date.  
 
 Galician cuisine is based mainly on meat and seafood. Vegetarian options are quite limited (although see [Tortilla](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#tortilla)) though there are at least some restaurants in town featuring vegetarian dishes. Generally, most Galician restaurants will offer the exact same range of traditional options (some of the traditional Galician dishes are very interesting but again, they are all meat/seafood). On the plus side, eating out can be very affordable---it is possible to eat something and have a drink for 6-7 euros. There are also non-Galician restaurants (including Italian, Chinese, Thai...) but those are not that common and I cannot vouch for the quality. Closer to the summit date, I will prepare a specific list of recommendations, including for vegetarians and vegans. Otherwise, if you like seafood you'll think you are in paradise. Try the zamburiñas.
 
@@ -59,7 +59,7 @@ A latte is called "café con leche" (it is going to be much smaller than the Ame
 
 Some recommendations for where to get breakfast:
 
-- [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (TODO: what do they have there at 7 am?).
+- [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (coffee and croissant only).
 - [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; eggs available, opens at 8 (closed on weekends).
 - [WACO cofee](https://g.page/waco-coffee?share) -- for those staying in the city center rather than the Old Town.
 - [Bonilla A La Vista](https://goo.gl/maps/PkDNewF1tDxL7GfT9) -- traditional churros with hot chocolate, for those unopposed to a rich, sweet breakfast (opens at 8 am). You order "chocolate" and some number of churros, e.g. 4 or 8 or 12 or... You won't be able to finish the chocolate, so don't order a large one :).
@@ -82,7 +82,8 @@ NB: You can eat pretty much anywhere and it'll be great. Below are just some of 
 NB2: Below I list mainly affordable places where I myself often go (10-20 euros per person tops). I believe there are also some great fine dining options in Coruña; my guess is most of them will be great. 
 
 - [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - Traditional Galician, Old Town. Closed on weekends.
-- [A Boca do Lobo](https://goo.gl/maps/oV4cQNNy1uXXmmkNA) - Traditional Galician, Old Town. Closed on Mondays.
+- [Taberna del chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) - Traditional Galician, Old Town.
+- [Jamonería La Leonesa](https://goo.gl/maps/DSmUAWbhCZqXnadw7) - Traditional jamoneria, so they will have meat and cheese boards, sandwiches and bread. Note: jamon is still expensive, even in Spain.
 - [Malpica](https://goo.gl/maps/jc3QX1rJvU9Y46s77) - Traditional Galician, Old Town/María Pita.
 - [El Tequeño](https://goo.gl/maps/pXeQ7L2Bt9XSVeUL7) - Very cheap Galician tapas. Located at the main city plaza. No table service (order at the bar).
 - [The Breen's Tavern](https://goo.gl/maps/VWRJ7UGb9zmowrVk8) - Cheap tapas, located at the main city plaza.
