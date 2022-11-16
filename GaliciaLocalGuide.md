@@ -67,6 +67,8 @@ A latte is called "café con leche" (it is going to be much smaller than the Ame
 
 Some recommendations for where to get breakfast:
 
+- [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - near the summit venue, opens at 8 AM and might even have tortilla.
+- [San Franciso](https://goo.gl/maps/kmG5VGpktrmAZuVN7) - near the summit venue, opens at 7 AM, offers a variety of baked goods.
 - [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (coffee and croissant only).
 - [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; eggs available, opens at 8 (closed on weekends).
 - [WACO cofee](https://g.page/waco-coffee?share) -- for those staying in the city center rather than the Old Town.
