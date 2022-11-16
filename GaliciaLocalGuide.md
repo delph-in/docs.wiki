@@ -14,6 +14,7 @@ Those coming with children will probably enjoy a visit to the local Aquarium. It
 
 A Coruña prides itself on its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
 
+But the main activity here is of course... Eating out!
 
 # Eating out 
 
