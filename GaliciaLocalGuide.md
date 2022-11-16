@@ -21,6 +21,19 @@ The highest density of restaurants and bars is probably in [Rúa Franja](https:/
 
 Galician cuisine is based mainly on meat and seafood. Vegetarian options are quite limited (although see [Tortilla](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#tortilla)) though there are at least some restaurants in town featuring vegetarian dishes. Generally, most Galician restaurants will offer the exact same range of traditional options (some of the traditional Galician dishes are very interesting but again, they are all meat/seafood). On the plus side, eating out can be very affordable---it is possible to eat something and have a drink for 6-7 euros. There are also non-Galician restaurants (including Italian, Chinese, Thai...) but those are not that common and I cannot vouch for the quality. Closer to the summit date, I will prepare a specific list of recommendations, including for vegetarians and vegans. Otherwise, if you like seafood you'll think you are in paradise. Try the zamburiñas.
 
+## Some of the traditional dishes
+
+- pulpo (octopus, usually fried pieces with olive oil and paprika)
+- chipirones (fried squid)
+- calamares (the familiar calamari rings)
+- zamburiñas (the saint-jaque scallops served on their beautiful shell)
+- parrochas/bouquerones (small deep fried sardines/anchovies, you eat them whole)
+- croca de vaca (beef steak, very good cut) 
+- solomillo (de vaca, de cerdo, de ternera...) (steak, very good cut)
+- churrasco (a mix of grilled pieces, cheap but not the best cuts usually)
+
+All of the above is traditionally served with potatoes and bread. If that sounds a bit heavy (which it is), you can add an "ensalada mixta" in many places, that'll be some tomatoes and lettuce (with the inevitable tuna on top which you can easily remove or ask them not to add).
+
 ## About the tapas
 
 You have probably heard about the Spanish _tapa_ culture. A tapa (meaning literally "a cover/lid") historically was a small plate of food which would be put on your mug when you order a drink. The purpose of that was for you to eat something along with your drink and thus not become drunk too quickly. This culture lives today, and in some places in Spain, you can just order a drink and get a sandwich with it for free. But cultures in Spain are very different, and in Coruña, free tapas aren't really a thing, so do not expect them. You have to order "tapas" (small dishes) from the menu, in an ordinary fashion. A larger portion of the same thing would be called "ración" (those can be really big, depending on the restaurant). So you are basically just choosing what you want and how much, and then order either a "tapa" or a "ración" of that thing. They _will_ bring you a small plate of nut mixture or olives or chips, instead of more hearty tapas, for free, if you order any drink. Occasionally, depending on the restaurant or if the barman likes you, you might get something else but don't count on that.
