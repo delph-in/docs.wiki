@@ -10,7 +10,7 @@ Swimming in the ocean is possible (there are ample beaches all around the city, 
 
 In my opinion, the main attraction in town is the large seaside park where the landmark [Torre de Hércules](https://g.page/torredehercules?share) is located. Make sure you try to go there (we can plan this as a social activity on one of the evenings). Other than that, this is the town with one of [Europe's longest seaside walks](https://goo.gl/maps/egjwGTae4aUewDkX8), entry points to which can be found in many places in the city, including close to the conference venue. 
 
-Those coming with children will probably enjoy a visit to the local Aquarium. It doesn't have too many animals; instead it mainly features interesting educational models. The Aquarium is located very close to the Torre de Hercules.
+Those coming with children will probably enjoy a visit to the local Aquarium. It doesn't have too many animals (except fish; they do have lots of fish); instead it mainly features interesting educational models. The Aquarium is located very close to the Torre de Hercules.
 
 A Coruña prides itself on its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
 
