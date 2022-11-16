@@ -79,6 +79,8 @@ Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro 
 
 NB: You can eat pretty much anywhere and it'll be great. Below are just some of my and my colleagues and friends' favorites. The list starts in the Old Town and then moves West along the map, through the main plaza and the city center.
 
+NB2: Below I list mainly affordable places where I myself often go (10-20 euros per person tops). I believe there are also some great fine dining options in Coruña; my guess is most of them will be great. 
+
 - [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - Traditional Galician, Old Town. Closed on weekends.
 - [A Boca do Lobo](https://goo.gl/maps/oV4cQNNy1uXXmmkNA) - Traditional Galician, Old Town. Closed on Mondays.
 - [Malpica](https://goo.gl/maps/jc3QX1rJvU9Y46s77) - Traditional Galician, Old Town/María Pita.
