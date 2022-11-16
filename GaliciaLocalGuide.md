@@ -21,12 +21,15 @@ The highest density of restaurants and bars is probably in [Rúa Franja](https:/
 
 Galician cuisine is based mainly on meat and seafood. Vegetarian options are quite limited (although see [Tortilla](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#tortilla)) though there are at least some restaurants in town featuring vegetarian dishes. Generally, most Galician restaurants will offer the exact same range of traditional options (some of the traditional Galician dishes are very interesting but again, they are all meat/seafood). On the plus side, eating out can be very affordable---it is possible to eat something and have a drink for 6-7 euros. There are also non-Galician restaurants (including Italian, Chinese, Thai...) but those are not that common and I cannot vouch for the quality. Closer to the summit date, I will prepare a specific list of recommendations, including for vegetarians and vegans. Otherwise, if you like seafood you'll think you are in paradise. Try the zamburiñas.
 
+## Eating schedule
+Spanish people eat somewhat late compared to many other countries. Lunch usually happens between 14 and 16 or even 17 in some cases though kitchens will be open at 13-13:30; dinner never starts before 20:30 and it is completely normal to make reservations for 21:30 or even 22:00 for dinner. With a few exceptions, kitchens aren't open until 20:30 and even if the place is open, it will only serve drinks until then. Breakfast isn't generally a thing (but see below).
+
 ## Some of the traditional dishes
 
 - pulpo (octopus, usually fried pieces with olive oil and paprika)
 - chipirones (fried squid)
 - calamares (the familiar calamari rings)
-- zamburiñas (the saint-jaque scallops served on their beautiful shell)
+- zamburiñas (the saint-jaque scallops served on their beautiful shell; somewhat expensive)
 - parrochas/bouquerones (small deep fried sardines/anchovies, you eat them whole)
 - croca de vaca (beef steak, very good cut) 
 - solomillo (de vaca, de cerdo, de ternera...) (steak, very good cut)
