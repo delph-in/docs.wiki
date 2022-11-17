@@ -59,6 +59,9 @@ Galicia has excellent local white wines: albariño and godello. If you like whit
 
 It is very common to not order alcohol in bars. People very often order water (sparkling or not), coffee, or tea (infusion) late in the evening. You will never feel pressured to order something alcoholic. Estrella Galicia has a non-alcoholic version which in my opinion is actually drinkable. For some reason, the "dark" version of this (tostada) is found more easily (everywhere) than the lager version (rubia).
 
+### Tap water
+You can ask for tap water and I am told any place will be obliged to bring it to you. This is not common though, people don't usually do it (instead, they order bottled water, as before). But I don't think you should run into any problem.
+
 ## Coffee, tea, and breakfast.
 
 People do not eat breakfast here, and no hot food of any kind is usually available at cafes till 11 am or so (some exceptions are listed below). Things like croissant etc. are of course available but sometimes a cafe will just have a plate of croissants and nothing else. 
