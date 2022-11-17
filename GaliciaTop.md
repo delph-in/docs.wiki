@@ -9,7 +9,7 @@ Please register at the [2023 participants page](GaliciaParticipants).  We will d
 There may be a registration fee (especially if we will end up having coffee and lunches on site); I will try to keep it small.
 
 ### Organization
-The local organization is handled by Olga Zamaraeva and the [LyS Group](http://www.grupolys.org/lys_en.html) from Universidade da Coruña. Please contact Olga with any questions or comments.
+The local organization is handled by Olga Zamaraeva and the [LyS Group](http://www.grupolys.org/lys_en.html) from Universidade da Coruña. Please contact Olga with any questions or comments (first name dot last name at g mail).
 
 ## Optional pre-summit workshop
 
