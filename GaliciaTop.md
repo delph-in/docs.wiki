@@ -1,12 +1,15 @@
 # Overview
 
-The 19th DELPH-IN [Summit](SummitTop) will take place on June 26--30 2023 in A Coruña, Galicia, Spain. 
+The 19th DELPH-IN [Summit](SummitTop) will take place on June 26--30 2023 in A Coruña, Galicia, Spain.
 
 ## Registration
 
 Please register at the [2023 participants page](GaliciaParticipants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
 
 There may be a registration fee (especially if we will end up having coffee and lunches on site); I will try to keep it small.
+
+### Organization
+The local organization is handled by Olga Zamaraeva and the [LyS Group](http://www.grupolys.org/lys_en.html) from Universidade da Coruña. Please contact Olga with any questions or comments.
 
 ## Optional pre-summit workshop
 
