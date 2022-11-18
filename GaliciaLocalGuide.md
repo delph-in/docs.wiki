@@ -29,7 +29,7 @@ Spanish people eat somewhat late compared to many other countries. Lunch usually
 
 ## Some of the traditional dishes
 
-- pulpo (octopus, usually fried pieces with olive oil and paprika)
+- pulpo (octopus, usually boiled, sometimes grilled pieces with olive oil and paprika)
 - chipirones (fried squid)
 - calamares (the familiar calamari rings)
 - zamburiñas (the Saint-Jacque scallops served on their beautiful shell; somewhat expensive)
