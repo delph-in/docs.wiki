@@ -51,18 +51,24 @@ Tortilla in Spain refers to a dish made of potatoes and eggs. It's excellent. It
 
 ## Beer, wines, and other drinks
 
+### Beer
+
 Despite the stereotype, people here do not drink much wine and really prefer beer. They have a local beer, called Estrella Galicia, which is going to be the default option anywhere you go. (There is even an [Estrella Galicia museum](https://mundoestrellagalicia.es/) located slightly outside of town, accessible by regular town bus #11). The default version of Estrella Galicia served everywhere is a lager. If you want to order that (like a true local), order a "caña". That means a glass of the default draft. If you say "Estrella", they will bring you a bottle (for some reason). If you want some other beer, ask the barman about the specific thing you want, and good luck. In principle, places called "cervecerias" might have a better selection of beers, including some German and Belgian ones, but don't get your hopes too high. Here's a couple of suggestions, though they are not in the Old Town:
 
 - [Meliora](https://g.page/cerveceriameliora?share) - has Leffe Brun and Franziskaner wheat beer (among a few other things). The owner speaks great English ;).
 - [A Cova Celtica](https://goo.gl/maps/NZojhMS7yG4Ja6Hv5) - has Leffe Rouge(!!!) as well as some other stuff.
 - [Malte](https://g.page/cervezotecamalte?share) - has stuff (and also food, unlike the two options above).
 
-Galicia has excellent local white wines: albariño and godello. If you like white wines, you will probably really enjoy them. The local red is called mencia, and it tastes like a young wine, so, not everyone will like it. The default Spanish red is rioja (always available everywhere). Non-Spanish wines are not usually found in regular, affordable local eateries.
+### Wine
+
+Galicia has excellent local white wines: albariño and godello. If you like white wines, you will probably really enjoy them. The local red is called mencia, and it tastes like a young wine, so, not everyone will like it. The default Spanish red is rioja (always available everywhere). Non-Spanish wines are not usually found in regular, affordable local eateries. People here do not drink cava nor sangria, and in fact if you order sangria, you are likely to be served something not very good. (I've never seen anyone order cava so not sure what'll happen if you do.) If you like sparkling wines, by all means buy a bottle from any supermarket and enjoy. You can find very decent ones for only a few euros (a bottle).
+
+### Non-alcoholic drinks
 
 It is very common to not order alcohol in bars. People very often order water (sparkling or not), coffee, or tea (infusion) late in the evening. You will never feel pressured to order something alcoholic. Estrella Galicia has a non-alcoholic version which in my opinion is actually drinkable. For some reason, the "dark" version of this (tostada) is found more easily (everywhere) than the lager version (rubia).
 
 ### Tap water
-You can ask for tap water and I am told any place will be obliged to bring it to you. This is not common though, people don't usually do it (instead, they order bottled water, as before). But I don't think you should run into any problem.
+You can ask for tap water (agua del grifo) and I am told any place will be obliged to bring it to you. This is not common though, people don't usually do it (instead, they order bottled water, as before). But I don't think you should run into any problem, should you like to ask them for it.
 
 ## Coffee, tea, and breakfast.
 
