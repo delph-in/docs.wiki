@@ -22,6 +22,8 @@ The highest density of restaurants and bars is probably in [Rúa Franja](https:/
 
 Galician cuisine is based mainly on meat and seafood. Vegetarian options are quite limited (although see [Tortilla](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#tortilla)) though there are at least some restaurants in town featuring vegetarian dishes. Generally, most Galician restaurants will offer the exact same range of traditional options (some of the traditional Galician dishes are very interesting but again, they are all meat/seafood). On the plus side, eating out can be very affordable---it is possible to eat something and have a drink for 6-7 euros. There are also non-Galician restaurants (including Italian, Chinese, Thai...) but those are not that common and I cannot vouch for the quality. 
 
+NB: Bars usually do not have a kitchen. If tables do not have anything on them and you can only spot people having coffees/beers, this is probably a bar. If the tables have glasses/bread on them, that's likely a restaurant. You can of course also tell by the place name (restaurante, tapas...) or by the presense of a menu on the door/inside.
+
 ## Eating schedule
 Spanish people eat somewhat late compared to many other countries. Lunch usually happens between 14 and 16 or even 17 in some cases though kitchens will be open at 13-13:30; dinner never starts before 20:30 and it is completely normal to make reservations for 21:30 or even 22:00 for dinner. With a few exceptions, kitchens aren't open until 20:30 and even if the place is open, it will only serve drinks until then. Breakfast isn't generally a thing (but see below).
 
@@ -134,3 +136,6 @@ NB: Go to non-Galician restaurants if you must; the ones below are I think OK! B
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
+
+## Thanks
+Thanks to my wonderful colleagues from Grupo Lys for helping me with this guide!
