@@ -30,7 +30,7 @@ Spanish people eat somewhat late compared to many other countries. Lunch usually
 - pulpo (octopus, usually fried pieces with olive oil and paprika)
 - chipirones (fried squid)
 - calamares (the familiar calamari rings)
-- zamburiñas (the saint-jaque scallops served on their beautiful shell; somewhat expensive)
+- zamburiñas (the Saint-Jacque scallops served on their beautiful shell; somewhat expensive)
 - parrochas/boquerones (small deep fried sardines/anchovies, you eat them whole)
 - percebes (barnacles; a weird-looking crustacean that tastes kind of like oyster; quite expensive)
 - croca de vaca (beef steak, very good cut) 
