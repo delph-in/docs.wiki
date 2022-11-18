@@ -126,7 +126,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 NB: Go to non-Galician restaurants if you must; the ones below are I think OK! But unlike with Galician restaurants, these are hit and miss.
 
 - [El Rincón de Alba](https://goo.gl/maps/Dgd2nVpeNURanKAm7) - City center. Vegetarian menu(!!). Asian fusion.
-- [Giova](https://goo.gl/maps/gWSBGP2N995oAbW86) Cheap pizza, City center.
+- [Giova](https://goo.gl/maps/gWSBGP2N995oAbW86) Cheap pizza, with vegan options, according to Google. City center.
 - [La Pepita](https://g.page/LaPepitaCoruna?share) - Decent burgers. City center/Juan Florez.
 - [QuarantaTrecentoParma](https://goo.gl/maps/EDmnsPtZ4ggQcLQ96) - Italian, City Center/Juan Florez.
 - [Terra Mia](https://goo.gl/maps/8FZEUnTwf2a4vh547) - Italian, Pizza Napolitana, recommended by my Italian friend (City Center/Juan Florez).
