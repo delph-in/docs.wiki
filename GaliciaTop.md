@@ -15,7 +15,7 @@ The local organization is handled by Olga Zamaraeva and the [LyS Group](http://w
 
 A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
 
-## Program
+# Program
 
 TBA
 
@@ -23,7 +23,7 @@ The program committee this year consists of TBA.
 
 Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running till 19-19:30. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. It will be similar to what was done in [Barcelona](BarcelonaSchedule).
 
-## Location
+# Location
 
 The meeting will take place at the University's [Rectorate](https://goo.gl/maps/erV9Jsdfr3YUJ22f9), which is a nice building near the old town. The old town has some options for coffee and lunch, with lots more options for dinner available in the newer city center, 15-20-minute walk from the venue. The details about coffee and lunch breaks are TBA. We will mainly be in [Sala del Consello de Goberno](https://www.udc.es/es/goberno/equipo_reitoral/xerencia/servizos/patrimonio_inventario/patrimonio/sala_consello_goberno/), and on Thursday and Friday we will also have Sala Xosé Portela (same building), for some of the SIGs.
 
@@ -43,11 +43,11 @@ Hotel recommendations TBA.
 
 NB: Spain is a loud country, and people here do not go to bed early and spend a lot of time out. If your AirBnB or hotel faces a street with bars, be prepared for loud noise until 3-4 AM during weekends (and sometimes until 1AM or so during the week as well). Many buildings have good windows but bring earplugs nonetheless. 
 
-## Social Activities
+# Social Activities
 
 Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#eating-out)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
 
-### Pre-summit San Juan party
+## Pre-summit San Juan party
 
 The San Juan party is the biggest holiday in A Coruña, when the whole town is out for the whole night, particularly on the (huge) beach, [hanging out around bonfires](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/) and grilling sardines. It's very impressive. It is on June 23, and in 2023, this means the Friday before the summit. Some of us will try to be there before the summit in order to see the party, or maybe even to have our own bonfire (though that is easier said than done, as some people camp overnight to secure a spot). In any case, the party is worth seeing, so consider coming early if you can! 
 
