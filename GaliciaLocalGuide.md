@@ -4,7 +4,7 @@ Galicia is a cool and rainy region. A Coruña in particular is surrounded by the
 
 ## Swimming
 
-Swimming in the ocean is possible (there are ample beaches all around the city, and people do swim) but the water is going to be very cold (think Fairhaven summit dip). Enjoying the beach is recommended in any case!
+Swimming in the ocean is possible (there are ample beaches all around the city, and people do swim) but the water is going to be very cold (think Fairhaven summit dip). Enjoying the beach is recommended in any case! Note that in the summer, the sun is still out until after 10 PM so you can enjoy the beach even after working hours.
 
 # Sightseeing and other activities
 
