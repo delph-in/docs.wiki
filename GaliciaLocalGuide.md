@@ -36,6 +36,7 @@ Spanish people eat somewhat late compared to many other countries. Lunch usually
 - croca de vaca (beef steak, very good cut) 
 - solomillo (de vaca (better beef), de cerdo (pork), de ternera (cheaper beef)...) (steak, very good cut)
 - churrasco (a mix of grilled pieces, cheap but not the best cuts usually)
+- chorizo (grilled sausage; try the picante one)
 
 All of the above is traditionally served with potatoes and bread. If that sounds a bit heavy (which it is), you can add an "ensalada mixta" in many places, that'll be some tomatoes and lettuce (with the inevitable tuna on top which you can easily remove or ask them not to add).
 
