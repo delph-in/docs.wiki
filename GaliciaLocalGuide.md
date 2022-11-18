@@ -117,6 +117,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 - [Meson do pulpo](https://goo.gl/maps/XUUWqccrW8hy618R8) - Near the María Pita plaza. Traditional Galician pulperia featuring octopus and many other seafood dishes.
 - [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap (1.5 euros per tapa) and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
+- [O'Tanagra](https://goo.gl/maps/6HaWaSguucc6SDxo9) - City center. Seafood, including large seafood platters.
 - ...and many, many more! 
 
 ### Non-Galician
@@ -131,3 +132,4 @@ NB: Go to non-Galician restaurants if you must; the ones below are I think OK! B
 - [FU](https://goo.gl/maps/nHW7uGEZB8KZr3Tr8) - Chinese, city center
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
+- [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
