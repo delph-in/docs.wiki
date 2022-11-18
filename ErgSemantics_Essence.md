@@ -52,7 +52,7 @@ comparatives):
 
 In this example, the instance variable *x<sub>6</sub>* (highlighted in
 red) is the first argument of both the (semantics of the) attribute
-adjective *cheerful*, the subject control predicate *try*, and both
+adjective *cheerful*, the subject control predicate *want*, and both
 predications corresponding to the coordinated verb phrase.
 
 There are many syntactically distinct ways of expressing the same
