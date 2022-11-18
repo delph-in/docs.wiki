@@ -32,7 +32,7 @@ Spanish people eat somewhat late compared to many other countries. Lunch usually
 - calamares (the familiar calamari rings)
 - zamburiñas (the saint-jaque scallops served on their beautiful shell; somewhat expensive)
 - parrochas/boquerones (small deep fried sardines/anchovies, you eat them whole)
-- percebes (barnacles; a weird-looking mollusc that tastes kind of like oyster; quite expensive)
+- percebes (barnacles; a weird-looking crustacean that tastes kind of like oyster; quite expensive)
 - croca de vaca (beef steak, very good cut) 
 - solomillo (de vaca, de cerdo, de ternera...) (steak, very good cut)
 - churrasco (a mix of grilled pieces, cheap but not the best cuts usually)
