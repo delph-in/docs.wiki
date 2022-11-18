@@ -65,7 +65,7 @@ Galicia has excellent local white wines: albariño and godello. If you like whit
 
 In traditional, affordable places, you do not normally order wine from the menu, you just ask for a glass (copa) or a bottle (botella) of the sort of wine that you want (e.g. "Una copa de rioja"). 
 
-People here do not drink cava, nor sangria, and in fact if you order sangria, you are likely to be served something not very good. (I've never seen anyone order cava so not sure what'll happen if you do.) If you like sparkling wines, by all means buy a bottle from any supermarket and enjoy. You can find very decent ones for only a few euros (a bottle).
+People here do not drink cava, nor sangria, and in fact if you order sangria, you are likely to be served something not very good. (I've never seen anyone order cava so not sure what'll happen if you do.) If you like sparkling wines, by all means buy a bottle from any supermarket and enjoy (or be brave and ask the waiter for it; I suppose they will have it!). In supermarkets, you can find very decent cavas for only a few euros (a bottle).
 
 ### Non-alcoholic drinks
 
