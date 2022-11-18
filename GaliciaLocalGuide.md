@@ -138,4 +138,4 @@ NB: Go to non-Galician restaurants if you must; the ones below are I think OK! B
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
 
 ## Thanks
-Thanks to my wonderful colleagues from Grupo Lys for helping me with this guide!
+Thanks to my wonderful colleagues from [Grupo LyS](https://www.grupolys.org/) for helping me with this guide!
