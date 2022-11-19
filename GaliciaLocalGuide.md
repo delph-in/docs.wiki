@@ -14,9 +14,9 @@ Those coming with children will probably enjoy a visit to the local Aquarium. It
 
 A Coruña prides itself on its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
 
-But the main activity here is of course... Eating out!
+But the main activity here is of course... Going out for food and drink!
 
-# Eating out 
+# Going out for food and drink
 
 The highest density of restaurants and bars is probably in [Rúa Franja](https://goo.gl/maps/QPErehtqH6g95AUcA) and [Rúa Galera](https://goo.gl/maps/F7JTLaKx12nKDCuw9). These streets (which are 15 minutes or so by foot from the summit venue) are nice to visit but can get really packed, especially on Fridays/Saturdays, so often times wandering a bit off is worth it. The Old Town (where the summit venue is located) has only a few restaurants but they are quite good (some of them have peculiar schedules which I can't even figure out; I did not include such places in the list of recommendations). A list of recommendations is [at the end of this guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide#restaurant-suggestions) and will be amended between now and the summit date.  
 
@@ -79,20 +79,25 @@ You can ask for tap water (agua del grifo) and I am told any place will be oblig
 
 ## Coffee, tea, and breakfast.
 
-People do not eat breakfast here, and no hot food of any kind is usually available at cafes till 11 am or so (some exceptions are listed below). Things like croissant etc. are of course available but sometimes a cafe will just have a plate of croissants and nothing else. 
+People do not eat breakfast here, and no hot food of any kind is usually available at cafes till 11 am or so (some exceptions are listed below). Things like croissant etc. are of course available but sometimes a cafe will just have a plate of croissants and nothing else. A traditional breakfast is a toast with either olive oil and jamon or with butter and jam. Another (slightly more decadent) traditional breakfast is rich hot chocolate with churros (deep fried dough sticks).
 
 A latte is called "café con leche" (it is going to be much smaller than the American latte; order a "grande", and what you get is still relatively small). An espresso without milk is called "café solo". I believe you can also order an "Americano" though I am not really sure what that is here (I'll find out). You can usually order "para llevar" (to go), though perhaps not all places do this.
 
-Some recommendations for where to get breakfast:
+Some recommendations for where to get breakfast and/or coffee beyond the traditional café con leche:
 
 - [Momos](https://goo.gl/maps/oKaoe7erUKWwdrsk7) - near the summit venue, opens at 8 AM and might even have tortilla.
 - [San Franciso](https://goo.gl/maps/kmG5VGpktrmAZuVN7) - near the summit venue, opens at 7 AM, offers a variety of baked goods.
 - [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (coffee and croissant only).
-- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; eggs available, opens at 8 (closed on weekends).
-- [WACO cofee](https://g.page/waco-coffee?share) -- for those staying in the city center rather than the Old Town.
+- [Valentín](https://goo.gl/maps/WYHX5PmBhBVAgwgP8) -- Old Town/city center, open on Sundays
+- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; large variety of coffee and tea, opens at 8 (closed on Sundays).
+- [Bambú](https://goo.gl/maps/Pihze76F4MbEyZFX9) -- city center; open on Sundays, breakfast + smoothies, ice cream
+- [WACO cofee](https://g.page/waco-coffee?share) -- city center, specialized coffee place.
 - [Bonilla A La Vista](https://goo.gl/maps/PkDNewF1tDxL7GfT9) -- traditional churros with hot chocolate, for those unopposed to a rich, sweet breakfast (opens at 8 am). You order "chocolate" and some number of churros, e.g. 4 or 8 or 12 or... You won't be able to finish the chocolate, so don't order a large one :).
 - [Cafe Vecchio](https://g.page/VecchioRR?share) -- for those wanting more of a "Starbucks" experience (including Starbucks prices...). Larger cups, a certain style of drinks, smoothies... Only croissant etc., for food.
 - [Vazva](https://goo.gl/maps/L2V5PmvywfneT4si8) - somewhat out of the way, but has vegan options.
+
+## Ice cream
+Try [Bico de xeado](https://g.page/bico-de-xeado-lamarina?share), a Galician creamery! My favorite flavors are nata (simple cream without vanilla) and fresa (lactose-free strawberry).
 
 ## Paying
 
