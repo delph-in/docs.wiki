@@ -33,15 +33,18 @@ Spanish people eat somewhat late compared to many other countries. Lunch usually
 - chipirones (fried squid)
 - calamares (the familiar calamari rings)
 - zamburiñas (the Saint-Jacque scallops served on their beautiful shell; somewhat expensive)
-- parrochas/boquerones (small deep fried sardines/anchovies, you eat them whole)
+- parrochas/boquerones (small deep fried sardines/anchovies, you eat them whole; very affordable)
 - percebes (barnacles; a weird-looking crustacean that tastes kind of like oyster; quite expensive)
-- croca de vaca (beef steak, very good cut) 
-- solomillo (de vaca (better beef), de cerdo (pork), de ternera (cheaper beef)...) (steak, very good cut)
+- raxo ([x] is pronounce as "sh" in Galician, so, "rasho"; a simple popular dish made of pork (cerdo) or chicken (pollo), basically fried pieces of that, very affordable)
+- croca (de vaca (better beef), de cerdo (pork), de ternera (cheaper beef)... Steak, very good cut) 
+- solomillo or lomo (steak, very good cut)
 - churrasco (a mix of grilled pieces, cheap but not the best cuts usually)
 - chorizo (grilled sausage; try the picante one)
 - empanada (pie, comes either with meat or fish)
 
-All of the above is traditionally served with potatoes and bread. If that sounds a bit heavy (which it is), you can add an "ensalada mixta" in many places, that'll be some tomatoes and lettuce (with the inevitable tuna on top which you can easily remove or ask them not to add).
+- tarta de queso (cheesecake; it is absolutely excellent here, make sure to try it for dessert)
+
+Most of the above is traditionally served with potatoes and bread. If that sounds a bit heavy (which it is), you can add an "ensalada mixta" in many places, that'll be some tomatoes and lettuce (with the inevitable tuna on top which you can easily remove or ask them not to add).
 
 ## About the tapas
 
@@ -141,6 +144,8 @@ NB: Go to non-Galician restaurants if you must; the ones below are I think OK! B
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
+- [Newroz kebab]()https://g.page/newrozkebappizza?share - Turkish, Halal (a bit out of the way but a nice restaurant).
+- [Stenbol Kebab](https://goo.gl/maps/Tc4grUuotWAXcbVM9) - City center/Juan Florez. Simple halal joint.
 
 ## Thanks
 Thanks to my wonderful colleagues from [Grupo LyS](https://www.grupolys.org/) for helping me with this guide!
