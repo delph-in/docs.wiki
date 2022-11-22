@@ -134,6 +134,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 ### Non-Galician
 
 NB: Go to non-Galician restaurants if you must; the ones below are I think OK! But unlike with Galician restaurants, these are hit and miss.
+NB2: Kebab in particular is to be avoided (apart from the couple places I list below). 
 
 - [El Rincón de Alba](https://goo.gl/maps/Dgd2nVpeNURanKAm7) - City center. Vegetarian menu(!!). Asian fusion.
 - [Giova](https://goo.gl/maps/gWSBGP2N995oAbW86) Cheap pizza, with vegan options, according to Google. City center.
