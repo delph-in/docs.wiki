@@ -144,7 +144,7 @@ NB: Go to non-Galician restaurants if you must; the ones below are I think OK! B
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
-- [Newroz kebab]()https://g.page/newrozkebappizza?share - Turkish, Halal (a bit out of the way but a nice restaurant).
+- [Newroz kebab](https://g.page/newrozkebappizza?share) - Turkish, Halal (a bit out of the way but a nice restaurant).
 - [Stenbol Kebab](https://goo.gl/maps/Tc4grUuotWAXcbVM9) - City center/Juan Florez. Simple halal joint.
 
 ## Thanks
