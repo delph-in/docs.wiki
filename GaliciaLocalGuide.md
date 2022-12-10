@@ -24,6 +24,8 @@ Galician cuisine is based mainly on meat and seafood. Vegetarian options are qui
 
 NB: Bars usually do not have a kitchen. If tables do not have anything on them and you can only spot people having coffees/beers, this is probably a bar. If the tables have glasses/bread on them, that's likely a restaurant. You can of course also tell by the place name (restaurante, tapas...) or by the presense of a menu on the door/inside.
 
+NB2: Once you order, they won't come back to ask you if you want a second drink or anything; you have to catch their attention to ask, or come up to the bar and order additional stuff. 
+
 ## Eating schedule
 Spanish people eat somewhat late compared to many other countries. Lunch usually happens between 14 and 16 or even 17 in some cases though kitchens will be open at 13-13:30; dinner never starts before 20:30 and it is completely normal to make reservations for 21:30 or even 22:00 for dinner. With a few exceptions, kitchens aren't open until 20:30 and even if the place is open, it will only serve drinks until then. Breakfast isn't generally a thing (but see below).
 
@@ -103,12 +105,17 @@ Some recommendations for where to get breakfast and/or coffee beyond the traditi
 Try [Bico de xeado](https://g.page/bico-de-xeado-lamarina?share), a Galician creamery! My favorite flavors are nata (simple cream without vanilla) and fresa (lactose-free strawberry).
 
 ## Paying
+In informal, cheap eateries and bars, it is expected that you come up to the bar to pay (although they will bring you your bill to the table if you ask for it). In more formal places (think tablecloth and consistent attention from the waiters), they expect that you ask for the bill, I think (I don't really go to those much).
 
-You will be able to pay with a credit card pretty much anywhere. That being said, barmen do like cash (but still won't say anything and won't usually make a face about the card). Some places have a 3-euro minimum for the card, or something like that.
+You will be able to pay with a credit card pretty much anywhere. That being said, barmen do like cash (but still won't say anything and won't usually make a face about the card). Some places have a 3-euro minimum for the card, or something like that. 
 
 ### Tipping
 
 Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro is typically considered more than enough. For _very_ large tables, where the waiters and the kitchen have to do a lot of coordination work, it can be appropriate to tip more, such as 5-10% of the bill. I'd say, if you are 10 people or more, tip 5-10%, otherwise just leave a euro. Do not tip for drinks/coffee.
+
+# Small purchases
+
+If you need anything, whatever that might be, e.g. scotch tape or a sewing kit or a cheap pan or plate, or literally anything, the best places to look are not supermarkets (unlike in the U.S.) but rather the so called Chinese stores. Those can be found throughout the city, and have literally everything you can think about.
 
 ## Restaurant suggestions
 
@@ -149,5 +156,5 @@ NB2: Kebab in particular is to be avoided (apart from the couple places I list b
 - [Newroz kebab](https://g.page/newrozkebappizza?share) - Turkish, Halal (a bit out of the way but a nice restaurant).
 - [Stenbol Kebab](https://goo.gl/maps/Tc4grUuotWAXcbVM9) - City center/Juan Florez. Simple halal joint.
 
-## Thanks
+# Thanks
 Thanks to my wonderful colleagues from [Grupo LyS](https://www.grupolys.org/) for helping me with this guide!
