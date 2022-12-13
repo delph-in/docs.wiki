@@ -44,7 +44,7 @@ The diffs might look like this:
 >   aedges :integer                       # active items in chart
 ```
 
-The above means, the current schema has a line `protocol :integer                     # [incr tsdb()] protocol version`, which the old schema does not have, and that the `aedges :integer` lines, though are found in both schemas, have a difference in them (namely, in the old file, the comment contains the word "PAGE" and in the current schema, it does not).
+The above means, the current schema has a line `protocol :integer                     # [incr tsdb()] protocol version`, which the old schema does not have, and that the `aedges :integer` lines, though are found in both schemas, have a difference in them (namely, in the old file, the comment contains the word "PAGE" and in the current schema, it does not). The differences in comments can be ignored. What is important is the differences in number of lines, i.e. new or disappeared lines. Those mean that the outdated schema must be updated with respect to the number of columns that some database files have.
 
 - To update the old schema, you need to first find out which files the differences belong to. You can easily find this out by e.g. opening the current `Relations` file (the schema) and looking for the `protocol :integer` line. For example, you will find that the `protocol :integer` line belongs to the database file named `run`, and that it is the 4th column in that database file:
 
