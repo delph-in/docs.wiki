@@ -78,3 +78,5 @@ Note the difference in the number of @-signs before the word "PET". This shows t
 ```
 2@@gcc 3.4@2.0 (19-aug-09; beta)@@PET(tom cheap v0.99.14svn_cm) [... more things here ] @complete
 ```  
+
+- Repeat the same process for all the diffs in all your outdated profiles.
