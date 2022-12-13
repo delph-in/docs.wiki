@@ -73,10 +73,10 @@ In the old profile, the same file might look like this:
 
 Note the difference in the number of @-signs before the word "PET". This shows that the old file has fewer columns in the database than the current one. In particular, the additional column corresponding to the line `protocol :integer` in the current schema is missing in the old schema. It is column number 4 because there is three @-signs preceeding it in the current schema.
 
-- Now all you need to do is add the @ into the right place in the old, outdated schema, in order to update it:
+- Now all you need to do (for just this one item) is add the @ into the right place in the old, outdated schema, in order to update it:
 
 ```
 2@@gcc 3.4@2.0 (19-aug-09; beta)@@PET(tom cheap v0.99.14svn_cm) [... more things here ] @complete
 ```  
 
-- Repeat the same process for all the diffs in all your outdated profiles. You need to do this for each item in each relevant file. NB: The SRG `util` folder has [some code which will do this automatically](https://github.com/delph-in/srg/blob/main/util/update_profile.py), given the file number and the positions to insert new columns.
+- Repeat the same process for all the diffs in all your outdated profiles. You need to do this for each item in each relevant file. NB: The SRG `util` folder has [some code which will do this automatically](https://github.com/delph-in/srg/blob/main/util/update_profile.py), given the file number and the positions to insert new columns. For example, for the diff above you would do: `python3 update_profile.py file-to-testuite-folder/run 4`. You can also use the script to insert more than one @ at the same time, but be careful: if you need to insert several @ signs in a row, you need to ask for them to be inserted in the same position, e.g.: `python3 update_profile.py path-to-testsuite-folder/item 8,8,8`. If the positions are not consecutive, use the actual positions, e.g. `2,5`.
