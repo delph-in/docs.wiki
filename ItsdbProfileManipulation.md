@@ -80,3 +80,9 @@ Note the difference in the number of @-signs before the word "PET". This shows t
 ```  
 
 - Repeat the same process for all the diffs in all your outdated profiles. You need to do this for each item in each relevant file. NB: The SRG `util` folder has [some code which will do this automatically](https://github.com/delph-in/srg/blob/main/util/update_profile.py), given the file name and the positions to insert new columns. 
+
+- After you've done this for all relevant files, you need you "refresh" the profile using e.g. pydelphin tools:
+
+```
+delphin mkprof path-to-profile --relations current-relations-file --refresh
+```
