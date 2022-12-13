@@ -62,7 +62,7 @@ run:
 - The next step is to look inside the `run` file. The @ signs indicate the columns. The file below is the one corresponding to an updated profile, so, it has all the columns corresponding to what is in the current `Relations` file:
 
 ```
-1@@gcc 3.4@1@2.0 (23-jun-13; beta)@PET(tom cheap v0.99.14svn_cm) [... more things here ] @complete
+1@@gcc 3.4@1@2.0 (23-jun-13; beta)@@PET(tom cheap v0.99.14svn_cm) [... more things here ] @complete
 ``` 
 
 In the old profile, the same file might look like this:
