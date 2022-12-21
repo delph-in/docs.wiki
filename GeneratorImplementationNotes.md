@@ -71,6 +71,10 @@ from the viewpoint of generating with the ERG.
     out. According to my experiments, key-driven generation is nearly a
     factor of 2 *faster* than head-driven generation, so the LKB may
     stand to gain a considerable speed-up from this trivial change.
+    ([JohnCarroll](https://github.com/delph-in/docs/wiki/JohnCarroll)
+    adds: there were some misleading comments and variable names in the
+    LKB source - now corrected; the LKB generator has always been
+    key-driven, like the parser)
 
 (Following notes added by [GlennSlayden](GlennSlayden))
 
