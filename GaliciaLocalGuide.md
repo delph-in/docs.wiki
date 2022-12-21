@@ -115,7 +115,7 @@ Galicians mostly do not tip, though there are exceptions. If you do tip, 1 euro 
 
 # Small purchases
 
-If you need anything, whatever that might be, e.g. scotch tape or a sewing kit or a cheap pan or plate, or literally anything, the best places to look are not supermarkets (unlike in the U.S.) but rather the so called Chinese stores. Those can be found throughout the city, and have literally everything you can think about.
+If you need anything, whatever that might be, e.g. scotch tape or a sewing kit or a cheap pan or plate, or literally anything, the best places to look are not supermarkets (unlike in the U.S.) but rather the so called Chinese stores ("bazars"). Those can be found throughout the city, and have literally everything you can think about.
 
 ## Restaurant suggestions
 
