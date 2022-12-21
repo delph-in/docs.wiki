@@ -12,6 +12,8 @@ In my opinion, the main attraction in town is the large seaside park where the l
 
 Those coming with children will probably enjoy a visit to the local Aquarium. It doesn't have too many animals (except fish; they do have lots of fish); instead it mainly features interesting educational models. The Aquarium is located very close to the Torre de Hercules.
 
+We have a very popular [surfing spot](https://goo.gl/maps/ViXRLFtftQ73wJ8u9) here. Gear can be [rented nearby](https://goo.gl/maps/bg9P391Bsr8ViLsGA). (Once again, keep in mind that the sun doesn't set until 11 PM in June.)
+
 A Coruña prides itself on its fashion industry and I would agree that the shopping in town is pretty decent, for different sexes and different budgets. 
 
 But the main activity here is of course... Going out for food and drink!
