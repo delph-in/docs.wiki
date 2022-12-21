@@ -136,7 +136,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 - [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap (1.5 euros per tapa) and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
 - [O'Tanagra](https://goo.gl/maps/6HaWaSguucc6SDxo9) - City center. Seafood, including large seafood platters.
-- [Raxeria As Neves](https://goo.gl/maps/5rSdp8dVPV8vH4aC6) - far from the center but close to the karaoke ;). All-you-can-eat raxo (plus a salad, some appetizers, dessert...), and it is the best raxo I've ever eaten. Sadly, their house wine is not drinkable but on the plus side, they also serve it in the form of drinkable sangria. 
+- [Raxaria As Neves](https://goo.gl/maps/5rSdp8dVPV8vH4aC6) - far from the center but close to the karaoke ;). All-you-can-eat raxo (plus a salad, some appetizers, dessert...), and it is the best raxo I've ever eaten. Sadly, their house red wine is not drinkable (white is better) but on the plus side, they also serve the red in the form of drinkable (all-you-can-drink!) sangria. 
 - ...and many, many more! 
 
 ### Non-Galician
