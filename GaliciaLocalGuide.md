@@ -138,6 +138,7 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 - [La Bombilla](https://goo.gl/maps/6bB1yGEtjNFQwdYS8) - City center. A famous tapa place, super cheap (1.5 euros per tapa) and super packed, with great vibes. Opens at 19:30(!!!). If you come at 19:30, you might even not have to wait. There is no real tables, just bar-style seating, including outside.
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
 - [O'Tanagra](https://goo.gl/maps/6HaWaSguucc6SDxo9) - City center. Seafood, including large seafood platters.
+- [O Lagar da Estrella](https://goo.gl/maps/HxMDGay53HPYop8f9) - Fine dining (amazing), city center
 - [Raxaria As Neves](https://goo.gl/maps/5rSdp8dVPV8vH4aC6) - far from the center but close to the karaoke ;). All-you-can-eat raxo (plus a salad, some appetizers, dessert...), and it is the best raxo I've ever eaten. Sadly, their house red wine is not drinkable (white is better) but on the plus side, they also serve the red in the form of drinkable (all-you-can-drink!) sangria. 
 - ...and many, many more! 
 
@@ -154,7 +155,6 @@ NB2: Kebab in particular is to be avoided (apart from the couple places I list b
 - [Terra Mia](https://goo.gl/maps/8FZEUnTwf2a4vh547) - Italian, Pizza Napolitana, recommended by my Italian friend (City Center/Juan Florez).
 - [FU](https://goo.gl/maps/nHW7uGEZB8KZr3Tr8) - Chinese, city center
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
-- [O Lagar da Estrella](https://goo.gl/maps/HxMDGay53HPYop8f9) - Fine dining (amazing), city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
 - [Newroz kebab](https://g.page/newrozkebappizza?share) - Turkish, Halal (a bit out of the way but a nice restaurant).
