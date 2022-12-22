@@ -154,6 +154,7 @@ NB2: Kebab in particular is to be avoided (apart from the couple places I list b
 - [Terra Mia](https://goo.gl/maps/8FZEUnTwf2a4vh547) - Italian, Pizza Napolitana, recommended by my Italian friend (City Center/Juan Florez).
 - [FU](https://goo.gl/maps/nHW7uGEZB8KZr3Tr8) - Chinese, city center
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
+- [O Lagar da Estrella](https://goo.gl/maps/HxMDGay53HPYop8f9) - Fine dining (amazing), city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
 - [Newroz kebab](https://g.page/newrozkebappizza?share) - Turkish, Halal (a bit out of the way but a nice restaurant).
