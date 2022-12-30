@@ -9,7 +9,7 @@ compilers, runtime environments or code libraries. The source code is in
 the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[98.1
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[98.7
 MB\]. A Windows binary may be available at some point in the future.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
@@ -106,8 +106,8 @@ Improved features include:
 -   Multilingual support: SBCL has excellent support for Unicode and
     McCLIM works well for Unicode output, so LKB-FOS can work with
     grammars using any language script.
--   Chart mapping: LKB-FOS includes support for token mapping and
-    lexical filtering rules.
+-   Chart mapping: LKB-FOS includes support for token mapping,
+    lexical filtering, and post-generation mapping rules.
 
 Experienced LKB users might notice further refinements:
 
