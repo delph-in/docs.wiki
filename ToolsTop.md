@@ -21,7 +21,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
         grammars, supporting both parsing and generation.
 
--   [Pet](PetTop) Platform for Experimentation with efficient HPSG
+-   [PET](PetTop) Platform for Experimentation with efficient HPSG
     processing Techniques
 
     -   An efficient parser for DELPH-IN grammars.
