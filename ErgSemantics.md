@@ -59,6 +59,7 @@ starting the exploration of these resources via the following links:
 
 -   [Inventory of Individual Phenomena](ErgSemantics_Inventory)
 
+-   [Discovery of Phenomena](ErgSemantics_Discovery)
 # Semantic Fingerprints
 
 In capturing semantic phenomena on most ESD pages (and hopefully also in
