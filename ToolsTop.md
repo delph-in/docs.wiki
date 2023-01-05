@@ -38,7 +38,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
 -   [Converter](http://moin.delph-in.net/ToolsTop/converter.html)
     ([AngelinaIvanova](AngelinaIvanova))
 
-    -   Converts ERG derivatino tree to bilexical syntactic
+    -   Converts ERG derivation tree to bilexical syntactic
         dependencies, and ERG EDs to bilexical semantic dependencies
         (see ${LOGONROOT}/uio/dtm/converter.py)
 
