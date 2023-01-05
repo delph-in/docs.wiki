@@ -70,9 +70,7 @@ The early development and first application of the ERG was in the [VerbMobil](ht
 
 # References
 
-Bond, F., Oepen, S., Nichols, E., Flickinger, D., Velldal, E., &
-Haugereid, P. (2011). Deep open-sourc emachine translation. Machine
-Translation , 25 , 87-105. doi: 10.1007/s10590-011-9099-4
+Bond, F., Oepen, S., Nichols, E., Flickinger, D., Velldal, E., & Haugereid, P. (2011). Deep open-source machine translation. Machine Translation, 25, 87-105. doi: 10.1007/s10590-011-9099-4
 
 Copestake, A. and Flickinger, D. (2000). An open-source grammar development environment and broad-coverage English grammar using HPSG.  Proceedings of the Second Conference on Language Resources and Evaluation (LREC-2000), Athens.
 
