@@ -5,7 +5,16 @@ people have written to make it easier to work with various DELPH-IN
 systems and grammars. If you have a tool that you use regularly with the
 DELPH-IN systems and think might be worth sharing, list it here.
 
-## Parser/Generators
+## Parsers/Generators
+
+-   [LKB](LkbInstallation) Linguistic Knowledge Builder
+
+    -   Grammar development environment including support for parsing,
+        generation, visualization, and debugging.
+
+-   [LKB-FOS](LkbFos) ([JohnCarroll](JohnCarroll))
+
+    -   Fully open-source LKB
 
 -   [ACE](AceTop) ([WoodleyPackard](/WoodleyPackard))
 
@@ -23,14 +32,6 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A project to develop a new grammar engineering environment for
         working with DELPH-IN style TDL grammars.
 
--   [LKB](LkbInstallation) Linguistic Knowledge Builder
-
-    -   Grammar development environment including support for parsing,
-        generation, visualization, and debugging.
-
--   [LKB-FOS](LkbFos) ([JohnCarroll](JohnCarroll))
-
-    -   Fully open-source LKB
 
 ## Utilities
 
