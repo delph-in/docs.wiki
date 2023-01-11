@@ -1,148 +1,112 @@
 # Overview
 
-This page contains links to various scripts, libraries and packages that
+This page contains links to various scripts, libraries, and packages that
 people have written to make it easier to work with various DELPH-IN
-systems and grammars. If you have a tool that you use regularly with the
+systems and grammar. If you have a tool that you regularly use with the
 DELPH-IN systems and think might be worth sharing, list it here.
 
 ## Parsers/Generators
 
--   [LKB](LkbInstallation) Linguistic Knowledge Builder
+- [LKB](/delph-in/docs/wiki/LkbInstallation) Linguistic Knowledge Builder
 
-    -   Grammar development environment including support for parsing,
-        generation, visualization, and debugging.
+  Grammar development environment, including support for parsing, generation, visualization, and debugging.
 
--   [LKB-FOS](LkbFos) ([JohnCarroll](JohnCarroll))
+- [LKB-FOS](/delph-in/docs/wiki/LkbFos) (John Carroll)
 
-    -   Fully open-source LKB
+   Fully open-source LKB
 
--   [ACE](AceTop) ([WoodleyPackard](/WoodleyPackard))
+- [ACE](/delph-in/docs/wiki/AceTop) (Woodley Packard)
 
-    -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
-        grammars, supporting both parsing and generation.
+  ACE (the Answer Constraint Engine) is a processor for DELPH-IN grammars, supporting both parsing and generation.
 
--   [PET](PetTop) Platform for Experimentation with efficient HPSG
-    processing Techniques
+- [PET](/delph-in/docs/wiki/PetTop) Platform for Experimentation with efficient HPSG processing Techniques
 
-    -   An efficient parser for DELPH-IN grammars.
+  An efficient parser for DELPH-IN grammars.
 
--   ["Agree" grammar engineering environment](AgreeTop)
-    ([GlennSlayden](GlennSlayden))
+- ["Agree" grammar engineering environment](/delph-in/docs/wiki/AgreeTop) (Glenn Slayden)
 
-    -   A project to develop a new grammar engineering environment for
-        working with DELPH-IN style TDL grammars.
+  A project to develop a new grammar engineering environment for working with DELPH-IN style TDL grammars.
 
 
 ## Utilities
 
--   [Converter](http://moin.delph-in.net/ToolsTop/converter.html)
-    ([AngelinaIvanova](AngelinaIvanova))
+- [Converter](/delph-in/docs/wiki/DTConverter) (Angelina Ivanova)
 
-    -   Converts ERG derivation tree to bilexical syntactic
-        dependencies, and ERG EDs to bilexical semantic dependencies
-        (see ${LOGONROOT}/uio/dtm/converter.py)
+  Converts ERG derivation tree to bilexical syntactic dependencies, and ERG EDS to bilexical semantic dependencies.
 
--   [DelphinTools](DelphinTools)
+- [DelphinTools](/delph-in/docs/wiki/DelphinTools)
 
-    -   Tools for automatically efficiently running LOGON to create
-        appropriate MRSs: source language, transfer, target language,
-        variational.
+  Tools for automatically efficiently running LOGON to create appropriate MRSs: source language, transfer, target language, variational.
 
--   [Egad](EgadTop) ([MichaelGoodman](MichaelGoodman))
+- [Egad](/delph-in/docs/wiki/EgadTop) (Michael Goodman)
 
-    -   Error mining and grammar analysis through generation results.
-        (unmaintained, but may still work)
+  Error mining and grammar analysis through generation results (unmaintained, but may still work).
 
--   [gDelta](GDeltaTop) ([NedLetcher](NedLetcher))
+- [gDelta](/delph-in/docs/wiki/GDeltaTop) (NedLetcher)
 
-    -   Tool for comparing parser output from two different states of a
-        grammar.
+  Tool for comparing parser output from two different states of a grammar.
 
--   [Grammar Spring Cleaning](SpringCleaningTop)
-    ([AntskeFokkens](AntskeFokkens))
+- [Grammar Spring Cleaning](/delph-in/docs/wiki/SpringCleaningTop) (Antske Fokkens)
 
-    -   Tool that removes components of the grammar that are currently
-        not used.
+  Tool that removes components of the grammar that are currently not used.
 
--   [Linguistic Type Database](LkbLtdb)
+- [Linguistic Type Database](/delph-in/docs/wiki/LkbLtdb)
 
-    -   A web interface for grammars made with the LKB that allows easy
-        access to inline documentation and minimal corpus search.
+  A web interface for grammars made with the LKB that allows easy access to inline documentation and minimal corpus search.
 
--   [SHORT-CLIMB](ClimbShortClimb) ([AntskeFokkens](AntskeFokkens))
+- [SHORT-CLIMB](/delph-in/docs/wiki/ClimbShortClimb) (AntskeFokkens)
 
-    -   Tool that allows you to define modifications to a grammar and
-        generates a modified version of the grammar based on the changes
-        (and allows you to convert back)
+   Tool that allows you to define modifications to grammar and generates a modified version of the grammar based on the changes (and allows you to convert back)
 
--   [Typediff](TypediffTop) (Ned Letcher)
+- [Typediff](/delph-in/docs/wiki/TypediffTop) (Ned Letcher)
 
-    -   A web app for exploring DELPH-IN grammar types used in the
-        processing of input.
+  A web app for exploring DELPH-IN grammar types used in the processing of input.
 
--   [Vista extraction](VistaExtractionTop) ([JoaoSilva](JoaoSilva))
+- [Vista extraction](/delph-in/docs/wiki/VistaExtractionTop) ([JoaoSilva](JoaoSilva))
 
-    -   Tool for extracting vistas from the files exported by the
-        grammar. Vistas are grammatical representations that collect
-        only a part of the linguistic information encoded in the
-        fully-fledged hpsg grammatical representation.
+  Tool for extracting vistas from the files exported by the grammar. Vistas are grammatical representations that collect only a part of the linguistic information encoded in the fully-fledged HPSG grammatical representation.
 
--   [DELPH-IN VIZ](https://github.com/delph-in/delphin-viz)
-    ([NedLetcher](NedLetcher)) Nice interface for online access to the
-    grammar [Demo](http://delph-in.github.io/delphin-viz/demo/).
+- [DELPH-IN VIZ](https://github.com/delph-in/delphin-viz) (NedLetcher) 
 
--   [ReppTop](ReppTop)
+  Nice interface for online access to the grammar [Demo](http://delph-in.github.io/delphin-viz/demo/).
 
-    -   A Regular Expression Pre-Processor, a finite-state device used
-        to prepare textual input for 'deep' parsing (using DELPH-IN
-        grammars)
+- [ReppTop](/delph-in/docs/wiki/ReppTop)
+  
+  A Regular Expression Pre-Processor, a finite-state device used to prepare textual input for 'deep' parsing (using DELPH-IN grammars)
 
 ## Libraries
 
--   [PyDelphin](https://github.com/goodmami/pydelphin)
-    ([MichaelGoodman](MichaelGoodman))
+- [PyDelphin](/delph-in/pydelphin) (Michael Goodman)
 
-    -   Python libraries (and some scripts) for working with DELPH-IN
-        data
+  Python libraries (and some scripts) for working with DELPH-IN data.
 
--   [PyPES](http://www.semantilog.org/pypes.html)
-    ([RichardBergmair](RichardBergmair))
+- [PyPES](http://www.semantilog.org/pypes.html) (RichardBergmair)
 
-    -   Python library for scoping, first-order rewriting, and logical
-        inference
+  Python library for scoping, first-order rewriting, and logical inference.
 
--   [Ruby delphin gem](https://rubygems.org/gems/delphin)
-    ([BillMcNeill](BillMcNeill))
+- [Ruby delphin gem](https://rubygems.org/gems/delphin) (Bill McNeill)
 
-    -   A [Ruby](http://www.ruby-lang.org) package for working with
-        DELPH-IN data and tools
+  A [Ruby](http://www.ruby-lang.org) package for working with DELPH-IN data and tools.
+
 
 ## Grammar Creation Support
 
--   [Grammar Matrix](http://matrix.ling.washington.edu/index.html)
-    ([EmilyBender](EmilyBender) and many others)
+- [Grammar Matrix](http://matrix.ling.washington.edu/index.html) (Emily Bender and many others)
 
-    -   Grammar customization system, creates grammars to spec. [GitHub
-        repo](https://github.com/delph-in/matrix) See also:
-        [MatrixGettingStarted](MatrixGettingStarted)
+  Grammar customization system, creates grammars to spec. (https://github.com/delph-in/matrix) and see also [MatrixGettingStarted](/delph-in/docs/wiki/MatrixGettingStarted)
 
--   [AGGREGATION](http://depts.washington.edu/uwcl/aggregation/)
-    ([EmilyBender](EmilyBender) and many others)
+- [AGGREGATION](http://depts.washington.edu/uwcl/aggregation/) (Emily Bender and many others)
 
-    -   System for creating grammar specifications on the basis of IGT
-        corpora. [gitlab
-        repo](https://git.ling.washington.edu/agg/aggregation)
+  System for creating grammar specifications based on IGT corpora. (https://git.ling.washington.edu/agg/aggregation)
 
 ## Others
 
--   <http://github.com/delph-in/homebrew-delphin>
+- http://github.com/delph-in/homebrew-delphin
 
-    -   Homebrew distributions (tap) of DELPHI-IN tools, including ACE and PyDelphin.
+   Homebrew distributions (tap) of DELPHI-IN tools, including ACE and PyDelphin.
 
--   <https://github.com/own-pt/docker-delphin>
+- https://github.com/own-pt/docker-delphin
 
-    -   A docker installation of LOGON and ACE and its dependents. Some
-        improvements over the initial [LkbMacintosh](LkbMacintosh).
+  A docker installation of LOGON and ACE and its dependents. Some improvements over the initial [LkbMacintosh](/delph-in/docs/wiki/LkbMacintosh).
 
--   [Heart of Gold](HeartofgoldTop): XML-based middleware for the
-    integration of deep and shallow NLP components
+- [Heart of Gold](HeartofgoldTop): XML-based middleware for the integration of deep and shallow NLP components
