@@ -4,4 +4,4 @@ Grammars developed within the DELPH-IN framework reflect differing levels of eff
 
 (2) Other grammars which are either currently less active or of more modest scale, including for the languages Bulgarian, German, Greek, Hausa, Hebrew, Indonesian, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese and Wambaya.
 
-A catalogue providing links to more detailed descriptions of many of these grammars can be found [GrammarCatalogue](here).
+A catalogue providing links to more detailed descriptions of many of these grammars can be found [here](GrammarCatalogue).
