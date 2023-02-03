@@ -39,9 +39,15 @@ From Madrid, you also have an option of taking a high-speed train which leaves f
 
 # Accommodations
 
-Hotel recommendations TBA.
+Two hotels will be holding some rooms for us until DATE TBA:
 
-NB: Spain is a loud country, and people here do not go to bed early and spend a lot of time out. If your AirBnB or hotel faces a street with bars, be prepared for loud noise until 3-4 AM during weekends (and sometimes until 1AM or so during the week as well). Many buildings have good windows but bring earplugs nonetheless. 
+- HOTEL NH COLLECTION A CORUÑA FINISTERRE: When booking the room you must indicate "group 110950001". This is the more luxurious option, which includes access to an outdoor saltwater pools, for example. Breakfast included.
+
+- HOSTAL LA PROVINCIANA: When booking the room you must indicate the name of the meeting "Deplh-In". This is an affordable, hostel-style option. No breakfast, but you don't need it due to the location! These guys may be a little bit slower with email, so you may need to call them. Please ask Olga if you need any assistance with them.
+
+Otherwise, as usual, I am sure some people will choose AirBnB options or other alternatives.
+
+NB: Spain is a loud country, and people here do not go to bed early and spend a lot of time out. If your AirBnB or hotel faces a street with bars (which is the case for La Provinciana, I believe), be prepared for loud noise until 3-4 AM during weekends (and sometimes until 1AM or so during the week as well). Many buildings have good windows but bring earplugs nonetheless. 
 
 # Social Activities
 
