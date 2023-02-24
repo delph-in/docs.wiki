@@ -83,6 +83,14 @@ Long term metrics: Track the change in stars and forks in GitHub as a proxy for 
 
 ## Project Budget
 
+[Budget Template Information](https://developers.google.com/season-of-docs/docs/org-proposal-template#project_budget)
+Assume $30 an hour rate (median US Technical Writer salary from [www.salary.com](https://www.salary.com/research/salary/benchmark/technical-writer-i-hourly-wages))
+
+|Budget Item|Amount|Running Total|Notes/justifications|
+|----|----|----|----|
+| test | test | test | test |
+
+
 *Include here any additional information that is relevant to your proposal.*
 - *Previous experience with technical writers or documentation:*
 - *Previous participation in Google Season of Docs, Google Summer of Code or others*
