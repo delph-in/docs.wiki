@@ -83,7 +83,7 @@ Long term metrics: Track the change in stars and forks in GitHub as a proxy for 
 
 All documentation is written in Markdown in an existing Github wiki site.  Overhead to learning the documentation tools should be very minimal.
 
-Assume that questions to DELPH-IN experts will have a time lag of a day or two, and that feedback turnarounds could take up to a week
+Assume that questions to DELPH-IN experts will have a time lag of a day or two, and that feedback turnarounds could take up to a week.
 
 ACE Reference (working time: 1 week, elapsed time: 5 weeks):
 
