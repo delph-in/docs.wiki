@@ -86,11 +86,13 @@ Long term metrics: Track the change in stars and forks in GitHub as a proxy for 
 [Budget Template Information](https://developers.google.com/season-of-docs/docs/org-proposal-template#project_budget)
 Assume $30 an hour rate (median US Technical Writer salary from [www.salary.com](https://www.salary.com/research/salary/benchmark/technical-writer-i-hourly-wages))
 
+All of the following include the time to learn the tools, read existing documentation, write, edit and review new documentation with stakeholders. Because it will take time to review documentation with stakeholders, writers should assume the elapsed time to complete the project will be at least twice this long.
+
 |Budget Item|Amount|Running Total|Notes/justifications|
 |----|----|----|----|
-| Ace Reference (40 hours @ 30$ an hour) | $1,200 | $1,200 | |
-| ACE and Pydelphin Tutorials (240 hours @ 30$ an hour) | $7,200 | $8,400 | |
-| Linguistic Knowledge Builder Tutorials (240 hours @ 30$ an hour) | $7,200 | $15,600 | |
+| Ace Reference (1 week = 40 hours @ 30$ an hour) | $1,200 | $1,200 | |
+| ACE and Pydelphin Tutorials (6 weeks = 240 hours @ 30$ an hour) | $7,200 | $8,400 | |
+| Linguistic Knowledge Builder Tutorials (6 weeks = 240 hours @ 30$ an hour) | $7,200 | $15,600 | |
 
 *Include here any additional information that is relevant to your proposal.*
 - *Previous experience with technical writers or documentation:*
