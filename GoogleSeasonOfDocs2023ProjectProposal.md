@@ -88,8 +88,9 @@ Assume $30 an hour rate (median US Technical Writer salary from [www.salary.com]
 
 |Budget Item|Amount|Running Total|Notes/justifications|
 |----|----|----|----|
-| test | test | test | test |
-
+| Ace Reference (40 hours @ 30$ an hour) | $1,200 | $1,200 | |
+| ACE and Pydelphin Tutorials (240 hours @ 30$ an hour) | $7,200 | $8,400 | |
+| Linguistic Knowledge Builder Tutorials (240 hours @ 30$ an hour) | $7,200 | $15,600 | |
 
 *Include here any additional information that is relevant to your proposal.*
 - *Previous experience with technical writers or documentation:*
