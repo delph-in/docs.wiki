@@ -121,7 +121,7 @@ Linguistic Knowledge Builder Tutorials (working time: 6 weeks, elapsed time: 10 
 
 Assume $30 an hour rate (median US Technical Writer salary from [www.salary.com](https://www.salary.com/research/salary/benchmark/technical-writer-i-hourly-wages))
 
-All of the following include the time to learn the tools, read existing documentation, write, edit and review new documentation with stakeholders. Because it will take time to review documentation with stakeholders, writers should assume the elapsed time to complete the project will be at least twice this long.
+All of the following include the time to learn the tools, read existing documentation, write, edit and review new documentation with stakeholders. Because it will take time to review documentation with stakeholders, writers should assume some down time while waiting for reviews/answers to questions. Buffer is included in the above timeline to attempt to account for this.
 
 |Budget Item|Amount|Running Total|Notes/justifications|
 |----|----|----|----|
