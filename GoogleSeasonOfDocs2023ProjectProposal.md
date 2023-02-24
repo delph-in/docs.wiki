@@ -1,8 +1,15 @@
-# Create DELPH-IN ACE, LKB and Pydelphin Getting Started Tutorials
+# Create  Getting Started Tutorials for DELPH-IN Tools
 
 ## About DELPH-IN
-	
-### DELPH-INs Problem
+The [DELPH-IN Consortium](https://github.com/delph-in/docs/wiki) is a collaboration among computational linguists from research sites world-wide working on ‘deep’ linguistic processing of human language. The goal is the combination of linguistic and statistical processing methods for getting at the meaning of texts and utterances. The partners have adopted Head-Driven Phrase Structure Grammar (HPSG) and Minimal Recursion Semantics (MRS), two advanced models of formal linguistic analysis. They have also committed themselves to a shared format for grammatical representation and to a rigid scheme of evaluation, as well as to the general use of open-source licensing and transparency.
+
+There are many open-source projects that are part of the DELPH-IN tool chain.  Primary among them, and the focus of this documentation effort, are:
+
+- The Answer Constraint Engine or [ACE parser](https://github.com/delph-in/docs/wiki/AceTop)
+- The Linguistic Knowledge Builder or [LKB](https://github.com/delph-in/docs/wiki/LkbTop)
+- The most fully developed grammar is the English Resource Grammar or [ERG](https://github.com/delph-in/docs/wiki/ErgTop).	
+
+## Problem
 *Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?*
 
 DELPH-IN is a long-standing collaboration involving many researchers from many different institutions. It is built on and produces a rich set of open source tools and technologies that have been in development since the early 1990s. It has been used successfully by a number of large scale projects to do natural language processing of many languages using a variety of  approaches. 
@@ -12,10 +19,10 @@ While there is a large amount of documentation for the DELPH-IN technologies ava
 Our goal is to enable adoption by a broader set of users by building a consistent, up-to-date set of focused documentation that allows them to get started using the main tools: the ACE parser and the LKB FOS.
 
 
-### Scope
+## Scope
 *Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project.*
 
-#### 1. ACE Reference:
+### 1. ACE Reference:
 Using the raw materials that start at these two locations (and including the links from there):
 - http://sweaglesw.org/linguistics/ace/
 - https://blog.inductorsoftware.com/docsproto/tools/AceTop/
@@ -30,7 +37,7 @@ Then, update, clarify and fill out the more advanced sections on:
 - How to use the more experimental features such as Ubertagging, LogonTransfer, and various others described here: https://blog.inductorsoftware.com/docsproto/tools/AceExperimental/
 	
 
-#### 2. ACE and Pydelphin Tutorials: 
+### 2. ACE and Pydelphin Tutorials: 
 To illustrate how to use ACE and [Pydelphin](https://pydelphin.readthedocs.io/en/latest/), create several short tutorials that show different approaches. Each of the tutorials will be a much simplified and abridged version of a larger project that already exists. The writer will cherry-pick a few illustrative paths through the larger project to illustrate, and then point to the finished project so the user can see a more in-depth version:
 - ([Unabridged Version](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=y2WMWysAAAAJ&citation_for_view=y2WMWysAAAAJ:2osOgNQ5qMEC), [Another Version](https://aclanthology.org/W06-0502/)) Create a simple ontology by parsing dictionary entries (or really any set of phrases) looking for language patterns that represent "is a" or "part of" relationships. Convert the found relationships into a simple ontology format.
 - ([Unabridged Version](https://blog.inductorsoftware.com/docsproto/howto/devhowto/devhowtoOverview/)) Create a simple Python application that allows a user to get answers to a few English queries about their file system such as "how many files are in '/documents'?".
@@ -40,7 +47,7 @@ To illustrate how to use ACE and [Pydelphin](https://pydelphin.readthedocs.io/en
 This should also include introductory sections that describe what ACE and Pydelphin do, where to find them, and how to install them on Windows, Macintosh, Ubuntu and Docker.
 
 
-#### 3. Linguistic Knowledge Builder, Free Open Source Version (LKB FOS) Tutorials:
+### 3. Linguistic Knowledge Builder, Free Open Source Version (LKB FOS) Tutorials:
 Using the raw materials from:
 - http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603h.pdf
 - http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603usersmanual.pdf
@@ -57,6 +64,7 @@ Creating updated reference documentation to replace the [current LKB User Manual
 ### Identified Resources
 We are still looking for technical writing candidates for this project, and we estimate that this work will take X months to complete.  Y have committed to supporting the project.
 
+### Measuring Success
 *How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?*
 
 Short term metrics: Do a before and after experiment with 5-10 users:  
@@ -69,10 +77,11 @@ After: Do the same two tasks with the new documentation (and a different set of 
 - Measure the time it takes and collect free form feedback in both cases.
 
 Long term metrics: Track the change in stars and forks in GitHub as a proxy for how much use and new on-boarding has happened for all of the repositories in DELPH-IN: https://github.com/delph-in.
-	
+
+### Timeline
 *How long do you estimate this work will take? Are you able to breakdown the tech writer tasks by month/week?*
 
-### Project Budget
+## Project Budget
 
 *Include here any additional information that is relevant to your proposal.*
 - *Previous experience with technical writers or documentation:*
