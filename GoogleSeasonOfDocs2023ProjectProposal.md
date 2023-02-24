@@ -85,7 +85,7 @@ All documentation is written in Markdown in an existing Github wiki site.  Overh
 
 Assume that questions to DELPH-IN experts will have a time lag of a day or two, and that feedback turnarounds could take up to a week
 
-ACE Reference (working time: 1 week, elapsed time: 3 weeks):
+ACE Reference (working time: 1 week, elapsed time: 5 weeks):
 
 - 1 day: Learn tools and existing documentation
 - 2 days: Write new documentation from experience and existing documentation
@@ -93,17 +93,9 @@ ACE Reference (working time: 1 week, elapsed time: 3 weeks):
 - 1 day: Update based on feedback, final edits
 - (1 week lag): Send documentation out for review
 - 1 day: Update based on feedback, final edits
+- (2 week buffer): Buffer for question and answer turnaround, lag for meeting setups, etc
 
-ACE and Pydelphin Tutorials (working time: 6 weeks, elapsed time: 12 weeks):
-
-- 1 week: Learn tools and existing documentation
-- 3 weeks: Write new documentation from experience and existing documentation
-- (1 week lag): Send documentation out for review
-- 1 week: Update based on feedback, final edits
-- (1 week lag): Send documentation out for review
-- 1 week: Update based on feedback, final edits
-
-Linguistic Knowledge Builder Tutorials (working time: 6 weeks, elapsed time: 12 weeks):
+ACE and Pydelphin Tutorials (working time: 6 weeks, elapsed time: 11 weeks):
 
 - 1 week: Learn tools and existing documentation
 - 3 weeks: Write new documentation from experience and existing documentation
@@ -111,6 +103,17 @@ Linguistic Knowledge Builder Tutorials (working time: 6 weeks, elapsed time: 12 
 - 1 week: Update based on feedback, final edits
 - (1 week lag): Send documentation out for review
 - 1 week: Update based on feedback, final edits
+- (3 week buffer): Buffer for question and answer turnaround, lag for meeting setups, etc
+
+Linguistic Knowledge Builder Tutorials (working time: 6 weeks, elapsed time: 11 weeks):
+
+- 1 week: Learn tools and existing documentation
+- 3 weeks: Write new documentation from experience and existing documentation
+- (1 week lag): Send documentation out for review
+- 1 week: Update based on feedback, final edits
+- (1 week lag): Send documentation out for review
+- 1 week: Update based on feedback, final edits
+- (3 week buffer): Buffer for question and answer turnaround, lag for meeting setups, etc
 
 ## Project Budget
 
