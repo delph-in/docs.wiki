@@ -1,0 +1,79 @@
+# Create DELPH-IN ACE, LKB and Pydelphin Getting Started Tutorials
+
+## About DELPH-IN
+	
+### DELPH-INs Problem
+*Tell us about the problem your project will help solve. Why is it important to your organization or project to solve this problem?*
+
+DELPH-IN is a long-standing collaboration involving many researchers from many different institutions. It is built on and produces a rich set of open source tools and technologies that have been in development since the early 1990s. It has been used successfully by a number of large scale projects to do natural language processing of many languages using a variety of  approaches. 
+ 
+While there is a large amount of documentation for the DELPH-IN technologies available on a [WIKI](https://github.com/delph-in/docs/wiki), and in one published book ([Part 1](http://web.stanford.edu/group/cslipublications/cslipublications/site/1575862603.shtml), [Part 2](http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603h.pdf), [Part 3](http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603usersmanual.pdf)),  some of it is out of date. Furthermore, it is not in a consolidated and up-to-date form that is friendly to new users. Readers have to pick through a lot of documentation to find what is most relevant to their problem at hand. To date, it has required the help of existing users to get started adopting the technologies. 
+ 
+Our goal is to enable adoption by a broader set of users by building a consistent, up-to-date set of focused documentation that allows them to get started using the main tools: the ACE parser and the LKB FOS.
+
+
+### Scope
+*Tell us about what documentation your organization will create, update, or improve. If some work is deliberately not being done, include that information as well. Include a time estimate, and whether you have already identified organization volunteers and a technical writer to work with your project.*
+
+#### 1. ACE Reference:
+Using the raw materials that start at these two locations (and including the links from there):
+- http://sweaglesw.org/linguistics/ace/
+- https://blog.inductorsoftware.com/docsproto/tools/AceTop/
+
+Assume the reader has no knowledge of the DELPH-IN technologies:
+
+First, create an updated set of new reference pages that focus on the basic task of getting ACE installed and using it to parse phrases using a grammar and generating MRS output on Windows, Macintosh and Ubuntu Linux. 
+
+Then, update, clarify and fill out the more advanced sections on:
+- How to build from source
+- How to configure and use ACE for building and debugging grammars
+- How to use the more experimental features such as Ubertagging, LogonTransfer, and various others described here: https://blog.inductorsoftware.com/docsproto/tools/AceExperimental/
+	
+
+#### 2. ACE and Pydelphin Tutorials: 
+To illustrate how to use ACE and [Pydelphin](https://pydelphin.readthedocs.io/en/latest/), create several short tutorials that show different approaches. Each of the tutorials will be a much simplified and abridged version of a larger project that already exists. The writer will cherry-pick a few illustrative paths through the larger project to illustrate, and then point to the finished project so the user can see a more in-depth version:
+- ([Unabridged Version](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=y2WMWysAAAAJ&citation_for_view=y2WMWysAAAAJ:2osOgNQ5qMEC), [Another Version](https://aclanthology.org/W06-0502/)) Create a simple ontology by parsing dictionary entries (or really any set of phrases) looking for language patterns that represent "is a" or "part of" relationships. Convert the found relationships into a simple ontology format.
+- ([Unabridged Version](https://blog.inductorsoftware.com/docsproto/howto/devhowto/devhowtoOverview/)) Create a simple Python application that allows a user to get answers to a few English queries about their file system such as "how many files are in '/documents'?".
+- ([Unabridged Version](http://www.let.rug.nl/30years/festschrift/11.%20Flickinger.pdf)). Create a simple program that takes a few well-formed first order logic statements (excluding quantifiers) about a simple "blocks world" and produce a rich set of English paraphrases that translate the FOL into English.
+- (Unabridged Version (To be built by Alexandre, data [here](https://www.cs.utexas.edu/users/ml/nldata/geoquery.html))) Create a simple program that allows the user to answer a few questions about the mapping data included in the Geoquery dataset.
+
+This should also include introductory sections that describe what ACE and Pydelphin do, where to find them, and how to install them on Windows, Macintosh, Ubuntu and Docker.
+
+
+#### 3. Linguistic Knowledge Builder, Free Open Source Version (LKB FOS) Tutorials:
+Using the raw materials from:
+- http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603h.pdf
+- http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603usersmanual.pdf
+- https://blog.inductorsoftware.com/docsproto/tools/LkbTop/
+	
+Create new "Getting Started with LKB FOS" documentation that walks users through adding a new linguistic construct to an existing (simple) grammar and fixing a bug in an existing (simple) grammar.  
+	
+This should also include sections that describe what the tools do, where to find them, and how to install them on Windows, Macintosh, Ubuntu Linux and Docker.
+
+
+### Work that is out-of-scope for this project:
+Creating updated reference documentation to replace the [current LKB User Manual](http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603usersmanual.pdf).
+
+### Identified Resources
+We are still looking for technical writing candidates for this project, and we estimate that this work will take X months to complete.  Y have committed to supporting the project.
+
+*How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?*
+
+Short term metrics: Do a before and after experiment with 5-10 users:  
+
+Before: Assign them the tasks of doing the following using the current documentation given only the current home page:
+- Install and use ACE and Pydelphin to parse English phrases to find the syntactic head of a sentence
+- Install and use LKB FOS to fix a bug in a particular example grammar
+
+After: Do the same two tasks with the new documentation (and a different set of users)
+- Measure the time it takes and collect free form feedback in both cases.
+
+Long term metrics: Track the change in stars and forks in GitHub as a proxy for how much use and new on-boarding has happened for all of the repositories in DELPH-IN: https://github.com/delph-in.
+	
+*How long do you estimate this work will take? Are you able to breakdown the tech writer tasks by month/week?*
+
+### Project Budget
+
+*Include here any additional information that is relevant to your proposal.*
+- *Previous experience with technical writers or documentation:*
+- *Previous participation in Google Season of Docs, Google Summer of Code or others*
