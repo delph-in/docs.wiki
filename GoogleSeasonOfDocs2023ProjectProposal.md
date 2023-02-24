@@ -131,6 +131,9 @@ All of the following include the time to learn the tools, read existing document
 
 *Include here any additional information that is relevant to your proposal.*
 *Previous experience with technical writers or documentation:*
-The project organizer has managed documentation and worked with writers for many projects such as the Microsoft .Net Framework, Visual Studio, Microsoft Investor (website), and 
+
+The project organizer has managed documentation and worked with writers for many projects such as the Microsoft .Net Framework, Visual Studio, Microsoft Investor (website), and open source projects such as [SWI Prolog](https://www.swi-prolog.org/pldoc/doc_for?object=section(%27packages/mqi.html%27)), [swiplserver](https://www.swi-prolog.org/packages/mqi/prologmqi.html), [InductorHtn](https://github.com/EricZinda/InductorHtn/blob/master/gettingstarted.md), and [Inductor Prolog](https://github.com/EricZinda/InductorProlog/blob/master/gettingstarted.md)
+
 *Previous participation in Google Season of Docs, Google Summer of Code or others*
-Several members of the DELPH-IN team have done Google Season of Docs once before for part of the WordNet documentation
+
+Several members of the DELPH-IN team have done Google Season of Docs once before for part of the WordNet documentation.
