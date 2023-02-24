@@ -130,5 +130,7 @@ All of the following include the time to learn the tools, read existing document
 | Linguistic Knowledge Builder Tutorials (6 weeks = 240 hours @ 30$ an hour) | $7,200 | $15,600 | |
 
 *Include here any additional information that is relevant to your proposal.*
-- *Previous experience with technical writers or documentation:*
-- *Previous participation in Google Season of Docs, Google Summer of Code or others*
+*Previous experience with technical writers or documentation:*
+The project organizer has managed documentation and worked with writers for many projects such as the Microsoft .Net Framework, Visual Studio, Microsoft Investor (website), and 
+*Previous participation in Google Season of Docs, Google Summer of Code or others*
+Several members of the DELPH-IN team have done Google Season of Docs once before for part of the WordNet documentation
