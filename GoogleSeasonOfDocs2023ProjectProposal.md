@@ -62,7 +62,7 @@ This should also include sections that describe what the tools do, where to find
 Creating updated reference documentation to replace the [current LKB User Manual](http://web.stanford.edu/group/cslipublications/cslipublications/pdf/1575862603usersmanual.pdf).
 
 ### Identified Resources
-We are still looking for technical writing candidates for this project, and we estimate that this work will take X months to complete.  Y have committed to supporting the project.
+We have a project leader from the DELPH-IN team identified for the project and are still recruiting main points of contact for the different tools we'll be documenting. We are still looking for technical writing candidates for this project. 
 
 ### Measuring Success
 *How will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?*
