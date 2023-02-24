@@ -69,11 +69,11 @@ We have a project leader from the DELPH-IN team identified for the project and a
 
 Short term metrics: Do a before and after experiment with 5-10 users:  
 
-Before: Assign them the tasks of doing the following using the current documentation given only the current home page:
+**Before**: Assign them the tasks of doing the following using the current documentation given only the current home page:
 - Install and use ACE and Pydelphin to parse English phrases to find the syntactic head of a sentence
 - Install and use LKB FOS to fix a bug in a particular example grammar
 
-After: Do the same two tasks with the new documentation (and a different set of users)
+**After**: Do the same two tasks with the new documentation (and a different set of users)
 - Measure the time it takes and collect free form feedback in both cases.
 
 Long term metrics: Track the change in stars and forks in GitHub as a proxy for how much use and new on-boarding has happened for all of the repositories in DELPH-IN: https://github.com/delph-in.
