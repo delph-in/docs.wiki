@@ -84,6 +84,7 @@ Long term metrics: Track the change in stars and forks in GitHub as a proxy for 
 ## Project Budget
 
 [Budget Template Information](https://developers.google.com/season-of-docs/docs/org-proposal-template#project_budget)
+
 Assume $30 an hour rate (median US Technical Writer salary from [www.salary.com](https://www.salary.com/research/salary/benchmark/technical-writer-i-hourly-wages))
 
 All of the following include the time to learn the tools, read existing documentation, write, edit and review new documentation with stakeholders. Because it will take time to review documentation with stakeholders, writers should assume the elapsed time to complete the project will be at least twice this long.
