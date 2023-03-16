@@ -12,7 +12,7 @@ Please add times **in UTC**:
 
 | Name | Dates | Mode (Virtual/In-Person) | Comments |
 -------|------ | ----- | ---------|
-|Olga Zamaraeva | July 26-30 and July 23 workshop | in person, 8:00-17:00 UTC | Looking forward to seeing everyone in A Coruña!|
+|Olga Zamaraeva | JUNE 26-30 and July 23 workshop | in person, 8:00-17:00 UTC | Looking forward to seeing everyone in A Coruña!|
 |Francis Bond|July 26-30 and July 23 workshop | in person, 8:00-17:00 UTC ||
 |Alexandre Rademaker|July 26-30 and July 23 workshop | hopefully in person, 8:00-17:00 UTC ||
 |John Carroll | July 26-30 (arriving July 23 midday) | in person ||
