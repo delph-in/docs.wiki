@@ -36,6 +36,8 @@ duerme dormir VMIP3S0 0.989241
 
 See https://github.com/delph-in/srg/blob/main/util/README
 
+Find the up-to-date treebanks in the latest release (https://github.com/delph-in/srg/releases/)
+
 ## References
 [Marimon 2010. The Spanish Resource Grammar.](https://aclanthology.org/L10-1411/)
 
