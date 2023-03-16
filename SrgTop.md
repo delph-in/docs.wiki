@@ -32,6 +32,10 @@ duerme dormir VMIP3S0 0.989241
 
 9. To use the graphical interface for the output, [install LUI](https://github.com/delph-in/docs/wiki/AceLui) and use the flag sequence -1Tlf instead of -1Tf in step 8 above. Right now, there is no way of using the LUI interface with the `srg-yy.sh` script.
 
+## Setting up treebanks
+
+See https://github.com/delph-in/srg/blob/main/util/README
+
 ## References
 [Marimon 2010. The Spanish Resource Grammar.](https://aclanthology.org/L10-1411/)
 
