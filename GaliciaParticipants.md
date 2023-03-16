@@ -14,10 +14,10 @@ Please add times **in UTC**:
 -------|------ | ----- | ---------|
 |Olga Zamaraeva | **JUNE** 26-30 and June 23 workshop | in person, 8:00-17:00 UTC | Looking forward to seeing everyone in A Coruña!|
 |Francis Bond|July 26-30 and July 23 workshop | in person, 8:00-17:00 UTC ||
-|Alexandre Rademaker|July 26-30 and July 23 workshop | hopefully in person, 8:00-17:00 UTC ||
-|John Carroll | July 26-30 (arriving July 23 midday) | in person ||
+|Alexandre Rademaker|June 26-30 and July 23 workshop | hopefully in person, 8:00-17:00 UTC ||
+|John Carroll | June 26-30 (arriving July 23 midday) | in person ||
 |Emily M. Bender|**June** 26-30| in person || 
-|Berthold Crysmann|July 26-30| in person ||
+|Berthold Crysmann|June 26-30| in person ||
 |Dan Flickinger|June 26-30 and June 23 workshop| in person || 
 | ... | ... | ... |
 | "Virtual-Tarou" | **June** 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
