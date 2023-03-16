@@ -16,7 +16,7 @@ Please add times **in UTC**:
 |Francis Bond|July 26-30 and July 23 workshop | in person, 8:00-17:00 UTC ||
 |Alexandre Rademaker|July 26-30 and July 23 workshop | hopefully in person, 8:00-17:00 UTC ||
 |John Carroll | July 26-30 (arriving July 23 midday) | in person ||
-|Emily M. Bender|July 26-30| in person || 
+|Emily M. Bender|**June** 26-30| in person || 
 |Berthold Crysmann|July 26-30| in person ||
 |Dan Flickinger|July 26-30 and July 23 workshop| in person || 
 | ... | ... | ... |
