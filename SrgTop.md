@@ -16,7 +16,7 @@ gato gato NCMS000 1
 duerme dormir VMIP3S0 0.989241
 . . Fp 1
 ```  
-4. There is a script, under `util/`, which maps tags from Freeling with rules in the SRG using [YY input mode](https://github.com/delph-in/docs/wiki/PetInput#yy-input-mode). See intended usage in `util/srg-yy.sh`
+4. There is a script, under `util/analyze-wrappers`, which maps tags from Freeling with rules in the SRG using [YY input mode](https://github.com/delph-in/docs/wiki/PetInput#yy-input-mode). See intended usage in `util/srg-yy.sh`
 
 5. Make sure you have a recent version of [ACE](https://github.com/delph-in/docs/wiki/AceInstall) installed.
 
