@@ -18,6 +18,6 @@ Please add times **in UTC**:
 |John Carroll | July 26-30 (arriving July 23 midday) | in person ||
 |Emily M. Bender|**June** 26-30| in person || 
 |Berthold Crysmann|July 26-30| in person ||
-|Dan Flickinger|July 26-30 and July 23 workshop| in person || 
+|Dan Flickinger|June 26-30 and June 23 workshop| in person || 
 | ... | ... | ... |
-| "Virtual-Tarou" | July 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
+| "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
