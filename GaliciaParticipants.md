@@ -20,6 +20,6 @@ Please add times **in UTC**:
 |Berthold Crysmann|June 26-30| in person ||
 |Dan Flickinger|June 26-30 and June 23 workshop| in person ||
 |Michael Goodman|June 26–27?|Virtual 15:00–18:00 UTC|With regrets that I cannot attend in person; hopefully I can make some online sessions.||
-|Carlos Gómez-Rodríguez | June 26-30 | in person | Partial, only some sessions|events||
+|Carlos Gómez-Rodríguez | June 26-30 | in person | Partial, only some sessions/events||
 | ... | ... | ... |
 | "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
