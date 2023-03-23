@@ -22,5 +22,6 @@ Please add times **in UTC**:
 |Michael Goodman|June 26–27?|Virtual 15:00–18:00 UTC|With regrets that I cannot attend in person; hopefully I can make some online sessions.||
 |Carlos Gómez-Rodríguez | June 26-30 | in person | Partial, only some sessions/events||
 |Guy Emerson|June 26-30|in person (hopefully)||
+|Chris Curtis|June 26-30|in person (potentially)||
 | ... | ... | ... |
 | "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
