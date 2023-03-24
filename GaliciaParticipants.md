@@ -23,5 +23,6 @@ Please add times **in UTC**:
 |Carlos Gómez-Rodríguez | June 26-30 | in person | Partial, only some sessions/events||
 |Guy Emerson|June 26-30|in person (hopefully)||
 |Chris Curtis|June 26-30|in person (potentially)||
+|Ann Copestake|June 26-30|online only, not full time||
 | ... | ... | ... |
 | "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
