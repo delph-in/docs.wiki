@@ -39,7 +39,7 @@ From Madrid, you also have an option of taking a high-speed train which leaves f
 
 # Accommodations
 
-Two hotels will be holding some rooms for us until DATE TBA:
+Two hotels will be holding some rooms for us until June 15:
 
 - [HOTEL NH COLLECTION A CORUÑA FINISTERRE](https://www.nh-hotels.com/hotel/nh-collection-a-coruna-finisterre?campid=8435708&gclid=CjwKCAiA_vKeBhAdEiwAFb_nrcX0lVhcOVaiQPhuToHFQ8lBiWX9kuvrGLM6LjtjVqOUn46L7Qq86RoC_TQQAvD_BwE&gclsrc=aw.ds): When booking the room you must indicate "group 110950001". This is the more luxurious option, only a few minutes from the venue, which includes access to outdoor saltwater swimming pools, for example. Breakfast included. 
 
