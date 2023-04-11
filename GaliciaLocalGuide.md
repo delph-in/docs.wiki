@@ -45,6 +45,7 @@ Spanish people eat somewhat late compared to many other countries. Lunch usually
 - churrasco (a mix of grilled pieces, cheap but not the best cuts usually)
 - chorizo (grilled sausage; try the picante one)
 - empanada (pie, comes either with meat or fish)
+- arroz/arroces (rice dish similar to paella, usually with various seafood; usually served only in specialized restaurants)
 
 - tarta de queso (cheesecake; it is absolutely excellent here, make sure to try it for dessert)
 
