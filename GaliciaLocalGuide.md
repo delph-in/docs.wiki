@@ -139,6 +139,8 @@ NB2: Below I list mainly affordable places where I myself often go (10-20 euros 
 - [Tarabelo](https://goo.gl/maps/aoLbjeCdQ7yfc2CL9) - City center. Traditional Galician place.
 - [O'Tanagra](https://goo.gl/maps/6HaWaSguucc6SDxo9) - City center. Seafood, including large seafood platters.
 - [O Lagar da Estrella](https://goo.gl/maps/HxMDGay53HPYop8f9) - Fine dining (amazing), city center
+- [Puerta del Sol] (https://goo.gl/maps/vKe6MtxMuFdtojuX9) - City center but not in the most busy streets. Traditional, cheap, and very decent.
+- [Millo](https://goo.gl/maps/mNu2ubAYKK4nRVKp9) - Fine dining, city center but not in the most busy streets. Their door is always closed which I take to be a sign of reservations being required.
 - [Raxaria As Neves](https://goo.gl/maps/5rSdp8dVPV8vH4aC6) - far from the center but close to the karaoke ;). All-you-can-eat raxo (plus a salad, some appetizers, dessert...), and it is the best raxo I've ever eaten. Sadly, their house red wine is not drinkable (white is better) but on the plus side, they also serve the red in the form of drinkable (all-you-can-drink!) sangria. 
 - ...and many, many more! 
 
@@ -157,6 +159,7 @@ NB2: Kebab in particular is to be avoided (apart from the couple places I list b
 - [Sibuya](https://goo.gl/maps/JYLNAiLciA1UTXjY7) - Sushi, city center
 - [Koh Lanta](https://g.page/kohlantacoruna?share) - Asian fusion, city center
 - [Hellas](https://goo.gl/maps/ba5qfq4Y9QuQJHdb9) - Greek (with emphasis on pie, as I recall). City center/Marina.
+- [Al Wahab] (https://goo.gl/maps/Rac9mku2rkQr29XaA) - Lebanese. City center but not in the most busy streets.
 - [Newroz kebab](https://g.page/newrozkebappizza?share) - Turkish, Halal (a bit out of the way but a nice restaurant).
 - [Stenbol Kebab](https://goo.gl/maps/Tc4grUuotWAXcbVM9) - City center/Juan Florez. Simple halal joint.
 
