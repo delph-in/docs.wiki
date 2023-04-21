@@ -3,6 +3,7 @@
 ## General information
 Montserrat Marimon developed the Spanish Resource Grammar (see References).
 
+
 ## Setting up SRG
 0. For now: Linux only, due to the FreeLing dependency, which is tricky to set up for a Mac OS.
 1. Check out a copy of SRG from github: https://github.com/delph-in/srg. (Note: Do not use the older SVN copy because that would require extra steps.)
@@ -37,6 +38,12 @@ duerme dormir VMIP3S0 0.989241
 See https://github.com/delph-in/srg/blob/main/util/README
 
 Find the up-to-date treebanks in the latest release (https://github.com/delph-in/srg/releases/)
+
+Find the original treebanks, which can be used with the logon version of the LKB and the corresponding version of the grammar, in release 0.3.0: https://github.com/delph-in/srg/releases/tag/v.0.3.0
+
+## Using SRG with LKB-FOS
+
+You can work with the SRG using LKB-FOS. The recent test binary can be downloaded from http://users.sussex.ac.uk/~johnca/lkb.linux_x86_64.2023.04.20 . In the grammar, change the line in lkb/Globals.lsp to the actual address of the freeling2lkb.py script on your machine. Also add srg/util folder to your PYTHONPATH. Then you should be able to run the binary (don't forget to chmod u+x it) and load the SRG successfully.
 
 ## References
 [Marimon 2010. The Spanish Resource Grammar.](https://aclanthology.org/L10-1411/)
