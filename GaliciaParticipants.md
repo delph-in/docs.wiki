@@ -26,5 +26,6 @@ Please add times **in UTC**:
 |Ann Copestake|June 26-30|online only, not full time||
 |Petter Haugereid|June 26-30|in person||
 |Eric Zinda|June 26-30|in person||
+|Luis Morgado da Costa|June 26-30|(most probably) online||
 | ... | ... | ... |
 | "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
