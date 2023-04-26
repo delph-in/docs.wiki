@@ -86,3 +86,5 @@ Note the difference in the number of @-signs before the word "PET". This shows t
 ```
 delphin mkprof path-to-profile --relations current-relations-file --refresh
 ```
+
+This [tutorial](FftbTreebankUpdateTutorial) may be relevant for updating very old treebanks.
