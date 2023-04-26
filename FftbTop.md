@@ -92,6 +92,8 @@ You can also just do it automatically:
 
     fftb -g grm.dat new/profile --gold gold/profile --auto 
 
+For beginners, here is a [tutorial[(FftbTreebankUpdateTutorial) about manually updating items which are easy to update and yet were missed by the automatic tool.
+
 ## Training a ranking model
 
 **ffmaster** and **ffworker** are in **acetools**. The master can have
