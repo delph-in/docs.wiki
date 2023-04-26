@@ -36,15 +36,14 @@ Keep disabling the discriminants by clicking on the blue "all off/off" in the pu
 
 ### Situation 2.1: You see "Gold tree is in" eventually, after disabling some of the old discriminants.
 
-### Situation 2.2: You still see "Gold tree is out" even after disabling all of the active discriminants.
-
-In such a case, you need to investigate what happened to the old gold tree but running the old grammar with the appropriate software (separately from the treebanking process). If the task is to only deal with the easy cases, skip such items.
-
-### Situation 2.2: Eventually, you see "Gold tree is in":
 
 <img width="1246" alt="Screen Shot 2023-04-26 at 4 48 54 PM" src="https://user-images.githubusercontent.com/10963114/234614021-d4d174fc-f363-4aa4-a5b2-dd400baa52c3.png">
 
 You can either try to understand which of the discriminants is the right one or you could even just mechanically try each of the remaining discriminants until you are in Situation 1. At that point, accept the tree.
+
+### Situation 2.2: You still see "Gold tree is out" even after disabling all of the active discriminants.
+
+In such a case, you need to investigate what happened to the old gold tree but running the old grammar with the appropriate software (separately from the treebanking process). If the task is to only deal with the easy cases, skip such items.
 
 ### Situation 2.3: The gold tree was "in" but seems impossible to find no matter what you try.
 
