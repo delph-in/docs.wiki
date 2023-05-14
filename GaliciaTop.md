@@ -13,7 +13,7 @@ The local organization is handled by Olga Zamaraeva and the [LyS Group](http://w
 
 ## Optional pre-summit workshop
 
-A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going to be on Friday, June 23, followed by the [San Juan party](https://www.spain.info/es/agenda/hogueras-san-juan-a-coruna/). 
+A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going to be on Friday, June 23, mainly dealing with integrating wordnet lexicons with HPSG grammars, led by Francis Bond and Dan Flickinger.
 
 # Program
 
