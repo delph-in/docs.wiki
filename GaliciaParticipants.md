@@ -26,7 +26,7 @@ Please add times **in UTC**:
 |Ann Copestake|June 26-30|online only, not full time||
 |Petter Haugereid|June 26-30|in person||
 |Eric Zinda|June 26-30|in person||
-|Luis Morgado da Costa|June 26-30|(most probably) online||
+|Luis Morgado da Costa|June 26-30|online||
 |Tara Wueger|June 26-30|in person||
 |Keren Ruditsky|June 26-30|in person||
 |Petya Osenova|June 26-30|online, not full time||
