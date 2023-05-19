@@ -97,7 +97,7 @@ Some recommendations for where to get breakfast (at least croissant and/or toast
 - [San Franciso](https://goo.gl/maps/kmG5VGpktrmAZuVN7) - near the summit venue, opens at 7 AM, offers a variety of baked goods.
 - [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (coffee and croissant only).
 - [Valentín](https://goo.gl/maps/WYHX5PmBhBVAgwgP8) -- Old Town/city center, open on Sundays
-- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; large variety of coffee and tea, opens at 8 (closed on Sundays).
+- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; large variety of coffee and tea, also of toast, smoothies. Opens at 8 (closed on Sundays).
 - [Bambú](https://goo.gl/maps/Pihze76F4MbEyZFX9) -- city center; open on Sundays, breakfast + smoothies, ice cream
 - [Debén](https://goo.gl/maps/69RgJwAePez3Hwhy8) -- city center; open on Sundays, bakery and breakfast.
 - [Tahona](https://goo.gl/maps/bgeH8RaqxDMMn8u4A) -- city center; open on Sundays, bakery and breakfast.
