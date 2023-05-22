@@ -100,6 +100,7 @@ Some recommendations for where to get breakfast (at least croissant and/or toast
 - [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; large variety of coffee and tea, also of toast, smoothies. Opens at 8 (closed on Sundays).
 - [Bambú](https://goo.gl/maps/Pihze76F4MbEyZFX9) -- city center; open on Sundays, breakfast + smoothies, ice cream
 - [Debén](https://goo.gl/maps/69RgJwAePez3Hwhy8) -- city center; open on Sundays, bakery and breakfast.
+- [Inzo Coffee Wizards](https://goo.gl/maps/UmP8BWq3LQUionyD7?coh=178573&entry=tt) -- city center, some fancy place, I haven't set foot but maybe someone wants to check it out :). 
 - [Tahona](https://goo.gl/maps/bgeH8RaqxDMMn8u4A) -- city center; open on Sundays, bakery and breakfast.
 - [WACO cofee](https://g.page/waco-coffee?share) -- city center, specialized coffee place.
 - [Bonilla A La Vista](https://goo.gl/maps/PkDNewF1tDxL7GfT9) -- traditional churros with hot chocolate, for those unopposed to a rich, sweet breakfast (opens at 8 am). You order "chocolate" and some number of churros, e.g. 4 or 8 or 12 or... You won't be able to finish the chocolate, so don't order a large one :).
