@@ -69,11 +69,13 @@ Tortilla in Spain refers to a dish made of potatoes and eggs. It's excellent. It
 
 ### Beer
 
-Despite the stereotype, people here do not drink much wine and really prefer beer. They have a local beer, called Estrella Galicia, which is going to be the default option anywhere you go. (There is even an [Estrella Galicia museum](https://mundoestrellagalicia.es/) located slightly outside of town, accessible by regular town bus #11). The default version of Estrella Galicia served everywhere is a lager. If you want to order that (like a true local), order a "caña". That means a glass of the default draft. If you say "Estrella", they will bring you a bottle (for some reason). If you want some other beer, ask the barman about the specific thing you want, and good luck. In principle, places called "cervecerias" might have a better selection of beers, including some German and Belgian ones, but don't get your hopes too high. Here's a couple of suggestions, though they are not in the Old Town:
+Despite the stereotype, people here do not drink much wine and really prefer beer. They have a local beer, called Estrella Galicia, which is going to be the default option anywhere you go. (There is even an [Estrella Galicia museum](https://mundoestrellagalicia.es/) located slightly outside of town, accessible by regular town bus #11). The default version of Estrella Galicia served everywhere is a lager. If you want to order that (like a true local), order a "caña". That means a glass of the default draft. If you say "Estrella", they will bring you a bottle (for some reason). If you want some other beer, ask the barman about the specific thing you want, and good luck. In principle, places called "cervecerias" might have a better selection of beers, including some German and Belgian ones, but don't get your hopes too high. Here's a couple of suggestions, though they are not in the Old Town and are very simple, traditional, non-fancy places:
 
 - [Meliora](https://g.page/cerveceriameliora?share) - has Leffe Brun and Franziskaner wheat beer (among a few other things). The owner speaks great English ;).
 - [A Cova Celtica](https://goo.gl/maps/NZojhMS7yG4Ja6Hv5) - has Leffe Rouge(!!!) as well as some other stuff.
 - [Malte](https://g.page/cervezotecamalte?share) - has stuff (and also food, unlike the two options above).
+
+There are also plenty of more expensive, fashionable places which you will easily detect by their looks.
 
 ### Wine
 
