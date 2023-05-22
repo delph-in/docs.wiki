@@ -4,7 +4,7 @@ Galicia is a cool and rainy region. A Coruña in particular is surrounded by the
 
 ## Swimming
 
-Swimming in the ocean is possible (there are ample beaches all around the city, and people do swim) but the water is going to be very cold (think Fairhaven summit dip). There is a swimming spot right across the NH Collection hotel, not far from the summit venue, though that's not a beach, just a water entry point. Enjoying the beach is recommended in any case! Note that in the summer, the sun is still out until after 10 PM so you can enjoy the beach even after working hours. 
+Swimming in the ocean is possible (there are ample beaches all around the city, and people do swim) but the water is going to be very cold (think Fairhaven summit dip). There is a swimming spot right across the NH Collection hotel, namely across [the gym](https://goo.gl/maps/t1K2BN5V2NjWCDqd8?coh=178573&entry=tt) entrance not far from the summit venue, though that's not a beach, just a water entry point. Enjoying the beach is recommended in any case! Note that in the summer, the sun is still out until after 10 PM so you can enjoy the beach even after working hours. 
 
 # Sightseeing and other activities
 
