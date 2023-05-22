@@ -32,5 +32,6 @@ Please add times **in UTC**:
 |Petya Osenova|June 26-30|online, not full time||
 |Lorena Suárez Allegue|June 26-30|In person||
 |Chunlei Yang | June 26-30|online, only certain sssions ||
+|Chun Hei Lo|June 26-30 and June 23 workshop|in person (online for workshop)|Thank Guy for the invitation!|
 | ... | ... | ... |
 | "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
