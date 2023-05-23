@@ -35,5 +35,6 @@ Please add times **in UTC**:
 |Chun Hei Lo|June 26-30 and June 23 workshop|in person (online for workshop)|Thank Guy for the invitation!||
 |Vipasha Bansal| June 26-30| Online only, before 11am UTC||
 |Liz Conrad| June 26-29|Online only, 13:00-17:00 UTC ||
+|David Moeljadi|June 26-30|online only, not full time||
 | ... | ... | ... |
 | "Virtual-Tarou" | June 26-30 | Virtual, every day from 10:00-17:00 UTC  | This is an example, with times, for a virtual participant |
