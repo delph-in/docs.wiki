@@ -1,6 +1,6 @@
 # Weather
 
-Galicia is a cool and rainy region. A Coruña in particular is surrounded by the ocean, and this means strong and cold winds. Summer temperatures here rarely raise above 26-28C (80F), and if you go for a walk along the coast, you might want to have a jacket with you even on a warm day. It doesn't rain *that* much (despite what the locals might say) but do bring something for the rain. Do not expect stereotypical "Spanish" weather. 
+Galicia is a cool and rainy region. A Coruña in particular is [surrounded by the ocean](https://farm8.staticflickr.com/7180/6904255206_547be8e272.jpg), and this means strong and cold winds. Summer temperatures here rarely raise above 26-28C (80F), and if you go for a walk along the coast, you might want to have a jacket with you even on a warm day. It doesn't rain *that* much (despite what the locals might say) but do bring something for the rain. Do not expect stereotypical "Spanish" weather. 
 
 ## Swimming
 
