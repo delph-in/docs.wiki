@@ -104,7 +104,10 @@ Some recommendations for where to get breakfast (at least croissant and/or toast
 - [San Franciso](https://goo.gl/maps/kmG5VGpktrmAZuVN7) - near the summit venue, opens at 7 AM, offers a variety of baked goods.
 - [Taberna del Chipirón](https://goo.gl/maps/mFXFcVzkHqexe6vg9) -- near the summit venue, opens 7 AM (coffee and croissant only).
 - [Valentín](https://goo.gl/maps/WYHX5PmBhBVAgwgP8) -- Old Town/city center, open on Sundays
-- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; large variety of coffee and tea, also of toast, smoothies. Opens at 8 (closed on Sundays).
+- [Bo&Go](https://goo.gl/maps/P1VwE7hysW9SyksS7?coh=178573&entry=tt) -- Marina, close to the conference site, opens at 9, has scrambled eggs with ham (nothing very special, but at the level of a good hotel restaurant). Also has other stuff like bagels, etc.
+= [Gastoff](https://goo.gl/maps/5KjYdy8356N3d5B18?coh=178573&entry=tt) - Marina, close to the conference site. A fast food chain, but it is always open and has some version of eggs for breakfast.
+- [Miss Maruja](https://goo.gl/maps/vgFo2Kh8DwYX54kZ9?coh=178573&entry=tt) - not very far from the center, very pretty cafe with good cakes. They have a variety of nice toast for breakfast. Unique atmosphere.
+- [Siboney](https://goo.gl/maps/2SmtszZoHSYKprwp7) -- city center; large variety of coffee and tea, actual scrambled **eggs**, tortilla, toast, smoothies. Opens at 8 (closed on Sundays).
 - [Bambú](https://goo.gl/maps/Pihze76F4MbEyZFX9) -- city center; open on Sundays, breakfast + smoothies, ice cream
 - [Debén](https://goo.gl/maps/69RgJwAePez3Hwhy8) -- city center; open on Sundays, bakery and breakfast.
 - [Inzo Coffee Wizards](https://goo.gl/maps/UmP8BWq3LQUionyD7?coh=178573&entry=tt) -- city center, some fancy place, I haven't set foot but maybe someone wants to check it out :). 
@@ -113,6 +116,7 @@ Some recommendations for where to get breakfast (at least croissant and/or toast
 - [Bonilla A La Vista](https://goo.gl/maps/PkDNewF1tDxL7GfT9) -- traditional churros with hot chocolate, for those unopposed to a rich, sweet breakfast (opens at 8 am). You order "chocolate" and some number of churros, e.g. 4 or 8 or 12 or... You won't be able to finish the chocolate, so don't order a large one :).
 - [Cafe Vecchio](https://g.page/VecchioRR?share) -- for those wanting more of a "Starbucks" experience (including Starbucks prices...). Larger cups, a certain style of drinks, smoothies... Only croissant etc., for food.
 - [Vazva](https://goo.gl/maps/L2V5PmvywfneT4si8) - somewhat out of the way, but has vegan options.
+- [InGooCo](https://goo.gl/maps/rLBnwHZNxZK8dHeP9?coh=178573&entry=tt) - not in the conference site direction but for those staying here for the weekend, may be a good brunch treat. Fancy toast named after artists :). There is usually a queue on weekends.
 
 ## Ice cream
 Try [Bico de xeado](https://g.page/bico-de-xeado-lamarina?share), a Galician creamery! My favorite flavors are nata (simple cream without vanilla) and fresa (lactose-free strawberry).
