@@ -43,9 +43,9 @@ Two hotels will be holding some rooms for us until June 15:
 
 - [HOTEL NH COLLECTION A CORUÑA FINISTERRE](https://www.nh-hotels.com/hotel/nh-collection-a-coruna-finisterre?campid=8435708&gclid=CjwKCAiA_vKeBhAdEiwAFb_nrcX0lVhcOVaiQPhuToHFQ8lBiWX9kuvrGLM6LjtjVqOUn46L7Qq86RoC_TQQAvD_BwE&gclsrc=aw.ds): When booking the room you must indicate "group 110950001". This is the more luxurious option, only a few minutes from the venue, which includes access to outdoor saltwater swimming pools, for example. Breakfast included. 
 
-- [HOTEL MAYCAR](https://www.hotelmaycar.com/): This 2-star hotel seems to have rooms. I am trying to get us a group discount and will update this when I can.
+- [HOTEL MAYCAR](https://www.hotelmaycar.com/): This 2-star hotel seems to have rooms. I am trying to get us a group discount and will update this when I can. This is an affordable, hostel-style option, a bit further away from the venue but still walking distance. No breakfast but there are cafes nearby.
 
-- [HOSTAL LA PROVINCIANA](http://www.laprovinciana.net/): When booking the room you must indicate the name of the meeting "Deplh-In". This is an affordable, hostel-style option, a bit further away from the venue but still walking distance. No breakfast, but you don't need it due to the location! These guys may be a little bit slower with email, so you may need to call them. Please ask Olga if you need any assistance with them.
+- [HOSTAL LA PROVINCIANA](http://www.laprovinciana.net/): UPDATE: This hotel has been unresponsive, and on other occasion said they are fully booked, despite promising to hold rooms for us. I will leave the original info here but I no longer recommend to use it. Original info: When booking the room you must indicate the name of the meeting "Deplh-In". This is an affordable, hostel-style option, a bit further away from the venue but still walking distance. No breakfast.
 
 Otherwise, as usual, I am sure some people will choose AirBnB options or other alternatives. Note that there are very few hotels in the Old Town (where the venue is), but that the Old Town is only 10-20 minutes away from the City Center, where you will find numerous options.
 
