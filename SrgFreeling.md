@@ -36,7 +36,8 @@ duerme dormir VMIP3S0 0.989241
 . . Fp 1
 ```
 
-The above output was obtained using the Freeling's own tool, the `analyze` binary which will be installed on your computer if you install Freeling 4.1. This is not what is used by the SRG. SRG uses the Freeling python API which can be found also in the location to which Freeling was installed (such as `\usr\share\freeling`). The API includes a file called `pyfreeling_api.py` and `_pyfreeling.so` as well as a sample program `sample.py` which gives a few example of how to use it.
+The above output was obtained using the Freeling's own tool, the `analyze` binary which will be installed on your computer if you install Freeling 4.1. This is not what is used by the SRG. SRG uses the Freeling python API which can be found also in the location to which Freeling was installed (such as `\usr\share\freeling`). The API includes a file called `pyfreeling_api.py` and `_pyfreeling.so` as well as a sample program `sample.py` which gives a few example of how to use it. **Important:** This API is **not** available through pypi, and misleadingly, there is a package named `pyfreeling` which you can install via pypi and import, and you don't want that one. 
+
 
 The goal is to map Freeling output to [YY input](PetInput) format, which the [ACE](AceTop) parser can process (scroll to the right to see the whole line):
 
