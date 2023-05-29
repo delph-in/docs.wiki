@@ -3,6 +3,7 @@
 ## General information
 Montserrat Marimon developed the Spanish Resource Grammar (see References).
 
+It relies on the Freeling morphophonological analyzer. See the [associated wikipage](https://github.com/delph-in/docs/wiki/SrgFreeling).
 
 ## Setting up SRG
 0. For now: Linux only, due to the FreeLing dependency, which is tricky to set up for a Mac OS.
