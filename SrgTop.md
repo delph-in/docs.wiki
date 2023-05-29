@@ -3,7 +3,11 @@
 ## General information
 Montserrat Marimon developed the Spanish Resource Grammar (see References).
 
-It relies on the Freeling morphophonological analyzer. See the [associated wikipage](https://github.com/delph-in/docs/wiki/SrgFreeling).
+Olga Zamaraeva is currently (2022-2023) developing it further.
+
+The grammar is a fairly large grammar which can be run on corpora with some coverage. The associated treebank, TIBIDABO, is [released](https://github.com/delph-in/srg/releases) along with the grammar as GitHub assets.
+
+The grammar relies on the Freeling morphophonological analyzer. See the [associated wikipage](https://github.com/delph-in/docs/wiki/SrgFreeling).
 
 ## Setting up SRG
 0. For now: Linux only, due to the FreeLing dependency, which is tricky to set up for a Mac OS.
