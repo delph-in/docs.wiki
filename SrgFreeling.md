@@ -64,3 +64,9 @@ In the current version, this is done with the files: `freeling_api/srg-freeling.
 ## Common problems
 
 - Missing Freeling tag: Freeling provides a tag that is not in `inflr.tdl`. A lexical rule edge is not instanciated -> no parse. Solution: Assuming the tag is generally useful, a new lexical rule can be added to `inflr.tdl`. If the tag seems to essentially double another tag, it can instead be added to the TAGS dictionary in `util/override_freeling.py`.
+
+- A lexical rule supertype inherits from `basic-lex-rule`. Basic-lex-rule does not implement token mapping and the lexical rule will not be instantiated for the given token. Solution: Have the specific lexical rule (as it appears in Freeling's output) inherit from `tmt-lex-rule` instead. TMT-lex-rule is the same as `basic-lex-rule` but respects token mapping.
+
+- Nonsensical Freeling output (wrong tags): This may happen if there is a typo in the sentence. Freeling is statistical, so it will try to output something even if the probability of a tag sequence is low. 
+
+- Sequence of tags: Freeling sometimes outputs multiple tags for one word form. This can be desirable (as in the case with [clitics](https://delphinqa.ling.washington.edu/t/spanish-clitics-and-freeling-tokenizer-morphological-analyzer/907/4)) but it is possible that not all required mappings or postprocessing routines were implemented in the SRG-to-Freeling interface. Each such case should be investigated separately.
