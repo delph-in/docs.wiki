@@ -4,7 +4,7 @@ This is the draft program for the [[2023 DELPH-IN Summit|GaliciaTop]].
 
 Monday to Wednesday morning will be plenary sessions. Thursday and Friday will be Special Interest Groups (SIGs). The excursion will be on Wednesday afternoon.
 
-Zoom Details will follow.
+Zoom details will follow.
 
 Please upload your presentations [here](https://github.com/delph-in/docs/tree/main/summits/2023) and then link them to your session. 
 
@@ -41,18 +41,18 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| Morning 1 | **2.1 (Chair: TBA)** | 
+| Morning 1 | **2.1 Linguistic Phenomena, Semantics (Chair: TBA)** | 
 || Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20) | Vipasha |
 || Functional Distributional Semantics at Scale (20+20-30) | Chun Hei / Guy |
 | | *Break* ||
-| Morning 2 | **2.2 (Chair: TBA)**||
+| Morning 2 | **2.2 Semantics, MWE (Chair: TBA)**||
 | | Semantics at Scale and the Duality of Language Understanding (10+20) | Guy |
 | | Probing Hypernymy in Distributional Semantics (10+20) | Chun Hei |
-| | MWE in the Glosstag (Wordnet Definitions and Examples) Corpus (10+20) | Alexandre |
+| | MWE in the GlossTag (WordNet Definitions and Examples) Corpus (10+20) | Alexandre |
 | | *Lunch* ||
-| Afternoon 1 | **2.3 Wordnet (Chair: TBA)** ||
-|| Roadmap for Adding Wordnet Senses to the ERG Lexicon (10+20) | Dan |
-|| Wordnet/MRS Harmony (10+50) | Francis |
+| Afternoon 1 | **2.3 WordNet (Chair: TBA)** ||
+|| Roadmap for Adding WordNet Senses to the ERG Lexicon (10+20) | Dan |
+|| WordNet/MRS Harmony (10+50) | Francis |
 | | *Break* ||
 | Afternoon 2 | **2.4 MRS Transformation (Chair: TBA)** || 
 || Converting Structured RDF Data into MRS for Generation (20+20-30) | Liz |
@@ -68,8 +68,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || A Backtracking Approach to Solving Well-Formed Trees (45+15) | Eric |
 | | *Break* ||
 | Morning 2 | **3.2 Business Meeting and Planning SIGs (Chair: TBA)**||
-| |  Business meeting (30-60)  | All |
-| |  Planning SIGs   (30) | John & Petter |
+| |  Business Meeting (30-60)  | All |
+| |  Planning SIGs (30) | John & Petter |
 | | *Lunch* ||
 | Rest of Day | **Excursion** ||
 || Itinerary to follow | Olga |
