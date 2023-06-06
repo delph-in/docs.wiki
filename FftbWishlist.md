@@ -38,6 +38,8 @@ Possible ways to make the [Full Forest Treebanker](FftbTop) even better.
 
 -   Bad behavior on items with lexical gaps
 
+-   Show DMRS instead or with the MRS,for ease of assessing how good the parse is (OZ)
+
 ## Done
 
 -   Include the port as a command line argument (FCB)
