@@ -2,7 +2,7 @@
 
 This is the draft program for the [[2023 DELPH-IN Summit|GaliciaTop]].
 
-Monday to Wednesday morning will be plenary sessions. Thursday and Friday will be Special Interest Groups (SIGs). The excursion will be on Wednesday afternoon.
+Monday to Wednesday morning will be plenary sessions. Thursday and Friday will be Special Interest Groups (SIGs). The excursion will be on Wednesday afternoon, and the banquet on Wednesday or Thursday evening.
 
 Zoom details will follow.
 
@@ -122,4 +122,7 @@ Exploring/refactoring the Grammar Matrix code to distinguish between linguistic 
 The Linguistic Type Database (LTDB): Francis
 
 The New DELPH-IN Documentation System: Eric
+
+Full Forest Treebanker (FFTB): Olga
+
 
