@@ -23,7 +23,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Introduction to DELPH-IN (30) | Emily |
 | | *Break* ||
 | Morning 2 | **1.2 Grammar and Tool Updates (Chair: TBA)**||
-|| SRG Updates (20+20) | Olga |
+|| SRG Updates (20+20) | Olga and Lorena |
 || LKB-FOS Update (20+20) | John |
 | | *Lunch* ||
 | Afternoon 1 | **1.3 Grammar Organization (Chair: TBA)** ||
