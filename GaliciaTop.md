@@ -17,7 +17,7 @@ A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going t
 
 # Program
 
-TBA
+[Preliminary program](https://github.com/delph-in/docs/wiki/GaliciaSchedule).
 
 The program committee this year consists of John Carroll and Petter Haugereid.
 
