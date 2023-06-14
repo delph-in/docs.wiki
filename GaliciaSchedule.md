@@ -13,7 +13,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| Morning 1 | **1.1 Welcome and Site Updates** | 
+| Morning 1 | **1.1 Welcome and Site Updates (Chair: John)** | 
 || Welcome & Introductions (20) | Olga, John, Petter & All |
 || Cambridge (6) | Guy |
 || Olomouc (6) | Francis |
@@ -23,11 +23,11 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Zhong goes to Amsterdam (6) | Luis |
 || Introduction to DELPH-IN (30) | Emily |
 | | *Break* ||
-| Morning 2 | **1.2 Grammar and Tool Updates (Chair: TBA)**||
+| Morning 2 | **1.2 Grammar and Tool Updates (Chair: Petter)**||
 || SRG Updates (20+20) | Olga & Lorena |
 || LKB-FOS Update (20+20) | John |
 | | *Lunch* ||
-| Afternoon 1 | **1.3 Grammar Organization (Chair: TBA)** ||
+| Afternoon 1 | **1.3 Grammar Organization (Chair: Olga)** ||
 || Using Emerson-Turing Types for Unbounded Dependencies in the ERG (10+20) | Dan |
 || Computation as Subtyping (10+20) | Guy |
 || Possible Insights from a Hierarchy of Construction Types (20+10) | Petter |
