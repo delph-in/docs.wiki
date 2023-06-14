@@ -64,7 +64,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| Morning 1 | **3.1 Computational Techniques (Chair: TBA)** | 
+| Morning 1 | **3.1 Computational Techniques (Chair: Guy)** | 
 || ERG Supertagging (10+20) | Olga |
 || A Backtracking Approach to Solving Well-Formed Trees (45+15) | Eric |
 | | *Break* ||
