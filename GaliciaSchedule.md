@@ -46,7 +46,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20) | Vipasha |
 || Functional Distributional Semantics at Scale (20+20-30) | Chun Hei / Guy |
 | | *Break* ||
-| Morning 2 | **2.2 Semantics, MWE (Chair: TBA)**||
+| Morning 2 | **2.2 Semantics, MWE (Chair: John)**||
 | | Semantics at Scale and the Duality of Language Understanding (10+20) | Guy |
 | | Probing Hypernymy in Distributional Semantics (10+20) | Chun Hei |
 | | MWE in the GlossTag (WordNet Definitions and Examples) Corpus (10+20) | Alexandre |
