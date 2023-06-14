@@ -13,7 +13,7 @@ instead of using a standard SQL database, the data are stored in flat
 text files on disk. A TSDB profile (that is, a database) is stored in a
 folder. The file relations describes the database schema of this
 profile; its syntax is described in the [TSNLP User Manual (Volume
-2)](http://www.delph-in.net/tsnlp/ftp/manual/volume2.ps.gz) (p. 27).
+2)](http://www.delph-in.net/itsdb/publications/manual.pdf) (p. 27).
 Individual relations (or tables, if you prefer) are stored in separate
 files with the same name as the relation. The SQL-like query language
 TSQL, used to query profiles, is also documented here (pp. 26-27).
