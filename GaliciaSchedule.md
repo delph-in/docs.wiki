@@ -68,7 +68,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || ERG Supertagging (10+20) | Olga |
 || A Backtracking Approach to Solving Well-Formed Trees (45+15) | Eric |
 | | *Break* ||
-| Morning 2 | **3.2 Business Meeting and Planning SIGs (Chair: TBA)**||
+| Morning 2 | **3.2 Business Meeting and Planning SIGs (Chair: Francis)**||
 | |  Business Meeting (30-60)  | All |
 | |  Planning SIGs (30) | John & Petter |
 | | *Lunch* ||
