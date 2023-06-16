@@ -8,7 +8,6 @@ Zoom details will follow.
 
 Please upload your presentations [here](https://github.com/delph-in/docs/tree/main/summits/2023) and then link them to your session. 
 
-
 ## Monday
 
 | Time | Content | Presenter (Scribe) |
@@ -90,7 +89,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Afternoon 1 | | |
 | | *Break* ||
 | Afternoon 2 | | |
-| 21:00 | **Conference Dinner** (*TBA*) | Olga |
+| 21:00-00:00 | **Conference Dinner** at [A Pulperia de Melide](https://goo.gl/maps/gZfK8FVEHuJRichm6) | Olga |
 
 
 ## Friday
