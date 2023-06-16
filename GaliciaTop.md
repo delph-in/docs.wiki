@@ -6,7 +6,7 @@ The 19th DELPH-IN [Summit](SummitTop) will take place on June 26--30 2023 in A C
 
 Please register at the [2023 participants page](GaliciaParticipants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
 
-There may be a registration fee (especially if we will end up having coffee and lunches on site); I will try to keep it small.
+The event is generously sponsored by the [LyS Group](http://www.grupolys.org/lys_en.html). There will be no registration fee, however we may need to pay separately for the banquet, in which case be prepared to pay 40-50 euros per person (and eat lots of delicious food).
 
 ### Organization
 The local organization is handled by Olga Zamaraeva and the [LyS Group](http://www.grupolys.org/lys_en.html) from Universidade da Coruña. To contact the local organizers, you can use: congreso.delphin2023@udc.es
