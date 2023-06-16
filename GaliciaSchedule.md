@@ -51,7 +51,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | | Probing Hypernymy in Distributional Semantics (10+20) | Chun Hei |
 | | MWE in the GlossTag (WordNet Definitions and Examples) Corpus (10+20) | Alexandre |
 | | *Lunch* ||
-| Afternoon 1 | **2.3 WordNet (Chair: TBA)** ||
+| Afternoon 1 | **2.3 WordNet (Chair: Emily)** ||
 || Roadmap for Adding WordNet Senses to the ERG Lexicon (10+20) | Dan |
 || WordNet/MRS Harmony (10+50) | Francis |
 | | *Break* ||
