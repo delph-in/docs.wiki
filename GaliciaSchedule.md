@@ -59,6 +59,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Afternoon 2 | **2.4 MRS Transformation (Chair: TBA)** || 
 || Converting Structured RDF Data into MRS for Generation (20+20-30) | Liz |
 || Translating from MRS to FOL (20+20-30) | Alexandre |
+| | **Social Program** ||
+|20:00-22:00| A walk by the coast + tapas (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
 
 
 ## Wednesday
