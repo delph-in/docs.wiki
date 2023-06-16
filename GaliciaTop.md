@@ -17,11 +17,9 @@ A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going t
 
 # Program
 
-[Preliminary program](https://github.com/delph-in/docs/wiki/GaliciaSchedule).
+The [summit program](https://github.com/delph-in/docs/wiki/GaliciaSchedule) is almost finalised. The program co-chairs this year are John Carroll and Petter Haugereid.
 
-The program committee this year consists of John Carroll and Petter Haugereid.
-
-Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running till 19-19:30. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. It will be similar to what was done in [Barcelona](BarcelonaSchedule).
+Note: We are adopting a "Spanish" schedule, starting at 10:00 and running till 19:00. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. This is similar to what was done in [Barcelona](BarcelonaSchedule).
 
 # Location
 
@@ -57,7 +55,7 @@ Two hotels will be holding some rooms for us until June 15:
 
 - [HOTEL MAYCAR](https://www.hotelmaycar.com/): This 2-star hotel seems to have rooms. I am trying to get us a group discount and will update this when I can. This is an affordable, hostel-style option, a bit further away from the venue but still walking distance. No breakfast but there are cafes nearby.
 
-- [HOSTAL LA PROVINCIANA](http://www.laprovinciana.net/): UPDATE: This hotel has been unresponsive, and on other occasion said they are fully booked, despite promising to hold rooms for us. I will leave the original info here but I no longer recommend to use it. Original info: When booking the room you must indicate the name of the meeting "Deplh-In". This is an affordable, hostel-style option, a bit further away from the venue but still walking distance. No breakfast.
+- [HOSTAL LA PROVINCIANA](http://www.laprovinciana.net/): UPDATE: This hotel has been unresponsive, and on other occasion said they are fully booked, despite promising to hold rooms for us. I will leave the original info here but I no longer recommend to use it. Original info: When booking the room you must indicate the name of the meeting "Delph-In". This is an affordable, hostel-style option, a bit further away from the venue but still walking distance. No breakfast.
 
 Otherwise, as usual, I am sure some people will choose AirBnB options or other alternatives. Note that there are very few hotels in the Old Town (where the venue is), but that the Old Town is only 10-20 minutes away from the City Center, where you will find numerous options.
 
@@ -65,7 +63,7 @@ NB: Spain is a loud country, and people here do not go to bed early and spend a 
 
 # Social Activities
 
-Social activities will include a banquet, an excursion (details TBA), and hopefully ample casual dining out in the evenings (see [the Local Guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
+Social activities will include a conference dinner, an excursion, and hopefully ample casual dining out in the evenings (see [the Local Guide](https://github.com/delph-in/docs/wiki/GaliciaLocalGuide)). A night of karaoke is also a possibility, though karaoke here opens quite late (11 PM), and so that would probably have to happen on Friday the 30th. Please plan your departure accordingly. 
 
 ## Pre-summit San Juan party
 
