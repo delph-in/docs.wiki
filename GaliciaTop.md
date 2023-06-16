@@ -27,7 +27,17 @@ Note: We will adopt a "Spanish" schedule, starting at 10-10:30 AM and running ti
 
 The meeting will take place at the University's [Rectorate](https://goo.gl/maps/erV9Jsdfr3YUJ22f9), which is a nice building near the old town. The old town has some options for coffee and lunch, with lots more options for dinner available in the newer city center, 15-20-minute walk from the venue. The details about coffee and lunch breaks are TBA. We will mainly be in [Sala del Consello de Goberno](https://www.udc.es/es/goberno/equipo_reitoral/xerencia/servizos/control-interno/inventario-e-patrimonio/patrimonio/sala_consello_goberno/), and on Thursday and Friday we will also have [Sala de Xuntas](https://www.udc.es/es/goberno/equipo_reitoral/xerencia/servizos/control-interno/inventario-e-patrimonio/patrimonio/sala_xuntas/) (same building), for some of the SIGs. (On Wednesday, we will not have the Sala del Consello de Goberno because it will be used to host a meeting of precisely the Consello de Goberno, so we will use Sala de Xuntas on Wednesday morning as well).
 
-Note: Kindly be advised that it is not the custom here to bring coffee into the rooms... Apologies for any inconvenience! 
+## Wifi at the venue
+
+Access to `eduroam` is available. The Universidade da Coruña belongs to the `eduroam` initiative and, therefore, enables users of any organization affiliated with the `eduroam` initiative to access its wireless network. The visiting user must use the eduroam `SSID`. The wireless network of the University of Corunna uses the following authentication and encryption protocols: `802.1X, EAP-TTLS, WPA2-AES`. Before coming and using the wireless network, we recommend that you check that your organization belongs to the eduroam initiative and that you have configured the service on your device.
+
+If you do not have access to `eduroam`, you can connect through the `udceventos` network
+
+Instructions:
+
+Connect from the device to the wifi network `udceventos`.
+Open a web browser, go to any page on the Internet. At that time, a redirection to the authentication portal occurs. In this step, the browser will probably show a warning indicating that browsing is not secure. This warning must be ignored, otherwise the process will not continue.
+Select the preferred identity provider (Google, Facebook, Twitter or LinkedIn). You will be redirected to the provider’s authentication portal. Follow their directions.
 
 # Travel
 
