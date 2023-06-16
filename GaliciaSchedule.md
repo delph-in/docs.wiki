@@ -36,7 +36,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || MRS Design for Light Verb Constructions in the Grammar Matrix (10+20) | Tara |
 || Action Nominals in the Grammar Matrix (10+20) | Keren |
 || Cantonese Classifiers (10+20) | Francis |
-
+| | **Social Program** ||
+|20:00-21:00| Old Town tour (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
 
 ## Tuesday
 
@@ -73,7 +74,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | |  Planning SIGs (30) | John & Petter |
 | | *Lunch* ||
 | Rest of Day | **Excursion** ||
-|| Itinerary to follow | Olga |
+|15:30-22:00| Itinerary to follow. Meeting point: [Extrejardines bus stop](https://goo.gl/maps/B2Pf6acRUDVedM7JA) | Olga |
 
 
 ## Thursday
@@ -87,6 +88,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Afternoon 1 | | |
 | | *Break* ||
 | Afternoon 2 | | |
+| 21:00 | **Conference Dinner** (*TBA*) | Olga |
+
 
 ## Friday
 
