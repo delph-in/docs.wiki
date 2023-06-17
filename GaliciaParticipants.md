@@ -36,7 +36,7 @@ Please add times **in UTC**:
 |Vipasha Bansal| June 26-30| Online only, before 11am UTC||
 |Liz Conrad| June 26-29|Online only, 13:00-17:00 UTC ||
 |David Moeljadi|June 26-30|online only, not full time||
-|Glenn Slayden|June 26-30| TBD |possible late-breaking conflict :-( |
+|Glenn Slayden|June 26-30| online as possible||
 | Sara Grzelak | June 26-30 | online | ... |
 | Gita Dhungana| June 26-30 | Online, 13:00 - 18:00 UTC||
 | ... | ... | ... | ... |
