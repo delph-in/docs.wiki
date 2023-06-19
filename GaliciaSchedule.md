@@ -42,7 +42,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| Morning 1 | **2.1 Linguistic Phenomena, Semantics (Chair: TBA)** | 
+| Morning 1 | **2.1 Linguistic Phenomena, Semantics (Chair: Berthold)** | 
 || Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20) | Vipasha |
 || Functional Distributional Semantics at Scale (20+20-30) | Chun Hei / Guy |
 | | *Break* ||
