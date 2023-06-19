@@ -75,7 +75,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | |  Planning SIGs (30) | John & Petter |
 | | *Lunch* ||
 | Rest of Day | **Excursion** ||
-|15:00-22:00| Visiting the ancient town of [Lugo](https://goo.gl/maps/PVhPoiQn5wvUiT637). Meeting point: [Extrejardines bus stop](https://goo.gl/maps/B2Pf6acRUDVedM7JA) | Olga |
+|15:00-22:00| Visiting the ancient town of [Lugo](https://goo.gl/maps/PVhPoiQn5wvUiT637). Meeting point: [Extrejardines bus stop](https://goo.gl/maps/B2Pf6acRUDVedM7JA). **Bus leaves at 15:30.** | Olga |
 
 
 ## Thursday
