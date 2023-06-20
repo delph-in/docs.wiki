@@ -55,7 +55,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Roadmap for Adding WordNet Senses to the ERG Lexicon (10+20) | Dan |
 || WordNet/MRS Harmony (10+50) | Francis |
 | | *Break* ||
-| Afternoon 2 | **2.4 MRS Transformation (Chair: TBA)** || 
+| Afternoon 2 | **2.4 MRS Transformation (Chair: Eric)** || 
 || Converting Structured RDF Data into MRS for Generation (20+20-30) | Liz |
 || Translating from MRS to FOL (20+20-30) | Alexandre |
 | | **Social Program** ||
