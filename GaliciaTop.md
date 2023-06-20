@@ -19,7 +19,7 @@ A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going t
 
 The [summit program](https://github.com/delph-in/docs/wiki/GaliciaSchedule) is almost finalised. The program co-chairs this year are John Carroll and Petter Haugereid.
 
-Note: We are adopting a "Spanish" schedule, starting at 10:00 or 10:30 and running till 18:30 or 19:00. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. This is similar to what was done in [Barcelona](BarcelonaSchedule), our last summit in Spain in 2009.
+Note: We are adopting a "Spanish" schedule, starting at 10:00 or 10:30 and running till 19:00. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. This is similar to what was done in [Barcelona](BarcelonaSchedule), our last summit in Spain in 2009.
 
 # Location
 
