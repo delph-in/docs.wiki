@@ -16,6 +16,8 @@ After you run that, you will see the sentences which constitute this portion of 
 
 Click on “Automatic update”. You will see something like this: the same items but after the tool attempted to reconcile the new trees with the ones in the old treebank. In some cases, this automatic reconciliation will not yield too many matches (if e.g. names of the rules changed throughout the grammar).
 
+Note: if your gold treebanks were not normalized/thinned and so you cannot easily inspect the gold tree after loading the profile in [incr tsdb()], [thinning a profile is easy](https://github.com/delph-in/docs/wiki/ItsdbTreebanking_ItsdbExporting#thinning-the-treebanks).
+
 <img width="1270" alt="Screen Shot 2023-04-24 at 4 10 57 PM" src="https://user-images.githubusercontent.com/10963114/234605124-5bbb2a5f-d58c-4399-99b4-7fa2a02ded0e.png">
 
 In the end, you may need to go through all the items except the green ones, and re-treebank them. In this part of the tutorial, we will focus on the easiest set of situations. This is when the new version already contains the analysis which was marked as "gold" in the old version but we need to find that tree because it could not be automatically found (for whatever reason).
