@@ -44,10 +44,14 @@ if you don't have this much, find another machine.
 
     -   Exporting data from treebanks, as trees, (R)MRSs, dependencies
         and so on
+    -   Normalizing treebanks (e.g. thinnning)
+
 
 -   [/ItsdbModeling](ItsdbTreebanking_ItsdbModeling)
 
     -   Creating and scoring stochastic models
+
+
 
 # Exploring a Treebank with the [incr tsdb()] GUI
 
