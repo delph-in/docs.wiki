@@ -64,9 +64,8 @@ researchers from the following institutions, among others:
 
 
 
-The DELPH-IN collaboration is open to additional partners who share our
-ambitious goals and commitments and who can dedicate the necessary
-resources to the common task.
+The DELPH-IN collaboration is open to additional partners and individuals 
+who share our goals and are interested in contributing to the common task.
 
 ## Components and Resources
 
