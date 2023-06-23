@@ -68,3 +68,9 @@ to set lkb::\*characterize-p\* to non-null before you export.
 
 Exporting can be memory intensive. Use a batch instead for large
 profiles. There is an example described in [RedwoodsTop](RedwoodsTop).
+
+# Thinning the treebanks
+
+A profile which has treebanking decisions can be normalized (or "thinned") such that only a single (chosen) derivation remains.
+
+Set the [incr tsdb()] database root to the location of the treebank to be thinned. Then under Tree/Switches, select Thinning Normalize. Then, under Tree, choose Normalize, and enter the name of the new, thinned, profile. The tool will create the new profile in the database root directory and it will appear in the database list.
