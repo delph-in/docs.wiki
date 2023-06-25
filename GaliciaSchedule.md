@@ -31,7 +31,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 15:30-17:00 | **1.3 Grammar Organization (Chair: Olga)** ||
 || Using Emerson-Turing Types for Unbounded Dependencies in the ERG (10+20) | Dan |
 || Computation as Subtyping (10+20) | Guy |
-|| Possible Insights from a Hierarchy of Construction Types (20+10) | Petter |
+|| [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf) (20+10) | Petter |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **1.4 Linguistic Phenomena (Chair: Dan)** || 
 || MRS Design for Light Verb Constructions in the Grammar Matrix (10+20) | Tara |
