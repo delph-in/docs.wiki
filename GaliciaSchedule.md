@@ -4,7 +4,7 @@ This is the draft program for the [[2023 DELPH-IN Summit|GaliciaTop]].
 
 Monday to Wednesday morning will be plenary sessions. Thursday and Friday will be Special Interest Groups (SIGs). There are informal social activities planned for Monday and Tuesday evenings. The excursion will be on Wednesday afternoon, and the conference dinner on Thursday evening. 
 
-Info for the online participants can be found in the [discussions](https://github.com/orgs/delph-in/discussions/130) area.
+**Info for the online participant**s can be found in the [discussions](https://github.com/orgs/delph-in/discussions/130) area.
 
 All times are CEST (2 hours ahead of UTC). Zoom details will follow.
 
