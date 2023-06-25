@@ -6,7 +6,7 @@ Monday to Wednesday morning will be plenary sessions. Thursday and Friday will b
 
 **Info for the online participant**s can be found in the [discussions](https://github.com/orgs/delph-in/discussions/130) area.
 
-All times are CEST (2 hours ahead of UTC). Zoom details will follow.
+All times are CEST (2 hours ahead of UTC). 
 
 Please upload your presentations [here](https://github.com/delph-in/docs/tree/main/summits/2023) and then link them to your session. 
 
