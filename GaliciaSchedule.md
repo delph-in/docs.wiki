@@ -25,7 +25,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Introduction to DELPH-IN (30) | Emily |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | **1.2 Grammar and Tool Updates (Chair: Petter)**||
-|| SRG Updates (20+20) | Olga & Lorena |
+|| [SRG Updates](https://github.com/delph-in/docs/blob/main/summits/2023/SRG-2023.pdf) (20+20) | Olga & Lorena |
 || [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2023/lkb-fos-update-23.pdf) (20+20) | John |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | **1.3 Grammar Organization (Chair: Olga)** ||
