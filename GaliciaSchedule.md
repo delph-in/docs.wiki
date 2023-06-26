@@ -49,7 +49,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Functional Distributional Semantics at Scale (20+20-30) | Chun Hei / Guy |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | **2.2 Semantics, MWE (Chair: John)**||
-| | Semantics at Scale and the Duality of Language Understanding (10+20) | Guy |
+| | [Semantics at Scale and the Duality of Language Understanding](https://github.com/delph-in/docs/blob/main/summits/2023/duality.pdf) (10+20) | Guy |
 | | Probing Hypernymy in Distributional Semantics (10+20) | Chun Hei |
 | | MWE in the GlossTag (WordNet Definitions and Examples) Corpus (10+20) | Alexandre |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
