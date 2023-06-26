@@ -19,7 +19,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2023/cambridge.pdf) (6) | Guy |
 || Olomouc (6) | Francis |
 || [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023PerplexitySiteUpdate.pdf) (6) | Eric |
-|| Rio (6) | Alexandre |
+|| [Rio](https://github.com/delph-in/docs/blob/main/summits/2023/rio-update.pdf) (6) | Alexandre |
 || [UW](https://github.com/delph-in/docs/blob/main/summits/2023/UW-site-update.pdf) (6) | Emily |
 || [Zhong goes to Amsterdam](https://github.com/delph-in/docs/blob/main/summits/2023/delphin2023-lmc-goto-vu.pdf) (6) | Luis |
 || [Introduction to DELPH-IN](DelphinTutorial) (30) | Emily |
