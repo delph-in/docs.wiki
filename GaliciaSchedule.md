@@ -36,7 +36,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 17:30-19:00 | **1.4 Linguistic Phenomena (Chair: Dan)** || 
 || [MRS Design for Light Verb Constructions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/lvc-mrs-design-2023.pdf) (10+20) | Tara |
 || [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/ActionNominalsInTheGrammarMatrix.pdf) (10+20) | Keren |
-|| Cantonese Classifiers (10+20) | Francis |
+|| [Cantonese Classifiers](https://github.com/delph-in/docs/blob/main/summits/2023/Cantonese_Classifiers_in_HPSG.pdf) (10+20) | Francis |
 | | **Social Program** ||
 | 20:00-21:00 | Old Town tour (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
 
