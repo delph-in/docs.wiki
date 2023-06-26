@@ -46,7 +46,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 | 10:30-12:00 | **2.1 Linguistic Phenomena, Semantics (Chair: Berthold)** | 
 || Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20) | Vipasha |
-|| Functional Distributional Semantics at Scale (20+20-30) | Chun Hei / Guy |
+|| [Functional Distributional Semantics at Scale](https://github.com/delph-in/docs/blob/main/summits/2023/FDSAS_slides_delphin.ppsx) (20+20-30) | Chun Hei / Guy |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | **2.2 Semantics, MWE (Chair: John)**||
 | | [Semantics at Scale and the Duality of Language Understanding](https://github.com/delph-in/docs/blob/main/summits/2023/duality.pdf) (10+20) | Guy |
