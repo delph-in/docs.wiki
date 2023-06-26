@@ -16,7 +16,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 | 10:30-12:00 | **1.1 Welcome and Site Updates (Chair: John)** | 
 || Welcome & Introductions (20) | Olga, John, Petter & All |
-|| Cambridge (6) | Guy |
+|| [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2023/cambridge.pdf) (6) | Guy |
 || Olomouc (6) | Francis |
 || [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023PerplexitySiteUpdate.pdf) (6) | Eric |
 || Rio (6) | Alexandre |
