@@ -60,8 +60,7 @@ predicate logic with generalized quantifiers.
 The semantic information associated with an HPSG sign is called an
 **MRS**. While typically constructed through unification of typed
 feature structures (in parsing or generation), MRSs formally are not
-feature structures (or objects in the DELPH-IN Typed Feature Structure
-Logic; see below). An MRS consists of:
+feature structures (or objects in the DELPH-IN JRF; see above). An MRS consists of:
 
 -   a distinguished label, called the top handle
 
@@ -114,7 +113,7 @@ Dependencies](http://sdp.delph-in.net) (**DM**), for compatibility with
 standard data-driven dependency parsing. To allow interconversion
 between an original MRS and a variable-free dependency graph, Dependency
 MRS (**DRMS**) overlays the EDS graph with additional scope-related
-information about label (in)equalities among EPs,
+information about label (in)equalities among EPs.
 
 While MRS in the first instance is a formalism, the name can also be
 taken to refer to the collection of analyses that have been developed
