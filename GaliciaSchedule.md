@@ -21,7 +21,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023PerplexitySiteUpdate.pdf) (6) | Eric |
 || Rio (6) | Alexandre |
 || [UW](https://github.com/delph-in/docs/blob/main/summits/2023/UW-site-update.pdf) (6) | Emily |
-|| Zhong goes to Amsterdam (6) | Luis |
+|| [Zhong goes to Amsterdam](https://github.com/delph-in/docs/blob/main/summits/2023/delphin2023-lmc-goto-vu.pdf) (6) | Luis |
 || [Introduction to DELPH-IN](DelphinTutorial) (30) | Emily |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | **1.2 Grammar and Tool Updates (Chair: Petter)**||
