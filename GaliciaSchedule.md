@@ -29,7 +29,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2023/lkb-fos-update-23.pdf) (20+20) | John |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | **1.3 Grammar Organization (Chair: Olga)** ||
-|| Using Emerson-Turing Types for Unbounded Dependencies in the ERG (10+20) | Dan |
+|| [Using Emerson-Turing Types for Unbounded Dependencies in the ERG](https://github.com/delph-in/docs/blob/main/summits/2023/ERG-ET.pdf) (10+20) | Dan |
 || [Computation as Subtyping](https://github.com/delph-in/docs/blob/main/summits/2023/computation.pdf) (10+20) | Guy |
 || [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf) (20+10) | Petter |
 | 17:00-17:30 | *Break* ||
