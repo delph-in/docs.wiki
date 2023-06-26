@@ -4,7 +4,7 @@ Strictly speaking, not a formalism but primarily a linguistic theory.
 See brief linguistic characterisation on the
 [DelphinTutorial/Grammars](DelphinTutorial_Grammars) page.
 
-# DTFS: DELPH-IN Typed Feature Structure Logic
+# JRF: DELPH-IN Joint Reference Formalism
 
 One of the early accomplishments of DELPH-IN partners was agreement on a
 joint reference formalism (i.e. a ‘designer logic’ for typed feature
@@ -23,7 +23,7 @@ lexical rules that can be interpreted as rewrite rules over complex
 (typed feature structure) categories by a suitable parser or generator.
 
 Compared to the range of formal devices assumed at times in the
-(theoretical) HPSG literature, the DELPH-IN TFS Logic is relatively
+(theoretical) HPSG literature, the DELPH-IN JRF is relatively
 **conservative**, excluding, for example, logical disjunction and
 negation, implications with complex antecedents, relational constraints,
 or cyclic feature structures. The DELPH-IN selection of descriptive
@@ -35,7 +35,7 @@ efficiency.
 
 DELPH-IN grammars are encoded in the Type Definition Language (**TDL**),
 a textual specification of type inheritance and constraints. The
-canonical reference for the DELPH-IN joint reference formalism is the
+canonical reference for the DELPH-IN Joint Reference Formalism is the
 appendix of the volume *Collaborative Language Engineering*:
 
     @incollection{Copestake:02:CLE,
@@ -142,7 +142,7 @@ REPP documentation is available from the [ReppTop](ReppTop) page.
 Another minor element in the DELPH-IN collection of formalisms is what
 is called Variable Property Mapping (**VPM**), a declarative,
 bidirectional facility to map between naming conventions for MRS
-elements employed grammar-internally (i.e. in the DTFS description of
+elements employed grammar-internally (i.e. in the JRF encoding of
 MRSs built compositionally during parsing or generation) and actual,
 grammar-independent MRS objectss, as specified in the **Semantic
 Interface** (SEM-I). VPM documentation is available from the
