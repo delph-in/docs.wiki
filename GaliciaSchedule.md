@@ -34,7 +34,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf) (20+10) | Petter |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **1.4 Linguistic Phenomena (Chair: Dan)** || 
-|| MRS Design for Light Verb Constructions in the Grammar Matrix (10+20) | Tara |
+|| [MRS Design for Light Verb Constructions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/lvc-mrs-design-2023.pdf) (10+20) | Tara |
 || [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/ActionNominalsInTheGrammarMatrix.pdf) (10+20) | Keren |
 || Cantonese Classifiers (10+20) | Francis |
 | | **Social Program** ||
