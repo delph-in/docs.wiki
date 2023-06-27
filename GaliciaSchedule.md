@@ -55,7 +55,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | **2.3 WordNet (Chair: Emily)** ||
 || [Roadmap for Adding WordNet Senses to the ERG Lexicon](https://github.com/delph-in/docs/blob/main/summits/2023/ERG-WN.pdf) (10+20) | Dan |
-|| WordNet/MRS Harmony (10+50) | Francis |
+|| [WordNet/MRS Harmony](https://github.com/delph-in/docs/blob/main/summits/2023/wn-erg-isf.pdf) (10+50) | Francis |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **2.4 MRS Transformation (Chair: Eric)** || 
 || Converting Structured RDF Data into MRS for Generation (20+20-30) | Liz |
