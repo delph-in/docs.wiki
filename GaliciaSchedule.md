@@ -51,7 +51,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-14:00 | **2.2 Semantics, MWE (Chair: John)**||
 | | [Semantics at Scale and the Duality of Language Understanding](https://github.com/delph-in/docs/blob/main/summits/2023/duality.pdf) (10+20) | Guy |
 | | [Probing Hypernymy in Functional Distributional Semantics](https://github.com/delph-in/docs/blob/main/summits/2023/FDShyperProbe.pptx) (10+20) | Chun Hei |
-| | MWE in the GlossTag (WordNet Definitions and Examples) Corpus (10+20) | Alexandre |
+| | [MWE in the WordNet Gloss Corpus](https://github.com/delph-in/docs/blob/main/summits/2023/slides-glosstag.pdf) (10+20) | Alexandre |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | **2.3 WordNet (Chair: Emily)** ||
 || [Roadmap for Adding WordNet Senses to the ERG Lexicon](https://github.com/delph-in/docs/blob/main/summits/2023/ERG-WN.pdf) (10+20) | Dan |
