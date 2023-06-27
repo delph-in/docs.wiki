@@ -34,8 +34,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf) (20+10) | Petter |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **1.4 Linguistic Phenomena (Chair: Dan)** || 
-|| [MRS Design for Light Verb Constructions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/lvc-mrs-design-2023.pdf) (10+20) [[notes](GaliciaMrsLvc)] | Tara |
-|| [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/ActionNominalsInTheGrammarMatrix.pdf) (10+20) [[notes](GaliciaNominalization)] | Keren |
+|| [MRS Design for Light Verb Constructions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/lvc-mrs-design-2023.pdf) (10+20) [[notes](GaliciaMrsLvc)] | Tara (Emily) |
+|| [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/ActionNominalsInTheGrammarMatrix.pdf) (10+20) [[notes](GaliciaNominalization)] | Keren (Emily) |
 || [Cantonese Classifiers](https://github.com/delph-in/docs/blob/main/summits/2023/Cantonese_Classifiers_in_HPSG.pdf) (10+20) | Francis |
 | | **Social Program** ||
 | 20:00-21:00 | Old Town tour (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
@@ -45,7 +45,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
 | 10:30-12:00 | **2.1 Linguistic Phenomena, Semantics (Chair: Berthold)** | 
-|| [Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20)](https://github.com/delph-in/docs/blob/main/summits/2023/ThaiSVC.pdf) [[notes](GaliciaThaiSvc)]| Vipasha |
+|| [Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20)](https://github.com/delph-in/docs/blob/main/summits/2023/ThaiSVC.pdf) [[notes](GaliciaThaiSvc)]| Vipasha (Emily) |
 || [Functional Distributional Semantics at Scale](https://github.com/delph-in/docs/blob/main/summits/2023/FDSAS_slides_delphin.ppsx) (20+20-30) | Chun Hei / Guy |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | **2.2 Semantics, MWE (Chair: John)**||
@@ -55,7 +55,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | **2.3 WordNet (Chair: Emily)** ||
 || [Roadmap for Adding WordNet Senses to the ERG Lexicon](https://github.com/delph-in/docs/blob/main/summits/2023/ERG-WN.pdf) (10+20) | Dan |
-|| [WordNet/MRS Harmony](https://github.com/delph-in/docs/blob/main/summits/2023/wn-erg-isf.pdf) (10+50) | Francis |
+|| [WordNet/MRS Harmony](https://github.com/delph-in/docs/blob/main/summits/2023/wn-erg-isf.pdf) (10+50) | Francis (Dan) |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **2.4 MRS Transformation (Chair: Eric)** || 
 || [Converting Structured RDF Data into MRS for Generation](https://github.com/delph-in/docs/blob/main/summits/2023/MRS%20and%20RDF_Liz_Conrad.pdf) (20+20-30) | Liz |
@@ -70,7 +70,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 | **10:00**-11:30 | **3.1 Computational Techniques (Chair: Guy)** | 
 || ERG Supertagging (10+20) | Olga |
-|| [A Backtracking Approach to Solving Well-Formed Trees](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023BacktrackingApproachToSolvingMRS.pdf) (45+15) | Eric |
+|| [A Backtracking Approach to Solving Scope-Resolved MRS](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023BacktrackingApproachToSolvingMRS.pdf) (45+15) | Eric |
 | 11:30-12:00 | *Break* ||
 | 12:00-13:30 | **3.2 Business Meeting and Planning SIGs (Chair: Francis)**||
 | |  Business Meeting (30-60)  | All |
@@ -124,7 +124,6 @@ Pre-processing and token mapping of non-English languages for HPSG grammars: Ale
 Translating from MRS to FOL: Alexandre
 
 Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts: Emily
-
 
 ### Tutorial Offers:
 
