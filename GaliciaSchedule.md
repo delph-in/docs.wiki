@@ -34,8 +34,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf) (20+10) | Petter |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **1.4 Linguistic Phenomena (Chair: Dan)** || 
-|| [MRS Design for Light Verb Constructions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/lvc-mrs-design-2023.pdf) (10+20) | Tara |
-|| [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/ActionNominalsInTheGrammarMatrix.pdf) (10+20) | Keren |
+|| [MRS Design for Light Verb Constructions in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/lvc-mrs-design-2023.pdf) (10+20) [[notes](GaliciaMrsLvc)] | Tara |
+|| [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2023/ActionNominalsInTheGrammarMatrix.pdf) (10+20) [[notes](GaliciaNominalization)] | Keren |
 || [Cantonese Classifiers](https://github.com/delph-in/docs/blob/main/summits/2023/Cantonese_Classifiers_in_HPSG.pdf) (10+20) | Francis |
 | | **Social Program** ||
 | 20:00-21:00 | Old Town tour (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
@@ -45,7 +45,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
 | 10:30-12:00 | **2.1 Linguistic Phenomena, Semantics (Chair: Berthold)** | 
-|| [Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20)](https://github.com/delph-in/docs/blob/main/summits/2023/ThaiSVC.pdf) [notes](GaliciaThaiSvc)| Vipasha |
+|| [Thai Serial Verb Constructions: an HPSG Implementation and Analysis (10+20)](https://github.com/delph-in/docs/blob/main/summits/2023/ThaiSVC.pdf) [[notes](GaliciaThaiSvc)]| Vipasha |
 || [Functional Distributional Semantics at Scale](https://github.com/delph-in/docs/blob/main/summits/2023/FDSAS_slides_delphin.ppsx) (20+20-30) | Chun Hei / Guy |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | **2.2 Semantics, MWE (Chair: John)**||
