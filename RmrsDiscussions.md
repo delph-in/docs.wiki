@@ -258,7 +258,14 @@ is probably only partial, and additional links are welcome.
         What should the analysis of coordination look like? How does
         this relate to an AM algebra from DMRS composition?
 
--   From the the [2021 Virtual Summit](Virtual2021Schedule), July 2021
+-   From the [2021 Virtual Summit](Virtual2021Schedule), July 2021
 
     -   [Virtual2021PluralSemantics](Virtual2021PluralSemantics):
         How to relate morphosyntactic marking of plurality to semantic plurality?
+
+-   From the [2023 Galicia Summit](GaliciaSchedule), June 2023
+
+    -   [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf)](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf)
+    -   [MRS Design for Light Verb Constructions in the Grammar Matrix](GaliciaMrsLvc)
+    -   [Action Nominals in the Grammar Matrix](GaliciaNominalization)
+    -   [Thai Serial Verb Constructions: an HPSG Implementation and Analysis](GaliciaThaiSvc)
