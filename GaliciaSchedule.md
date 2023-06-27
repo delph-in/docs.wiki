@@ -58,7 +58,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [WordNet/MRS Harmony](https://github.com/delph-in/docs/blob/main/summits/2023/wn-erg-isf.pdf) (10+50) | Francis |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **2.4 MRS Transformation (Chair: Eric)** || 
-|| Converting Structured RDF Data into MRS for Generation (20+20-30) | Liz |
+|| [Converting Structured RDF Data into MRS for Generation](https://github.com/delph-in/docs/blob/main/summits/2023/MRS%20and%20RDF_Liz_Conrad.pdf) (20+20-30) | Liz |
 || Translating from MRS to FOL (20+20-30) | Alexandre |
 | | **Social Program** ||
 | 20:00-22:00 | A walk by the coast + tapas (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
