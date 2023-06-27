@@ -1,4 +1,4 @@
-Notes from GaliciaSummit discussion of serial verb constructions in Thai.
+Notes from [Galicia Summit](GaliciaSchedule) discussion of serial verb constructions in Thai.
 
 * [Vipasha's slides](https://github.com/delph-in/docs/blob/main/summits/2023/ThaiSVC.pdf)
 * Scribe: Emily
