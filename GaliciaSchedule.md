@@ -77,7 +77,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | |  Planning SIGs (30) | John & Petter |
 | 13:30-14:30 | *Lunch (at the Rectorate; organized)* ||
 | | **Excursion** ||
-| 15:30-21:30 | Visiting the ancient town of [Lugo](https://goo.gl/maps/PVhPoiQn5wvUiT637). Meeting point: [Entrejardines bus stop](https://goo.gl/maps/B2Pf6acRUDVedM7JA), near the John Lennon's statue. **Bus leaves at 15:30.** | Olga |
+| 15:30-21:30 | Visiting the ancient town of [Lugo](https://goo.gl/maps/PVhPoiQn5wvUiT637). Meeting point: [Entrejardines bus stop](https://goo.gl/maps/B2Pf6acRUDVedM7JA), e.g. near the John Lennon's statue. **Bus leaves at 15:30.** | Olga |
 
 
 ## Thursday
