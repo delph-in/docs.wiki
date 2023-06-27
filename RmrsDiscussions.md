@@ -263,6 +263,11 @@ is probably only partial, and additional links are welcome.
     -   [Virtual2021PluralSemantics](Virtual2021PluralSemantics):
         How to relate morphosyntactic marking of plurality to semantic plurality?
 
+-   From the [2022 Fairhaven Summit](Fairhaven2022Schedule), June 2022
+
+    - [Discussion: Linking ERG lexicon and English WordNet](Fairhaven2022-Linking-ERG-and-Wordnet)
+    - [Improving the ERG Semantic Documentation for users](Fairhaven2022-ERG-docs)
+
 -   From the [2023 Galicia Summit](GaliciaSchedule), June 2023
 
     -   [Possible Insights from a Hierarchy of Construction Types](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf)](https://github.com/delph-in/docs/blob/main/summits/2023/petter.pdf)
