@@ -69,7 +69,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
 | **10:00**-11:30 | **3.1 Computational Techniques (Chair: Guy)** | 
-|| ERG Supertagging (10+20) | Olga |
+|| [Supertagging](https://github.com/delph-in/docs/blob/main/summits/2023/Supertagging-2023.pdf) (10+20) | Olga |
 || [A Backtracking Approach to Solving Scope-Resolved MRS](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023BacktrackingApproachToSolvingMRS.pdf) (45+15) | Eric |
 | 11:30-12:00 | *Break* ||
 | 12:00-13:30 | **3.2 Business Meeting and Planning SIGs (Chair: Francis)**||
