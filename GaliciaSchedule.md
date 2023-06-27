@@ -59,7 +59,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | **2.4 MRS Transformation (Chair: Eric)** || 
 || [Converting Structured RDF Data into MRS for Generation](https://github.com/delph-in/docs/blob/main/summits/2023/MRS%20and%20RDF_Liz_Conrad.pdf) (20+20-30) | Liz |
-|| Translating from MRS to FOL (20+20-30) | Alexandre |
+|| Translating from MRS to FOL (20+20-30) -- moved to SIG | Alexandre |
 | | **Social Program** ||
 | 20:00-22:00 | A walk by the coast + tapas (meeting point: [Plaza María Pita](https://goo.gl/maps/aL3zMfRzFmZWuWsj9), near the statue)  | Olga |
 
@@ -120,6 +120,8 @@ DELPH-IN documentation and the new channels for communication (GitHub, Discourse
 Applications of DELPH-IN technologies to large language models: Alexandre
 
 Pre-processing and token mapping of non-English languages for HPSG grammars: Alexandre
+
+Translating from MRS to FOL: Alexandre
 
 Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts: Emily
 
