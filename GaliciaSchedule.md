@@ -70,7 +70,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 | **10:00**-11:30 | **3.1 Computational Techniques (Chair: Guy)** | 
 || ERG Supertagging (10+20) | Olga |
-|| A Backtracking Approach to Solving Well-Formed Trees (45+15) | Eric |
+|| [A Backtracking Approach to Solving Well-Formed Trees](https://github.com/delph-in/docs/blob/main/summits/2023/Summit2023BacktrackingApproachToSolvingMRS.pdf) (45+15) | Eric |
 | 11:30-12:00 | *Break* ||
 | 12:00-13:30 | **3.2 Business Meeting and Planning SIGs (Chair: Francis)**||
 | |  Business Meeting (30-60)  | All |
