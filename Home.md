@@ -31,6 +31,8 @@ researchers from the following institutions, among others:
 -   [Norwegian University of Science and
     Technology](http://www.ntnu.no/) (Norway), [Department of Language
     and Communication Studies](http://mime.hf.ntnu.no/hf/isk/)
+-   [Palacký University Olomouc](https://www.upol.cz/en/) (Czechia),
+    [Department of Asian Studies](https://kas.upol.cz/en/)
 -   [Saarland University](http://www.uni-saarland.de/) (Germany),
     [Department for Computational
     Linguistics](http://www.coli.uni-sb.de/)
