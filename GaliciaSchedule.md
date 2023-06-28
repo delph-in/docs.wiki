@@ -84,13 +84,14 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader|
 | :--- | :---    | :--- |
-| 10:30-12:00 | | |
+| 10:30-12:00 | Full Forest Treebanker (FFTB) | Olga |
+|             | Tuning a grammar to improve parsing efficiency | Dan |
 | 12:00-12:30 | *Break* ||
-| 12:30-14:00 | | |
+| 12:30-14:00 | Translating from MRS to FOL | Alexandre |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
-| 15:30-17:00 | | |
+| 15:30-17:00 | Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts | Emily |
 | 17:00-17:30 | *Break* ||
-| 17:30-19:00 | | |
+| 17:30-19:00 | Improving robustness in grammars | Berthold/Dan |
 | 21:00-00:00 | **Conference Dinner** at [A Pulperia de Melide](https://goo.gl/maps/gZfK8FVEHuJRichm6) | Olga |
 
 
@@ -98,13 +99,13 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader|
 | :--- | :---    | :--- |
-| 10:30-12:00 | | |
+| 10:30-12:00 | Searching DELPH-IN corpora & The Linguistic Type Database (LTDB) | Francis |
 | 12:00-12:30 | *Break* ||
-| 12:30-14:00 | | |
+| 12:30-14:00 | Applying large language models in conjunction with DELPH-IN technologies | Alexandre |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
-| 15:30-17:00 | | |
+| 15:30-17:00 | DELPH-IN documentation & The New DELPH-IN Documentation System | Eric |
 | 17:00-17:30 | *Break* ||
-| 17:30-19:00 | | |
+| 17:30-19:00 | Pre-processing and token mapping of non-English languages for HPSG grammars | Alexandre |
 
 
 ### SIG Suggestions:
