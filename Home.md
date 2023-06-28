@@ -56,13 +56,14 @@ researchers from the following institutions, among others:
 
 ### Former members
 
--   [NTT Communication Science
-    Laboratories](http://www.kecl.ntt.co.jp/) (Japan),
-    [Interaction Research Group](http://www.kecl.ntt.co.jp/icl/icl/interaction_research.html)
+
 -   [Nanyang Technological University](http://www.ntu.edu.sg/)
     (Singapore), [Division of Linguistics and Multilingual
     Studies](http://www.ntu.edu.sg/HSS/Linguistics/)
 -   [National Institute of Information and Communications Technology](https://www.nict.go.jp/en/) (NICT), Japan
+-   [NTT Communication Science
+    Laboratories](http://www.kecl.ntt.co.jp/) (Japan),
+    [Interaction Research Group](http://www.kecl.ntt.co.jp/icl/icl/interaction_research.html)
 -   [Stanford University](http://www.stanford.edu/) (US), [LinGO
     Laboratory at CSLI](http://lingo.stanford.edu/) (co-founder)
 -   [University of Lisbon](http://www.ul.pt/) (Portugal), [Natural
