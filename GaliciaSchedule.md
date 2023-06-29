@@ -92,7 +92,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | [Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts](https://github.com/delph-in/docs/blob/main/summits/2023/GM-refactoring-SIG.pdf)  [[notes](GaliciaMatrixHypotheses)]| Emily (Francis)|
 | 17:00-17:30 | *Break* ||
-| 17:30-19:00 | [Improving robustness in grammars](https://github.com/delph-in/docs/blob/main/summits/2023/robustness.pdf) | Berthold/Dan |
+| 17:30-19:00 | [Improving robustness in grammars](https://github.com/delph-in/docs/blob/main/summits/2023/robustness.pdf) [[notes](GaliciaRobustness)] | Berthold/Dan |
 | 21:00-00:00 | **Conference Dinner** at [A Pulperia de Melide](https://goo.gl/maps/gZfK8FVEHuJRichm6) | Olga |
 
 
