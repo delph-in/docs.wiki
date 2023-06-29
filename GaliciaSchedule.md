@@ -85,7 +85,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | Time | Content | Leader|
 | :--- | :---    | :--- |
 | 10:30-12:00 | Full Forest Treebanker (FFTB) | Olga |
-|             | Tuning a grammar to improve parsing efficiency | Dan |
+|             | [Tuning a grammar to improve parsing efficiency](https://github.com/delph-in/docs/blob/main/summits/2023/Efficiency.pdf) | Dan |
 | 12:00-12:30 | *Break* ||
 | 12:30-13:20 | Translating from MRS to FOL (20+30) | Alexandre |
 | 13:20-14:00 | *Free time* ||
