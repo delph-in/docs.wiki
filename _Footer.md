@@ -1,2 +1,2 @@
 ---
-[Home](https://github.com/delph-in/docs/wiki/) | [Forum](https://delphinqa.ling.washington.edu/) | [discussions](https://github.com/orgs/delph-in/discussions)
+[Home](https://github.com/delph-in/docs/wiki/) | [Forum](https://delphinqa.ling.washington.edu/) | [Discussions](https://github.com/orgs/delph-in/discussions)
