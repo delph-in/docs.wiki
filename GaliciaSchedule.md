@@ -100,7 +100,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader|
 | :--- | :---    | :--- |
-| 10:30-12:00 | Searching DELPH-IN corpora & the Linguistic Type Database (LTDB) | Francis |
+| 10:30-12:00 | Searching DELPH-IN corpora & the Linguistic Type Database (LTDB) | Francis (Emily) |
 | 12:00-12:30 | *Break* ||
 | 12:30-14:00 | Applying large language models in conjunction with DELPH-IN technologies | Alexandre |
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
