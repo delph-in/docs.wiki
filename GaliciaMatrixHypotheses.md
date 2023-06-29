@@ -32,7 +32,7 @@ Emily: I still don't love it.  It would be useful to underspecify for many PNW l
 
 John: If people disagree about this then it is interesting hypothesis, it may not be true for all languages.
 
-Berthold: Someone has tried to remove category (POS) from syntax, you only have it in morphology.  Work on Oneida by JP Koenig and Karen Michaelson. 2014?
+Berthold: Someone has tried to remove category (POS) from syntax, you only have it in morphology.  [Work on Oneida by JP Koenig and Karen Michaelson 2020](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=T5MzyVYAAAAJ&sortby=pubdate&citation_for_view=T5MzyVYAAAAJ:qxL8FJ1GzNcC)
 
 Guy: have they just moved stuff to semantics?  
 
