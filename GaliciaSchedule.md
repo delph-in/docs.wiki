@@ -90,7 +90,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-13:20 | Translating from MRS to FOL (20+30) | Alexandre |
 | 13:20-14:00 | *Free time* ||
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
-| 15:30-17:00 | Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts | Emily |
+| 15:30-17:00 | Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts [slides](https://github.com/delph-in/docs/blob/main/summits/2023/GM-refactoring-SIG.pdf) | Emily |
 | 17:00-17:30 | *Break* ||
 | 17:30-19:00 | Improving robustness in grammars | Berthold/Dan |
 | 21:00-00:00 | **Conference Dinner** at [A Pulperia de Melide](https://goo.gl/maps/gZfK8FVEHuJRichm6) | Olga |
