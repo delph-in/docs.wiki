@@ -87,7 +87,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 10:30-12:00 | Full Forest Treebanker (FFTB) | Olga |
 |             | [Tuning a grammar to improve parsing efficiency](https://github.com/delph-in/docs/blob/main/summits/2023/Efficiency.pdf) | Dan |
 | 12:00-12:30 | *Break* ||
-| 12:30-13:20 | Translating from MRS to FOL (20+30) | Alexandre |
+| 12:30-13:20 | [Translating from MRS to FOL](https://github.com/delph-in/docs/blob/main/summits/2023/mrs-semantics.pdf) (20+30) | Alexandre |
 | 13:20-14:00 | *Free time* ||
 | 14:00-15:30 | *Lunch (at the Rectorate; organized)* ||
 | 15:30-17:00 | [Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts](https://github.com/delph-in/docs/blob/main/summits/2023/GM-refactoring-SIG.pdf) | Emily |
