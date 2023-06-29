@@ -1,10 +1,10 @@
-#Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts#
+# Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts
 
-Discussion at the GaliciaSummit (2023-06-29)
+Discussion at the [Galicia Summit](GaliciaTop) (2023-06-29)
 
-[Slides](Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts )
+[Slides](https://github.com/delph-in/docs/blob/main/summits/2023/GM-refactoring-SIG.pdf)
 
-Erik: Can we test this by, e.g. adding a rule that deletes information and sees what breaks.
+Erik: Can we test hypotheses by, e.g. adding a rule that deletes information and sees what breaks.
 
 
 Emily: Consider postpositions, we may have thought a language only has pre, (like English) but in fact also has post (like 'ago').
