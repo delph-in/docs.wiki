@@ -111,31 +111,20 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 ### SIG Suggestions:
 
-Tuning a grammar to improve parsing efficiency: Dan
-
-Searching DELPH-IN Corpora: what people currently use and what they would like: Francis
-
-Answering, closing, and linking questions on DELPH-IN Discourse: Alexandre
-
-DELPH-IN documentation and the new channels for communication (GitHub, Discourse, etc.): Alexandre
-
-Applying large language models in conjunction with DELPH-IN technologies: Alexandre
-
-Pre-processing and token mapping of non-English languages for HPSG grammars: Alexandre
-
-Translating from MRS to FOL: Alexandre
-
-Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts: Emily
-
-Improving robustness in grammars: Berthold/Dan
+- Tuning a grammar to improve parsing efficiency: Dan
+- Searching DELPH-IN Corpora: what people currently use and what they would like: Francis
+- Answering, closing, and linking questions on DELPH-IN Discourse: Alexandre
+- DELPH-IN documentation and the new channels for communication (GitHub, Discourse, etc.): Alexandre
+- Applying large language models in conjunction with DELPH-IN technologies: Alexandre
+- Pre-processing and token mapping of non-English languages for HPSG grammars: Alexandre
+- Translating from MRS to FOL: Alexandre
+- Exploring/refactoring the Grammar Matrix code to distinguish between linguistic hypotheses and engineering artifacts: Emily
+- Improving robustness in grammars: Berthold/Dan
 
 ### Tutorial Offers:
 
-The Linguistic Type Database (LTDB): Francis
-
-The New DELPH-IN Documentation System: Eric
-
-Full Forest Treebanker (FFTB): Olga
-
-PyDelphin and Delphin-viz tools: Berthold request
+1. The Linguistic Type Database (LTDB): Francis
+2. The New DELPH-IN Documentation System: Eric
+3. Full Forest Treebanker (FFTB): Olga
+4. PyDelphin and Delphin-viz tools: Berthold request
 
