@@ -18,7 +18,7 @@ Emily: the hypothesis all have to work together
 
 Guy: this could be a weakness for deciding hypothesis
 
-'Most phrases have an identifiable head daughter' id a very vague constraint, and can only be evaluated within a full theory.
+'Most phrases have an identifiable head daughter' is a very vague constraint, and can only be evaluated within a full theory.
 
 Emily: interesting also in terms of the linguistic algebra.   How does this integrate with our theory of HD
 
