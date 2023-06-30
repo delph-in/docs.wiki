@@ -52,6 +52,8 @@ maintained at UW.
 
 The key references for the Grammar Matrix are the following two papers:
 
+-   Zamaraeva, Olga, Chris Curtis, Guy Emerson, Antske Fokkens, Michael Wayne Goodman, Kristen Howell, T.J. Trimble, and Emily M. Bender. 2022. [20 years of the Grammar Matrix: cross-linguistic hypothesis testing of increasingly complex interactions](https://jlm.ipipan.waw.pl/index.php/JLM/article/view/292). Journal of Language Modeling 10(1) Special Section on the Interaction between Formal and Computational Linguistics. p.49-137.
+
 -   Bender, Emily M., Scott Drellishak, Antske Fokkens, Laurie Poulson,
     and Safiyyah Saleem. 2010. Grammar Customization. Research on
     Language and Computation 8(1):23-72.
