@@ -20,4 +20,4 @@ the LKB itself when switching between grammars.
 -   [When I close the LKB Top Menu, is Lisp supposed to exit as
     well?](GeFaqClickX)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

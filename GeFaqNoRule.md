@@ -44,4 +44,4 @@ rule. To try to locate the bug, try interactive unification.
     inheriting a constraint from its supertype. What might be going
     on?](GeFaqConfusingTypo)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

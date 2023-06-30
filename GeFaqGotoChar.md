@@ -13,4 +13,4 @@ identified, but note that the actual error may be earlier.
 -   [The LKB says I'm missing a right bracket, but I can't figure out
     where. What should I do?](GeFaqRightBracket)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

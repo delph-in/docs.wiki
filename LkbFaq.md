@@ -306,5 +306,5 @@ repeated three times. This repetition may be benign.
 
 # Further FAQs
 
-The [GrammarEngineeringFaq](/GrammarEngineeringFaq) page contains
+The [GrammarEngineeringFaq](GrammarEngineeringFaq) page contains
 further LKB-related FAQs.

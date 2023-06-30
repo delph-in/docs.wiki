@@ -27,4 +27,4 @@ scenarios:
     and the other required words are not in the input string. \[Confirm
     this.\]
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

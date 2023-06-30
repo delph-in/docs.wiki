@@ -33,4 +33,4 @@ Order in fact matters in all of the .tdl files, but in different ways:
 -   [How do I look at fully specified lexical entries or
     rules?](GeFaqViewEntry)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

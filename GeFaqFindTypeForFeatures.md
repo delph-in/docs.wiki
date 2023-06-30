@@ -13,4 +13,4 @@ example:
 The LKB will find the maximal (most general) type, if any, for which all
 of the features in the list are compatible.
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

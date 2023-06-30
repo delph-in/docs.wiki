@@ -58,4 +58,4 @@ information, see the related topics links below.
 -   [Some of my relations/qeqs aren't showing up in the MRS for the
     whole parse. Why not?](GeFaqMissingRels)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

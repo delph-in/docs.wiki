@@ -23,4 +23,4 @@ usually its more efficient to use the tab indentation of tdl mode to
 find the spot where somethings wrong. See [FAQ: How do I use tab to help
 me figure out where my syntax error is?](GeFaqTabIndentation)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

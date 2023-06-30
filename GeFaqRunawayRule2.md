@@ -89,4 +89,4 @@ Scenarios that can lead to runaway rules in generation:
 -   [When I try to generate, the LKB says "Probable circular lexical
     rule". How do I debug this?](GeFaqCircularLexRule)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

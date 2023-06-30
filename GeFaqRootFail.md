@@ -39,4 +39,4 @@ condition. There are two subcases:
 
 -   [In which files does order matter?](GeFaqOrderMatters)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

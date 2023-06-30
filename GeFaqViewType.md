@@ -29,4 +29,4 @@ In one of the following ways:
 
 -   [How do I browse the type hierarchy?](GeFaqViewHierarchy)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

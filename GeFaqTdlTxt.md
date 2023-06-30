@@ -13,4 +13,4 @@ add the .txt extension, even when it is superfluous. You may need to
 configure your directory browser to "show extensions" in order to see
 what's going on.
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

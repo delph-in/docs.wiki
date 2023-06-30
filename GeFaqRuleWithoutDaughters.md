@@ -14,4 +14,4 @@ NON-HEAD-DTR. Types which do this include **lex-rule**,
 full advantage of the Matrix, you almost certainly want to inherit from
 much more specific subtypes of those types.
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).

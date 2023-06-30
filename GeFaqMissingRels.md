@@ -73,4 +73,4 @@ length of the RELS and HCONS lists.
 -   [The LKB says "Cyclic check found cycle at ...". What does this mean
     and how do I debug it?](GeFaqCyclicCheck)
 
-[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
