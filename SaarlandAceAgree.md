@@ -153,9 +153,7 @@ browser.
 
 Prerequisites - .NET 4.5 (Windows)
 
-<http://agree.codeplex.com>
-
-<http://agree.codeplex.com/wikipage?title=Installation&referringTitle=Documentation>
+<http://www.agree-grammar.com>
 
 Currently, only an ERG demonstration console program is available on
 that site. I will be demonstrating a WPF (graphical) client and I can
