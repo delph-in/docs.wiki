@@ -38,4 +38,4 @@ nom+dat subsume nom and acc and nom and dat, respectively.
 
 -   [How do I browse the type hierarchy?](GeFaqViewHierarchy)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

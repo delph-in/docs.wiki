@@ -32,4 +32,4 @@ So, step by step:
 -   The syntax error is probably in the line above the line that aligned
     funny. Check your close brackets, commas, and ampersands.
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

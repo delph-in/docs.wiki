@@ -39,4 +39,4 @@ highlight all descendants and ancestors of that edge.
     spans the whole chart (accounts for all the words), but the LKB
     still says no parses found. What might be going on?](GeFaqRootFail)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

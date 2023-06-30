@@ -183,4 +183,4 @@ variations:
 -   [What is a type addendum statement, and when should I use
     one?](GeFaqTypeAddendum)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

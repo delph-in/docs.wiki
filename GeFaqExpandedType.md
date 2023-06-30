@@ -19,4 +19,4 @@ from the pop-up menu.
 
 -   [How do I do interactive unification?](GeFaqInteractiveUnify)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

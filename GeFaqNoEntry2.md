@@ -9,4 +9,4 @@ affix).
 Also, see [this FAQ: I've added a rule to my grammar but the LKB doesn't
 seem to have found it. What's happening?](GeFaqNoRule)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

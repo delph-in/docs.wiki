@@ -9,4 +9,4 @@ the features available through the menu, select "Options &gt; Expand
 Menu". To go back to the smaller menu, select "Options &gt; Shrink
 Menu".
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

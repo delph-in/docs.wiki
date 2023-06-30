@@ -9,4 +9,4 @@ Shift-Insert. Alternatively, after selecting the desired text using the
 mouse cursor, you should be able to paste (from a separate clipboard)
 using the middle button of your mouse.
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

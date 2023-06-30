@@ -41,4 +41,4 @@ Some additional useful emacs short cuts include:
 -   M-x goto-char: In your TDL file, move to the character position
     indicated by an LKB error.
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

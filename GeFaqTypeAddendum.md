@@ -43,4 +43,4 @@ avoid type addenda.
 -   [I'm trying to add a new feature, but the LKB doesn't like it. What
     should I do?](GeFaqTdlSyntax)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

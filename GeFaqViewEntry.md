@@ -32,4 +32,4 @@ conditions (roots.tdl) and labels (labels.tdl) in a similar fashion.
 
 -   [How do I do interactive unification?](GeFaqInteractiveUnify)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

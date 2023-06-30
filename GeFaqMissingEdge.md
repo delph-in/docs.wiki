@@ -21,4 +21,4 @@ daughter(s) of the missing edge and determine which rule (grammar rule
 or lexical rule) should be licensing the edge. Then, follow the
 directions for doing [interactive unification](GeFaqInteractiveUnify).
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

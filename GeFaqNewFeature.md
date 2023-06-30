@@ -61,4 +61,4 @@ If you want to add a feature to a type that's already declared in the
 matrix, you need to write a [type addendum
 statement](GeFaqTypeAddendum).
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

@@ -26,4 +26,4 @@ No, not necessarily. There are two things to note in this regard:
 -   [How can I tell if an edge is missing in the parse
     chart?](GeFaqMissingHowTo)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

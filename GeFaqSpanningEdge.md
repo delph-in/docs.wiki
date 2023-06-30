@@ -25,4 +25,4 @@ Then:
 -   [How can I tell if an edge is missing in the parse
     chart?](GeFaqMissingHowTo)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

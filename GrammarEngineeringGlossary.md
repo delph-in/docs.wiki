@@ -6,7 +6,7 @@ the Grammar Matrix for grammar engineering, originally developed by
 the DELPH-IN wiki by [NedLetcher](NedLetcher). Please help contribute or
 improve entries. Please prefix page names for answers with
 '[GeGlossary](/GeGlossary)'. See also the [Grammar Engineering
-FAQ](GrammarEngineeringFaq).
+FAQ](GrammarEngineeringFAQ).
 
 ## Symbols
 

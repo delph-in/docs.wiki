@@ -8,4 +8,4 @@ be the same. The more general case ('distributed disjunction') is not
 possible within tdl however. You cannot state that the value of FOO is x
 just in case the value of BAR is y.
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

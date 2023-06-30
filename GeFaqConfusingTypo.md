@@ -26,4 +26,4 @@ if you scroll down in the type window.
 -   [I'm trying to add a new feature, and the LKB doesn't like it. What
     should I do?](GeFaqNewFeature)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

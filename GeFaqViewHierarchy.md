@@ -14,4 +14,4 @@ You can browse the type hierarchy through the LKB:
     entire hierarchy may either be impractical and/or impossible and you
     will need to look at specific subsets of the hierarchy.
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).

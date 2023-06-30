@@ -31,4 +31,4 @@ value at the end of a path inside verb-lex.
 -   [When I load my grammar, I get "no possible type for features (...)
     at path (...)". What is causing this?](GeFaqNoPossibleType)
 
-[Back to the Grammar Engineering FAQ](GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).
