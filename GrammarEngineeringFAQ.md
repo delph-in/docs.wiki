@@ -49,7 +49,7 @@ Engineering Glossary](/GeGlossary).
 -   [It seems that errors in the lexicon are only detected when I try to
     parse a sentence containing a word with the error, not when the
     grammar is loaded. How do I check the whole
-    lexicon?](/GeFaqLexiconErrors)
+    lexicon?](GeFaqLexiconErrors)
 
 -   [When I try to parse a sentence, the LKB says "probable runaway
     rule". How do I debug this?](GeFaqRunawayRule1)
@@ -68,13 +68,13 @@ Engineering Glossary](/GeGlossary).
     should I fix it?](GeFaqRuleWithoutDaughter)
 
 -   [The LKB says that I am trying to unify a NULL with CONS. What could
-    the problem be?](/GeFaqUnifyingNullWithCons)
+    the problem be?](GeFaqUnifyingNullWithCons)
 
 -   [The LKB says that the Unification of rule-x and rule-y failed at
-    path &lt;&gt;. What's that about?](/GeFaqFailedAtPath)
+    path &lt;&gt;. What's that about?](GeFaqFailedAtPath)
 
 -   [Unifications failed to reunify when drawing parse tree. What does
-    this mean?](/GeFaqFailedToReunify)
+    this mean?](GeFaqFailedToReunify)
 
 ------------------------------------------------------------------------
 
@@ -100,37 +100,37 @@ Engineering Glossary](/GeGlossary).
     Why?](GeFaqChartTwice)
 
 -   [One of my words branches to two lexical edges that look exactly the
-    same. Why?](/GeFaqTwoLexEdges)
+    same. Why?](GeFaqTwoLexEdges)
 
 -   [One of my words isn't showing up in the chart at all.
-    Why?](/GeFaqWordNotInChart)
+    Why?](GeFaqWordNotInChart)
 
 -   [I've tried to use interactive unification to find out why an edge
     can't be built, and it can be built interactively, but it's still
     not in the chart. What's going on?](GeFaqUnifySurprise)
 
 -   [I get two (or more) parses for a sentence. How can I tell where the
-    extra parse is coming from?](/GeFaqExtraParse1)
+    extra parse is coming from?](GeFaqExtraParse1)
 
 -   [I get two (or more) parses for a sentence, but the Compare window
     doesn't show any discriminators. Why not? (Same lexical rules
-    applied in other order.)](/GeFaqExtraParse2)
+    applied in other order.)](GeFaqExtraParse2)
 
 ------------------------------------------------------------------------
 
 ## Questions about lexical rules
 
 -   [How do I get my lexical rules to apply in a particular
-    order?](/GeFaqLexRuleOrder)
+    order?](GeFaqLexRuleOrder)
 
 -   [I've written a lexeme-to-lexeme rule, how do I know what
-    information I need to copy up?](/GeFaqLexToLexRule)
+    information I need to copy up?](GeFaqLexToLexRule)
 
 -   [How do I know if my lexical rule should be lexeme-to-lexeme or
-    lexeme-to-word?](/GeFaqLexToWhatRule)
+    lexeme-to-word?](GeFaqLexToWhatRule)
 
 -   [Is there such a thing as a word-to-word
-    rule?](/GeFaqWordToWordRule)
+    rule?](GeFaqWordToWordRule)
 
 -   [I'm trying to write a lexical rule, but I get the error "Rule
     without daughters". What does this mean, and how should I fix
@@ -153,9 +153,9 @@ Engineering Glossary](/GeGlossary).
 
 -   [Someone told me that types x and y were semantically incompatible,
     but they do unify. Can they still be semantically
-    incompatible?](/GeFaqSemanticIncompatibility)
+    incompatible?](GeFaqSemanticIncompatibility)
 
--   [What is a filter rule, and how do I write one?](/GeFaqFilterRules)
+-   [What is a filter rule, and how do I write one?](GeFaqFilterRules)
 
 ------------------------------------------------------------------------
 
@@ -174,7 +174,7 @@ Engineering Glossary](/GeGlossary).
     another?](GeFaqDistributedDisjunction)
 
 -   [How do I define multiple different root
-    conditions?](/GeFaqMultipleRoot)
+    conditions?](GeFaqMultipleRoot)
 
 -   [How do I see what a type looks like with all of the constraints it
     inherits from supertypes?](GeFaqExpandedType)
@@ -188,7 +188,7 @@ Engineering Glossary](/GeGlossary).
 -   [How do I browse the type hierarchy?](GeFaqViewHierarchy)
 
 -   [How do I write a lexical entry for a word with spaces in
-    it?](/GeFaqLexEntrySpaces)
+    it?](GeFaqLexEntrySpaces)
 
 -   [What is a type addendum statement, and when should I use
     one?](GeFaqTypeAddendum)
@@ -198,10 +198,10 @@ Engineering Glossary](/GeGlossary).
 
 -   [I'm trying to add a brand-new constraint on my subtypes, but it
     says that there is no unification path. What's
-    wrong?](/GeFaqNoUnificationPath)
+    wrong?](GeFaqNoUnificationPath)
 
 -   [I'm trying to combine constraints on my lexical items and it's
-    saying it can't unify. What can I do?](/GeFaqCombineConstraints)
+    saying it can't unify. What can I do?](GeFaqCombineConstraints)
 
 ------------------------------------------------------------------------
 
@@ -223,7 +223,7 @@ Engineering Glossary](/GeGlossary).
 -   [How do I do interactive unification?](GeFaqInteractiveUnify)
 
 -   [What should I know about downloading matrix
-    patches?](/GeFaqMatrixPatches)
+    patches?](GeFaqMatrixPatches)
 
 -   [The LKB seems to be "forgetting" a constraint/definition I've
     coded. Why?](GeFaqForgottenConstraint)
@@ -245,12 +245,12 @@ Engineering Glossary](/GeGlossary).
     I reload the grammar. What's wrong?](GeFaqTdlTxt)
 
 -   [How do I change the default sentence that appears in the parse
-    dialog box when I load up my grammar?](/GeFaqDefaultSentence)
+    dialog box when I load up my grammar?](GeFaqDefaultSentence)
 
 -   [What's a difference list, and why do we use them?](GeFaqDiffList)
 
 -   [All of the sudden, some of the nodes in my tree are labeled with ?
-    instead of N or S or VP. What happened?](/GeFaqQuestionMarkNodes)
+    instead of N or S or VP. What happened?](GeFaqQuestionMarkNodes)
 
 -   [How can I input strings from non-ascii character
     sets?](GeFaqUnicodeInput)
@@ -270,10 +270,10 @@ Engineering Glossary](/GeGlossary).
     "skeletons" that I want each time?](GeFaqTsdbRc)
 
 -   [Why doesn't my language appear in tsdb++ in the
-    treehouse?](/GeFaqTsdbTreehouse)
+    treehouse?](GeFaqTsdbTreehouse)
 
 -   [In LKB, when I click on nodes in a parse chart, I don't get a
-    pop-up menu. Why not?](/GeFaqChartNoPopups)
+    pop-up menu. Why not?](GeFaqChartNoPopups)
 
 -   [The keyboard doesn't work in the incr tsdb() window/The keyboard
     doesn't work in Emacs after running incr
