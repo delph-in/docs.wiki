@@ -172,6 +172,10 @@ European Language Resources Association (ELRA). Marseille, France.
     Machine Translation](https://goodmami.org/static/goodman-dissertation.pdf).
     PhD thesis, University of Washington.
 
+
+## Microworld Interaction
+- Zinda, Eric. The 'Perplexity' Natural Language Prototype. InductorSoftware.com, 4 Aug, 2020, https://blog.inductorsoftware.com/blog/PerplexityOverview.
+
 ## MRS Alignment
 
 -   Glenn Slayden. 2013. Singular value decomposition (SVD) for MRS
@@ -304,5 +308,3 @@ European Language Resources Association (ELRA). Marseille, France.
     using deep linguistic processing. [Paper
     (pdf)](https://arxiv.org/pdf/1706.01322.pdf)
 
-## Microworld Interaction
-- Zinda, Eric. The 'Perplexity' Natural Language Prototype. InductorSoftware.com, 4 Aug, 2020, https://blog.inductorsoftware.com/blog/PerplexityOverview.
