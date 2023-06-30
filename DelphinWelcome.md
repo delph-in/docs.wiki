@@ -22,6 +22,8 @@ be a bit detailed at first, but we would recommend you join:
 Here are a few pages designed for people getting familiar with DELPH-IN
 technology:
 
+-   [Demo](http://delph-in.github.io/delphin-viz/demo/#input=hello%20there!&count=5&grammar=erg2018-uw&mrs=true): A demo of DELPH-IN technologies processing phrases to generate the MRS semantic representation across several languages.
+
 -   [ErsTutorial](ErsTutorial): A tutorial on using the ERG
 
 -   [ErgSemantics](ErgSemantics): Documentation of the semantic
