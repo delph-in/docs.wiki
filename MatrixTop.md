@@ -51,10 +51,7 @@ information.
     assist in the documentation of grammars of underdescribed languages.
 
 -   The [LKB Grammar
-    Engineering/FAQ](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/GrammarEngineeringFAQ)
-    on the [UW Treehouse
-    wiki](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/WebHome)
-    may be useful to those working with the Matrix.
+    Engineering/FAQ](GrammarEngineeringFAQ) may be useful to those working with the Matrix.
 
 -   [VersionControlForGrammarDevelopment](VersionControlForGrammarDevelopment)
     is a wiki page detailing how to use version control systems (e.g.
