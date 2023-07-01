@@ -143,7 +143,7 @@ means a comprehensive list. Projects are listed in alphabetic order.
 -   The [Attribute Logic Engine
     (ALE)](http://www.cs.toronto.edu/~gpenn/ale.html), developed by Bob
     Carpenter and Gerald Penn since the early 1990s: one of the early
-    wide-spread computational tools (based on Prolog) for the
+    widespread computational tools (based on Prolog) for the
     development of typed feature structure grammars and still in active
     use in several research efforts.
 
