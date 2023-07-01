@@ -4,7 +4,7 @@ This is a collection of frequently asked questions related to using the
 LKB and the Grammar Matrix for grammar engineering. Please help
 contribute or improve any questions and/or answers. Please prefix page
 names for answers with '[GeFaq](GeFaq)'. See also the [Grammar
-Engineering Glossary](/GeGlossary).
+Engineering Glossary](GrammarEngineeringGlossary).
 
 ------------------------------------------------------------------------
 
