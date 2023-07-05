@@ -1,6 +1,6 @@
 # Overview
 
-The 19th DELPH-IN [Summit](SummitTop) will take place on June 26-30 2023, in A Coruña, Galicia, Spain.
+The 19th DELPH-IN [Summit](SummitTop) took place on June 26-30 2023, in A Coruña, Galicia, Spain.
 
 Info for the online participants can be found in the discussion area.
 
@@ -15,11 +15,11 @@ The local organization is handled by Olga Zamaraeva and the [LyS Group](http://w
 
 ## Optional pre-summit workshop
 
-A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) is going to be on Friday, June 23, mainly dealing with integrating wordnet lexicons with HPSG grammars, led by Francis Bond and Dan Flickinger.
+A pre-summit [workshop on Lexical Resources](GaliciaLexicalResources) was on Friday, June 23, led by Francis Bond.
 
 # Program
 
-The [summit program](https://github.com/delph-in/docs/wiki/GaliciaSchedule) is almost finalised. The program co-chairs this year are John Carroll and Petter Haugereid.
+The [summit program](https://github.com/delph-in/docs/wiki/GaliciaSchedule) is finalised. The program co-chairs this year are John Carroll and Petter Haugereid.
 
 Note: We are adopting a "Spanish" schedule, starting at 10:00 or 10:30 and running till 19:00. This is mainly because restaurants here do not serve food until 20:30 and it would be unreasonable to expect that people will be going to bed early. This is similar to what was done in [Barcelona](BarcelonaSchedule), our last summit in Spain in 2009.
 
