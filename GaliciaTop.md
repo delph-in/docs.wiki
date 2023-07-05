@@ -11,7 +11,7 @@ Please register at the [2023 participants page](GaliciaParticipants).  We will d
 The event is generously sponsored by the [LyS Group](http://www.grupolys.org/lys_en.html). There will be no registration fee.
 
 ### Organization
-The local organization is handled by Olga Zamaraeva and the [LyS Group](http://www.grupolys.org/lys_en.html) from Universidade da Coruña with the help of [Océano Azul](https://oceano-azul.es/). To contact the local organizers, you can use: congreso.delphin2023@udc.es
+The local organization is handled by Olga Zamaraeva and the [LyS Group](http://www.grupolys.org/lys_en.html) from Universidade da Coruña with the help of [Océano Azul](https://oceano-azul.es/). 
 
 ## Optional pre-summit workshop
 
