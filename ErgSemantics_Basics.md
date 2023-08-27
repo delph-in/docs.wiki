@@ -208,6 +208,9 @@ the nominal constituent, via a qeq constraint:
       [ARG0 x, RSTR h1]
       { h1 =q h0 }
 
+
+More at [[ErgSemantics_Quantification]]
+
 # Non-Scopal Modification
 
 Among non-scopal argument relations there is a distinguished class where
