@@ -60,7 +60,7 @@ generally feeding a word graph (as, for example, obtained from a speech
 recognizer) into the parser.
 
 Following is a discussion of the YY [input
-example](http://svn.delph-in.net/erg/tags/0902/pet/sample.yy) provided
+example](https://github.com/delph-in/erg/blob/main/pet/sample.yy) provided
 with the ERG (as of early 2009). In this example, the words are shown on
 separate lines for clarity. In the actual input given to PET, all YY
 tokens must appear as a single line (terminated by newline), as each
