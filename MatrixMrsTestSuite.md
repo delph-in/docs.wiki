@@ -14,7 +14,7 @@ tsdb()\]](http://www.delph-in.net/itsdb) software package):
 - [Norwegian](MatrixMrsTestSuiteNo)
 - [Greek](MatrixMrsTestSuiteGr)
 - [French](MatrixMrsTestSuiteFr)
-- [Spanish](MatrixMrsTestSuiteEs)
+- [Spanish](https://github.com/delph-in/srg/blob/main/tsdb/txt-id/mrs/mrs-updated.txt)
 - [German](MatrixMrsTestSuiteDe)
 - [Swedish](MatrixMrsTestSuiteSv)
 - [Mandarin](MatrixMrsTestSuiteZhTw) (Taiwan; Traditional characters)
