@@ -10,7 +10,7 @@ generating metadata.
 | [English Resource Grammar (ERG)](#ERG)                  | English                                                | [DanFlickinger](DanFlickinger)                        |
 | [Jacy Japanese Grammar (Jacy)](#Jacy)                   | Japanese                                               | [FrancisBond](FrancisBond)                            |
 | [GG](#GG)                                               | German                                                 |                                                       |
-| [SRG](#SRG)                                             | Spanish                                                | [MontserratMarimon](/MontserratMarimon)               |
+| [SRG](#SRG)                                             | Spanish                                                | [OlgaZamaraeva](/MontserratMarimon)               |
 | [PorGram](#PorGram)                                     | Portuguese                                             | [Alexandre Rademaker](https://github.com/arademaker/) |
 | [LXGram](#LXGram)                                       | Portuguese                                             | [AntonioBranco](AntonioBranco)                        |
 | [KRG](#KRG)                                             | Korean                                                 | [JongBokKim](JongBokKim)                              |
