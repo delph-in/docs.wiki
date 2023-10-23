@@ -125,6 +125,7 @@ The code can be found on github: <https://github.com/fcbond/ltdb>
 - Run `./deploy.sh`
 - Check that the database works: copy the local address from the terminal output and open it in the browser (Firefox recommended). You should be able to then use the ERG and the PorGram databases which come with the repository.
 - Move any treebanks you would like to include under `your/grammar/tsdb/gold/`
+- If you want to build your own database: create a virtual environment, activate it, and install `pydelphin`
 - Build your database: navigate to `scripts` and run `python3 grm2db.py your/grammar/METADATA` (you should have a `METADATA file`; model it on the PorGram one, for example)
 - The database gets saved under `/tmp/some-temporary-filename`. You should copy or move it from there to `web/db/` (where the other grammars are).
 - Now if you refresh your browser window, you should be able to see your database under the options.
