@@ -1,6 +1,6 @@
 # Overview
 
-The 20th DELPH-IN [Summit](SummitTop) will take place in Summer 2024, at Palacký University, Olomouc, Czechia.
+The 20th DELPH-IN [Summit](SummitTop) will take place over July 01-05 2024, at Palacký University, Olomouc, Czechia.  It will be followed by the 31st HPSG conference (July 08-10).
 
 
 
@@ -39,9 +39,6 @@ The two closest major airports are Prague and Vienna.  There is a [detailed guid
 There is a [detailed guide to accommodation in Olomouc from the Sinofon Project](https://sinofon.cz/practical-information/#accommodation).
 
 # Social Activities
-
-## Pre-summit San Juan party
-
 
 
 # Local Guide
