@@ -22,7 +22,7 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2024 — 20th Summit: [Olomouc](OlomoucTop) (co-located with HPSG, dates TBA)
+-   2024 — 20th Summit: [Olomouc](OlomoucTop) (July 01-05, co-located with HPSG 08-10)
 -   2023 — 19th Summit: [Galicia/A Coruña](GaliciaTop) (June 26-30)
 -   2022 — 18th Summit: [Bellingham/Fairhaven](FairhavenTop) (July 18-22)
 -   2021 — 17th Summit: [Virtual](Virtual2021Top) (July 19-23)
