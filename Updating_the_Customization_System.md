@@ -105,9 +105,7 @@ test location for local development using matrix.py
 
     `python matrix.py install username@patas.ling.washington.edu:/home2/www-matrix/html/name-of-instance`
 
-Once it is installed, you can access the test instance by visiting
-
-    `https://matrix.ling.washington.edu/name-of-instance`
+Once it is installed, you can access the test instance by visiting `https://matrix.ling.washington.edu/name-of-instance`.
 
 **NB:** AS of June 2021, new instances (with new names, that is) result in the 500-Internal-Server error and need to be fixed manually by the UW admin.
 Hopefully this will be resolved soon. In the meantime, your options are reusing one of the existing instances (e.g. `trunktest`) or simply copying all the files somewhere on your own server and figuring out yourself how to set that server up... (The `install` script simply copies files.)
