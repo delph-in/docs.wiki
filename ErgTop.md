@@ -14,7 +14,7 @@ You can get started quickly with a local compiled copy of the ERG and the ACE pa
 
 -   The most recent stable version of the ERG:
 
-         $ svn checkout http://svn.delph-in.net/erg/tags/2020
+         $ svn checkout http://svn.delph-in.net/erg/tags/2023
 
 -   The latest version of the ERG grammar files:
 
