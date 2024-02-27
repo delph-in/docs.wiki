@@ -16,6 +16,11 @@ You can get started quickly with a local compiled copy of the ERG and the ACE pa
 
          $ svn checkout http://svn.delph-in.net/erg/tags/2023
 
+-   To compile it into a grammar that the ACE compiler can use, follow with:
+
+         $ cd 2023/ace
+         $ ace -G grammar.dat -g ./config.tdl
+
 -   The latest version of the ERG grammar files:
 
          $ svn checkout http://svn.delph-in.net/erg/trunk
