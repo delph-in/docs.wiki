@@ -15,7 +15,8 @@ The local organization is handled by Francis Bond and Joanna Sio.
 
 ## We will co-locate with HPSG 2024
 
-Details to follow.
+* July 8: [Workshop on Formal Approaches to Under-resourced Languages](https://bond-lab.github.io/2024-hpsg/workshop.html)
+* July 9-10: the [31st Conference on HPSG](https://bond-lab.github.io/2024-hpsg/) 
 
 # Program
 
