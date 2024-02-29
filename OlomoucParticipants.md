@@ -16,3 +16,4 @@ Please add times **in UTC**:
 |Joann Sio|July 1-5 | in person, 8:00-17:00 UTC |Welcome to Olomouc|
 |Alexandre Rademaker|July 1-5 | in person, 8:00-17:00 UTC |I hope to be at HPSG too|
 |Olga Zamaraeva|July 1-5 | in person | Also hope to be there for HPSG|
+|John Carroll|July 1-5 | in person | |
