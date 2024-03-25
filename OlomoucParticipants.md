@@ -19,3 +19,4 @@ Please add times **in UTC**:
 |John Carroll|July 1-5 | in person | |
 |Ann Copestake|July 1-5 | in person | |
 |Guy Emerson|July 1-5|in person||
+|Eric Zinda|July 1-5|in person||
