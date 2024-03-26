@@ -105,8 +105,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
   Homebrew package repository (tap) of DELPH-IN tools, including ACE and PyDelphin.
 
-- https://github.com/own-pt/docker-delphin
+- https://github.com/LR-POR/delphin-docker
 
-  A docker installation of LOGON and ACE and its dependents. Some improvements over the initial [LkbMacintosh](/delph-in/docs/wiki/LkbMacintosh).
+  This is a docker installation of LOGON, ACE, and its dependents. It has some improvements over the initial [LkbMacintosh](/delph-in/docs/wiki/LkbMacintosh).
 
 - [Heart of Gold](HeartofgoldTop): XML-based middleware for the integration of deep and shallow NLP components
