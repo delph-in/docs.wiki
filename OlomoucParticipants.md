@@ -21,3 +21,4 @@ Please add times **in UTC**:
 |Guy Emerson|July 1-5|in person||
 |Eric Zinda|July 1-5|in person||
 |Emily M. Bender|July 1-5|in person | also HPSG! |
+|Dan Flickinger|July 1-5|in person | also HPSG! |
