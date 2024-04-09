@@ -20,3 +20,4 @@ Please add times **in UTC**:
 |Ann Copestake|July 1-5 | in person | |
 |Guy Emerson|July 1-5|in person||
 |Eric Zinda|July 1-5|in person||
+|Emily M. Bender|July 1-5|in person | also HPSG! |
