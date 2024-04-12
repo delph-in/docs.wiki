@@ -27,3 +27,4 @@ Please add times **in UTC**:
 |Kangsan Noh|July 1-5|in person | also HPSG |
 |Tara Wueger|July 1-5|in person||
 |Keren Ruditsky|July 1-5|in person||
+|Michael Goodman|July 1&ndash;3|in person||
