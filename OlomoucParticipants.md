@@ -25,3 +25,4 @@ Please add times **in UTC**:
 |Chris Curtis|July 1-5|in person...?||
 |Sanghoun Song|July 1-5|in person||
 |Kangsan Noh|July 1-5|in person | also HPSG |
+|Tara Wueger|July 1-5|in person||
