@@ -26,3 +26,4 @@ Please add times **in UTC**:
 |Sanghoun Song|July 1-5|in person||
 |Kangsan Noh|July 1-5|in person | also HPSG |
 |Tara Wueger|July 1-5|in person||
+|Keren Ruditsky|July 1-5|in person||
