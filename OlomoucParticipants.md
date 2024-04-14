@@ -28,3 +28,4 @@ Please add times **in UTC**:
 |Tara Wueger|July 1-5|in person||
 |Keren Ruditsky|July 1-5|in person||
 |Michael Goodman|July 1&ndash;3|in person||
+|Dan Flickinger|July 1-5|in person|also HPSG |
