@@ -29,3 +29,4 @@ Please add times **in UTC**:
 |Keren Ruditsky|July 1-5|in person||
 |Michael Goodman|July 1&ndash;3|in person||
 |Dan Flickinger|July 1-5|in person|also HPSG |
+|Petter Haugereid|July 1-4|in person||
