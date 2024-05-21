@@ -32,3 +32,4 @@ Please add times **in UTC**:
 |Michael Goodman|July 1&ndash;3|in person||
 |Dan Flickinger|July 1-5|in person|also HPSG |
 |Petter Haugereid|July 1-4|in person||
+|Elizabeth Conrad|July 1, 4-5|Virtual, 12-16 UTC|
