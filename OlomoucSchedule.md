@@ -2,11 +2,11 @@ Schedule at a glance!
 
 |Day    | Morning | Afternoon | Evening |
 |----------|---------|-----------|---------|  
-|Monday    |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00|
-|Tuesday   |Plenary  | Plenary   | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
-|Wednesday | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en)||
-|Thursday  | SIGs    | SIGs      | Banquet |
-|Friday    | SIGs    | SIGs      | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) |
+|[Monday](#monday)       |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00|
+|[Tuesday](#tuesday)     |Plenary  | Plenary   | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
+|[Wednesday](#wednesday) | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en)||
+|[Thursday](#thursday)   | SIGs    | SIGs      | Banquet |
+|[Friday](#friday)       | SIGs    | SIGs      | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) |
 
 # Full Program
 
