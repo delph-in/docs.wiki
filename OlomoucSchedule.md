@@ -4,7 +4,7 @@ Schedule at a glance!
 |----------|---------|-----------|---------|  
 |Monday    |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00|
 |Tuesday   |Plenary  | Plenary   | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
-|Wednesday | Plenary | Excursion |         |  
+|Wednesday | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en)||
 |Thursday  | SIGs    | SIGs      | Banquet |
 |Friday    | SIGs    | SIGs      | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) |
 
