@@ -44,6 +44,16 @@ There is a [detailed guide to accommodation in Olomouc from the Sinofon Project]
 
 # Social Activities
 
+* On Monday we have hired a local venue from 8pm [Variace](https://maps.app.goo.gl/MDy3LQ6fNXUmqauX9)
+  * We will start with a short stand up session by local comedians (Joanna, Francis and Quen)
+    * If you want to join let us know
+  * Then we will have karaoke
+  * Please buy your own drinks at the bar
+* On Wednesday we will have a full afternoon excursion to [Helfštýn Castle](https://helfstyn.cz/en).  We will have a guided tour and then a couple of free hours to wander around (there are cafes and ice-cream)  
+  * Our bus will leave Olomouc at 13:00 and then leave the castle at 17:00.  It is about half an hour away.
+* On Thursday we will have the Banquet at a local restaurant (TBD)
+  * We will ask meal preferences on Monday
+
 There are many nice open air restaurants/pubs around, we will suggest a different one each evening.
 
 # Local Guide
