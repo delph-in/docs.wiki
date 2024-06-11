@@ -4,7 +4,7 @@ The following is a list of participants registered for the [**2024 DELPH-IN Summ
   If with kids, please add X+Y (for adults and kids).
 * The excursion will be to [Helfštýn Castle](https://helfstyn.cz/en).  We will have a guided tour and then a couple of free hours to wander around (there are cafes and ice-cream)
 * Please add your size for the T-shirt!  Dimensions [here](https://onlinecatalog.malfini.com/file/pdf/size_chart/129---product_size.pdf)
-  * If you want additional T-shirts please note.  They will be around 200 CZK.
+  * If you want additional T-shirts please note.  They will be around ~200~ 300 CZK.
 
 
 Any member of the DELPHIN organization is invited and is encouraged to register here.
