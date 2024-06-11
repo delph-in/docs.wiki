@@ -1,13 +1,25 @@
 The following is a list of participants registered for the [**2024 DELPH-IN Summit**](OlomoucTop), to be held in Olomouc Czechia, during the week of July 1-5, 2024. 
 
+* Please add if you are planning to come to the banquet and excursion (and if so how many people).  
+  If with kids, please add X+Y (for adults and kids).
+* The excursion will be to a [Helfštýn Castle](https://helfstyn.cz/en).  We will have a guided tour and then a couple of free hours to wander around (there are cafes and ice-cream)
+* Please add your size for the T-shirt!  Dimensions [here](https://data.datadepo.cz/custom-data/145-textiladler/102-102---product_size.pdf)
+  * If you want additional T-shirts please note.  They will be around 200 CZK.
+
+
 Any member of the DELPHIN organization is invited and is encouraged to register here.
+
+There will be a registration fee this year, payable in cash when you arrive.  We would prefer Czech Crowns but will also accept Euros.  The exchange rate is rough, but we needed an even number to make change easily.  Registration covers coffee/juice/snacks during the day, stand up/karaoke on Monday (but not drinks), Excursion on Wednesday, Banquet on Thursday, and one T-Shirt.   Virtual participation is fee.
+
+| Type  | Czech Crowns | Euros | 
+|-------|------: | -----: | 
+| General | 3,500 | 150 |
+| Student | 2,500 | 100 | 
 
 Please register your planned participation by editing this table to indicate which dates you'll 
 be attending, your mode of participation (i.e. Virtual or In-Person) and, if virtual, during which hours on those dates you can attend.
 
-Please add if you are planning to come to the banquet and excursion (and if so how many people).  
-If with kids, please add X+Y (for adults and kids).
-The excursion will be to a nearby town or castle (TBD).
+
 
 Please add times **in UTC**:
 [worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?Day=1&Mon=7&Y=2024&L0=UTC&L1=CZ&L2=SG&L3=BR-RJ&L4=US-WA&L5=&L6=&L7=)
