@@ -2,16 +2,15 @@
 
 The 20th DELPH-IN [Summit](SummitTop) will take place over July 01-05 2024, at Palacký University, Olomouc, Czechia.  It will be followed by the 31st HPSG conference (July 08-10).
 
-
+### Remember to bring
+ * Registration fee (in cash)
+ * Name tag (if you have one)
 
 ## Registration
 
 Please register at the [2024 participants page](OlomoucParticipants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
 
-There will be a registration fee, please see the participants page for details.
-
-### Organization
-The local organization is handled by Francis Bond and Joanna Sio.
+There is be a registration fee, please see the [participants page](OlomoucParticipants) for details.
 
 ## We will co-locate with HPSG 2024
 
@@ -20,7 +19,7 @@ The local organization is handled by Francis Bond and Joanna Sio.
 
 # Program
 
-The [summit program](https://github.com/delph-in/docs/wiki/OlomoucSchedule) will be prepared.  The program co-chairs this year are Dan Flickinger and Guy Emerson.
+The [summit program](https://github.com/delph-in/docs/wiki/OlomoucSchedule) is now up!  The program co-chairs this year are Dan Flickinger and Guy Emerson.
 
 
 # Location
@@ -50,3 +49,7 @@ There are many nice open air restaurants/pubs around, we will suggest a differen
 # Local Guide
 
 Please take a look at the [Practical Guide](https://sinofon.cz/practical-information/) for some info about the weather, sightseeing, eating out, currency, visas and so forth.
+
+### Organization
+The local organization is handled by Francis Bond and Joanna Sio.
+
