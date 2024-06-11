@@ -2,14 +2,14 @@ The following is a list of participants registered for the [**2024 DELPH-IN Summ
 
 * Please add if you are planning to come to the banquet and excursion (and if so how many people).  
   If with kids, please add X+Y (for adults and kids).
-* The excursion will be to a [Helfštýn Castle](https://helfstyn.cz/en).  We will have a guided tour and then a couple of free hours to wander around (there are cafes and ice-cream)
+* The excursion will be to [Helfštýn Castle](https://helfstyn.cz/en).  We will have a guided tour and then a couple of free hours to wander around (there are cafes and ice-cream)
 * Please add your size for the T-shirt!  Dimensions [here](https://data.datadepo.cz/custom-data/145-textiladler/102-102---product_size.pdf)
   * If you want additional T-shirts please note.  They will be around 200 CZK.
 
 
 Any member of the DELPHIN organization is invited and is encouraged to register here.
 
-There will be a registration fee this year, payable in cash when you arrive.  We would prefer Czech Crowns but will also accept Euros.  The exchange rate is rough, but we needed an even number to make change easily.  Registration covers coffee/juice/snacks during the day, stand up/karaoke on Monday (but not drinks), Excursion on Wednesday, Banquet on Thursday, and one T-Shirt.   Virtual participation is fee.
+There will be a registration fee this year, payable in cash when you arrive.  We would prefer Czech Crowns but will also accept Euros.  The exchange rate is rough, but we needed an even number to make change easily.  Registration covers coffee/juice/snacks during the day, stand up/karaoke on Monday (but not drinks), Excursion on Wednesday, Banquet on Thursday, and one T-Shirt.   Virtual participation is free.  
 
 | Type  | Czech Crowns | Euros | 
 |-------|------: | -----: | 
