@@ -8,7 +8,7 @@ The 20th DELPH-IN [Summit](SummitTop) will take place over July 01-05 2024, at P
 
 Please register at the [2024 participants page](OlomoucParticipants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, and if so your preferred times (for meeting scheduling).
 
-There may be a small registration fee.
+There will be a registration fee, please see the participants page for details.
 
 ### Organization
 The local organization is handled by Francis Bond and Joanna Sio.
@@ -20,16 +20,20 @@ The local organization is handled by Francis Bond and Joanna Sio.
 
 # Program
 
-The [summit program](https://github.com/delph-in/docs/wiki/OlomoucSchedule) will be prepared.  The program co-chairs this year are TBA.
+The [summit program](https://github.com/delph-in/docs/wiki/OlomoucSchedule) will be prepared.  The program co-chairs this year are Dan Flickinger and Guy Emerson.
 
 
 # Location
 
-The meeting will take place on campus.
+The meeting will take place on campus in the [Asian Studies Department of Palacký University](https://maps.app.goo.gl/u3hPu27YxKTk1dvz7).
+
+We will be on the second floor.
 
 ## Wifi at the venue
 
 Access to `eduroam` is available. Palacký University belongs to the `eduroam` initiative and, therefore, enables users of any organization affiliated with the `eduroam` initiative to access its wireless network. The visiting user must use the eduroam `SSID`. Before coming and using the wireless network, we recommend that you check that your organization belongs to the eduroam initiative and that you have configured the service on your device.
+
+We also have guest wifi for those with no eduroam.
 
 # Travel
 
@@ -41,6 +45,7 @@ There is a [detailed guide to accommodation in Olomouc from the Sinofon Project]
 
 # Social Activities
 
+There are many nice open air restaurants/pubs around, we will suggest a different one each evening.
 
 # Local Guide
 
