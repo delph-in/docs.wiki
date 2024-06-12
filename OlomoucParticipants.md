@@ -36,7 +36,7 @@ Please add times **in UTC**:
 |Ann Copestake|July 1-5 | in person |1|1||leaving Friday morning|
 |Guy Emerson|July 1-5|in person|||||
 |Eric Zinda|July 1-5|in person|1|1|M||
-|Emily M. Bender|July 1-5|in person |||| also HPSG! |
+|Emily M. Bender|July 1-5|in person |1|1|M| also HPSG! |
 |Luis Morgado da Costa|July 1-5|in person |||| and a couple days before and after |
 |Chris Curtis|July 1-5|in person...?|||||
 |Sanghoun Song|July 1-5|in person|||||
