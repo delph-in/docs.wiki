@@ -44,7 +44,7 @@ Please add times **in UTC**:
 |Tara Wueger|July 1-5|in person| 1 | 1 | S | student |
 |Keren Ruditsky|July 1-5|in person|1|1|M|student|
 |Carly Crowther|July 1-5|in person|||| also HPSG |
-|Emily Luedke|July 1-5|in person|1|1|M| also HPSG |
+|Emily Luedke|July 1-5|in person|1|1|M| student |
 |Michael Goodman|July 1&ndash;3|in person|2+3|0|||
 |Dan Flickinger|July 1-5|in person|1|1|L|also HPSG |
 |Petter Haugereid|July 1-4|in person||||
