@@ -41,7 +41,7 @@ Please add times **in UTC**:
 |Chris Curtis|July 1-5|in person...?|||||
 |Sanghoun Song|July 1-5|in person|||||
 |Kangsan Noh|July 1-5|in person |||| also HPSG |
-|Tara Wueger|July 1-5|in person|||||
+|Tara Wueger|July 1-5|in person| 1 | 1 | S | student |
 |Keren Ruditsky|July 1-5|in person|||||
 |Carly Crowther|July 1-5|in person|||| also HPSG |
 |Emily Luedke|July 1-5|in person|1|1|M| also HPSG |
