@@ -42,7 +42,7 @@ Please add times **in UTC**:
 |Sanghoun Song|July 1-5|in person|||||
 |Kangsan Noh|July 1-5|in person |||| also HPSG |
 |Tara Wueger|July 1-5|in person| 1 | 1 | S | student |
-|Keren Ruditsky|July 1-5|in person|||||
+|Keren Ruditsky|July 1-5|in person|1|1|M|student|
 |Carly Crowther|July 1-5|in person|||| also HPSG |
 |Emily Luedke|July 1-5|in person|1|1|M| also HPSG |
 |Michael Goodman|July 1&ndash;3|in person|2+3|0|||
