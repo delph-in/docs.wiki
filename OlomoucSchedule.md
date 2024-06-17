@@ -58,7 +58,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | | Questioning Large Language Models’ Linguistic Knowledge (A Stochastic Parrot) (10+20) | Sanghoun & Kangsan |
 | | Discussion: Using DELPH-IN grammars in conjunction with LLMs (and not so L LMs) | Ann & Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:40 | **Pragmatics and Grammars (Chair: TBD)** ||
+| 14:00-15:40 | **Pragmatics and Grammar (Chair: TBD)** ||
 || Pragmatics and Sense in Perplexity (30) | Eric |
 || Discussion: A new approach to implementing pragmatics in Perplexity (30) | Eric |
 || Update on the Spanish Resource Grammar (20+20) | Olga |
