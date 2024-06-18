@@ -49,5 +49,5 @@ Please add times **in UTC**:
 |Dan Flickinger|July 1-5|in person|1|1|L|also HPSG |
 |Petter Haugereid|July 1-4|in person||||
 |Miša Krátka|July 1-5|in person||||student|
-|Elizabeth Conrad|July 1, 4-5|Virtual, 12-17 UTC|||||
+|Elizabeth Conrad|July 1, 4-5|Virtual, 12-17 UTC|||no shirt!||
 |Chun Hei Lo|July 1&ndash;5|Virtual|||||
