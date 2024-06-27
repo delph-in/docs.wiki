@@ -65,8 +65,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Discussion: A new approach to implementing pragmatics in Perplexity (30) | Eric |
 || Update on the Spanish Resource Grammar (20+20) | Olga |
 | 15:40-16:10 | *Break* ||
-| 16:10-17:20 | **Grammar Engineering (Chair: TBD)** || 
-|| Action Nominals in the Grammar Matrix (10+20) | Keren |
+| 16:10-17:30 | **Grammar Engineering (Chair: TBD)** || 
+|| Action Nominals in the Grammar Matrix (20+20) | Keren |
 || Light Verb Constructions in the Matrix (20+20) | Tara |
 | | **Social Program** ||
 | 20:00-late | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/) | Francis |
