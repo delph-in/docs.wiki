@@ -40,8 +40,8 @@ Please add times **in UTC**:
 |Emily M. Bender|July 1-5|in person |1|1|M| also HPSG! |
 |Luis Morgado da Costa|July 1-5|in person |1|1|| and a couple days before and after |
 |Chris Curtis|July 1-5|in person...?|||||
-|Sanghoun Song|July 1-5|in person|||||
-|Kangsan Noh|July 1-5|in person |||| also HPSG |
+|Sanghoun Song|July 1-5|in person|1|1|XXL||
+|Kangsan Noh|July 1-5|in person |1|1|M| also HPSG |
 |Tara Wueger|July 1-5|in person| 1 | 1 | S | student |
 |Keren Ruditsky|July 1-5|in person|1|1|M|student|
 |Carly Crowther|July 1-5|in person|1|1|M| student & also HPSG |
