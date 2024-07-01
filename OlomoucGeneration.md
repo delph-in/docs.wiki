@@ -48,19 +48,19 @@ Guy: Could extend notion of equivlance to include paraphrase.
 
 Ann: No -- part of generation is checking equivalence, and need to be able to check that along the way. Accepting arbitrary paraphrases wouldn't work as a component in that sort of equivalence for the generator.
 
-Jon: Right, because otherwise we'd be back to shake and bake, with no filtering.
+John: Right, because otherwise we'd be back to shake and bake, with no filtering.
 
 Guy: Notion of MRS equivalent needs to be strong enough to be fit into this generation paradigm?
 
 Ann: Paraphrase rules can talk about semantic equivalence, but not MRS equivalent in terms of what's formally included in the generator.
 
-Jon: Very strong design constraint that the indexes are not string positions as in parsing, but EPs covered in the input. Can't cover one EP more than once and you've got to cover all of them. Without that it's not tractable. MRS equivalence has to satisfy that -- has to have all of the EPs in some form or other.
+John: Very strong design constraint that the indexes are not string positions as in parsing, but EPs covered in the input. Can't cover one EP more than once and you've got to cover all of them. Without that it's not tractable. MRS equivalence has to satisfy that -- has to have all of the EPs in some form or other.
 
-Jon: Difference in sorts within an EP is fine. But coalescing two is not good at all. Nor is losing one.
+John: Difference in sorts within an EP is fine. But coalescing two is not good at all. Nor is losing one.
 
 Emily: And specializing a PRED value is okay?
 
-Jon: Should be.
+John: Should be.
 
 Dan: Yes, we use it for e.g. can v. be-able-to. Have an underspecified relation type, which can be used in generator input and gets specialized to whichever fits (e.g. in a given tense).
 
@@ -78,23 +78,23 @@ Ann: Breaks heuristic of parsing to see what the input MRSes should be.
 
 Ann: Obviously can't do this too much, or the search space gets too big. Don't konw if we constrain that ahead of time, or what happens if you put in a whole sequence of coindexed EPs with no PRED values.
 
-Jon: Differences between ace and lkb often seem to boil down to MRS equivalence, because it's not fully specified.
+John: Differences between ace and lkb often seem to boil down to MRS equivalence, because it's not fully specified.
 
 Ann: I think we should be able to specify it tightly.
 
 Dan: If we can get LKB and ace to implement same specification and then see if both ace and LKB give the same outputs.
 
-Jon: MRS equivalence testsuite would be nice.
+John: MRS equivalence testsuite would be nice.
 
 Dan: Thoughts about semantically empty lexical entries?
 
-Jon: No new ideas, sorry.
+John: No new ideas, sorry.
 
 Dan: There's a messy long file of descriptions of which MRSes are compatible with semantically empty lexical entries. E.g. is in "The dog is barking" -- is contributing tense/aspect but no predication. Need to know from that MRS that which forms of be should be added to the chart.
 
 Ann: Interesting experiment would be to look at how important the tight specification of those rules is. Make things less error prone by relaxing them, but check efficiency hit. It's not just the problem of having to introducing one lexical entry --- because the sentence can be arbitrarily long.
 
-Jon: A parse bank might help in writing trigger rules.
+John: A parse bank might help in writing trigger rules.
 
 Ann: Tried that about 20 years ago (autogenerating trigger rules). MPhil student found some examples that were missing in the existing trigger rules. But could be maybe a bit sloppier ...
 
@@ -112,25 +112,25 @@ Francis: And it will be linked to it, right?
 
 EMB: Do sem empty things stay linked to the parts of the MRS that triggered them?
 
-Jon: Clever stuff with modification that has a filter at every point that drops impossible bits of MRSes because of modification needs ... 
+John: Clever stuff with modification that has a filter at every point that drops impossible bits of MRSes because of modification needs ... 
 
 Dan: The dog is barking and was sleeping.
 
-Jon: Oh that's different.
+John: Oh that's different.
 
 Ann: Skolemization might help here, but don't remember the details here.
 
-Jon: It's not just modification -- when you lose access to the index and you still need to attach things to it.
+John: It's not just modification -- when you lose access to the index and you still need to attach things to it.
 
 Ann: What we call skolemization isn't really skolemization at all. (Potentially dramatically misleading, but we've always called it that.)
 
-Jon: Something like reifying...
+John: Something like reifying...
 
 Ann: If you're doing DMRS then that happens becasue of the links anyway. That's where that information is stored.
 
 EMB: Do we try to unify is(TENSE present) with sleeping(TENSE past) and fail, or do we know not to try?
 
-Ann/Jon: Think so, but don't remember.
+Ann/John: Think so, but don't remember.
 
 Guy: Four things to formalize:
 1. MRS equivalence
@@ -148,7 +148,7 @@ Guy: We want to ensure that the notion of MRS equivalence is strong enough that 
 
 Ann: There are some notions of MRS equivalence that you might like but where you can't do that.
 
-Jon: Semantically contentful rules also need to be thrown in with the right indexing as well.
+John: Semantically contentful rules also need to be thrown in with the right indexing as well.
 
 Dan: In some sense part of lexical look-up.
 
@@ -164,17 +164,17 @@ Guy: Could still be important practical generation.
 
 Ann: Even if ace and the lkb did different things there, and one was more liberal than the other, so long as one wasn't excluding something that had to be there, it wouldn't matter. Free for a developer to do something clever.
 
-Jon: Trouble with something like supertagging is that it makes mistakes. Generation chart filtering might do the same. We might want to make that trade-off for efficiency (make it toggle-able).
+John: Trouble with something like supertagging is that it makes mistakes. Generation chart filtering might do the same. We might want to make that trade-off for efficiency (make it toggle-able).
 
-Ann: That's not about what generation does formally. And the sort of thing that only Woodley and Jon can do.
+Ann: That's not about what generation does formally. And the sort of thing that only Woodley and John can do.
 
-Jon: If it's separate like a supertagger, then I think anyone could do it.
+John: If it's separate like a supertagger, then I think anyone could do it.
 
 Guy: Then we need a formal definition of that interface.
 
 Ann: Trivial: For this MRS, these are the entries we needed.
 
-Jon: MRS equivalence is the biggest pain for developers. Behind most problems in generation have to do with it. Berthold pushes the generator quite hard and finds places where lkb/ace differ that are really hard to track down.
+John: MRS equivalence is the biggest pain for developers. Behind most problems in generation have to do with it. Berthold pushes the generator quite hard and finds places where lkb/ace differ that are really hard to track down.
 
 Ann: I think it was cleaner but slower, and I think it was made less clean but faster. Would rather it was parameterizable, built on a notion of equivalence which was clean, then with clear things added to it.
 
@@ -182,4 +182,4 @@ Ann: There might be a definition embedded in code that I wrote when the LKB was 
 
 Dan: In an ideal world... [scribe got distracted]
 
-Jon: I'd like to do that. No, wait. I'd like that to be happened.
+John: I'd like to do that. No, wait. I'd like that to be happened.
