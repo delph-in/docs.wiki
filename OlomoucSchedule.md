@@ -45,7 +45,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 15:40-16:10 | *Break* ||
 | 16:10-18:00 | **Language Generation (Chair: TBD)** || 
 || Referring Expression Generation using MRSs composed via the MRS Algebra (20+20) | Elizabeth |
-|| [Discussion: Generation with DELPH-IN grammars: formal specs, possible improvements](https://github.com/delph-in/docs/tree/main/summits/2024/cambridge.pdf) (60) | Ann |
+|| [Discussion: Generation with DELPH-IN grammars: formal specs, possible improvements](https://github.com/delph-in/docs/tree/main/summits/2024/generation-notes.pdf) (60) | Ann |
 | | **Social Program** ||
 | 20:00-late | Stand-up and Karaoke at [Variace](https://variace.eu/) | Francis |
 
