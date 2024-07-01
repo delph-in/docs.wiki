@@ -34,16 +34,16 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || UW (6) | Emily |
 | 9:50-10:30 | Semantics of Classifiers | Francis & Joanna ||
 | 10:30-11:00 | *Break* ||
-| 11:00-12:30 | **Theory and Applications (Chair: TBD)**||
+| 11:00-12:30 | **Theory and Applications (Chair: Emily)**||
 || [Judicious Incoherence: Towards a Resource-bounded Cognitive Theory of Language Understanding](https://github.com/delph-in/docs/blob/main/summits/2024/incoherence.pdf) (10+20) | Guy |
 || [Robots and CALL (Grounding Grammatical Error Detection)](https://github.com/delph-in/docs/blob/main/summits/2024/delphin-2024-lmc-GRAIL.pdf) (10+20) | Luis |
 || [Mapping MRS to Logic for Automatic Solving of Logic Problems](https://github.com/delph-in/docs/blob/main/summits/2024/mrs-to-logic-24-ar.pdf) (10+20) | Alexandre |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: TBD)** ||
+| 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: Olga)** ||
 || [Aligning the ERG with the Cambridge Grammar of the English Language](https://github.com/delph-in/docs/blob/main/summits/2024/cgel-erg.pdf) (20+20) | Dan |
 || Discussion: How to talk about DELPH-IN research to the rest of the NLP world (60) | Emily (Guy) |
 | 15:40-16:10 | *Break* ||
-| 16:10-18:00 | **Language Generation (Chair: TBD)** || 
+| 16:10-18:00 | **Language Generation (Chair: Guy)** || 
 || Referring Expression Generation using MRSs composed via the MRS Algebra (20+20) | Elizabeth |
 || [Discussion: Generation with DELPH-IN grammars: formal specs, possible improvements](https://github.com/delph-in/docs/tree/main/summits/2024/generation-notes.pdf) (60) | Ann |
 | | **Social Program** ||
