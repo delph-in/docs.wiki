@@ -2,7 +2,7 @@ Schedule at a glance!
 
 |Day    | Morning | Afternoon | Evening |
 |----------|---------|-----------|---------|  
-|[Monday](#monday)       |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00|
+|[Monday](#monday)       |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00 [Song Catalog](https://www.karafun.com/karaoke/)|
 |[Tuesday](#tuesday)     |Plenary  | Plenary   | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
 |[Wednesday](#wednesday) | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en)||
 |[Thursday](#thursday)   | SIGs    | SIGs      | Banquet |
