@@ -41,7 +41,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: TBD)** ||
 || Aligning the ERG with the Cambridge Grammar of the English Language (20+20) | Dan |
-|| Discussion: How to talk about DELPH-IN research to the rest of the NLP world (60) | Emily |
+|| Discussion: How to talk about DELPH-IN research to the rest of the NLP world (60) | Emily (Guy) |
 | 15:40-16:10 | *Break* ||
 | 16:10-18:00 | **Language Generation (Chair: TBD)** || 
 || Referring Expression Generation using MRSs composed via the MRS Algebra (20+20) | Elizabeth |
