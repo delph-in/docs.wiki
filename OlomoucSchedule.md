@@ -40,7 +40,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Mapping MRS to Logic for Automatic Solving of Logic Problems](https://github.com/delph-in/docs/blob/main/summits/2024/mrs-to-logic-24-ar.pdf) (10+20) | Alexandre |
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: TBD)** ||
-|| [Aligning the ERG with the Cambridge Grammar of the English Language](https://github.com/delph-in/docs/blob/main/summits/2024/cgel-dpf.pdf) (20+20) | Dan |
+|| [Aligning the ERG with the Cambridge Grammar of the English Language](https://github.com/delph-in/docs/blob/main/summits/2024/cgel-erg.pdf) (20+20) | Dan |
 || Discussion: How to talk about DELPH-IN research to the rest of the NLP world (60) | Emily (Guy) |
 | 15:40-16:10 | *Break* ||
 | 16:10-18:00 | **Language Generation (Chair: TBD)** || 
