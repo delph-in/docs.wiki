@@ -51,4 +51,4 @@ Please add times **in UTC**:
 |Petter Haugereid|July 1-4|in person|1|0|M|
 |Miša Krátka|July 1-5|in person||||student|
 |Elizabeth Conrad|July 1, 4-5|Virtual, 12-17 UTC|||no shirt!||
-|Chun Hei Lo|July 1&ndash;5|Virtual|||||
+|Chun Hei Lo|July 1&ndash;5|Virtual||||Mon: 0700-1600 UTC <br> Tue: 0700-1030 UTC <br> Thurs and Fri: TBC given the SIGs schedule!|
