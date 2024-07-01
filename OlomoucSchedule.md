@@ -36,7 +36,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | **Theory and Applications (Chair: TBD)**||
 || Judicious Incoherence: Towards a Resource-bounded Cognitive Theory of Language Understanding (10+20) | Guy |
-|| Robots and CALL (Grounding Grammatical Error Detection) (10+20) | Luis |
+|| [Robots and CALL (Grounding Grammatical Error Detection)](https://github.com/delph-in/docs/blob/main/summits/2024/delphin-2024-lmc-GRAIL.pdf) (10+20) | Luis |
 || Mapping MRS to Logic for Automatic Solving of Logic Problems (10+20) | Alexandre |
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: TBD)** ||
