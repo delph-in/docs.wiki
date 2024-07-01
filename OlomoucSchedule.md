@@ -30,7 +30,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Welcome & Introductions (25) | Francis, Dan, Guy & All |
 || [Cambridge](https://github.com/delph-in/docs/tree/main/summits/2024/cambridge.pdf) (6) | Guy |
 || [Palacký, Olomouc](https://github.com/delph-in/docs/tree/main/summits/2024/upol-update-2024.pdf) (6) | Francis |
-|| Perplexity (6) | Eric |
+|| [Perplexity (6)](https://github.com/delph-in/docs/blob/main/summits/2024/PerplexitySite2024.pdf) | Eric |
 || UW (6) | Emily |
 | 9:50-10:30 | Semantics of Classifiers | Francis & Joanna ||
 | 10:30-11:00 | *Break* ||
