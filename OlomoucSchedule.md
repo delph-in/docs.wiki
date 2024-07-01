@@ -4,7 +4,7 @@ Schedule at a glance!
 |----------|---------|-----------|---------|  
 |[Monday](#monday)       |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00 [Song Catalog](https://www.karafun.com/karaoke/)|
 |[Tuesday](#tuesday)     |Plenary  | Plenary   | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
-|[Wednesday](#wednesday) | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en)||
+|[Wednesday](#wednesday) | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en) 14:00-18:00||
 |[Thursday](#thursday)   | SIGs    | SIGs      | Banquet |
 |[Friday](#friday)       | SIGs    | SIGs      | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) |
 
@@ -85,8 +85,8 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 11:00-12:00 | **Business Meeting and Planning SIGs (Chair: Dan)**||
 | |  Business Meeting (30)  | All |
 | |  Planning SIGs (30) | Dan & Guy |
-| 12:00-13:30 | *Lunch (in town)* ||
-| | **Excursion** ||
+| 12:00-13:45| *Lunch (in town)* ||
+| 13:45-18:00 | **Excursion**  Meet in the [bus station](https://maps.app.goo.gl/iWxhRDrUSNdETzbZ7)||
 
 ## Thursday
 
