@@ -30,12 +30,12 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Welcome & Introductions (25) | Francis, Dan, Guy & All |
 || [Cambridge](https://github.com/delph-in/docs/tree/main/summits/2024/cambridge.pdf) (6) | Guy |
 || [Palacký, Olomouc](https://github.com/delph-in/docs/tree/main/summits/2024/upol-update-2024.pdf) (6) | Francis |
-|| [Perplexity (6)](https://github.com/delph-in/docs/blob/main/summits/2024/PerplexitySite2024.pdf) | Eric |
+|| [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2024/PerplexitySite2024.pdf) (6) | Eric |
 || UW (6) | Emily |
 | 9:50-10:30 | Semantics of Classifiers | Francis & Joanna ||
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | **Theory and Applications (Chair: TBD)**||
-|| Judicious Incoherence: Towards a Resource-bounded Cognitive Theory of Language Understanding (10+20) | Guy |
+|| [Judicious Incoherence: Towards a Resource-bounded Cognitive Theory of Language Understanding](https://github.com/delph-in/docs/blob/main/summits/2024/incoherence.pdf) (10+20) | Guy |
 || [Robots and CALL (Grounding Grammatical Error Detection)](https://github.com/delph-in/docs/blob/main/summits/2024/delphin-2024-lmc-GRAIL.pdf) (10+20) | Luis |
 || Mapping MRS to Logic for Automatic Solving of Logic Problems (10+20) | Alexandre |
 | 12:30-14:00 | *Lunch (in town)* ||
