@@ -3,9 +3,9 @@ Schedule at a glance!
 |Day    | Morning | Afternoon | Evening |
 |----------|---------|-----------|---------|  
 |[Monday](#monday)       |Plenary  | Plenary   | Stand-up and Karaoke at [Variace](https://variace.eu/) from 20:00 [Song Catalog](https://www.karafun.com/karaoke/)|
-|[Tuesday](#tuesday)     |Plenary  | Plenary   | [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
+|[Tuesday](#tuesday)     |Plenary  | Plenary   | 18:30 [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
 |[Wednesday](#wednesday) | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en) 14:00-18:00||
-|[Thursday](#thursday)   | SIGs    | SIGs      | Banquet |
+|[Thursday](#thursday)   | SIGs    | SIGs      | 20:00 Banquet [Bistro Nro 66]()https://www.facebook.com/Nro669 |
 |[Friday](#friday)       | SIGs    | SIGs      | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) |
 
 Note that Friday and Saturday are public holidays in Czechia: [Saints Cyril and Methodius Day](https://en.wikipedia.org/wiki/Cyril_and_Methodius) and [Jan Huss day](https://en.wikipedia.org/wiki/Jan_Hus).  These celebrate, among other things, the creation of the Glagolitic alphabet (the ancestor of Cyrillic) and the orthographic reform of writing a diacritic to replace a digraph (_cz_ to _č_: by Huss in his _De Orthographia Bohemica_ (1412)). 
