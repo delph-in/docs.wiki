@@ -62,12 +62,12 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | | Questioning Large Language Models’ Linguistic Knowledge (A Stochastic Parrot) (10+20) | Sanghoun & Kangsan |
 | | Discussion: Using DELPH-IN grammars in conjunction with LLMs (and not so L LMs) | Ann & Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:40 | **Pragmatics and Grammar (Chair: TBD)** ||
+| 14:00-15:40 | **Pragmatics and Grammar (Chair: Petter)** ||
 || [Pragmatics and Sense in Perplexity (30)](https://github.com/delph-in/docs/blob/main/summits/2024/Summit2024PerplexityInterpretations.pdf) | Eric |
 || Discussion: A new approach to implementing pragmatics in Perplexity (30) | Eric |
 || Update on the Spanish Resource Grammar (20+20) | Olga |
 | 15:40-16:10 | *Break* ||
-| 16:10-17:30 | **Grammar Engineering (Chair: TBD)** || 
+| 16:10-17:30 | **Grammar Engineering (Chair: Sanghoun)** || 
 || Action Nominals in the Grammar Matrix (20+20) | Keren |
 || [Light Verb Constructions in the Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/lvc-matrix-2024.pdf) (20+20) | Tara |
 | | **Social Program** ||
