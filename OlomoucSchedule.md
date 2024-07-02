@@ -65,7 +65,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 14:00-15:40 | **Pragmatics and Grammar (Chair: Petter)** ||
 || [Pragmatics and Sense in Perplexity](https://github.com/delph-in/docs/blob/main/summits/2024/Summit2024PerplexityInterpretations.pdf) (30) | Eric |
 || Discussion: A new approach to implementing pragmatics in Perplexity (30) | Eric |
-|| Update on the Spanish Resource Grammar (20+20) | Olga |
+|| [Update on the Spanish Resource Grammar](https://github.com/delph-in/docs/blob/main/summits/2024/OZ-DELPH_IN_2024_SRG.pdf) (20+20) | Olga |
 | 15:40-16:10 | *Break* ||
 | 16:10-17:30 | **Grammar Engineering (Chair: Sanghoun)** || 
 || [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/Action%20nominals%20in%20the%20Grammar%20Matrix.pdf) (20+20) | Keren |
