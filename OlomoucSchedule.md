@@ -78,7 +78,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Presenter (Scribe) |
 | :--- | :---    | :--- |
-| 9:00-10:30 | **Grammatical Theory and Engineering (Chair: TBD)** | 
+| 9:00-10:30 | **Grammatical Theory and Engineering (Chair: Michael)** | 
 || Adapting P&P functional categories in a typed feature structure grammar (20+20) | Petter |
 || Discussion: Constraining agreement in the Spanish grammar (and general issues with large grammars) (50) | Olga |
 | 10:30-11:00 | *Break* ||
