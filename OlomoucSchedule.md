@@ -69,7 +69,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 15:40-16:10 | *Break* ||
 | 16:10-17:30 | **Grammar Engineering (Chair: TBD)** || 
 || Action Nominals in the Grammar Matrix (20+20) | Keren |
-|| Light Verb Constructions in the Matrix (20+20) | Tara |
+|| [Light Verb Constructions in the Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/lvc-matrix-2024.pdf) (20+20) | Tara |
 | | **Social Program** ||
 | 20:00-late | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/) | Francis |
 
