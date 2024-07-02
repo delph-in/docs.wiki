@@ -63,7 +63,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | | Discussion: Using DELPH-IN grammars in conjunction with LLMs (and not so L LMs) | Ann & Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Pragmatics and Grammar (Chair: TBD)** ||
-|| Pragmatics and Sense in Perplexity (30) | Eric |
+|| [Pragmatics and Sense in Perplexity (30)](https://github.com/delph-in/docs/blob/main/summits/2024/Summit2024PerplexityInterpretations.pdf) | Eric |
 || Discussion: A new approach to implementing pragmatics in Perplexity (30) | Eric |
 || Update on the Spanish Resource Grammar (20+20) | Olga |
 | 15:40-16:10 | *Break* ||
