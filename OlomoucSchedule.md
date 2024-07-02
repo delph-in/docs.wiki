@@ -68,7 +68,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || Update on the Spanish Resource Grammar (20+20) | Olga |
 | 15:40-16:10 | *Break* ||
 | 16:10-17:30 | **Grammar Engineering (Chair: Sanghoun)** || 
-|| [Action Nominals in the Grammar Matrix (20+20)] (https://github.com/delph-in/docs/blob/main/summits/2024/Action%20nominals%20in%20the%20Grammar%20Matrix%20(3).pdf) | Keren |
+|| [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/Action%20nominals%20in%20the%20Grammar%20Matrix%20(3).pdf) (20+20) | Keren |
 || [Light Verb Constructions in the Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/lvc-matrix-2024.pdf) (20+20) | Tara |
 | | **Social Program** ||
 | 20:00-late | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/) | Francis |
