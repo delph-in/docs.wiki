@@ -60,7 +60,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | **Studying Large Language Models (Chair: Luis)**||
 | | Questioning Large Language Models’ Linguistic Knowledge (A Stochastic Parrot) (10+20) | Sanghoun & Kangsan |
-| | Discussion: Using DELPH-IN grammars in conjunction with LLMs (and not so L LMs) | Ann & Dan |
+| | Discussion: Using DELPH-IN grammars in conjunction with LLMs (and not so L LMs) ([notes](https://github.com/delph-in/docs/blob/main/summits/2024/DELPH-IN 2024_ LLM discussion-notes.txt)) | Ann & Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Pragmatics and Grammar (Chair: Petter)** ||
 || [Pragmatics and Sense in Perplexity](https://github.com/delph-in/docs/blob/main/summits/2024/Summit2024PerplexityInterpretations.pdf) (30) | Eric |
