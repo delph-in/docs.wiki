@@ -31,7 +31,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Cambridge](https://github.com/delph-in/docs/tree/main/summits/2024/cambridge.pdf) (6) | Guy |
 || [Palacký, Olomouc](https://github.com/delph-in/docs/tree/main/summits/2024/upol-update-2024.pdf) (6) | Francis |
 || [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2024/PerplexitySite2024.pdf) (6) | Eric |
-|| UW (6) | Emily |
+|| [UW](https://github.com/delph-in/docs/blob/main/summits/2024/UW-site-update.pdf) (6) | Emily |
 | 9:50-10:30 | Semantics of Classifiers | Francis & Joanna ||
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | **Theory and Applications (Chair: Emily)**||
@@ -41,7 +41,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: Olga)** ||
 || [Aligning the ERG with the Cambridge Grammar of the English Language](https://github.com/delph-in/docs/blob/main/summits/2024/cgel-erg.pdf) (20+20) | Dan |
-|| Discussion: How to talk about DELPH-IN research to the rest of the NLP world (60) | Emily (Guy) |
+|| [Discussion: How to talk about DELPH-IN research to the rest of the NLP world]((https://github.com/delph-in/docs/blob/main/summits/2024/how-to-talk-discussion.pdf) ) (60) | Emily (Guy) |
 | 15:40-16:10 | *Break* ||
 | 16:10-18:00 | **Language Generation (Chair: Guy)** || 
 || [Referring Expression Generation using MRSs composed via the MRS Algebra](https://github.com/delph-in/docs/blob/main/summits/2024/conrad_REG_with_MRS.pdf) (20+20) | Elizabeth (Liz) |
