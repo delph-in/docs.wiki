@@ -56,7 +56,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 9:00-10:30 | **Tools and Systems (Chair: Ann)** | 
 || [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2024/lkb-fos-update-24.pdf) (10+20) | John |
 || Implementing Some Functionalities of PyDelphin in Lean (10+20) | Alexandre |
-|| Hosting DELPH-IN Parsers/Demo @VU Amsterdam (10+20) | Luis |
+|| [Hosting DELPH-IN Parsers/Demo @VU Amsterdam](https://github.com/delph-in/docs/blob/main/summits/2024/delphin-2024-lmc-vudemo.pdf) (10+20) | Luis |
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | **Studying Large Language Models (Chair: Luis)**||
 | | Questioning Large Language Models’ Linguistic Knowledge (A Stochastic Parrot) (10+20) | Sanghoun & Kangsan |
