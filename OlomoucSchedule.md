@@ -71,7 +71,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 || [Action Nominals in the Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/Action%20nominals%20in%20the%20Grammar%20Matrix.pdf) (20+20) | Keren |
 || [Light Verb Constructions in the Matrix](https://github.com/delph-in/docs/blob/main/summits/2024/lvc-matrix-2024.pdf) (20+20) | Tara |
 | | **Social Program** ||
-| 20:00-late | Maybe [Bar Zahrada "Garden Bar"](https://barzahrada.cz/) | Francis |
+| 18:30-late | `OPT +` dinner at  [Bar Zahrada "Garden Bar"](https://barzahrada.cz/) | Francis |
 
 
 ## Wednesday
