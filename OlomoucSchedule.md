@@ -125,6 +125,6 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 - Francis and Dan: WordNet and ERG
 - Olga and Dan: Distinguishing machine-written from human-authored text using DELPH-IN resources
 - Olga and Ann: Funding for DELPH-IN related research
-
+- Guy: synthetic data
 
 
