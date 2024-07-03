@@ -124,7 +124,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
   - searching treebanks with [grewmatch](https://match.grew.fr/) a tree matcher/rewriter that UD uses from INRIA
   - web version
   - more statistics over the rules/types computed and displayed
-- Elizabeth: Understanding and using the SEM-I (semantic interface)
+- Elizabeth: Understanding and using the SEM-I (semantic interface) and algebra (Afternoons)
 - Luis: Treebanking with HPC
 - Luis: New Demo Specifications and Wishlist
 - Francis and Dan: WordNet and ERG
