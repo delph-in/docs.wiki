@@ -128,6 +128,6 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 - Olga and Dan: Distinguishing machine-written from human-authored text using DELPH-IN resources
 - Olga and Ann: Funding for DELPH-IN related research
 - Guy: synthetic data
-- Francis, Sanghoun: reviving the SRG
+- Francis, Sanghoun: reviving the KRG
 
 
