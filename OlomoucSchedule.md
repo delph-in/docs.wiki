@@ -134,3 +134,5 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 - Francis, Sanghoun: reviving the KRG
 - Tara: chasing the matrix, updating existing grammars to learn from new matrix libraries.
 
+Please give your preferences in [this spreadsheet](https://docs.google.com/spreadsheets/d/1zPBiB9JAgOdxdZqiWcmVoPU3-uPpllfFQJvImppmFKg/edit?usp=sharing).
+
