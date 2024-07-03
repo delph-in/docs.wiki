@@ -120,11 +120,14 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 - Francis (and Frantisek, Luis, Olga): Abui morphology
 - Francis: Linguistic Type Database
+  - what do people want? an actual release, predicate search
+  - searching treebanks with [grewmatch](https://match.grew.fr/) a tree matcher/rewriter that UD uses from INRIA
 - Elizabeth: Understanding and using the SEM-I (semantic interface)
 - Luis: Treebanking with HPC
 - Francis and Dan: WordNet and ERG
 - Olga and Dan: Distinguishing machine-written from human-authored text using DELPH-IN resources
 - Olga and Ann: Funding for DELPH-IN related research
 - Guy: synthetic data
+- Francis, Sanghoun: reviving the SRG
 
 
