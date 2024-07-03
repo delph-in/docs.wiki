@@ -92,13 +92,13 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader (Scribe) |
 | :--- | :---    | :--- |
-| 9:00-10:30 | SIGs | TBD |
+| 9:00-10:30 | (1) Funding opportunities -- (2) Lexical Type DB | Ann + Olga -- Francis |
 | 10:30-11:00 | *Break* ||
-| 11:00-12:30 | SIGs | TBD |
+| 11:00-12:30 | Distinguishing human vs. LLM authoring | Olga + Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:30 | SIGs | TBD |
+| 14:00-15:30 | (1) Synthesizing text -- (2) Korean grammar | Guy -- Sanghoun + Francis |
 | 15:30-16:00 | *Break* ||
-| 16:00-17:30 | SIGs | TBD |
+| 16:00-17:30 | SEM-I (semantic interface) | Elizabeth |
 | 20:00-late | **Conference Banquet** | Francis |
 
 
@@ -106,13 +106,13 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader (Scribe) |
 | :--- | :---    | :--- |
-| 9:00-10:30 | SIGs | TBD |
+| 9:00-10:30 | Abui | Frantisek + Francis |
 | 10:30-11:00 | *Break* ||
-| 11:00-12:30 | SIGs | TBD |
+| 11:00-12:30 | Matrix-driven updating | Tara |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:30 | SIGs | TBD |
+| 14:00-15:30 | Demo wishlist | Luis |
 | 15:30-16:00 | *Break* ||
-| 16:00-17:30 | SIGs | TBD |
+| 16:00-17:30 | WordNet+ERG | Francis + Dan |
 | | **Social Program** ||
 | 20:00-late | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) | Francis |
 
