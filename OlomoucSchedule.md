@@ -5,7 +5,7 @@ Schedule at a glance!
 |[Monday](#monday)       |Plenary  | Plenary   | 20:00 Stand-up and Karaoke at [Variace](https://variace.eu/) [Song Catalog](https://www.karafun.com/karaoke/)|
 |[Tuesday](#tuesday)     |Plenary  | Plenary   | 18:30 [Bar Zahrada "Garden Bar"](https://barzahrada.cz/)        | 
 |[Wednesday](#wednesday) | Plenary | Excursion to [Helfštýn Castle](https://helfstyn.cz/en) 14:00-18:00||
-|[Thursday](#thursday)   | SIGs    | SIGs      | 20:00 Banquet [Bistro Nro 66](https://www.facebook.com/Nro669) |
+|[Thursday](#thursday)   | SIGs    | SIGs      | 19:00 Banquet [Bistro Nro 66](https://www.facebook.com/Nro669) |
 |[Friday](#friday)       | SIGs    | SIGs      | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) |
 
 Note that Friday and Saturday are public holidays in Czechia: [Saints Cyril and Methodius Day](https://en.wikipedia.org/wiki/Cyril_and_Methodius) and [Jan Huss day](https://en.wikipedia.org/wiki/Jan_Hus).  These celebrate, among other things, the creation of the Glagolitic alphabet (the ancestor of Cyrillic) and the orthographic reform of writing a diacritic to replace a digraph (_cz_ to _č_: by Huss in his _De Orthographia Bohemica_ (1412)). 
@@ -99,7 +99,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 14:00-15:30 | (1) Synthesizing text -- (2) Korean grammar | Guy -- Sanghoun + Francis |
 | 15:30-16:00 | *Break* ||
 | 16:00-17:30 | SEM-I (semantic interface) | Elizabeth |
-| 20:00-late | **Conference Banquet** | Francis |
+| 19:00-late | **Conference Banquet** | Francis |
 
 
 ## Friday
