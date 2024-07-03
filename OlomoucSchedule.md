@@ -123,6 +123,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
   - what do people want? an actual release, predicate search
   - searching treebanks with [grewmatch](https://match.grew.fr/) a tree matcher/rewriter that UD uses from INRIA
   - web version
+  - more statistics over the rules/types computed and displayed
 - Elizabeth: Understanding and using the SEM-I (semantic interface)
 - Luis: Treebanking with HPC
 - Luis: New Demo Specifications and Wishlist
