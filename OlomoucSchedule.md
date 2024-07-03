@@ -125,6 +125,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
   - web version
 - Elizabeth: Understanding and using the SEM-I (semantic interface)
 - Luis: Treebanking with HPC
+- Luis: New Demo Specifications and Wishlist
 - Francis and Dan: WordNet and ERG
 - Olga and Dan: Distinguishing machine-written from human-authored text using DELPH-IN resources
 - Olga and Ann: Funding for DELPH-IN related research
