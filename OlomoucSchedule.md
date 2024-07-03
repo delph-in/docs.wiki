@@ -132,5 +132,5 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 - Olga and Ann: Funding for DELPH-IN related research
 - Guy: synthetic data
 - Francis, Sanghoun: reviving the KRG
-
+- Tara: chasing the matrix, updating existing grammars to learn from new matrix libraries.
 
