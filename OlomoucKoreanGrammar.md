@@ -1,6 +1,6 @@
-Notes from SIG on reanimating the KRG
+# Notes from SIG on reanimating the KRG
 
-# Scribe: Emily
+*Scribe: Emily*
 
 Francis: Goal of this session is to be able to parse a sentence with the KRG, using ace. Current status is that it compiles in ace, but doesn't parse.
 
