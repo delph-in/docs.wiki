@@ -106,7 +106,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 
 | Time | Content | Leader (Scribe) |
 | :--- | :---    | :--- |
-| 9:00-10:30 | Abui | Frantisek + Francis |
+| 9:00-10:30 | Abui [notes](OlomoucAbuiMorphology) | Frantisek + Francis |
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | Matrix-driven updating [notes](OlomoucMatrixDrivenUpdating) | Tara |
 | 12:30-14:00 | *Lunch (in town)* ||
