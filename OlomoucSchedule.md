@@ -98,7 +98,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:30 | (1) Synthesizing text -- (2) Korean grammar [notes](OlomoucKoreanGrammar) | Guy -- Sanghoun + Francis |
 | 15:30-16:00 | *Break* ||
-| 16:00-17:30 | SEM-I (semantic interface) | Elizabeth |
+| 16:00-17:30 | SEM-I (semantic interface) [notes](OlomoucSEMI) | Elizabeth |
 | 19:00-late | **Conference Banquet** | Francis |
 
 
