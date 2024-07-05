@@ -96,7 +96,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | Distinguishing human vs. LLM authoring | Olga + Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:30 | (1) Synthesizing text -- (2) Korean grammar | Guy -- Sanghoun + Francis |
+| 14:00-15:30 | (1) Synthesizing text -- (2) Korean grammar [notes](OlomoucKoreanGrammar) | Guy -- Sanghoun + Francis |
 | 15:30-16:00 | *Break* ||
 | 16:00-17:30 | SEM-I (semantic interface) | Elizabeth |
 | 19:00-late | **Conference Banquet** | Francis |
