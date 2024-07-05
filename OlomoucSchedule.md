@@ -108,7 +108,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | :--- | :---    | :--- |
 | 9:00-10:30 | Abui | Frantisek + Francis |
 | 10:30-11:00 | *Break* ||
-| 11:00-12:30 | Matrix-driven updating | Tara |
+| 11:00-12:30 | Matrix-driven updating [notes](OlomoucMatrixDrivenUpdating) | Tara |
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:30 | Demo wishlist | Luis |
 | 15:30-16:00 | *Break* ||
