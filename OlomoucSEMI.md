@@ -1,4 +1,4 @@
-** Scribe: Emily **
+*Scribe: Emily*
 
 Ann: Please explain again what the objective of your project is. Will help focus the history of SEM-I discussion.
 
