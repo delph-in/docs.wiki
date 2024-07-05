@@ -92,4 +92,6 @@ far:
 
 -   The lexical rule is being removed by lexical filtering, e.g. because it underspecifies TRAITS (or similar). See [here](https://delphinqa.ling.washington.edu/t/help-debugging-a-unification-surprise-involving-lexical-rules/875/4).
 
+-   (Applicable to ace only, not the LKB): If the value of [parsing-roots] in [ace/config.tdl] is a string that does not correspond to something in [roots.tdl], ace will refuse to put any edges into the spanning cell of the chart, even if they can be built interactively. Discovered in Olomouc, during [KRG discussion](OlomoucKoreanGrammar)
+
 [Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).
