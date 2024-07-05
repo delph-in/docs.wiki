@@ -274,3 +274,9 @@ is probably only partial, and additional links are welcome.
     -   [MRS Design for Light Verb Constructions in the Grammar Matrix](GaliciaMrsLvc)
     -   [Action Nominals in the Grammar Matrix](GaliciaNominalization)
     -   [Thai Serial Verb Constructions: an HPSG Implementation and Analysis](GaliciaThaiSvc)
+
+-   From the [2024 Olomouc Summit](OlomoucSchedule), July 2024
+
+    - [Generation with DELPH-IN grammars: formal specs, possible improvements](OlomoucGeneration)
+    - [SEM-I: What, Why, How?](OlomoucSEMI)
+ 
