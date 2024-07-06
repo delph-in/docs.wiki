@@ -123,7 +123,7 @@ Emily: Like MRP shared task?
 
 Dan: Stephan's student, and then Weiwei did very well on that.
 
-Ann: Probably the biggest market: synthetic data, e.g. ShapeWorld got traction with a lot of people, and now there's an even bigger market for it.
+Ann: Probably the biggest market: [synthetic data](OlomoucSynthetic), e.g. ShapeWorld got traction with a lot of people, and now there's an even bigger market for it.
 
 Carly Crowther: Concern that we're running out of data. PR of these tools as an alternative to that: we won't run out because we don't need it.
 
