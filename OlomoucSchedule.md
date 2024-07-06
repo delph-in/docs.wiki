@@ -112,7 +112,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:30 | Demo wishlist | Luis |
 | 15:30-16:00 | *Break* ||
-| 16:00-17:30 | WordNet+ERG | Francis + Dan |
+| 16:00-17:30 | WordNet+ERG | Francis + Dan [notes] (OlomoucWordNetERG)|
 | | **Social Program** ||
 | 20:00-late | Maybe [Svijanský Šenk "Svijany's Pub"](http://svijansky-senk.cz/) | Francis |
 
