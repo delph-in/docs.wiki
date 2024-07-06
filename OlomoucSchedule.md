@@ -41,7 +41,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 12:30-14:00 | *Lunch (in town)* ||
 | 14:00-15:40 | **Syntax; Communicating DELPH-IN Research (Chair: Olga)** ||
 || [Aligning the ERG with the Cambridge Grammar of the English Language](https://github.com/delph-in/docs/blob/main/summits/2024/cgel-erg.pdf) (20+20) | Dan |
-|| [Discussion: How to talk about DELPH-IN research to the rest of the NLP world](https://github.com/delph-in/docs/blob/main/summits/2024/how-to-talk-discussion.pdf) (60) [[notes|OlomoucCommunicating]] | Emily (Guy) |
+|| [Discussion: How to talk about DELPH-IN research to the rest of the NLP world](https://github.com/delph-in/docs/blob/main/summits/2024/how-to-talk-discussion.pdf) (60) [notes](OlomoucCommunicating) | Emily (Guy) |
 | 15:40-16:10 | *Break* ||
 | 16:10-18:00 | **Language Generation (Chair: Guy)** || 
 || [Referring Expression Generation using MRSs composed via the MRS Algebra](https://github.com/delph-in/docs/blob/main/summits/2024/conrad_REG_with_MRS.pdf) (20+20) | Elizabeth (Liz) |
@@ -96,7 +96,7 @@ Please upload your presentations [here](https://github.com/delph-in/docs/tree/ma
 | 10:30-11:00 | *Break* ||
 | 11:00-12:30 | Distinguishing human vs. LLM authoring | Olga + Dan |
 | 12:30-14:00 | *Lunch (in town)* ||
-| 14:00-15:30 | (1) Synthesizing text -- (2) Korean grammar [notes](OlomoucKoreanGrammar) | Guy -- Sanghoun + Francis |
+| 14:00-15:30 | (1) Synthesizing text [notes](OlomoucSynthetic) -- (2) Korean grammar [notes](OlomoucKoreanGrammar) | Guy -- Sanghoun + Francis |
 | 15:30-16:00 | *Break* ||
 | 16:00-17:30 | SEM-I (semantic interface) [notes](OlomoucSEMI) | Elizabeth |
 | 19:00-late | **Conference Banquet** | Francis |
