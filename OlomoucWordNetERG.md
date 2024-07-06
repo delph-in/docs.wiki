@@ -14,7 +14,7 @@ My hope is to use the ones I’ve done so far to train a statistical model to pr
 
 Luis: Have you started treebanking?
 
-Dan: Yes, I did enough to convince myself that it will work. What Luis is suspicious of is if when I added these extra ambiguities with the semantics, did they survive my pruning decisions? And the answer is yes, it is just seen as a new lexical type. This creates on average 20 additional decisions for each sentence. My expectation is that once I finish the painful filtering, I can get through the treebank again in a month and a half.
+Dan: Yes, I did enough to convince myself that it will work. What Luis is suspicious of is, if when I added these extra ambiguities with the semantics, did they survive my pruning decisions? And the answer is yes, it is just seen as a new lexical type. This creates on average 20 additional decisions for each sentence. My expectation is that once I finish the painful filtering, I can get through the treebank again in a month and a half.
 
 Alexandre: What are you doing that can make the process easier, because it does not seem like a one-man job, if someone else was going to do something similar?
 
@@ -28,7 +28,7 @@ Dan: Yes, we need a spot to note that this is a missing spot in the grammar.
 
 Luis: Are you happy with the distinctions you made so far?
 
-Dan: The nouns– yes. The verbs– very much no. There is a mixing of levels and kinds of expertise that has drifted into the verb sense distinctions. There is a paper in 1998/1999 (author name unknown) which explains that this is a confused way of sorting verb senses, and proposed a new idea, which was ignored. I am collecting notes to maybe eventually propose a better data-driven and conceptually-driven hierarchy of maybe 30 types of verbs. And then they would not match WordNet and we would have to consider that.
+Dan: The nouns– yes. The verbs– very much no. There is a mixing of different levels and various kinds of expertise that has drifted into the verb sense distinctions. There is a paper in 1998/1999 (author name unknown) which explains that this is a confused way of sorting verb senses, and it proposed a new idea, which was ignored. I am collecting notes to eventually propose a better data-driven and conceptually-driven hierarchy, of maybe 30 types of verbs. But then they would not match WordNet, and we would have to consider that.
 
 Francis: John McCrae in June of last year tried to finish the verb hierarchy, he had about 20 or 30 (Act, Think, Use, Feel, Behave, Reach, Exert, Be, Happen etc.). He had something that covered everything, but then took it out again because he was not happy with it. I am in constant communication with John so we could reach out to him about wanting to change the verb hierarchy.
 
@@ -40,13 +40,13 @@ Dan: I would want to look through the lens of this newer classification to see i
 
 Luis: From what you have seen so far, is more fine-grained granularity helpful, or just using more of a basic sense? How many do you think, about 40 categories, with three or four for each lexical type?
 
-Dan: Now that takes more than 10 seconds per decision, which takes me from six weeks to a year and a half.
+Dan: That would take more than 10 seconds per decision, which would take my timeline from six weeks to a year and a half.
 
 Luis: For grammarians who have a smaller treebank, what is the treebank to sense granularity ratio that we need?
 
 Dan: That’s something the mathematicians can figure out pretty fast. If you have a small treebank, the data is too sparse to have fine-grained senses. What would you hope to learn?
 
-Luis: I can learn from it, doing it post-hoc. Now I know I can add the distinctions from the beginning. I mean I believe in core senses. I would want to present them in a dictionary and I would collapse all the “banks” as an institution, all the “burn” as an injury.
+Luis: I can learn from it, doing it post-hoc. Now I know I can add the distinctions from the beginning. I mean I believe in core senses. I would want to present them in a dictionary and I would collapse all the “banks” as an institution, all the “burns” as an injury.
 
 Dan: We are recording another bit– the SYN-SENSE. I could expose this information that survives after I’ve done my cleaning up. And you can still do post-hoc annotation.
 
@@ -61,5 +61,7 @@ Dan: The 2025 version will be this big change, enriched. And I’ll put it on Gi
 Francis: The change will be so big we should probably call that release the ERG 3000.
 
 EMB: We can grab the 2020 and 2023 so we can host them?
+
+Dan: Yes.
 
 Francis: October 7th is the deadline for the Global WordNet conference, we should try for that.
