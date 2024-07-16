@@ -1,12 +1,9 @@
 These are the members of the DELPH-IN Standing Committee.
 
 
--   [EmilyBender](EmilyBender)
-
--   [FrancisBond](FrancisBond)
-
--   [JohnCarroll](JohnCarroll)
-
--   [DanFlickinger](DanFlickinger)
-
--   [StephanOepen](StephanOepen)
+- Emily Bender
+- Francis Bond
+- John Carroll
+- Guy Emerson
+- Dan Flickinger
+- Stephan Oepen
