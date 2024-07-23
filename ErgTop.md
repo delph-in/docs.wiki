@@ -22,6 +22,7 @@ You can get started quickly with a local compiled copy of the ERG and the ACE pa
 
 
 -   To parse a sentence and produce the semantics (MRS) for the first (most probable) analysis:
+
          $ ace -g erg.dat -1Tf
          $ Cats are not amused by children whose dogs bark.
 
