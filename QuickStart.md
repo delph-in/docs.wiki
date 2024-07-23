@@ -12,23 +12,23 @@ getting the latest version (since this wiki was last updated) are as
 follows:
 
 ```
-~$ wget http://sweaglesw.org/linguistics/ace/download/ace-0.9.29-x86-64.tar.gz -q -O - | tar xz
-~$ sudo mv ace-0.9.29 /opt/
+~$ wget http://sweaglesw.org/linguistics/ace/download/ace-0.9.34-x86-64.tar.gz -q -O - | tar xz
+~$ sudo mv ace-0.9.34 /opt/
 ```
 
 To make ACE accessible as a command, at its directory to the PATH
 variable (e.g., in .bashrc)
 
 ```
-PATH=/opt/ace-0.9.29:"$PATH"
+PATH=/opt/ace-0.9.34:"$PATH"
 ```
 
 Confirm that it is installed:
 
 ```
 ~$ ace -V
-ACE version 0.9.29
-compiled at 23:08:25 on Nov 19 2018
+ACE version 0.9.30
+compiled at 23:05:01 on Nov 21 2018
 ```
 
 ## Download the ERG
