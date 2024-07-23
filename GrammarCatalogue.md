@@ -50,11 +50,11 @@ generating metadata.
 | maintainer                  | [DanFlickinger](DanFlickinger)                                                                                    |
 | contributors                | [DanFlickinger](DanFlickinger); [RobMalouf](/RobMalouf); [EmilyBender](EmilyBender); [StephanOepen](StephanOepen) |
 | contact                     | <erg@delph-in.net>                                                                                                |
-| website                     | <https://github.com/delph-in/erg>                                                                                     |
+| website                     | <https://github.com/delph-in/docs/wiki/ErgTop>                                                                       |
 | demo                        | <http://delph-in.github.io/delphin-viz/demo/>                                                                                        |
 | documentation               | <https://github.com/delph-in/docs/wiki/ErgTop>                                                                            |
 | issue tracker               | <https://github.com/delph-in/erg/issues>                                                                                                                |
-| version control             | Github                                                                        |
+| version control             | <https://github.com/delph-in/erg>                                                                        |
 | latest revision             | [4eba9c6](https://github.com/delph-in/erg/commit/4eba9c616910606d1dd229f2704b012ad22e7ba8)                                                                                                          |
 | latest release              | 2023                                                                                                              |
 | canonical citation          | Flickinger 2000 (\[<http://lingo.stanford.edu/danf/ergbib.txt> .bib\])                                            |
