@@ -20,6 +20,11 @@ You can get started quickly with a local compiled copy of the ERG and the ACE pa
          $ tar xzvf 2023.tar.gz; cd 2023
          $ ace -G erg.dat -g ace/config.tdl
 
+
+-   To parse a sentence and produce the semantics (MRS) for the first (most probable) analysis:
+         $ ace -g erg.dat -1Tf
+         $ Cats are not amused by children whose dogs bark.
+
 -   The latest version of the ERG grammar files:
 
          $ git clone https://github.com/delph-in/erg.git
