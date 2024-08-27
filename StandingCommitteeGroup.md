@@ -6,5 +6,6 @@ These are the members of the DELPH-IN Standing Committee.
 - John Carroll
 - Guy Emerson
 - Dan Flickinger
+- Luís Morgado da Costa
 - Stephan Oepen
 - Olga Zamaraeva
