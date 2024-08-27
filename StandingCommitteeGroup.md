@@ -7,3 +7,4 @@ These are the members of the DELPH-IN Standing Committee.
 - Guy Emerson
 - Dan Flickinger
 - Stephan Oepen
+- Olga Zamaraeva
