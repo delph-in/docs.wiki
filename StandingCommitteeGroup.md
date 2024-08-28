@@ -8,4 +8,5 @@ These are the members of the DELPH-IN Standing Committee.
 - Dan Flickinger
 - Luís Morgado da Costa
 - Stephan Oepen
+- Alexandre Rademaker
 - Olga Zamaraeva
