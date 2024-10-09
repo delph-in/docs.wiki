@@ -67,7 +67,7 @@ the underlying verb. Additional feature constraints (form, case) can be specifie
 
 In the all-comps nominalization type, the nominalized verb takes two complements corresponding to the A and the P, as well as a determiner, if present in the language.
 It is possible to select whether the first complement of the nominalized verb is the A or the P argument. The question concerning this choice becomes visible whenever all-comps is selected as the nominalization type of a strategy.
-In the below English [eng] example, the first complement _of the secretary_ is the P argument and the second complement _by the chairman_ is the A argument
+In the below English [eng] example, the first complement _of the secretary_ is the P argument and the second complement _by the chairman_ is the A argument.
 
 |    |     |         |    |      |          |   |     |           |   |     |         |     
 |----|-----|---------|----|-----|-----------|---|-----|-----------|---|-----|---------| 
