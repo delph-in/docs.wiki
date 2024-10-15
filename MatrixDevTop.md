@@ -41,6 +41,8 @@ Matrix developers.
 
 -   [PythonIdioms](PythonIdioms)
 
+-   [Running the web interface locally](https://github.com/delph-in/matrix/blob/trunk/web/README.md)
+
 -   [MatrixTDBProcedures](MatrixTDBProcedures) (Current as of Sept 2009,
     for MatrixTDB2)
 
