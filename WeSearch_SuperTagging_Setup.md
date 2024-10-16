@@ -1,5 +1,5 @@
 # Instructions
-
+ 
 Supertagging in this manner requires chartmapping.
 
 ## Extracting supertags for training (and train TnT)
