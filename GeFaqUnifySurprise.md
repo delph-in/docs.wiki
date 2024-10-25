@@ -96,6 +96,6 @@ far:
 
 ## The sentence is parsed by the LKB, but an edge I am interested in is not in the parse chart. I can build it interactively, and I can see it in the ACE parse chart.
 
-- The LKB hides some of the packed edges (at least when using LUI). You can parse the sentence without packing, and you should see the edge. See [here](https://delphinqa.ling.washington.edu/t/an-edge-is-in-the-tree-but-not-in-the-chart/1087).
+- The LKB hides some of the packed edges (at least when using LUI). You can [parse the sentence without packing](https://github.com/delph-in/docs/wiki/LkbFos#features-and-enhancements), and you should see the edge. See [here](https://delphinqa.ling.washington.edu/t/an-edge-is-in-the-tree-but-not-in-the-chart/1087).
 
 [Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).
