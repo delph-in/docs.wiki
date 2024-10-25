@@ -94,4 +94,8 @@ far:
 
 -   (Applicable to ace only, not the LKB): If the value of `parsing-roots` in `ace/config.tdl` is a string that does not correspond to something in `roots.tdl`, ace will refuse to put any edges into the spanning cell of the chart, even if they can be built interactively. Discovered in Olomouc, during [KRG discussion](OlomoucKoreanGrammar)
 
+## The sentence is parsed by the LKB, but an edge I am interested in is not in the parse chart. I can build it interactively, and I can see it in the ACE parse chart.
+
+- The LKB hides some of the packed edges. You can parse the sentence without packing, and you should see the edge.
+
 [Back to the Grammar Engineering FAQ](GrammarEngineeringFAQ).
