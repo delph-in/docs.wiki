@@ -22,6 +22,7 @@ best practice.
 
 ## Previous and Future Meetings
 
+-   2025 — 21st Summit: [Amsterdam](AmsterdamTop) (July 07-11)
 -   2024 — 20th Summit: [Olomouc](OlomoucTop) (July 01-05, co-located with HPSG 08-10)
 -   2023 — 19th Summit: [Galicia/A Coruña](GaliciaTop) (June 26-30)
 -   2022 — 18th Summit: [Bellingham/Fairhaven](FairhavenTop) (July 18-22)
