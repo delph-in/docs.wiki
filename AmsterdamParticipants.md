@@ -24,5 +24,6 @@ Please add times **in LOCAL Netherlands Time**:
 |Francis Bond|July 7-11 in person | |probably also 12-13 if anyone is free|
 |Leolani (VU's Robot)|July 7-11| in person | beep-bop beep-bop |
 |DeepSeek |July 7-9 (8am-5pm NL Time)| virtual | **Participation DENIED!** | 
+|John Carroll|July 7-11|in person | |
 
 
