@@ -28,6 +28,6 @@ Please add times **in LOCAL Netherlands Time**:
 |Olga Zamaraeva|July 7-11|in person | |
 |Alex Lascarides| July 7-8| virtual | Sorry I can't be there in person | 
 |Ann Copestake|July 7-9|in person | possibly also 10 and 11 | 
-|Weiwei Sun|July|7-11|in person| |
+|Weiwei Sun|July 7-11|in person| |
 
 
