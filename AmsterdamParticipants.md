@@ -30,5 +30,6 @@ Please add times **in LOCAL Netherlands Time**:
 |Ann Copestake|July 7-9|in person | possibly also 10 and 11 | 
 |Weiwei Sun|July 7-11|in person| |
 |Dan Flickinger|July 7-11|in person | |
+|Eric Zinda|July 7-11|in person | |
 
 
