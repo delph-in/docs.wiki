@@ -33,3 +33,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Eric Zinda|July 7-11|in person | |
 |Emily Luedke|July 7-11|in person | |
 |Emily M. Bender|July 7-11|in person| |
+|Spencer Brooks|July 7-11|in person | |
