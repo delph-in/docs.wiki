@@ -35,3 +35,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Emily M. Bender|July 7-11|in person| |
 |Spencer Brooks|July 7-11|in person | |
 |Guy Emerson|July 7-11|in person||
+|Tara Wueger|July 7-11|in person||
