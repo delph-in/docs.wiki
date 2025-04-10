@@ -37,3 +37,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Guy Emerson|July 7-11|in person||
 |Tara Wueger|July 7-11|in person||
 |Petter Haugereid|July 7-11|in person||
+|David Inman|July 7-11|in person|also 5, 6, 12|
