@@ -54,3 +54,5 @@ Please take a look at the [Amsterdam's Official Guide](https://www.iamsterdam.co
 # Organization
 The local organization is handled by Luis Morgado da Costa ([l.g.de.passos.morgado.da.costa@vu.nl](mailto:l.g.de.passos.morgado.da.costa@vu.nl)).
 
+# Program
+The program committee this year are Olga Zamaraeva and Ann Copestake. 
