@@ -38,3 +38,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Tara Wueger|July 7-11|in person||
 |Petter Haugereid|July 7-11|in person||
 |David Inman|July 7-11|in person|also 6, 12|
+|Elizabeth Conrad|July 7-11|virtual| |
