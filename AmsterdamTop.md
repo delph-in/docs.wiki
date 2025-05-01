@@ -1,6 +1,6 @@
 # Overview
 
-The 21th DELPH-IN [Summit](SummitTop) will take place over July 07-11 2025, at [Vrije Universiteit (VU) Amsterdam](https://vu.nl/en), in the Netherlands.
+The 21st DELPH-IN [Summit](SummitTop) will take place over July 07-11 2025, at [Vrije Universiteit (VU) Amsterdam](https://vu.nl/en), in the Netherlands.
 
 ## Registration
 
