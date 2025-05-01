@@ -40,3 +40,4 @@ Please add times **in LOCAL Netherlands Time**:
 |David Inman|July 7-11|in person|also 6, 12|
 |Elizabeth Conrad|July 7-11|virtual| |
 |Michael Goodman|July 7&ndash;9, 3pm&ndash;6pm NL time|virtual| Wishing I could be there in person |
+|Vipasha Bansal|July 7-11|in person||
