@@ -38,7 +38,7 @@ interface to it for parsing or generation:
 
 -   [Lexical Types](ErgLeTypes)
 
--   [Linguistic Type Database (LkbLtdb) for ERG 2025, with example sentences in Redwoods Treebank
+-   [Linguistic Type Database] (LkbLtdb) for ERG 2025, with example sentences in Redwoods Treebank
 
 -   [Syntactic and Lexical Rules](ErgRules)
 
