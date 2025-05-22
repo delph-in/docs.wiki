@@ -27,13 +27,13 @@ Confirm that it is installed:
 
 ```
 ~$ ace -V
-ACE version 0.9.30
-compiled at 23:05:01 on Nov 21 2018
+ACE version 0.9.34
+compiled at 18:11:19 on Jan 21 2021
 ```
 
 ## Download the ERG
 
-A pre-compiled grammar file for the ERG is available at ACE's website:
+A pre-compiled grammar file for the ERG is available on GitHub:
 
 ```
 ~$ mkdir -p ~/grammars  # or some suitable place for grammar files
