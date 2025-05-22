@@ -13,8 +13,8 @@ To parse running text using the ERG, a number of tools are available.
 There are currently four possible paths towards a software environment
 supporting the ERG: (a) the ACE parser and generator, which can be compiled in 
 both Linux and MacOS; (b) a rich grammar development environment called the
-LKB including a parser and a generator, also available for Linux and MacOS;  
-(c) a [‘full-blown’ DELPH-IN distribution
+LKB including a parser and a generator, also available for Linux and MacOS; (c) a 
+[‘full-blown’ DELPH-IN distribution
 for](#logon) Linux; and (d) a ‘thin’, portable client against the
 [RESTful on-line interface](#restful). Each of these
 choices has distinct advantages and limitations—discussed briefly in the
