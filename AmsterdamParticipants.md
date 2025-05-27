@@ -4,11 +4,12 @@ Details about the banquet and excursion will follow.
 
 We will try to keep costs as low as possible (taking into consideration that accommodation costs will be high). However, a registration fee will be needed for in-person participants. The registration would cover coffee/snacks during the day, excursion and banquet. Virtual participation is free.
 
- **Registration Cost:** 
-| Type    | **Tentative Price** | 
-|-------  | -----: | 
-| General | 150 euros |
-| Student | 100 euros | 
+**Registration Cost:**
+
+| Type    | Tentative Price |
+|---------|----------------:|
+| General | 150 euros       |
+| Student | 100 euros       |
 
 **Note:** Registration will be collected **in cash** during the first day of the conference. 
 
