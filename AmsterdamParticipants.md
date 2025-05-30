@@ -46,3 +46,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Michael Goodman|July 7&ndash;9, 3pm&ndash;6pm NL time|virtual| Wishing I could be there in person |
 |Vipasha Bansal|July 7-11|in person||
 |Antske Fokkens| July 7-11 (maybe evening 7th)|in person||
+|Alexandre Rademaker| July 7-11|virtal||
