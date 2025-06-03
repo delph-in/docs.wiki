@@ -27,7 +27,7 @@ Please add times **in LOCAL Netherlands Time**:
 |Luis Morgado da Costa|July 7-11|in person | will start procuring some Port |
 |Francis Bond|July 7-11 in person | |probably also 12-13 if anyone is free|
 |Leolani (VU's Robot)|July 7-11| in person | beep-bop beep-bop |
-|DeepSeek |July 7-9 (8am-5pm NL Time)| virtual | **Participation DENIED!** | 
+|LLMs |July 7-9 (8am-5pm NL Time)| virtual | **Participation DENIED!** | 
 |John Carroll|July 7-11|in person | |
 |Olga Zamaraeva|July 7-11|in person | |
 |Alex Lascarides| July 7-8| virtual | Sorry I can't be there in person | 
