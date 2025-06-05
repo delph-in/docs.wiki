@@ -15,7 +15,7 @@ Zoom: link TBD
 
 # Full Program
 
-This is the program for the [DELPH-IN Summit | Year Placeholder].
+This is the program for the [DELPH-IN Summit | 2025].
 
 Monday to Wednesday morning are plenary sessions. Thursday and Friday are Special Interest Groups (SIGs). Social events are planned throughout the week.
 
@@ -50,7 +50,8 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:30  | Session Block 5                     |                          |
+| 10:00–10:30  | LKB-FOS update                      | John                     |
+| 10:30–11:30  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:30–12:00  | *Break*                             |                          |
 | 12:00–13:30  | Session Block 6                     |                          |
 | 13:30–15:00  | *Lunch*                             |                          |
