@@ -68,7 +68,7 @@ Presentation materials should be uploaded [here](#).
 | 10:00–11:30  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:00–11:30  |  Incremental approach to parsing                    | Petter                          |
 | 11:30–12:00  | *Break*                             |                          |
-| **12:00–13:30**   | ** Theory; AI** |  |
+| **12:00–13:30**   | **Theory; AI** |  |
 | 12:00–12:30  |  Computational complexity and linguistic theory                    | Guy                          |
 | 12:30–13:30  |         AI Con recap            |        Emily B.                 |
 | 13:30–15:00  | *Lunch*                             |                          |
