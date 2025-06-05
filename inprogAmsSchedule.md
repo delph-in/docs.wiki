@@ -1,5 +1,6 @@
-# Schedule at a glance!
-## IN PROGRESS. GO AWAY!
+# IN PROGRESS. GO AWAY!
+
+## Schedule at a glance!
 
 | Day       | Morning | Afternoon | Evening |
 |-----------|---------|-----------|---------|  
