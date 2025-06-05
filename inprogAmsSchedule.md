@@ -42,7 +42,7 @@ Presentation materials should be uploaded [here](#).
 | 10:30–11:00  | ERG-2025                     |           Dan               |
 | 11:00–11:30  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 11:30–12:00  | *Break*                             |                          |
-| 12:00–13:30   | **Large grammars contd. and Tools ** |  |
+| 12:00–13:30   | **Large grammars contd. and Tools** |  |
 | 12:00–13:00  |              ERG and Cambridge Grammar anniversary (Discussion)          |    Dan (TBD)                       |
 | 13:00–13:30  |          LTDB update           |              Francis           |
 | 13:30–15:00  | *Lunch*                             |                          |
