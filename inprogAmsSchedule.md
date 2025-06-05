@@ -29,25 +29,25 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:00   | **Opening Remarks and Site Updates** | Organizers + Participants |
+| 09:30–10:30   | **Opening Remarks and Site Updates** | Organizers + Participants |
 |              | Welcome & Introductions (25)        |                          |
 |              | Site Update 1 (5)                   |                          |
 |              | Site Update 2 (5)                   |                          |
 |              | Site Update 3 (5)                   |                          |
 |              | Site Update 4 (5)                   |                          |
-| 11:00–11:30  | ERG-2025                     |           Dan               |
+| 10:30–11:00  | ERG-2025                     |           Dan               |
+| 11:00–11:30  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 11:30–12:00  | *Break*                             |                          |
-| 12:00–12:30  | LLM Syntax                     |               Olga, Dan, Francis           |
-| 12:30–13:30  | ERG and Cambridge Grammar anniversary (Discussion)                     |     Dan (TBD)                     |
+| 12:00–13:00  |              ERG and Cambridge Grammar anniversary (Discussion)          |    Dan (TBD)                       |
+| 13:30–13:30  |          LTDB update           |              Francis           |
 | 13:30–15:00  | *Lunch*                             |                          |
 | 15:00–15:30  | DELHPH-IN demo update                     |                  Luis        |
-| 15:30–16:00  | LTDB update                     |                Francis          |
-| 16:00–16:30  | Typological resources                     |      David                    |
+| 15:30–16:00  |     Typological resources                |            David              |
+| 16:00–16:30  |               Phonological reconstruction       |            Weiwei              |
 | 16:30–17:00  | *Break*                             |                          |
 | 17:00–17:30  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
 | 17:30–18:00  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
 | 18:00–18:30  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
-
 | evening   | Free time and social activities       |                          |
 
 ---
@@ -56,13 +56,15 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–10:30  | LKB-FOS update                      | John                     |
-| 10:30–11:30  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
+| 09:30–10:00  | LKB-FOS update                      | John                     |
+| 10:00–11:30  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
+| 11:00–11:30  |  Incremental approach to parsing                    | Petter                          |
 | 11:30–12:00  | *Break*                             |                          |
-| 12:00–12:30  |  Incremental approach to parsing                    | Petter                          |
-| 12:30–13:10  |         Computational complexity and linguistic theory            |    Guy                     |
+| 12:00–12:30  |  Computational complexity and linguistic theory                    | Guy                          |
+| 12:30–13:10  |         AI Con recap            |        Emily B.                 |
 | 13:10–15:00  | *Lunch*                             |                          |
-| 15:00–16:30  | Session Block 7                     |                          |
+| 15:00–16:00  | DELPH-IN and AI (Discussion)                     |        Ann                  |
+| 16:00–16:30  | Sanghoun, or Alex R., or buffer                     |                          |
 | 16:30–17:00  | *Break*                             |                          |
 | 17:00–17:30  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
 | 17:30–18:30  | MRS algebra (discussion)                     |          Liz (TBD)                |
@@ -74,7 +76,8 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:30  | Session Block 9                     |                          |
+| 10:00–11:00  | Valence dictionaries and semantic features                     |         Lars                 |
+| 11:00–11:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
 | 11:30–12:00  | *Break*                             |                          |
 | 12:00–13:00  | Business Meeting and SIG Planning   |                          |
 | 13:00–14:00  | *Lunch*                             |                          |
