@@ -31,11 +31,13 @@ Presentation materials should be uploaded [here](#).
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
 | 09:30–10:30   | **Opening Remarks and Site Updates** | Organizers + Participants |
-|              | Welcome & Introductions (25)        |                          |
+|              | Welcome & Introductions (30)        |                          |
 |              | Site Update 1 (5)                   |                          |
 |              | Site Update 2 (5)                   |                          |
 |              | Site Update 3 (5)                   |                          |
 |              | Site Update 4 (5)                   |                          |
+|              | Site Update 5 (5)                   |                          |
+|              | Site Update 6 (5)                   |                          |
 | 10:30–11:00  | ERG-2025                     |           Dan               |
 | 11:00–11:30  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 11:30–12:00  | *Break*                             |                          |
