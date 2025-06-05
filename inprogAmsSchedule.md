@@ -40,10 +40,15 @@ Presentation materials should be uploaded [here](#).
 | 12:00–12:30  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 12:30–13:30  | ERG and Cambridge Grammar anniversary (Discussion)                     |     Dan (TBD)                     |
 | 13:30–15:00  | *Lunch*                             |                          |
-| 15:00–16:30  | Session Block 3                     |                          |
+| 15:00–15:30  | DELHPH-IN demo update                     |                  Luis        |
+| 15:30–16:00  | LTDB update                     |                Francis          |
+| 16:00–16:30  | Typological resources                     |      David                    |
 | 16:30–17:00  | *Break*                             |                          |
-| 17:00–18:30  | Session Block 4                     |                          |
-| 20:00–late   | Social Activity (e.g. Karaoke)      |                          |
+| 17:00–17:30  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
+| 17:30–18:00  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
+| 18:00–18:30  | Automatic Derivation of Semantic Representations for Thai Serial Verb Constructions                     |      Vipasha                    |
+
+| evening   | Free time and social activities       |                          |
 
 ---
 
