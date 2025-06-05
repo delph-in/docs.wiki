@@ -58,8 +58,9 @@ Presentation materials should be uploaded [here](#).
 | 13:10–15:00  | *Lunch*                             |                          |
 | 15:00–16:30  | Session Block 7                     |                          |
 | 16:30–17:00  | *Break*                             |                          |
-| 17:00–18:30  | Session Block 8                     |                          |
-| 18:30–late   | Social Activity                     |                          |
+| 17:00–17:30  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
+| 17:30–18:30  | MRS algebra (discussion)                     |          Liz (TBD)                |
+| 18:30–late   | Free time and Social Activities                     |                          |
 
 ---
 
