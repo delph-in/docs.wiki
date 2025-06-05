@@ -87,10 +87,11 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:00  | DELPH-IN and AI (Discussion)                     |        Ann                  |
-| 11:00–11:30  | *Break*                             |                          |
-| 11:30–12:30  | Business Meeting and SIG Planning   |                          |
-| 12:30–14:00  | *Lunch*                             |                          |
+|9:30-10:30| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
+| 10:30–11:30  | DELPH-IN and AI (Discussion)                     |        Ann                  |
+| 11:30–12:00  | *Break*                             |                          |
+| 12:00–13:00  | Business Meeting and SIG Planning   |                          |
+| 13:00–14:00  | *Lunch*                             |                          |
 | 14:00–18:00  | Excursion                           |                          |
 
 ---
