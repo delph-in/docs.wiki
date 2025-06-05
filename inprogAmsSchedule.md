@@ -66,8 +66,8 @@ Presentation materials should be uploaded [here](#).
 | 12:00–12:30  |  Computational complexity and linguistic theory                    | Guy                          |
 | 12:30–13:10  |         AI Con recap            |        Emily B.                 |
 | 13:10–15:00  | *Lunch*                             |                          |
-| 15:00–16:00  | DELPH-IN and AI (Discussion)                     |        Ann                  |
-| 16:00–16:30  | Sanghoun, or Alex R., or buffer                     |                          |
+| 15:00–16:00  | Valence dictionaries and semantic features                     |        Lars                  |
+| 16:00–16:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
 | 16:30–17:00  | *Break*                             |                          |
 | 17:00–17:30  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
 | 17:30–18:30  | MRS algebra (discussion)                     |          Liz (TBD)                |
@@ -79,11 +79,10 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:00  | Valence dictionaries and semantic features                     |         Lars                 |
-| 11:00–11:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
-| 11:30–12:00  | *Break*                             |                          |
-| 12:00–13:00  | Business Meeting and SIG Planning   |                          |
-| 13:00–14:00  | *Lunch*                             |                          |
+| 10:00–11:00  | DELPH-IN and AI (Discussion)                     |        Ann                  |
+| 11:00–11:30  | *Break*                             |                          |
+| 11:30–12:30  | Business Meeting and SIG Planning   |                          |
+| 12:30–14:00  | *Lunch*                             |                          |
 | 14:00–18:00  | Excursion                           |                          |
 
 ---
