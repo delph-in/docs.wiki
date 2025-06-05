@@ -29,15 +29,16 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–10:50   | **Opening Remarks and Site Updates** | Organizers + Participants |
+| 10:00–11:00   | **Opening Remarks and Site Updates** | Organizers + Participants |
 |              | Welcome & Introductions (25)        |                          |
 |              | Site Update 1 (5)                   |                          |
 |              | Site Update 2 (5)                   |                          |
 |              | Site Update 3 (5)                   |                          |
 |              | Site Update 4 (5)                   |                          |
-| 10:50–11:30  | Session Block 1                     |                          |
+| 11:00–11:30  | ERG-2025                     |           Dan               |
 | 11:30–12:00  | *Break*                             |                          |
-| 12:00–13:30  | Session Block 2                     |                          |
+| 12:00–12:30  | LLM Syntax                     |               Olga, Dan, Francis           |
+| 12:30–13:30  | ERG and Cambridge Grammar anniversary (Discussion)                     |     Dan (TBD)                     |
 | 13:30–15:00  | *Lunch*                             |                          |
 | 15:00–16:30  | Session Block 3                     |                          |
 | 16:30–17:00  | *Break*                             |                          |
