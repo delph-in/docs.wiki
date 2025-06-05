@@ -42,7 +42,7 @@ Presentation materials should be uploaded [here](#).
 | 13:30–13:30  |          LTDB update           |              Francis           |
 | 13:30–15:00  | *Lunch*                             |                          |
 | 15:00–15:30  | DELHPH-IN demo update                     |                  Luis        |
-| 15:30–16:00  |     Typological resources                |            David              |
+| 15:30–16:00  |     Typological resources  and work on reconstruction              |            David              |
 | 16:00–16:30  |               Phonological reconstruction       |            Weiwei              |
 | 16:30–17:00  | *Break*                             |                          |
 | 17:00–17:30  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
