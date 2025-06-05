@@ -46,7 +46,7 @@ Presentation materials should be uploaded [here](#).
 | 16:30–17:00  | *Break*                             |                          |
 | 17:00–17:30  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
 | 17:30–18:00  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
-| 18:00–18:30  | Automatic Derivation of Semantic Representations for Thai Serial Verb Constructions                     |      Vipasha                    |
+| 18:00–18:30  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
 
 | evening   | Free time and social activities       |                          |
 
