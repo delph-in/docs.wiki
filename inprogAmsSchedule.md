@@ -53,7 +53,8 @@ Presentation materials should be uploaded [here](#).
 | 10:00–10:30  | LKB-FOS update                      | John                     |
 | 10:30–11:30  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:30–12:00  | *Break*                             |                          |
-| 12:00–13:30  | Session Block 6                     |                          |
+| 12:00–13:30  |  ERG and Cambridge Grammar anniversary (Discussion)                    | Dan (TBD)                          |
+| 13:00–13:30  | Incremental approach to parsing                    |           Petter               |
 | 13:30–15:00  | *Lunch*                             |                          |
 | 15:00–16:30  | Session Block 7                     |                          |
 | 16:30–17:00  | *Break*                             |                          |
