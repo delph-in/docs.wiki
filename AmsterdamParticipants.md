@@ -49,3 +49,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Alexandre Rademaker| July 7-11|virtual||
 |Sanghoun Song|July 7-11|in person||
 |Lars Hellan | July 7-11 | Probably virtual, but hopefully not ||
+|Michael Sullivan | July 7-9 | in person ||
