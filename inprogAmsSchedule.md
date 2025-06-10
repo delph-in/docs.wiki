@@ -39,7 +39,7 @@ Presentation materials should be uploaded [here](#).
 |              | Site Update 5 (5)                   |                          |
 |              | Site Update 6 (5)                   |                          |
 | **10:30–11:30**   | **Large grammars** |  |
-| 10:30–11:00  | ERG-2025                     |           Dan               |
+| 10:30–11:00  | ERG lexicon + WordNet                     |           Dan               |
 | 11:00–11:30  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 11:30–12:00  | *Break*                             |                          |
 | **12:00–13:30**   | **Large grammars contd. and Tools** |  |
