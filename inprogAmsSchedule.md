@@ -78,7 +78,7 @@ Presentation materials should be uploaded [here](#).
 | **16:30–18:00**   | **Semantics** |  |
 | 16:30–17:00  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
 | 17:00–18:00  | MRS algebra (discussion)                     |          Liz (TBD)                |
-| 18:00–late   | Free time and Social Activities                     |                          |
+| evening   | Free time and Social Activities                     |                          |
 
 ---
 
@@ -109,7 +109,7 @@ Presentation materials should be uploaded [here](#).
 | 14:00–15:30  | SIG Session 3                       |                          |
 | 15:30–16:00  | *Break*                             |                          |
 | 16:00–17:30  | SIG Session 4                       |                          |
-| 17:30-late   | Free time and social activities           |                          |
+| evening   | Free time and social activities           |                          |
 
 ---
 
@@ -124,7 +124,7 @@ Presentation materials should be uploaded [here](#).
 | 14:00–15:30  | SIG Session 7                       |                          |
 | 15:30–16:00  | *Break*                             |                          |
 | 16:00–17:30  | SIG Session 8                       |                          |
-| 17:30-late   | Free time and social activities           |                          |
+| evening   | Free time and social activities           |                          |
 
 
 ---
