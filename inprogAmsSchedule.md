@@ -101,14 +101,14 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:30  | SIG Session 1                       |                          |
-| 11:30–12:00  | *Break*                             |                          |
-| 12:00–13:30  | SIG Session 2                       |                          |
-| 13:30–15:00  | *Lunch*                             |                          |
-| 15:00–16:30  | SIG Session 3                       |                          |
-| 16:30–17:00  | *Break*                             |                          |
-| 17:00–18:30  | SIG Session 4                       |                          |
-| 19:00–late   | Banquet                             |                          |
+| 09:00–10:30  | SIG Session 1                       |                          |
+| 10:30–11:00  | *Break*                             |                          |
+| 11:00–12:30  | SIG Session 2                       |                          |
+| 12:30–14:00  | *Lunch*                             |                          |
+| 14:00–15:30  | SIG Session 3                       |                          |
+| 15:30–16:00  | *Break*                             |                          |
+| 16:00–17:30  | SIG Session 4                       |                          |
+| 17:30-late   | Free time and social activities           |                          |
 
 ---
 
@@ -116,14 +116,15 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
-| 10:00–11:30  | SIG Session 5                       |                          |
-| 11:30–12:00  | *Break*                             |                          |
-| 12:00–13:30  | SIG Session 6                       |                          |
-| 13:30–15:00  | *Lunch*                             |                          |
-| 15:00–16:30  | SIG Session 7                       |                          |
-| 16:30–17:00  | *Break*                             |                          |
-| 17:00–18:30  | SIG Session 8                       |                          |
-| 18:30-late   | Free time and social activities           |                          |
+| 09:00–10:30  | SIG Session 5                       |                          |
+| 10:30–11:00  | *Break*                             |                          |
+| 11:00–12:30  | SIG Session 6                       |                          |
+| 12:30–14:00  | *Lunch*                             |                          |
+| 14:00–15:30  | SIG Session 7                       |                          |
+| 15:30–16:00  | *Break*                             |                          |
+| 16:00–17:30  | SIG Session 8                       |                          |
+| 17:30-late   | Free time and social activities           |                          |
+
 
 ---
 
