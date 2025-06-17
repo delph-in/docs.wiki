@@ -39,7 +39,7 @@ Presentation materials should be uploaded [here](#).
 |              | Site Update 6 (5)                   |                          |
 | 10:00–10:30  | DELHPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
-| **11:00-12:30** | **Large grammar development** ||
+| **11:00-12:30** | **Large grammars and applications** ||
 | 11:00–11:30  | ERG lexicon + WordNet                     |           Dan               |
 | 11:30–12:00  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 12:00–12:30  | LTDB update           |              Francis           |
