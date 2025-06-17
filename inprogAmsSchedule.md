@@ -62,23 +62,23 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| **09:30–11:30**   | **Parsing** |  |
-| 09:30–10:00  | LKB-FOS update                      | John                     |
-| 10:00–11:30  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
-| 11:00–11:30  |  Incremental approach to parsing                    | Petter                          |
-| 11:30–12:00  | *Break*                             |                          |
-| **12:00–13:30**   | **Theory; AI** |  |
-| 12:00–12:30  |  Computational complexity and linguistic theory                    | Guy                          |
-| 12:30–13:30  |         AI Con recap            |        Emily B.                 |
-| 13:30–15:00  | *Lunch*                             |                          |
-| **15:00–16:30**   | **Linguistic modeling** |  |
-| 15:00–16:00  | Valence dictionaries and semantic features                     |        Lars                  |
-| 16:00–16:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
-| 16:30–17:00  | *Break*                             |                          |
-| **17:00–18:30**   | **Semantics** |  |
-| 17:00–17:30  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
-| 17:30–18:30  | MRS algebra (discussion)                     |          Liz (TBD)                |
-| 18:30–late   | Free time and Social Activities                     |                          |
+| **09:00–10:30**   | **Parsing** |  |
+| 09:00–09:30  | LKB-FOS update                      | John                     |
+| 09:30–10:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
+| 10:00–10:30  |  Incremental approach to parsing                    | Petter                          |
+| 10:30–11:00  | *Break*                             |                          |
+| **11:00–12:30**   | **Theory; AI** |  |
+| 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
+| 11:30–12:30  |         AI Con recap + disc.            |        Emily B. (TBD)                 |
+| 12:30–14:00  | *Lunch*                             |                          |
+| **14:00–15:30**   | **Linguistic modeling** |  |
+| 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
+| 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
+| 15:30–16:00  | *Break*                             |                          |
+| **16:00–17:30**   | **Semantics** |  |
+| 16:00–16:30  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
+| 16:30–17:30  | MRS algebra (discussion)                     |          Liz (TBD)                |
+| 17:30–late   | Free time and Social Activities                     |                          |
 
 ---
 
