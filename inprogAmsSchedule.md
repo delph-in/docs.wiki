@@ -4,13 +4,12 @@
 
 | Day       | Morning | Afternoon | Evening |
 |-----------|---------|-----------|---------|  
-| [Monday](#monday)       | Plenary  | Plenary   | Social activity |
-| [Tuesday](#tuesday)     | Plenary  | Plenary   | Social activity | 
-| [Wednesday](#wednesday) | Plenary  | Excursion ||
-| [Thursday](#thursday)   | SIGs     | SIGs      | Banquet |
-| [Friday](#friday)       | SIGs     | SIGs      | Informal social |
+| [Monday](#monday)       | Plenary  | Plenary   |  |
+| [Tuesday](#tuesday)     | Plenary  | Plenary   |  | 
+| [Wednesday](#wednesday) | Plenary  | Excursion |Banquet|
+| [Thursday](#thursday)   | SIGs     | SIGs      |  |
+| [Friday](#friday)       | SIGs     | SIGs      |  |
 
-Note: Local holidays and cultural context may be included here.
 
 Zoom: link TBD
 
@@ -124,7 +123,7 @@ Presentation materials should be uploaded [here](#).
 | 15:00–16:30  | SIG Session 7                       |                          |
 | 16:30–17:00  | *Break*                             |                          |
 | 17:00–18:30  | SIG Session 8                       |                          |
-| 20:00–late   | Informal Social Gathering           |                          |
+| 18:30-late   | Free time and social activities           |                          |
 
 ---
 
