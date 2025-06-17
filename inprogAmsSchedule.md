@@ -90,8 +90,8 @@ Presentation materials should be uploaded [here](#).
 |10:00-10:30|*Break*||
 | 10:30–11:30  | DELPH-IN and AI (Discussion)                     |        Ann                  |
 | 11:30–12:30  | Business Meeting and SIG Planning   |                          |
-| 12:30–14:30  | *Lunch*                             |                          |
-|13:30-16:00|Free time; excursion preparation||
+| 12:30–14:00  | *Lunch*                             |                          |
+|14:00-16:00|Free time; excursion preparation||
 | 16:00(?TBA)  | Excursion                           |                          |
 |later (TBA)|Dinner/Banquet (TBA)||
 
