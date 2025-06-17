@@ -30,7 +30,7 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| 09:00–10:00   | **Opening Remarks and Site Updates** | Organizers + Participants |
+| **09:00–10:00**   | **Opening Remarks and Updates** | Organizers + Participants |
 |              | Welcome & Introductions (30)        |                          |
 |              | Site Update 1 (5)                   |                          |
 |              | Site Update 2 (5)                   |                          |
@@ -40,13 +40,16 @@ Presentation materials should be uploaded [here](#).
 |              | Site Update 6 (5)                   |                          |
 | 10:00–10:30  | DELHPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
+| **11:00-12:30** | **Large grammar development** ||
 | 11:00–11:30  | ERG lexicon + WordNet                     |           Dan               |
 | 11:30–12:00  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 12:00–12:30  | LTDB update           |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
+|**14:00-16:00**| **Outward connections** ||
 | 14:00–15:30  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 | 15:30–16:00 |               Phonological reconstruction       |            Weiwei              |
 | 16:00–16:30  | *Break*                             |                          |
+|**16:30-18:30**|**Typology and the Grammar Matrix**||
 | 16:30–17:00  |     Typological resources  and work on reconstruction              |            David              |
 | 17:00–17:30  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
 | 17:30–18:00  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
