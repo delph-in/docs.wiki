@@ -91,9 +91,10 @@ Presentation materials should be uploaded [here](#).
 | 10:30–11:30  | DELPH-IN and AI (Discussion)                     |        Ann                  |
 | 11:30–12:30  | Business Meeting and SIG Planning   |                          |
 | 12:30–14:00  | *Lunch*                             |                          |
-|14:00-16:00|Free time; excursion preparation||
-| 16:00(?TBA)  | Excursion                           |                          |
-|later (TBA)|Dinner/Banquet (TBA)||
+|14:00-16:00|Beer/Tea In de Waag (Castle)||
+| 16:30-18:00  | Canal cruise                           |                          |
+|18:00-19:00|Group photos/leg stretching||
+|19:00-21:00|Banquet (walking distance from where we will be drop from the canal)||
 
 ---
 
