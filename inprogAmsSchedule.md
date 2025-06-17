@@ -71,14 +71,15 @@ Presentation materials should be uploaded [here](#).
 | 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
 | 11:30–12:30  |         AI Con recap + disc.            |        Emily B. (TBD)                 |
 | 12:30–14:00  | *Lunch*                             |                          |
-| **14:00–15:30**   | **Linguistic modeling** |  |
+| **14:00–16:00**   | **Linguistic modeling** |  |
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
-| 15:30–16:00  | *Break*                             |                          |
-| **16:00–17:30**   | **Semantics** |  |
-| 16:00–16:30  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
-| 16:30–17:30  | MRS algebra (discussion)                     |          Liz (TBD)                |
-| 17:30–late   | Free time and Social Activities                     |                          |
+|15:30-16:00|Cantonese aspect|Francis|
+| 16:00–16:30  | *Break*                             |                          |
+| **16:30–18:00**   | **Semantics** |  |
+| 16:30–17:00  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
+| 17:00–18:00  | MRS algebra (discussion)                     |          Liz (TBD)                |
+| 18:00–late   | Free time and Social Activities                     |                          |
 
 ---
 
