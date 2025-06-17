@@ -15,9 +15,9 @@ Zoom: link TBD
 
 # Full Program
 
-This is the program for the [DELPH-IN Summit | 2025].
+This is the program for the DELPH-IN Summit-2025.
 
-Monday to Wednesday morning are plenary sessions. Thursday and Friday are Special Interest Groups (SIGs). Social events are planned throughout the week.
+Monday to Wednesday morning are plenary sessions. Thursday and Friday are Special Interest Groups (SIGs). 
 
 All times are local summit time.
 
@@ -37,7 +37,7 @@ Presentation materials should be uploaded [here](#).
 |              | Site Update 4 (5)                   |                          |
 |              | Site Update 5 (5)                   |                          |
 |              | Site Update 6 (5)                   |                          |
-| 10:00–10:30  | DELHPH-IN demo update                     |                  Luis        |
+| 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00-12:30** | **Large grammars and applications** ||
 | 11:00–11:30  | ERG lexicon + WordNet                     |           Dan               |
