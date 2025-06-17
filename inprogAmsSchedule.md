@@ -86,11 +86,13 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
+|**morning**|**Outward connections, contd.**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
 | 10:30–11:30  | DELPH-IN and AI (Discussion)                     |        Ann                  |
 | 11:30–12:30  | Business Meeting and SIG Planning   |                          |
 | 12:30–14:00  | *Lunch*                             |                          |
+|**afternoon**|**Organized social program**||
 |14:00-16:00|Beer/Tea In de Waag (Castle)||
 | 16:30-18:00  | Canal cruise                           |                          |
 |18:00-19:00|Group photos/leg stretching||
