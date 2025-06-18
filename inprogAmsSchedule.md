@@ -68,8 +68,8 @@ Presentation materials should be uploaded [here](#).
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00–12:30**   | **Theory; AI** |  |
 | 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
-| 11:30–12:30  |         AI Con recap + disc.            |        Emily B. (TBD)                 |
-| 12:30–14:00  | *Lunch*                             |                          |
+| 11:30–12:00  |         AI Con            |        Emily B. (TBD)                 |
+| 12:00–14:00  | *(early) Lunch*                             |                          |
 | **14:00–16:00**   | **Linguistic modeling** |  |
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
