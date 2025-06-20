@@ -45,14 +45,14 @@ Presentation materials should be uploaded [here](#).
 | 12:00–12:30  | LTDB update           |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**14:00-16:00**| **Outward connections** ||
-| 14:00–15:30  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
-| 15:30–16:00 |               Phonological reconstruction       |            Weiwei              |
+| 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
+| 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
+| 15:30–16:00  |     Typological resources  and work on reconstruction              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
-|**16:30-18:30**|**Typology and the Grammar Matrix**||
-| 16:30–17:00  |     Typological resources  and work on reconstruction              |            David              |
-| 17:00–17:30  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
-| 17:30–18:00  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
-| 18:00–18:30  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
+|**16:30-18:00**|**Grammar Matrix**||
+| 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
+| 17:00–17:30  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
+| 17:30–18:00  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
 | evening   | Free time and social activities       |                          |
 
 ---
@@ -90,7 +90,7 @@ Presentation materials should be uploaded [here](#).
 |**morning**|**Outward connections, contd.**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
-| 10:30–11:30  | DELPH-IN and AI (Discussion)                     |        Ann                  |
+| 10:30–11:30  | Thinking outside the (DELPH-IN) box (Discussion)                     |        Ann                  |
 | 11:30–12:30  | Business Meeting and SIG Planning   |                          |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
