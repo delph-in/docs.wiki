@@ -61,15 +61,16 @@ Presentation materials should be uploaded [here](#).
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| **09:00–10:30**   | **Parsing** |  |
+| **09:00–11:00**   | **Parsing** |  |
 | 09:00–09:30  | LKB-FOS update                      | John                     |
-| 09:30–10:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
-| 10:00–10:30  |  Incremental approach to parsing                    | Petter                          |
-| 10:30–11:00  | *Break*                             |                          |
+| 09:30–10:00)  |  Incremental approach to parsing                    | Petter                          |
+| 10:00–11:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
+| 11:00–11:30  | *Break*                             |                          |
 | **11:00–12:30**   | **Theory; AI** |  |
 | 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
-| 11:30–12:00  |         AI Con            |        Emily B. (TBD)                 |
-| 12:00–14:00  | *(early) Lunch*                             |                          |
+| 11:30–12:00  |         AI Con & book tour            |        Emily B.                  |
+| 12:00–12:30  |         buffer, or early lunch      |        TBD                  |
+| 12:30–14:00  | * Lunch*                             |                          |
 | **14:00–16:00**   | **Linguistic modeling** |  |
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
