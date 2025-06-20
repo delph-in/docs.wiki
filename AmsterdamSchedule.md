@@ -97,7 +97,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |14:00-16:00|Beer/Tea In de Waag (Castle)||
 | 16:30-18:00  | Canal cruise                           |                          |
 |18:00-19:00|Group photos/leg stretching||
-|19:00-21:00|Banquet (walking distance from where we will be drop from the canal)||
+|19:00-21:00|Banquet (walking distance from the cruise drop-off)||
 
 ---
 
