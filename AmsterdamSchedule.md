@@ -63,7 +63,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 | **09:00–11:00**   | **Parsing (Chair: TBD)** |  |
 | 09:00–09:30  | LKB-FOS update                      | John                     |
-| 09:30–10:00)  |  Incremental approach to parsing                    | Petter                          |
+| 09:30–10:00  |  Incremental approach to parsing                    | Petter                          |
 | 10:00–11:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:00–11:30  | *Break*                             |                          |
 | **11:00–12:30**   | **Theory; AI (Chair: TBD)** |  |
