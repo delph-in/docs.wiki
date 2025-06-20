@@ -30,13 +30,13 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 | **09:00–10:00**   | **Opening Remarks and Updates** | Organizers + Participants |
 |              | Welcome & Introductions (30)        |                          |
-|              | Site Update: Vrije Amsterdam                   |      Luis                    |
-|              | Site Update: Olomouc                   |             Francis             |
-|              | Site Update: UW                   |        Emily B.                  |
-|              | Site Update: UDC                   |          Olga                |
-|              | Site Update: Cambridge                   |               Guy           |
-|              | Site Update: Perplexity                   |              Eric            |
-||Update: Irvine | David |
+|              | Vrije Amsterdam                   |      Luis                    |
+|              | Olomouc                   |             Francis             |
+|              | UW                   |        Emily B.                  |
+|              | UDC                   |          Olga                |
+|              | Cambridge                   |               Guy           |
+|              | Perplexity                   |              Eric            |
+|              | Irvine | David |
 | 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00-12:30** | **Large grammars and applications** ||
