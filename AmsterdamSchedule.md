@@ -47,7 +47,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**14:00-16:00**| **Outward connections (Chair: TBD)** ||
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 | 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
-| 15:30–16:00  |     Typological resources  and work on reconstruction              |            David              |
+| 15:30–16:00  |     Typology, diachrony, computation              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
 |**16:30-18:00**|**Grammar Matrix (Chair: TBD)**||
 | 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
