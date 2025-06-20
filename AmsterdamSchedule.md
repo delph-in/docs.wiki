@@ -28,8 +28,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| **09:00–10:00**   | **Opening Remarks and Updates** | Organizers + Participants |
-|              | Welcome & Introductions (30)        |                          |
+|  **09:00-09:30**        | **Welcome & Introductions (Chair: TBD)**        |     Organizers + Participants                     |
+| **09:30-10:00**| **Site and other updates (Chair: TBD)** | |
 |              | Vrije Amsterdam                   |      Luis                    |
 |              | Olomouc                   |             Francis             |
 |              | UW                   |        Emily B.                  |
@@ -39,17 +39,17 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | Irvine | David |
 | 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
-| **11:00-12:30** | **Large grammars and applications** ||
+| **11:00-12:30** | **Large grammars and applications (Chair: TBD)** ||
 | 11:00–11:30  | ERG lexicon + WordNet                     |           Dan               |
 | 11:30–12:00  | LLM Syntax                     |               Olga, Dan, Francis           |
 | 12:00–12:30  | LTDB update           |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
-|**14:00-16:00**| **Outward connections** ||
+|**14:00-16:00**| **Outward connections (Chair: TBD)** ||
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 | 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
 | 15:30–16:00  |     Typological resources  and work on reconstruction              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
-|**16:30-18:00**|**Grammar Matrix**||
+|**16:30-18:00**|**Grammar Matrix (Chair: TBD)**||
 | 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
 | 17:00–17:30  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
 | 17:30–18:00  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
@@ -61,22 +61,22 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| **09:00–11:00**   | **Parsing** |  |
+| **09:00–11:00**   | **Parsing (Chair: TBD)** |  |
 | 09:00–09:30  | LKB-FOS update                      | John                     |
 | 09:30–10:00)  |  Incremental approach to parsing                    | Petter                          |
 | 10:00–11:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:00–11:30  | *Break*                             |                          |
-| **11:00–12:30**   | **Theory; AI** |  |
+| **11:00–12:30**   | **Theory; AI (Chair: TBD)** |  |
 | 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
 | 11:30–12:00  |         AI Con & book tour            |        Emily B.                  |
 | 12:00–12:30  |         buffer, or early lunch      |        TBD                  |
 | 12:30–14:00  | * Lunch*                             |                          |
-| **14:00–16:00**   | **Linguistic modeling** |  |
+| **14:00–16:00**   | **Linguistic modeling (Chair: TBD)** |  |
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
 |15:30-16:00|Cantonese aspect|Francis|
 | 16:00–16:30  | *Break*                             |                          |
-| **16:30–18:00**   | **Semantics** |  |
+| **16:30–18:00**   | **Semantics (Chair: TBD)** |  |
 | 16:30–17:00  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
 | 17:00–18:00  | MRS algebra (discussion)                     |          Liz (TBD)                |
 | evening   | Free time and Social Activities                     |                          |
@@ -87,7 +87,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-|**morning**|**Outward connections, contd.**||
+|**morning**|**Outward connections, contd. (Chair: TBD)**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
 | 10:30–11:30  | Linking DELPH-IN (Discussion)                     |        Ann                  |
