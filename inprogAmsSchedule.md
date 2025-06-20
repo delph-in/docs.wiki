@@ -1,4 +1,3 @@
-# IN PROGRESS. GO AWAY!
 
 ## Schedule at a glance!
 
@@ -21,7 +20,7 @@ Monday to Wednesday morning are plenary sessions. Thursday and Friday are Specia
 
 All times are local summit time.
 
-Presentation materials should be uploaded [here](#).
+Presentation materials should be uploaded [here](https://github.com/delph-in/docs/tree/main/summits/2025).
 
 ---
 
@@ -90,7 +89,7 @@ Presentation materials should be uploaded [here](#).
 |**morning**|**Outward connections, contd.**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
-| 10:30–11:30  | Thinking outside the (DELPH-IN) box (Discussion)                     |        Ann                  |
+| 10:30–11:30  | Linking DELPH-IN (Discussion)                     |        Ann                  |
 | 11:30–12:30  | Business Meeting and SIG Planning   |                          |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
