@@ -7,9 +7,10 @@ We will try to keep costs as low as possible (taking into consideration that acc
 **Registration Cost:**
 
 | Type    | Tentative Price |
-|---------|----------------:|
-| General | 150 euros       |
-| Student | 100 euros       |
+|---------|---------------------:|
+| General | 150 euros            |
+| Student | 100 euros            |
+| Excursion + Banquet (Plus-ones) |  80 euros|
 
 **Note:** Registration will be collected **in cash** during the first day of the conference. 
 
