@@ -68,8 +68,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:00–11:30  | *Break*                             |                          |
 | **11:00–12:30**   | **Theory; AI (Chair: TBD)** |  |
 | 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
-| 11:30–12:00  |         AI Con & book tour            |        Emily B.                  |
-| 12:00–12:30  |         buffer, or early lunch      |        TBD                  |
+| 11:30–12:00  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
+| 12:00–12:30  |         AI Con & book tour      |        Emily B.                  |
 | 12:30–14:00  | *Lunch*                             |                          |
 | **14:00–16:00**   | **Linguistic modeling (Chair: TBD)** |  |
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
