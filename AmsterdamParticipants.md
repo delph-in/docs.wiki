@@ -38,7 +38,7 @@ Please add times **in LOCAL Netherlands Time**:
 |Eric Zinda|July 7-11|in person | ||||
 |Emily Luedke|July 7-11|in person | ||||
 |Emily M. Bender|July 7-11|in person| ||||
-|Spencer Brooks|July 7-11|in person | ||||
+|Spencer Brooks|July 7-11|in person |no red meat (e.g., beef/pork), no shellfish||||
 |Guy Emerson|July 7-11|in person||vegetarian|||
 |Tara Wueger|July 7-11|in person|||||
 |Petter Haugereid|July 7-11|in person|||||
