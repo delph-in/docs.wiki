@@ -32,9 +32,9 @@ Please add times **in LOCAL Netherlands Time**:
 |John Carroll|July 7-11|in person | ||||
 |Olga Zamaraeva|July 7-11|in person | ||||
 |Alex Lascarides| July 7-8| virtual | Sorry I can't be there in person | |||
-|Ann Copestake|July 7-11|in person | | |||
+|Ann Copestake|July 7-11|in person | | no chocolate| just me||
 |Weiwei Sun|July 7-11|in person| ||||
-|Dan Flickinger|July 7-11|in person | | no chocolate | just me ||
+|Dan Flickinger|July 7-11|in person | |  | ||
 |Eric Zinda|July 7-11|in person | ||||
 |Emily Luedke|July 7-11|in person | ||||
 |Emily M. Bender|July 7-11|in person| ||||
