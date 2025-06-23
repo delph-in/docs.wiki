@@ -30,7 +30,7 @@ Please add times **in LOCAL Netherlands Time**:
 |Leolani (VU's Robot)|July 7-11| in person | beep-bop beep-bop ||||
 |LLMs |July 7-9 (8am-5pm NL Time)| virtual | **Participation DENIED!** | |||
 |John Carroll|July 7-11|in person | ||||
-|Olga Zamaraeva|July 7-11|in person | ||||
+|Olga Zamaraeva|July 7-11|in person | -- | -- | -- | -- |
 |Alex Lascarides| July 7-8| virtual | Sorry I can't be there in person | |||
 |Ann Copestake|July 7-11|in person | | no chocolate| just me||
 |Weiwei Sun|July 7-11|in person| ||||
