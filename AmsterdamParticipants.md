@@ -42,7 +42,7 @@ Please add times **in LOCAL Netherlands Time**:
 |Guy Emerson|July 7-11|in person||vegetarian|||
 |Tara Wueger|July 7-11|in person|||||
 |Petter Haugereid|July 7-11|in person|||||
-|David Inman|July 7-11|in person|also 6, 12|no biggies|just me|have eduroam|
+|David Inman|July 7-11|in person|also 6, 12|don't worry about it|just me|have eduroam|
 |Elizabeth Conrad|July 7-11 -- 3pm-EOD NL time|virtual| ||||
 |Michael Goodman|July 7&ndash;9, 3pm&ndash;6pm NL time|virtual| Wishing I could be there in person ||||
 |Vipasha Bansal|July 7-11|in person|||||
