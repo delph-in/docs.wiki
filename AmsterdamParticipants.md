@@ -29,7 +29,7 @@ Please add times **in LOCAL Netherlands Time**:
 |Francis Bond|July 7-11 | in person |probably also 12-13 if anyone is free| no cucumber | just me ||
 |Leolani (VU's Robot)|July 7-11| in person | beep-bop beep-bop ||||
 |LLMs |July 7-9 (8am-5pm NL Time)| virtual | **Participation DENIED!** | |||
-|John Carroll|July 7-11|in person | ||||
+|John Carroll|July 7-11|in person | || just me ||
 |Olga Zamaraeva|July 7-11|in person |  | -- | -- | -- |
 |Alex Lascarides| July 7-8| virtual | Sorry I can't be there in person | |||
 |Ann Copestake|July 7-11|in person | | no chocolate| just me||
