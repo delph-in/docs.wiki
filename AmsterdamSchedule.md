@@ -41,7 +41,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00-12:30** | **Large grammars and applications (Chair: TBD)** ||
 | 11:00–11:30  | ERG lexicon + WordNet                     |           Dan               |
-| 11:30–12:00  | LLM Syntax                     |               Olga, Dan, Francis           |
+| 11:30–12:00  | Comparing LLM-generated and human-authored news with ERG                     |               Olga, Dan, Francis           |
 | 12:00–12:30  | LTDB update           |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**14:00-16:00**| **Outward connections (Chair: TBD)** ||
