@@ -35,7 +35,7 @@ Please add times **in LOCAL Netherlands Time**:
 |Ann Copestake|July 7-11|in person | | no chocolate| just me||
 |Weiwei Sun|July 7-11|in person| ||||
 |Dan Flickinger|July 7-11|in person | |  | just me|no eduroam|
-|Eric Zinda|July 7-11|in person | ||||
+|Eric Zinda|July 7-10|in person | |||no eduroam|
 |Emily Luedke|July 7-11|in person | ||||
 |Emily M. Bender|July 7-11|in person| ||||
 |Spencer Brooks|July 7-11|in person | |no red meat (e.g., beef/pork), no shellfish|||
