@@ -90,8 +90,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**morning**|**Outward connections, contd. (Chair: TBD)**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
-| 10:30–11:30  | Linking DELPH-IN (Discussion)                     |        Ann                  |
-| 11:30–12:30  | Business Meeting and SIG Planning   |                          |
+| 10:30–11:30  | Linking DELPH-IN (Discussion)                     |        Ann (TBD)                  |
+| 11:30–12:30  | Business Meeting and SIG Planning   |      John                    |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
 |14:00-16:00|Beer/Tea In de Waag (Castle)||
