@@ -49,6 +49,6 @@ Please add times **in LOCAL Netherlands Time**:
 |Antske Fokkens| July 7-11 (maybe evening 7th)|in person|||||
 |Alexandre Rademaker| July 7-11|virtual|||||
 |Sanghoun Song|July 7-11|in person|||me plus two|have eduroam|
-|Lars Hellan | July 7-11 | Probably virtual, but hopefully not |||||
+|Lars Hellan | July 7-11 | virtual |||||
 |Glenn Slayden| July 7-9 | virtual |||||
 |Michael Sullivan | July 7-9 | in person |||||
