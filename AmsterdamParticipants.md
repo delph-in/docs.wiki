@@ -45,7 +45,7 @@ Please add times **in LOCAL Netherlands Time**:
 |David Inman|July 7-11|in person|also 6, 12|don't worry about it|just me|have eduroam|
 |Elizabeth Conrad|July 7-11 -- 3pm-EOD NL time|virtual| ||||
 |Michael Goodman|July 7&ndash;9, 3pm&ndash;6pm NL time|virtual| Wishing I could be there in person ||||
-|Vipasha Bansal|July 7-11|in person|||||
+|Vipasha Bansal|July 7-11|in person||vegetarian|||
 |Antske Fokkens| July 7-11 (maybe evening 7th)|in person|||||
 |Alexandre Rademaker| July 7-11|virtual|||||
 |Sanghoun Song|July 7-11|in person|||me plus two|have eduroam|
