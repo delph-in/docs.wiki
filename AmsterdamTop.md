@@ -2,6 +2,13 @@
 
 The 21st DELPH-IN [Summit](SummitTop) will take place over July 07-11 2025, at [Vrije Universiteit (VU) Amsterdam](https://vu.nl/en), in the Netherlands.
 
+## Program
+
+The program committee this year are Olga Zamaraeva and Ann Copestake (delphinsummit@gmail.com). 
+
+The program (subject to change) can be found [here](AmsterdamSchedule).
+Zoom: TBA.
+
 ## Registration
 
 Please register at the [2025 participants page](AmsterdamParticipants).  We will do our best to make it a hybrid event, please let us know if you intend to attend locally or virtually, as well as your availability (for scheduling purposes).
@@ -54,5 +61,3 @@ Please take a look at the [Amsterdam's Official Guide](https://www.iamsterdam.co
 # Organization
 The local organization is handled by Luis Morgado da Costa ([l.g.de.passos.morgado.da.costa@vu.nl](mailto:l.g.de.passos.morgado.da.costa@vu.nl)).
 
-# Program
-The program committee this year are Olga Zamaraeva and Ann Copestake (delphinsummit@gmail.com). 
