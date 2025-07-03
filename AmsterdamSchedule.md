@@ -44,8 +44,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:30–12:00  | Comparing LLM-generated and human-authored news with ERG                     |               Olga, Dan, Francis           |
 | 12:00–12:30  | LTDB update           |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
-|**14:00-16:00**| **Outward connections (Chair: TBD)** ||
-| 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
+|**14:00-16:00**| ** (Chair: TBD)** ||
+| 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
 | 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
 | 15:30–16:00  |     Typology, diachrony, computation              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
@@ -72,7 +72,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 12:00–12:30  |         AI Con & book tour      |        Emily B.                  |
 | 12:30–14:00  | *Lunch*                             |                          |
 | **14:00–16:00**   | **Linguistic modeling (Chair: TBD)** |  |
-| 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
+| 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
 |15:30-16:00|Cantonese aspect|Francis|
 | 16:00–16:30  | *Break*                             |                          |
