@@ -30,7 +30,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 |  **09:00-09:30**        | **Welcome & Introductions (Chair: TBD)**        |     Organizers + Participants                     |
 | **09:30-10:00**| **Site and other updates (Chair: TBD)** | |
-|              | Vrije Amsterdam                   |      Luis                    |
+|              | VU Amsterdam                   |      Luis                    |
 |              | Olomouc                   |             Francis             |
 |              | UW                   |        Emily B.                  |
 |              | UDC                   |          Olga                |
