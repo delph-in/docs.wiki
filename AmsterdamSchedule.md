@@ -26,6 +26,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## Monday
 
+**Zoom Link:** [Join Here](https://vu-live.zoom.us/j/95460601647?pwd=5KQtGqNNL4WgWrbPeAaviSGh4snIRT.1)  (Meeting ID: 954 6060 1647; Passcode: 837119)
+
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
 |  **09:00-09:30**        | **Welcome & Introductions (Chair: TBD)**        |     Organizers + Participants                     |
@@ -59,6 +61,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## Tuesday
 
+**Zoom Link:** [Join Here](https://vu-live.zoom.us/j/96930093964?pwd=h4eotFur2ExNB66tuPA6qmnAYaJS8M.1)  (Meeting ID: 969 3009 3964; Passcode: 725821)
+
+
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
 | **09:00–11:00**   | **Parsing (Chair: TBD)** |  |
@@ -85,6 +90,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## Wednesday
 
+
+**Zoom Link:** [Join Here](https://vu-live.zoom.us/j/91954814271?pwd=rI3W2ogc7A1GWIpa50aJPEx05P064B.1)  (Meeting ID: 919 5481 4271; Passcode: 216585)
+
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
 |**morning**|**Outward connections, contd. (Chair: TBD)**||
@@ -103,6 +111,11 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## Thursday
 
+**Zoom Link (Room A):** [Join Here](https://vu-live.zoom.us/j/93345062013?pwd=m7K5atbcj4DOPtv9bUHy9FjJ6l4kB9.1)  (Meeting ID: 933 4506 2013; Passcode: 261660)
+
+**Zoom Link (Room B):** [Join Here](https://vu-live.zoom.us/j/91346062540?pwd=YpaZRqyA7rmbTRSvAyQbMtZdb0WQg1.1)  (Meeting ID: 913 4606 2540; Passcode: 982951)
+
+
 | Time         | Content                             | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
 | 09:00–10:30  | SIG Session 1                       |                          |
@@ -117,6 +130,13 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 ---
 
 ## Friday
+
+
+**Zoom Link (Room A):** [Join Here](https://vu-live.zoom.us/j/99800543933?pwd=XbumIslPDJZiZqi36Dxfgcs2j0nyM2.1)  (Meeting ID: 998 0054 3933; Passcode: 185753)
+
+**Zoom Link (Room B):** [Join Here](https://vu-live.zoom.us/j/99893128281?pwd=JeMfLKUc4JfqkhebCRhGnZROuDaVjn.1)  (Meeting ID: 998 9312 8281; Passcode: 502168)
+
+
 
 | Time         | Content                             | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
