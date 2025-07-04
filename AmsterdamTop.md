@@ -59,5 +59,5 @@ Please take a look at the [Amsterdam's Official Guide](https://www.iamsterdam.co
 <br>
 
 # Organization
-The local organization is handled by Luis Morgado da Costa ([l.g.de.passos.morgado.da.costa@vu.nl](mailto:l.g.de.passos.morgado.da.costa@vu.nl)).
+The local organization is handled by Luis Morgado da Costa ([l.g.de.passos.morgado.da.costa@vu.nl](mailto:l.g.de.passos.morgado.da.costa@vu.nl)) and Ellie Smith.
 
