@@ -10,8 +10,6 @@
 | [Friday](#friday)       | SIGs     | SIGs      |  |
 
 
-Zoom: link TBD
-
 # Full Program
 
 This is the program for the DELPH-IN Summit-2025.
