@@ -12,7 +12,7 @@ These directions start from the main entrance to Hoofdgebouw (HG) of the VU whic
 
 <img src="https://drive.google.com/uc?export=download&id=12VZpAYHdjdaAfYcQCaDR8vGWcKjU3RdF" alt="drawing" width="700"/>
 
-3. You will see an area with yellow walls and six lifts. Walk past this through one set of doors, following the signs for the lifts to **odd numbered floors**.
+3. You will see an area with yellow walls and six lifts (**don't be tempted!**). Walk past this through one set of doors to the right, following the signs for the lifts to **odd numbered floors**.
 
 <img src="https://drive.google.com/uc?export=download&id=1R92zjsEEicQHdhZZoVh_g0JccFOmXOHu" alt="drawing" width="700"/>
 
