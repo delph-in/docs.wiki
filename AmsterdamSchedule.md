@@ -34,7 +34,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | Olomouc                   |             Francis             |
 |              | UW                   |        Emily B.                  |
 |              | UDC                   |          Olga                |
-|              | Cambridge                   |               Guy           |
+|              | [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2025/cambridge.pdf) | Guy |
 |              | Perplexity                   |              Eric            |
 |              | Irvine | David |
 | 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
@@ -70,7 +70,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:00–11:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:00–11:30  | *Break*                             |                          |
 | **11:00–12:30**   | **Theory; big picture; AI (Chair: TBD)** |  |
-| 11:00–11:30  |  Computational complexity and linguistic theory                    | Guy                          |
+| 11:00–11:30  | [Computational complexity and linguistic theory](https://github.com/delph-in/docs/blob/main/summits/2025/complexity-linguistics.pdf) | Guy |
 | 11:30–12:00  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
 | 12:00–12:30  |         AI Con & book tour      |        Emily B.                  |
 | 12:30–14:00  | *Lunch*                             |                          |
