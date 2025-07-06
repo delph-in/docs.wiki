@@ -22,7 +22,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Monday
+## Monday (Room: HG-5A36)
 
 **Zoom Link:** [Join Here](https://vu-live.zoom.us/j/95460601647?pwd=5KQtGqNNL4WgWrbPeAaviSGh4snIRT.1)  (Meeting ID: 954 6060 1647; Passcode: 837119)
 
@@ -57,7 +57,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Tuesday
+## Tuesday (Room: HG-5A36)
 
 **Zoom Link:** [Join Here](https://vu-live.zoom.us/j/96930093964?pwd=h4eotFur2ExNB66tuPA6qmnAYaJS8M.1)  (Meeting ID: 969 3009 3964; Passcode: 725821)
 
@@ -86,7 +86,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Wednesday
+## Wednesday (Room: HG-5A36)
 
 
 **Zoom Link:** [Join Here](https://vu-live.zoom.us/j/91954814271?pwd=rI3W2ogc7A1GWIpa50aJPEx05P064B.1)  (Meeting ID: 919 5481 4271; Passcode: 216585)
@@ -107,7 +107,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Thursday
+## Thursday (Rooms: HG-07A36 (Room A) + HG-07A37 (Room B))
 
 **Zoom Link (Room A):** [Join Here](https://vu-live.zoom.us/j/93345062013?pwd=m7K5atbcj4DOPtv9bUHy9FjJ6l4kB9.1)  (Meeting ID: 933 4506 2013; Passcode: 261660)
 
@@ -127,7 +127,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Friday
+## Friday (Rooms: HG-07A36 (Room A) + HG-07A37 (Room B))
 
 
 **Zoom Link (Room A):** [Join Here](https://vu-live.zoom.us/j/99800543933?pwd=XbumIslPDJZiZqi36Dxfgcs2j0nyM2.1)  (Meeting ID: 998 0054 3933; Passcode: 185753)
