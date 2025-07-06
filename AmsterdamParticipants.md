@@ -53,3 +53,4 @@ Please add times **in LOCAL Netherlands Time**:
 |Glenn Slayden| July 7-9 | virtual |||||
 |Michael Sullivan | July 7-9 | in person |||||
 |Chris Curtis | July 7-11 | virtual | the plans were, in fact, not the best-laid ||||
+|Isaac Schifferer | July 7-10 (afternoons only) | virtual |||||
