@@ -6,7 +6,7 @@ The 21st DELPH-IN [Summit](SummitTop) will take place over July 07-11 2025, at [
 
 The program committee this year are Olga Zamaraeva and Ann Copestake (delphinsummit@gmail.com). 
 
-The program (subject to change) can be found [here](AmsterdamSchedule).
+The program (subject to change) can be found [here](AmsterdamSchedule), or if that doesn't work: https://github.com/delph-in/docs/wiki/AmsterdamSchedule
 
 Zoom links are available inside the schedule. There will be different zoom links each day.
 
