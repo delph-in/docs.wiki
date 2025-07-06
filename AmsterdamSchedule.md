@@ -40,7 +40,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00-12:30** | **Large grammars and applications (Chair: TBD)** ||
-| 11:00–11:30  | ERG lexicon + WordNet                     |           Dan               |
+| 11:00–11:30  | [ERG lexicon + WordNet](https://github.com/delph-in/docs/blob/main/summits/2025/ERG+WN.pdf)                     |           Dan               |
 | 11:30–12:00  | Comparing LLM-generated and human-authored news with ERG                     |               Olga, Dan, Francis           |
 | 12:00–12:30  | LTDB update and an introduction to the Grammar Codex  |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
