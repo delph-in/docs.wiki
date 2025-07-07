@@ -93,7 +93,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-|**morning**|**Outward connections, contd. (Chair: TBD)**||
+|**morning**|**Outward connections, contd. (Chair: Dan)**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
 | 10:30–11:30  | Linking DELPH-IN (Discussion)                     |        Ann (TBD)                  |
