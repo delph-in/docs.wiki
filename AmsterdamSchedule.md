@@ -49,7 +49,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
 | 15:30–16:00  |     Typology, diachrony, computation              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
-|**16:30-18:00**|**Grammar Matrix (Chair: TBD)**||
+|**16:30-18:00**|**Grammar Matrix (Chair: Petter)**||
 | 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
 | 17:00–17:30  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
 | 17:30–18:00  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
