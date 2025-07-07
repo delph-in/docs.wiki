@@ -36,7 +36,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | [UDC](https://github.com/delph-in/docs/blob/main/summits/2025/DELPHIN_UDC_update.pdf)                   |          Olga                |
 |              | [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2025/cambridge.pdf) | Guy |
 |              | Perplexity                   |              Eric            |
-|              | Irvine | David |
+|              | [Irvine](https://github.com/delph-in/docs/blob/main/summits/2025/update_UCI.pdf) | David |
 | 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00-12:30** | **Large grammars and applications (Chair: John)** ||
