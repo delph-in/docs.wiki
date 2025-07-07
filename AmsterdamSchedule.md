@@ -28,8 +28,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-|  **09:00-09:30**        | **Welcome & Introductions (Chair: TBD)**        |     Organizers + Participants                     |
-| **09:30-10:00**| **Site and other updates (Chair: TBD)** | |
+|  **09:00-09:30**        | **Welcome & Introductions (Chair: Olga, Ann, Luis)**        |     Organizers + Participants                     |
+| **09:30-10:00**| **Site and other updates (Chair: Olga)** | |
 |              | VU Amsterdam                   |      Luis                    |
 |              | Olomouc                   |             Francis             |
 |              | UW                   |        Emily B.                  |
