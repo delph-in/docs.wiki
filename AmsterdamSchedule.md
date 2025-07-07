@@ -33,7 +33,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | VU Amsterdam                   |      Luis                    |
 |              | Olomouc                   |             Francis             |
 |              | UW                   |        Emily B.                  |
-|              | UDC                   |          Olga                |
+|              | [UDC](https://github.com/delph-in/docs/blob/main/summits/2025/DELPHIN_UDC_update.pdf)                   |          Olga                |
 |              | [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2025/cambridge.pdf) | Guy |
 |              | Perplexity                   |              Eric            |
 |              | Irvine | David |
