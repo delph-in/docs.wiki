@@ -31,7 +31,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |  **09:00-09:30**        | **Welcome & Introductions (Chair: Olga, Ann, Luis)**        |     Organizers + Participants                     |
 | **09:30-10:00**| **Site and other updates (Chair: Olga)** | |
 |              | VU Amsterdam                   |      Luis                    |
-|              | Olomouc                   |             Francis             |
+|              | [Olomouc](https://github.com/delph-in/docs/blob/main/summits/2025/upol-update-2025.pdf)  |             Francis             |
 |              | [UW](https://github.com/delph-in/docs/blob/main/summits/2025/UW-site-update-2025.pdf)                   |        Emily B.                  |
 |              | [UDC](https://github.com/delph-in/docs/blob/main/summits/2025/DELPHIN_UDC_update.pdf)                   |          Olga                |
 |              | [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2025/cambridge.pdf) | Guy |
@@ -42,7 +42,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **11:00-12:30** | **Large grammars and applications (Chair: John)** ||
 | 11:00–11:30  | [ERG lexicon + WordNet](https://github.com/delph-in/docs/blob/main/summits/2025/ERG+WN.pdf) |           Dan               |
 | 11:30–12:00  | [Comparing LLM-generated and human-authored news with ERG](https://github.com/delph-in/docs/blob/main/summits/2025/LLM-syntax-Olga-Dan-Francis-Carlos.pdf)                     |               Olga, Dan, Francis           |
-| 12:00–12:30  | LTDB update and an introduction to the Grammar Codex  |              Francis           |
+| 12:00–12:30  | [LTDB update and an introduction to the Grammar Codex](https://github.com/delph-in/docs/blob/main/summits/2025/ltdb-update-2025.pdf)   |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**14:00-16:00**| **(Chair: Sanghoun)** ||
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
