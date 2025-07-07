@@ -35,7 +35,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | [UW](https://github.com/delph-in/docs/blob/main/summits/2025/UW-site-update-2025.pdf)                   |        Emily B.                  |
 |              | [UDC](https://github.com/delph-in/docs/blob/main/summits/2025/DELPHIN_UDC_update.pdf)                   |          Olga                |
 |              | [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2025/cambridge.pdf) | Guy |
-|              | [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2025/PerplexitySite2025.pdf)                    |              Eric            |
+|              | [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2025/PerplexitySite2025.pptx)                    |              Eric            |
 |              | [Irvine](https://github.com/delph-in/docs/blob/main/summits/2025/update_UCI.pdf) | David |
 | 10:00–10:30  | DELPH-IN demo update                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
