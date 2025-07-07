@@ -92,11 +92,11 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-|**morning**|**Outward connections, contd. (Chair: Dan)**||
-|9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
+|**morning**|**Outward connections (Chair: Dan)**||
+| 9:00–09:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei|                
+|09:30-10:00|Compositional SemBanking of English as a Second or Foreign Language                     | Weiwei|
 |10:00-10:30|*Break*||
-| 10:30–11:00  | Computational simulation of production in First Language Acquisition                     |        Weiwei|                
-|11:00-11:30|Compositional SemBanking of English as a Second or Foreign Language                     | Weiwei|
+|10:30-11:30| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 | 11:30–12:30  | Business Meeting and SIG Planning   |      John                    |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
