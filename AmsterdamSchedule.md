@@ -74,7 +74,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:30–12:00  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
 | 12:00–12:30  |         AI Con & book tour      |        Emily B.                  |
 | 12:30–14:00  | *Lunch*                             |                          |
-| **14:00–16:00**   | **Linguistic modeling (Chair: TBD)** |  |
+| **14:00–16:00**   | **Linguistic modeling (Chair: Luis)** |  |
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
 |15:30-16:00|Cantonese aspect|Francis|
