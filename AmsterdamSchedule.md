@@ -77,10 +77,10 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **14:00–16:00**   | **Linguistic modeling (Chair: Emily B.)** |  |
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
-|15:30-16:00|Cantonese aspect|Francis|
+|15:30-16:00|Compositional SemBanking of English as a Second or Foreign Language                     |
 | 16:00–16:30  | *Break*                             |                          |
 | **16:30–18:00**   | **Semantics (Chair: Guy)** |  |
-| 16:30–17:00  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
+| 16:30–17:00  | Cantonese aspect|Francis|       Weiwei                   |
 | 17:00–18:00  | MRS algebra (discussion)                     |          Liz (TBD)                |
 | evening   | Free time and Social Activities                     |                          |
 
