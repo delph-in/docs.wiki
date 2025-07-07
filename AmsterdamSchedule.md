@@ -76,8 +76,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 12:30–14:00  | *Lunch*                             |                          |
 | **14:00–16:00**   | **Linguistic modeling (Chair: Emily B.)** |  |
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
-| 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
-|15:30-16:00|Compositional SemBanking of English as a Second or Foreign Language                     |
+|15:00-16:00 | Linking DELPH-IN (discussion) | Ann (TBD)|
 | 16:00–16:30  | *Break*                             |                          |
 | **16:30–18:00**   | **Semantics (Chair: Guy)** |  |
 | 16:30–17:00  | Cantonese aspect|Francis|       Weiwei                   |
@@ -96,7 +95,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**morning**|**Outward connections, contd. (Chair: Dan)**||
 |9:00-10:00| Using DELPH-IN to evaluate processing theories (Discussion) | David (TBD) |
 |10:00-10:30|*Break*||
-| 10:30–11:30  | Linking DELPH-IN (Discussion)                     |        Ann (TBD)                  |
+| 10:30–11:00  | Computational simulation of production in First Language Acquisition                     |        Weiwei|                
+|11:00-11:30|Compositional SemBanking of English as a Second or Foreign Language                     | Weiwei|
 | 11:30–12:30  | Business Meeting and SIG Planning   |      John                    |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
