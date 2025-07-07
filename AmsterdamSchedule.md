@@ -69,7 +69,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 09:30–10:00  |  Incremental approach to parsing                    | Petter                          |
 | 10:00–11:00  | Defaults and defeasible constraints in the LKB (Discussion)       | Spencer (TBD)                          |
 | 11:00–11:30  | *Break*                             |                          |
-| **11:00–12:30**   | **Theory; big picture; AI (Chair: Luis)** |  |
+| **11:00–12:30**   | **Theory and big picture (Chair: Luis)** |  |
 | 11:00–11:30  | [Computational complexity and linguistic theory](https://github.com/delph-in/docs/blob/main/summits/2025/complexity-linguistics.pdf) | Guy |
 | 11:30–12:00  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
 | 12:00–12:30  |         [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
