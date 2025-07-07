@@ -79,7 +79,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 15:00–15:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei                  |
 |15:30-16:00|Cantonese aspect|Francis|
 | 16:00–16:30  | *Break*                             |                          |
-| **16:30–18:00**   | **Semantics (Chair: TBD)** |  |
+| **16:30–18:00**   | **Semantics (Chair: Guy)** |  |
 | 16:30–17:00  | Compositional SemBanking of English as a Second or Foreign Language                     |       Weiwei                   |
 | 17:00–18:00  | MRS algebra (discussion)                     |          Liz (TBD)                |
 | evening   | Free time and Social Activities                     |                          |
