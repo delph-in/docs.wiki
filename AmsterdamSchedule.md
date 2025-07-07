@@ -74,7 +74,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:30–12:00  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
 | 12:00–12:30  |         [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
 | 12:30–14:00  | *Lunch*                             |                          |
-| **14:00–16:00**   | **Linguistic modeling (Chair: Emily B.)** |  |
+| **14:00–16:00**   | **Discussions: Chair: Emily B.** |  |
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 |15:00-16:00 | Linking DELPH-IN (discussion) | Ann (TBD)|
 | 16:00–16:30  | *Break*                             |                          |
