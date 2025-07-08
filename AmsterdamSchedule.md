@@ -45,14 +45,14 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 12:00–12:30  | [LTDB update and an introduction to the Grammar Codex](https://github.com/delph-in/docs/blob/main/summits/2025/ltdb-update-2025.pdf)   |              Francis           |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**14:00-16:00**| **Linguistic research (Chair: Sanghoun)** ||
-| 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
+| 14:00–15:00  | Valence dictionaries and semantic features, [part 1](https://github.com/delph-in/docs/blob/main/summits/2025/Hellan%20Part%201%20-%20NorVal%20basic.pptx), [part 2](https://github.com/delph-in/docs/blob/main/summits/2025/Hellan%20Part%202-%20meta-features.ppt), [part 3](https://github.com/delph-in/docs/blob/main/summits/2025/Hellan%20Part%203%20-%20NorVal-to-EngVal.pptx)                     |        Lars                  |
 | 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
 | 15:30–16:00  |     [Typology, diachrony, computation](https://github.com/delph-in/docs/blob/main/summits/2025/Inman_Typology_Diachrony_Computation.pdf)              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
 |**16:30-18:00**|**Grammar Matrix (Chair: Petter)**||
-| 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
+| 16:30–17:00  | [A Noun Incorporation Library for the LinGO Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2025/NI_Matrix_Library.pdf)                    |       Emily L.                   |
 | 17:00–17:30  | [Modeling Light Verb Constructions in the LinGO Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2025/lvcs_delphin_2025.pdf)                     |      Tara                    |
-| 17:30–18:00  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
+| 17:30–18:00  | [Automatic Derivation of Semantic Representations for Thai Serial Verbs](https://github.com/delph-in/docs/blob/main/summits/2025/Thai_SVCs.pdf)                   |      Vipasha                    |
 | evening   | Free time and social activities       |                          |
 
 ---
@@ -71,7 +71,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:00–11:15  | *SHORT Break*                             |                          |
 | **11:15–12:15**   | **Theory (Chair: Luis)** |  |
 | 11:15–11:45  | [Computational complexity and linguistic theory](https://github.com/delph-in/docs/blob/main/summits/2025/complexity-linguistics.pdf) | Guy |
-| 11:45–12:15  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
+| 11:45–12:15  |         [Exploring Graph Representations of Logical Forms for Language Modeling](https://github.com/delph-in/docs/blob/main/summits/2025/michael_sullivan_lflms.pdf)            |         Michael S.                 |
 | 12:15–13:30  | *Lunch*                             |                          |
 |**13:30-16:00**|**Big Picture** (Chair: Olga)||
 | 13:30–14:30  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
