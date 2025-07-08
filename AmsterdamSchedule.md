@@ -30,14 +30,14 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 |  **09:00-09:30**        | **Welcome & Introductions (Chair: Olga, Ann, Luis)**        |     Organizers + Participants                     |
 | **09:30-10:00**| **Site and other updates (Chair: Olga)** | |
-|              | [VU Amsterdam](https://github.com/delph-in/docs/blob/main/summits/2025/delphin-2025-lmc-vudemo.pdf)                   |      Luis                    |
+|              | [VU Amsterdam](https://github.com/delph-in/docs/blob/main/summits/2025/delphin-2025-vu-site-update.pdf)                   |      Luis                    |
 |              | [Olomouc](https://github.com/delph-in/docs/blob/main/summits/2025/upol-update-2025.pdf)  |             Francis             |
 |              | [UW](https://github.com/delph-in/docs/blob/main/summits/2025/UW-site-update-2025.pdf)                   |        Emily B.                  |
 |              | [UDC](https://github.com/delph-in/docs/blob/main/summits/2025/DELPHIN_UDC_update.pdf)                   |          Olga                |
 |              | [Cambridge](https://github.com/delph-in/docs/blob/main/summits/2025/cambridge.pdf) | Guy |
 |              | [Perplexity](https://github.com/delph-in/docs/blob/main/summits/2025/PerplexitySite2025.pptx)                    |              Eric            |
 |              | [Irvine](https://github.com/delph-in/docs/blob/main/summits/2025/update_UCI.pdf) | David |
-| 10:00–10:30  | [DELPH-IN demo update](https://github.com/delph-in/docs/blob/main/summits/2025/delphin-2025-vu-site-update.pdf)                     |                  Luis        |
+| 10:00–10:30  | [DELPH-IN demo update](https://github.com/delph-in/docs/blob/main/summits/2025/delphin-2025-lmc-vudemo.pdf)                     |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
 | **11:00-12:30** | **Large grammars and applications (Chair: John)** ||
 | 11:00–11:30  | [ERG lexicon + WordNet](https://github.com/delph-in/docs/blob/main/summits/2025/ERG+WN.pdf) |           Dan               |
