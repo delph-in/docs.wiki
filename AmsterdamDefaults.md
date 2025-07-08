@@ -1,8 +1,8 @@
 Defaults/defeasible constraints in the LKB
 
-Convener: Spencer Brooks
-Scribe: EMB
-[Slides](https://github.com/user-attachments/files/21116464/Brooks.Handout.Slides.pdf)
+* Convener: Spencer Brooks
+* Scribe: EMB
+* [Slides](https://github.com/user-attachments/files/21116464/Brooks.Handout.Slides.pdf)
 
 Ann: What do you mean by push down?
 
