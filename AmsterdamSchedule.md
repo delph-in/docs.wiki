@@ -68,12 +68,12 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 09:00–09:30  | [LKB-FOS update](https://github.com/delph-in/docs/blob/main/summits/2025/lkb-fos-update-25.pdf)                      | John                     |
 | 09:30–10:00  |  [An incremental approach to parsing](https://github.com/delph-in/docs/blob/main/summits/2025/petter.pdf) | Petter                          |
 | 10:00–11:00  | [Defaults and defeasible constraints in the LKB (Discussion)](https://github.com/user-attachments/files/21116464/Brooks.Handout.Slides.pdf) | Spencer (TBD)                          |
-| 11:00–11:30  | *Break*                             |                          |
-| **11:00–12:30**   | **Theory and big picture (Chair: Luis)** |  |
-| 11:00–11:30  | [Computational complexity and linguistic theory](https://github.com/delph-in/docs/blob/main/summits/2025/complexity-linguistics.pdf) | Guy |
-| 11:30–12:00  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
-| 12:00–12:30  |         [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
-| 12:30–14:00  | *Lunch*                             |                          |
+| 11:00–11:10  | *Break*                             |                          |
+| **11:10–12:40**   | **Theory and big picture (Chair: Luis)** |  |
+| 11:10–11:40  | [Computational complexity and linguistic theory](https://github.com/delph-in/docs/blob/main/summits/2025/complexity-linguistics.pdf) | Guy |
+| 11:40–12:10  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
+| 12:10–12:40  |         [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
+| 12:40–14:00  | *Lunch*                             |                          |
 | **14:00–16:00**   | **Discussions: Chair: Emily B.** |  |
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
 |15:00-16:00 | Linking DELPH-IN (discussion) | Ann (TBD)|
