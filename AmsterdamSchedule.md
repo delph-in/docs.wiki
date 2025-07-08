@@ -47,7 +47,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**14:00-16:00**| **Linguistic research (Chair: Sanghoun)** ||
 | 14:00–15:00  | Valence dictionaries and semantic features                     |        Lars                  |
 | 15:00–15:30 |               Phonological reconstruction       |            Weiwei              |
-| 15:30–16:00  |     Typology, diachrony, computation              |            David              |
+| 15:30–16:00  |     [Typology, diachrony, computation](https://github.com/delph-in/docs/blob/main/summits/2025/Inman_Typology_Diachrony_Computation.pdf)              |            David              |
 | 16:00–16:30  | *Break*                             |                          |
 |**16:30-18:00**|**Grammar Matrix (Chair: Petter)**||
 | 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
