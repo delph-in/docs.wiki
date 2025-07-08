@@ -76,7 +76,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**13:30-16:00**|**Big Picture** (Chair: Olga)||
 | 13:30–14:30  | [ERG and the Cambridge Grammar anniversary](https://github.com/delph-in/docs/blob/main/summits/2025/ERG-CGEL.pdf) [(disc.)](https://github.com/delph-in/docs/blob/main/summits/2025/ERG_CGEL_discussion_notes.txt)    |           Dan (David)              |
 | 14:30–15:00  |        **Invited talk:** [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
-|15:00-16:00 | Linking DELPH-IN (discussion) | Ann (TBD)|
+|15:00-16:00 | Linking DELPH-IN (discussion, [notes](https://github.com/delph-in/docs/blob/main/summits/2025/linking-DELPH-IN.txt)) | Ann (Olga)|
 | 16:00–16:30  | *Break*                             |                          |
 | **16:30–18:00**   | **Semantics (Chair: Guy)** |  |
 | 16:30–17:00  | Cantonese aspect|Francis|       Weiwei                   |
