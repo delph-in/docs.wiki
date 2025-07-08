@@ -152,8 +152,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## SIG Suggestions
 
-- Liz: Use cases for generation from structured data 
-- Liz: Evaluation choosing and/or developing and then justifying evaluation metrics for systems in the DELPH-IN universe when existing well-known metrics don’t exactly apply 
+- Liz: Implementing a version of the MRS algebra without syntax (I'll make any time work, but prefer later in the day)
 - Olga: Syntax and digital humanities 
 - Bond: DELPH-IN with grew!  https://match.grew.fr/  let's get something working!
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
