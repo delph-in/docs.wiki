@@ -51,7 +51,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 16:00–16:30  | *Break*                             |                          |
 |**16:30-18:00**|**Grammar Matrix (Chair: Petter)**||
 | 16:30–17:00  | A Noun Incorporation Library for the LinGO Grammar Matrix                    |       Emily L.                   |
-| 17:00–17:30  | Modeling Light Verb Constructions in the LinGO Grammar Matrix                     |      Tara                    |
+| 17:00–17:30  | [Modeling Light Verb Constructions in the LinGO Grammar Matrix](https://github.com/delph-in/docs/blob/main/summits/2025/lvcs_delphin_2025.pdf)                     |      Tara                    |
 | 17:30–18:00  | Automatic Derivation of Semantic Representations for Thai Serial Verbs                   |      Vipasha                    |
 | evening   | Free time and social activities       |                          |
 
