@@ -152,9 +152,10 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## SIG Suggestions
 
-- SIG 1 Topic | Leaders TBD
-- SIG 2 Topic | Leaders TBD
-- SIG 3 Topic | Leaders TBD
+- Use cases for generation from structured data | Liz
+- Evaluation choosing and/or developing and then justifying evaluation metrics for systems in the DELPH-IN universe when existing well-known metrics don’t exactly apply | Liz
+- Syntax and digital humanities (linking) | Olga
 - SIG 4 Topic | Leaders TBD
+... | ...
 
 Please provide your SIG preferences [here](#).
