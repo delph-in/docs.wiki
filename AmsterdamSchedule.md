@@ -74,7 +74,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:45–12:15  |         [Exploring Graph Representations of Logical Forms for Language Modeling](https://github.com/delph-in/docs/blob/main/summits/2025/michael_sullivan_lflms.pdf)            |         Michael S.                 |
 | 12:15–13:30  | *Lunch*                             |                          |
 |**13:30-16:00**|**Big Picture** (Chair: Olga)||
-| 13:30–14:30  | [ERG and the Cambridge Grammar anniversary (disc.)](https://github.com/delph-in/docs/blob/main/summits/2025/ERG-CGEL.pdf)    |           Dan (TBD)              |
+| 13:30–14:30  | [ERG and the Cambridge Grammar anniversary (disc.)](https://github.com/delph-in/docs/blob/main/summits/2025/ERG-CGEL.pdf)    |           Dan (David)              |
 | 14:30–15:00  |        **Invited talk:** [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
 |15:00-16:00 | Linking DELPH-IN (discussion) | Ann (TBD)|
 | 16:00–16:30  | *Break*                             |                          |
