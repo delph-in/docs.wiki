@@ -73,9 +73,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:15–11:45  | [Computational complexity and linguistic theory](https://github.com/delph-in/docs/blob/main/summits/2025/complexity-linguistics.pdf) | Guy |
 | 11:45–12:15  |         Exploring Graph Representations of Logical Forms for Language Modeling            |         Michael S.                 |
 | 12:15–13:30  | *Lunch*                             |                          |
-| 13:30–14:00  |        **Invited talk:** [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
-| **14:00–16:00**   | **Discussions: Chair: Emily B.** |  |
+|**14:00-16:00**|**Big Picture** (Chair: Olga)||
 | 14:00–15:00  | ERG and the Cambridge Grammar anniversary (disc.)    |           Dan (TBD)              |
+| 13:30–14:00  |        **Invited talk:** [The AI Con](https://thecon.ai) & book tour      |        Emily B.                  |
 |15:00-16:00 | Linking DELPH-IN (discussion) | Ann (TBD)|
 | 16:00–16:30  | *Break*                             |                          |
 | **16:30–18:00**   | **Semantics (Chair: Guy)** |  |
