@@ -156,7 +156,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Olga: Syntax and digital humanities 
 - Bond: DELPH-IN with grew!  https://match.grew.fr/  let's get something working!
 - Luis: DELPH-IN Demos (plural -- what & where). Which demos do we have and want to explore futher
-- Luis: Using DELPH-IN Grammars to help/study how (Baby)LMs learn 
+- Luis/Guy: Using DELPH-IN Grammars to help/study how (Baby)LMs learn (Last session on Thursday or first session on Friday would work best)
 - Luis: DELPH-IN & Robots -- ideas on multimodality, grounding and others...  
 - Ann: Using smaller grammars for tasks (e.g., starting point for semantic parsing) 
 - David: Hawkins' processing hypotheses and corpus parsing
