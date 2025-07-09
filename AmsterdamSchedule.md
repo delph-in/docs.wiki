@@ -162,6 +162,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - David: Hawkins' processing hypotheses and corpus parsing
 - Dan: Linking ERG lexicon to WordNet: issues to resolve
 - Spencer: Default unification
+- Weiwei/Luis: Ambiguity and Mal-rules in Grammatical Error Detection  
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
  
