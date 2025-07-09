@@ -116,13 +116,13 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
-| 09:00–10:30  | SIG Session 1                       |                          |
+| 09:00–10:30  | A: Small grammars                       |      Ann                    |
 | 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  | SIG Session 2                       |                          |
+| 11:00–12:30  | A: Baby LMs; B: ERG+WordNet                    |    A: Luis; B: Dan                      |
 | 12:30–14:00  | *Lunch*                             |                          |
-| 14:00–15:30  | SIG Session 3                       |                          |
+| 14:00–15:30  | A: Syntax and Digital Humanities                       |     Olga                     |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  | SIG Session 4                       |                          |
+| 16:00–17:30  | A: MRS Algebra                       |        Liz                  |
 | evening   | Free time and social activities           |                          |
 
 ---
@@ -138,13 +138,13 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
-| 09:00–10:30  | SIG Session 5                       |                          |
+| 09:00–10:30  | A: Demos                       |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  | SIG Session 6                       |                          |
+| 11:00–12:30  | A: Robots; B: Hawkins word order                      |       A: Luis; B: David                   |
 | 12:30–14:00  | *Lunch*                             |                          |
-| 14:00–15:30  | SIG Session 7                       |                          |
+| 14:00–15:30  | A: Grew (graphs)                       |           Francis               |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  | SIG Session 8                       |                          |
+| 16:00–17:30  | A: Mal-rules                       |             Luis, Weiwei             |
 | evening   | Free time and social activities           |                          |
 
 
