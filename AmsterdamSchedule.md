@@ -161,6 +161,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Ann: Using smaller grammars for tasks (e.g., starting point for semantic parsing) 
 - David: Hawkins' processing hypotheses and corpus parsing
 - Dan: Linking ERG lexicon to WordNet: issues to resolve
+- Spencer: Default unification
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
  
