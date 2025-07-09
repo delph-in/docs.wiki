@@ -155,6 +155,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Liz: Implementing a version of the MRS algebra without syntax (I'll make any time work, but prefer later in the day)
 - Olga: Syntax and digital humanities 
 - Bond: DELPH-IN with grew!  https://match.grew.fr/  let's get something working!
+- Luis: DELPH-IN Demos (plural -- what & where). Which demos do we have and want to explore futher
+- Luis: Using DELPH-IN Grammars to help/study how (Baby)LMs learn 
+- Luis: DELPH-IN & Robots -- ideas on multimodality, grounding and others...   
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
  
