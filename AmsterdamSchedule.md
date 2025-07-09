@@ -160,6 +160,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Luis: DELPH-IN & Robots -- ideas on multimodality, grounding and others...  
 - Ann: Using smaller grammars for tasks (e.g., starting point for semantic parsing) 
 - David: Hawkins' processing hypotheses and corpus parsing
+- Dan: Linking ERG lexicon to WordNet: issues to resolve
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
  
