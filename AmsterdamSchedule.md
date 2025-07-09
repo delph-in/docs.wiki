@@ -100,7 +100,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:30–12:30  | Business Meeting and SIG Planning   |      John                    |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
-|14:00-16:00|Beer/Tea In de Waag (Castle)||
+|14:00-16:00|Beer/Tea In de Waag (Castle)| Leaving the VU @1:30pm|
 | 16:30-18:00  | Canal cruise [https://maps.app.goo.gl/of2cL4TchZdaEjPV7](https://maps.app.goo.gl/of2cL4TchZdaEjPV7)                          | Arrive by 4:15pm or be stranded |
 |18:00-19:00|Group photos/leg stretching||
 |19:00-21:00|Banquet (walking distance from the cruise drop-off) [https://maps.app.goo.gl/3M7asnHsSx7RWi156](https://maps.app.goo.gl/3M7asnHsSx7RWi156)| Arrive by 7:30pm or be starving|
