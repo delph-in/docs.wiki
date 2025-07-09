@@ -157,7 +157,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Bond: DELPH-IN with grew!  https://match.grew.fr/  let's get something working!
 - Luis: DELPH-IN Demos (plural -- what & where). Which demos do we have and want to explore futher
 - Luis: Using DELPH-IN Grammars to help/study how (Baby)LMs learn 
-- Luis: DELPH-IN & Robots -- ideas on multimodality, grounding and others...   
+- Luis: DELPH-IN & Robots -- ideas on multimodality, grounding and others...  
+- Ann: Using smaller grammars for tasks (e.g., starting point for semantic parsing) 
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
  
