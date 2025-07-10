@@ -118,7 +118,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 | 09:00–10:30  | A: Small grammars                       |      Ann                    |
 | 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  | A: ERG+WordNet; B: Baby LMs                 |    A: Dan; B: Luis         |
+| 11:00–12:30  | A: ERG+WordNet; B: Baby LMs ([Aurelie's work](https://github.com/delph-in/docs/blob/main/summits/2025/links-to-intension.txt))               |    A: Dan; B: Luis         |
 | 12:30–14:00  | *Lunch*                             |                          |
 | 14:00–15:30  | A: Syntax and Digital Humanities                       |     Olga                     |
 | 15:30–16:00  | *Break*                             |                          |
