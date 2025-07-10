@@ -80,7 +80,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 16:00–16:30  | *Break*                             |                          |
 | **16:30–18:00**   | **Semantics (Chair: Guy)** |  |
 | 16:30–17:00  | Cantonese aspect|Francis|       Weiwei                   |
-| 17:00–18:00  | MRS algebra (discussion)                     |          Liz (Emily)                |
+| 17:00–18:00  | MRS algebra (discussion)  ([notes](AmsterdamAlgebra))                   |          Liz (Emily)                |
 | evening   | Free time and Social Activities                     |                          |
 
 ---
