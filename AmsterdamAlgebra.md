@@ -1,8 +1,8 @@
 MRS Algebra
 
-Convener: Liz Conrad
-Scribe: EMB
-[Slides]()
+* Convener: Liz Conrad
+* Scribe: EMB
+* [Slides]() (To be added)
 
 Prompt: What is the MRS algebra?
 
