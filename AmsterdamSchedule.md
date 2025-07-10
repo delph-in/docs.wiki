@@ -140,7 +140,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 | 09:00–10:30  | A: Demos                       |                  Luis        |
 | 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  | A: Robots; B: Hawkins word order                      |       A: Luis; B: David                   |
+| 11:00–12:30  | A: Hawkins word order; B: Robots                      |       A: David; B: Luis                 |
 | 12:30–14:00  | *Lunch*                             |                          |
 | 14:00–15:30  | A: Grew (graphs)                       |           Francis               |
 | 15:30–16:00  | *Break*                             |                          |
