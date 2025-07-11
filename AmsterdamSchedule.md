@@ -142,9 +142,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:30–11:00  | *Break*                             |                          |
 | 11:00–12:30  | A: Hawkins word order; B: Robots                      |       A: David; B: Luis                 |
 | 12:30–14:00  | *Lunch*                             |                          |
-| 14:00–15:30  | A: Grew (graphs)                       |           Francis               |
+| 14:00–15:30  | A: Mal-rules                       |             Luis, Weiwei             |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  | A: Mal-rules                       |             Luis, Weiwei             |
+| 16:00–17:30  | A: Grew (graphs)                       |           Francis               |
 | evening   | Free time and social activities           |                          |
 
 
