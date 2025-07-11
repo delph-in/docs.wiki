@@ -96,7 +96,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 9:00–09:30  | Computational simulation of production in First Language Acquisition                     |        Weiwei|                
 |09:30-10:00|Compositional SemBanking of English as a Second or Foreign Language                     | Weiwei|
 |10:00-10:30|*Break*||
-|10:30-11:30| [Using DELPH-IN to evaluate processing theories (Discussion)](https://github.com/delph-in/docs/blob/main/summits/2025/Processing_Hawkins.pdf) | David (TBD) |
+|10:30-11:30| [Using DELPH-IN to evaluate processing theories (Discussion)](https://github.com/delph-in/docs/blob/main/summits/2025/Processing_Hawkins.pdf) [Notes](AmsterdamHawkins) | David (TBD) |
 | 11:30–12:30  | Business Meeting and SIG Planning   |      John                    |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
