@@ -2,7 +2,7 @@ MRS Algebra
 
 * Convener: Liz Conrad
 * Scribe: EMB
-* [Slides]() (To be added)
+* [Slides](https://github.com/delph-in/docs/blob/main/summits/2025/MRS_Algebra.pdf)
 
 Prompt: What is the MRS algebra?
 
