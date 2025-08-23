@@ -11,7 +11,7 @@ themselves to a shared format for grammatical representation and to a
 rigid scheme of evaluation, as well as to the general use of open-source
 licensing and transparency.
 
-DELPH-IN is a long-standing collaboration over many years involving
+DELPH-IN is a long-standing collaboration (since 2005) involving
 researchers from the following institutions, among others:
 
 -   [Bulgarian Academy of Science](http://www.bas.bg/) (Bulgaria),
