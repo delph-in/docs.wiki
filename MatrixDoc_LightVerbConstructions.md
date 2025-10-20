@@ -5,7 +5,7 @@ This document explains how to fill out the [Light Verb Constructions](http://www
 
 ## Citing the Light Verb Constructions Library
 The standard reference for the Light Verb Constructions library and its implementations is [Wueger 2025](https://www.proquest.com/dissertations-theses/modeling-light-verb-constructions-lingo-grammar/docview/3230303431/se-2). The full references and .bib entries can be found
-[here](##References).
+[here](#References).
 
 ## Options
 
