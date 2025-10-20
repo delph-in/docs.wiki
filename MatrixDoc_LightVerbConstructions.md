@@ -1,6 +1,7 @@
 # Documentation for the Grammar Matrix Customization Light Verb Constructions Library
 
 ## Intro
+This document explains how to fill out the [Light Verb Constructions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lvc) page of the Grammar Matrix Customization questionnaire and presents background information on the light verb constructions library of the Grammar Matrix Customization System (Bender et al., 2002; Bender and Flickinger, 2005; Bender et al., 2010). General instructions on using the questionnaire can be found [here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
 
 ## Citing the Argument Optionality Library
 
