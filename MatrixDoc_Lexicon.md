@@ -29,7 +29,7 @@ added as part of Trimble 2014 (forthcoming).
 
 # Table of Contents
 
--   [Options](/MatrixDoc/Lexicon#Options)
+-   [Options](#Options)
 
     -   [General Information](/MatrixDoc/Lexicon#General)
 
