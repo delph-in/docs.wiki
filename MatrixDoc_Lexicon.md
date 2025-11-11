@@ -31,26 +31,25 @@ added as part of Trimble 2014 (forthcoming).
 
 -   [Options](#options)
 
-    -   [General Information](/MatrixDoc/Lexicon#General)
+    -   [General Information](#general)
 
     -   [Nouns](#nouns)
 
-    -   [Verbs](/MatrixDoc/Lexicon#Verbs)
+    -   [Verbs](#verbs)
 
-    -   [Adjectives](/MatrixDoc/Lexicon#Adjectives)
+    -   [Adjectives](#adjectives)
 
-    -   [Auxiliaries](/MatrixDoc/Lexicon#Auxiliaries)
+    -   [Auxiliaries](#auxiliaries)
 
-    -   [Copulas](/MatrixDoc/Lexicon#Copulas)
+    -   [Copulas](#copulas)
 
-    -   [Determiners](/MatrixDoc/Lexicon#Determiners)
+    -   [Determiners](#determiners)
 
-    -   [Case Marking
-        Adpositions](/MatrixDoc/Lexicon#Case_Marking_Adpositions)
+    -   [Case Marking Adpositions](#case-marking-adpositions)
 
--   [Analyses](/MatrixDoc/Lexicon#Analyses)
+-   [Analyses](#analyses)
 
--   [References](/MatrixDoc/Lexicon#References)
+-   [References](#references)
 
 # Options
 
