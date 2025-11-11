@@ -29,11 +29,11 @@ added as part of Trimble 2014 (forthcoming).
 
 # Table of Contents
 
--   [Options](#Options)
+-   [Options](#options)
 
     -   [General Information](/MatrixDoc/Lexicon#General)
 
-    -   [Nouns](/MatrixDoc/Lexicon#Nouns)
+    -   [Nouns](#nouns)
 
     -   [Verbs](/MatrixDoc/Lexicon#Verbs)
 
