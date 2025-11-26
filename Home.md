@@ -166,4 +166,4 @@ is a link to the archive near the top of the page.
 There is also an active [stack-exchange style
 forum](http://discourse.delph-in.net), using the Discourse platform.
 
-DELPH-IN is organized by a [standing commitee](https://delph-in.github.io/docs/summits/StandingCommitteeGroup/), but it is pretty informal.
+DELPH-IN is organized by a [standing commitee](StandingCommitteeGroup), but it is pretty informal.
