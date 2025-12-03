@@ -3,7 +3,7 @@
 This document describes the addition of docstrings to the matrix customization system code, including how to add docstrings to typedefs and how to add links to new documentation for use in these docstrings. 
 
 ## What are Docstrings?
-A docstring can be added to a typedef when a typedef is added or updated from the python files in gmcs/linglib using mylang.add(). There are two types of docstrings available to add to a typedef: links to documentation pages and general docstrings. The first type (links to documentation) is a pre-formatted docstring that can include a list of matrix documentation library links relevant to the typedef. The second type (general docstring) can be used to include your own text with no preformatting. The two styles can be added to the same typedef. 
+A docstring can be added to a typedef when a typedef is added or updated from the python files in gmcs/linglib using parameters in mylang.add(). There are two types of docstrings available to add to a typedef: links to documentation pages and general docstrings. The first type (links to documentation) is a pre-formatted docstring that can include a list of matrix documentation library links relevant to the typedef. The second type (general docstring) can be used to include your own text with no preformatting. The two styles can be added to the same typedef. 
 
 The first type (links to documentation) will appear like this on general typedefs in the your_language_name.tdl file:
 
