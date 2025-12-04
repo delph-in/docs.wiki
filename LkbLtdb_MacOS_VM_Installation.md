@@ -1,1 +1,1 @@
-# Detailed LTDB Installation and Usage (using a virtual machine on a MacOS)
+# Detailed LTDB Installation and Usage (using an Ubuntu virtual machine on a MacOS)
