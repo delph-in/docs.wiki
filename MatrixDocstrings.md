@@ -23,31 +23,95 @@ The second type (general docstring) will appear like this on general typedefs in
     This is a sample sentence describing this type. 
     """.
 
+Both types of docstring can be added to the same typedef, in which case they will combine into the following:
+
+    png :+ [ PER person,
+    NUM number ]
+    """
+    This type as generated from the customization system bore constraints from these libraries:
+    https://github.com/delph-in/docs/wiki/MatrixDoc_Number
+    https://github.com/delph-in/docs/wiki/MatrixDoc_Person
+    This is a sample sentence describing this type
+    """.
 
 ## Interaction with LTDB
 When using LTDB, the docstrings you've added to your grammar will automatically appear on the description page for each type in your grammar.
 
-[This page is still under construction]
+Given the following typedef in your_language_name.tdl (with a docstring):
+
+    itr-verb-lex := nom-intransitive-verb-lex
+    """
+    This type as generated from the customization system bore constraints from these libraries:
+    https://github.com/delph-in/docs/wiki/MatrixDoc_Lexicon#verbs
+    """.
+
+
+The LTDB of your_language_name will produce the following:
+
+<img width="917" height="188" alt="image" src="https://github.com/user-attachments/assets/506fa85b-c98a-4daf-9c53-f1b8ff14ff91" />
 
 # Add a Docstring to a Typedef
 
 ## Links to Documentation
 To add a docstring with links to specific doc pages relevant to the typedef, simply add the line "links = set_links([X1, X2, X3, ...])" as a parameter to your call to mylang.add(), where the Xs in the list are each the name of a docpage_LINK global variable (as found in docstrings.py) that you want listed in the docstring. Make sure that the docpage_LINK(s) you want to use and the method set_links are imported from docstrings.py within the file you are working on. 
 
-[This page is still under construction]
+The following python code:
+
+        typedef = \
+            'verb-lex := non-mod-lex-item & \
+                       [ SYNSEM [ LOCAL.CAT.HEAD verb, L-QUE - ] ].'
+        mylang.add(typedef, links = set_links([LEXICON_VERBS_LINK]))
+
+Will produce the following TDL typedef:
+
+    verb-lex := non-mod-lex-item & \
+                       [ SYNSEM [ LOCAL.CAT.HEAD verb, L-QUE - ] ].
+    """
+    This type as generated from the customization system bore constraints from these libraries:
+    https://github.com/delph-in/docs/wiki/MatrixDoc_Lexicon#verbs
+    """.
+
 
 ### What is set_links?
-set_links is a function in the file docstrings.py which takes a list docpage_LINK(s) and creates the full version of each link by concatenating the general MATRIX_DOC_LINK to the beginning of each of them. Then, it creates a set() from this list (so there are no repeats) and returns it. 
+set_links is a function in the file docstrings.py which takes a list of docpage_LINK(s) and creates the full version of each link by concatenating the general MATRIX_DOC_LINK to the beginning of each of them. Then, it creates a set() from this list (so there are no repeats) and returns it. 
 
 ## General Docstrings
 To add a general docstring to your typedef, simply add the following line as a parameter to your call to mylang.add(): docstring = "your_text_here". The String "your_text_here" contains the text you want in the docstring.
 
-[This page is still under construction]
+The following python code:
+
+        typedef = \
+            'verb-lex := non-mod-lex-item & \
+                       [ SYNSEM [ LOCAL.CAT.HEAD verb, L-QUE - ] ].'
+        mylang.add(typedef, docstring = "Sample description of this type.")
+
+Will produce the following TDL typedef:
+
+    verb-lex := non-mod-lex-item & \
+                       [ SYNSEM [ LOCAL.CAT.HEAD verb, L-QUE - ] ].
+    """
+    Sample description of this type.
+    """.
 
 ## Both Links and a General Docstring
 You can add both documentation links and a general docstring to the same typedef. When both are added, the general text appears under the links within the same docstring.
 
-[This page is still under construction]
+The following python code:
+
+        typedef = \
+            'verb-lex := non-mod-lex-item & \
+                       [ SYNSEM [ LOCAL.CAT.HEAD verb, L-QUE - ] ].'
+        mylang.add(typedef, links = set_links([LEXICON_VERBS_LINK]), docstring = "Sample description of this type.")
+
+Will produce the following TDL typedef:
+
+    verb-lex := non-mod-lex-item & \
+                       [ SYNSEM [ LOCAL.CAT.HEAD verb, L-QUE - ] ].
+    """
+    This type as generated from the customization system bore constraints from these libraries:
+    https://github.com/delph-in/docs/wiki/MatrixDoc_Lexicon#verbs
+    Sample description of this type.
+    """.
 
 # Add a New Link to Matrix Documentation Pages
 In gmcs/linglib, there is a python file called docstrings.py. This is the core file for storing the links to documentation pages (that can be added to docstrings) and the main python method for adding/formatting doc links in a typedef.
