@@ -119,7 +119,7 @@ in assets/render.js:
 
 The code can be found on github: <https://github.com/fcbond/ltdb>
 
-For an extra detailed description for installing the Flask branch and using LTDB (especially on a virtual machine on a MacOS), see [this page](LkbLtdb_MacOS_VM).
+For an extra detailed description for installing the Flask branch and using LTDB (especially on a virtual machine on a MacOS), see [this page](LkbLtdb_MacOS_VM_Installation).
 
 ### Flask branch installation instructions (use this unless you know what you are doing)
 
