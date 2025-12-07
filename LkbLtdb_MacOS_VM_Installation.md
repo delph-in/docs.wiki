@@ -1,9 +1,9 @@
 # Detailed LTDB Installation and Usage (using an Ubuntu virtual machine on a MacOS)
 
 # Introduction
-This documents my experience installing and using LTDB on an Ubuntu VM on the UTM app on a MacOS on a 2025 Macbook Pro with an M4 chip. 
+This documents my experience installing and using LTDB on an Ubuntu VM on the UTM app on a MacOS on a 2025 Macbook Pro with an M4 chip. It explains the [setup and installation](url), [how to run the LTDB](), and finally [how to create your own database from a grammar](url)
 
-# Setup
+# Setup and Installation
 Within the VM, open the terminal.
 
 Enter the following commands into the terminal:
@@ -82,4 +82,4 @@ Copy the file called your-grammar-name####.db
 
 Paste the file into the folder ltdb/web/db/
 
-Now you can [run LTDB]() and click on your-grammar-name as a database.
+Now you can [run LTDB](https://github.com/delph-in/docs/wiki/LkbLtdb_MacOS_VM_Installation#run-the-ltdb) and click on your-grammar-name as a database.
