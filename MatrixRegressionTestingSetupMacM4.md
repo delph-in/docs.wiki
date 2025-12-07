@@ -1,7 +1,7 @@
 # How to Setup and Run Matrix Regression Tests on a MacOS with an M4 Chip
 
 # Introduction
-This is based on my experience running Matrix Regression Tests on my 2025 Macbook Pro with an M4 Chip (updated to Tahoe 26.1). 
+This is based on my experience running Matrix Regression Tests on my 2025 Macbook Pro with an M4 Chip (updated to Tahoe 26.1). See [MatrixRegressionTesting](MatrixRegressionTesting)
 
 # Setup
 1)Download [ace-0.9.34-m1-test](https://sweaglesw.org/linguistics/ace-0.9.34-m1-test).
