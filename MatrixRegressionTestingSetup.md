@@ -29,6 +29,8 @@ This page is current as of 02-10-16 - CMC
 For experimental regression testing on Mac, see
 [MatrixRegressionTestingSetupMac](MatrixRegressionTestingSetupMac)
 
+For regression testing on a 2025 MacOS with an M4 chip, see [MatrixRegressionTestingSetupMacM4](MatrixRegressionTestingSetupMacM4)
+
 ## Setting up a VirtualBox virtual machine
 
 This section describes setting up a VirtualBox virtual machine to run
