@@ -1,7 +1,7 @@
 # Detailed LTDB Installation and Usage (using an Ubuntu virtual machine on a MacOS)
 
 # Introduction
-This documents my experience installing and using LTDB on an Ubuntu VM on the UTM app on a MacOS on a 2025 Macbook Pro with an M4 chip. It explains the [setup and installation](url), [how to run the LTDB](https://github.com/delph-in/docs/wiki/LkbLtdb_MacOS_VM_Installation#setup-and-installation), and finally [how to create your own database from a grammar](url)
+This documents my experience installing and using LTDB on an Ubuntu VM on the UTM app on a MacOS on a 2025 Macbook Pro with an M4 chip. It explains the [setup and installation](url), [how to run the LTDB](https://github.com/delph-in/docs/wiki/LkbLtdb_MacOS_VM_Installation#run-the-ltdb), and finally [how to create your own database from a grammar](url)
 
 # Setup and Installation
 Within the VM, open the terminal.
