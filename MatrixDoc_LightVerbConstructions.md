@@ -11,7 +11,7 @@ The standard reference for the Light Verb Constructions library and its implemen
 
 ### 1. Coverb Type
 
-You can indicate whether noun and/or verb coverbs are allowed in your language. This option is used to determine whether LVCs are possible in your language (therefore, if one of these options is not selected, this library will not function as intended). For example, Bardi allows both noun and verb coverbs (INSERT CITATION), so you would choose both options from the options provided below: 
+You can indicate whether noun and/or verb coverbs are allowed in your language. This option is used to determine whether LVCs are possible in your language (therefore, if one of these options is not selected, this library will not function as intended). For example, Bardi allows both noun and verb coverbs (Claire Bowern. 2012. _A grammar of Bardi._ Berlin, Boston: De Gruyter Mouton.), so you would choose both options from the options provided below: 
 
 ```
 What possible coverbs are allowed in your language?
@@ -20,7 +20,7 @@ What possible coverbs are allowed in your language?
   [] Verb Coverbs
 ```
 
-If you select either of these options (or both), corresponding questions will appear that allow you to indicate if the noun/verb coverb can pick up dependents on its own. For a noun coverb, this includes determiners, modifiers, and complements. For verb coverbs, this includes a modifiers and complements. In X, INSERT EXAMPLE, so you would choose the X option for both questions shown below:
+If you select either of these options (or both), corresponding questions will appear that allow you to indicate if the noun/verb coverb can pick up dependents on its own. For a noun coverb, this includes determiners, modifiers, and complements. For verb coverbs, this includes a modifiers and complements. In English, noun coverbs can pick up dependents (e.g. "Jordan takes a shower" where the noun coverb "shower" has the determiner "a"), so you would choose the "yes" option for the first question shown below:
 
 ```
 Can noun coverbs pick up dependents on their own (e.g. determiner, modifier, complement)?
@@ -34,7 +34,17 @@ Can verb coverbs pick up dependents on their own (e.g. modifier, complement)?
 
 ### 2. Word Order
 
-You can indicate where, with respect to the light verb, the coverb appears in your language. This can be before, after, or both before and after the light verb. For example, in X, INSERT EXAMPLE, so you would select the X option from the ones shown below:
+You can indicate where, with respect to the light verb, the coverb appears in your language. This can be before, after, or both before and after the light verb. For example, in Persian, the coverb must be before the light verb:
+
+||coverb||object|light verb|
+|---|---|---|---|---|
+|Omid|dast|be|gol-hā|zan-ad|
+|Omid|hand|to|flower-PL|hit-3SG|
+|'Omid touches the flowers.'|||||
+
+(Danièle Godard & Pollet Samvelian. 2021. Complex predicates. _Head-Driven Phrase Structure Grammar: The handbook 9._ 419.)
+
+Therefore, you would select the first option from the ones shown below:
 
 ```
 The word order within an LVC is:
@@ -43,7 +53,7 @@ The word order within an LVC is:
   () The coverb can be before or after the light verb
 ```
 
-You can also specify whether a coverb (or the constituent it heads) needs to be immediately adjacent to a light verb or if other elements (e.g. a subject or object) can intervene. For example, in X, INSERT EXAMPLE, so you would select the X option from the ones shown below:
+You can also specify whether a coverb (or the constituent it heads) needs to be immediately adjacent to a light verb or if other elements (e.g. a subject or object) can intervene. For example, Persian does not require this (as shown in the above example), so you would select the "no" option from the ones shown below:
 
 ```
 Does a coverb (or the constituent it heads) have to be immediately adjacent to a light verb?
@@ -53,6 +63,8 @@ Does a coverb (or the constituent it heads) have to be immediately adjacent to a
 
 ### 3. Valence Options
 
+This library currently allows for two valence options for light verbs: the light verb can either take just the coverb and/or the coverb and one other complement as arguments. This allows for light verbs to behave intransitively or transitively. In Japanese, both valence options are possible for light verbs, so you would select both options shown below:
+
 ```
 What possible valence options are allowed for light verbs in your language?
   [] A light verb can take just a coverb as an argument (i.e. intransitive)
@@ -61,11 +73,15 @@ What possible valence options are allowed for light verbs in your language?
 
 ### 4. Bleached Light Verbs
 
+This library allows for bleached/semantically empty light verbs. For example, Japanese allows for bleached light verbs, so you would select the "yes" option shown below:
+
 ```
 Are bleached (semantically empty) verbs possible in your language?
   () yes
   () no
 ```
+
+If you select "yes" for the above question, a corresponding question will appear that allows you to specify if only some or all of the light verbs are bleached in your languages. For example, since Japanese only has one light verb _suru_ (which is bleached), you would select the "yes" option shown below (Yo Matsumoto. 1996. A syntactic account of light verb phenomena in Japanese. _Journal of East Asian Linguistics_ 5(2). 107–149.):
 
 ```
 Are all light verbs bleached in your language?
