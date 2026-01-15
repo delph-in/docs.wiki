@@ -244,11 +244,43 @@ counterparts and some that don’t. For the languages that don’t, this is cons
 
 ### Noun Coverbs
 
+The _noun-coverb-lex_ type is used for noun coverbs.
+
+```
+coverb-noun-lex := basic-noun-lex &
+  [ SYNSEM.LOCAL.CAT [ HEAD.MOD < >,
+                       VAL [ COMPS < >,
+                             SPR < #spr &
+                                   [ LOCAL.CAT.HEAD det ] > ] ],
+    ARG-ST < #spr > ].
+```
+
+(For more details on noun coverb types, see section 4.2.4 of [Wueger 2025](https://www.proquest.com/dissertations-theses/modeling-light-verb-constructions-lingo-grammar/docview/3230303431/se-2).)
+
 ### Verb Coverbs
+
+There are two main verb coverb types, one for intransitive verb coverbs (_coverb-intrans-verb-lex_) and one for transitive verb coverbs (_coverb-trans-verb-lex_). There isn’t a relationship between the transitivity of the coverb and the light verb (i.e. a transitive light verb can combine with an intransitive coverb).  No additional features are added to either type (it exists so that morphotactic types are properly added to the correct coverb-related types).
+
+(For more details on verb coverb types, see section 4.2.5 of [Wueger 2025](https://www.proquest.com/dissertations-theses/modeling-light-verb-constructions-lingo-grammar/docview/3230303431/se-2).)
 
 ## Upcoming Work
 
-It was discovered after the implementation stage that the _basic-trains-lv-lex_ feature structure is not completely correct. This will work for unbleached light verbs but not for bleached ones. In bleached light verbs, the INDEX of the object should be identified with the ARG2 of the coverb (this could be done by having _bleached-trans-lv-lex_ do argument composition or by having the object directly combine with the coverb). Identifying the INDEX of the object with the ARG3 of the light verb should be moved from _basic-trans-lv-lex_ to _trans-lv-lex_.
+### Light Verbs
+
+- Future work could look into possible ways of allowing bleached light verbs to work with noun coverbs. For example, taking a noun coverb and denominalizing it so its lexical category is now a verb would allow for an event to be provided.
+
+- It was discovered after the implementation stage that the _basic-trans-lv-lex_ feature structure is not completely correct. This will work for unbleached light verbs but not for bleached ones. In bleached light verbs, the INDEX of the object should be identified with the ARG2 of the coverb (this could be done by having _bleached-trans-lv-lex_ do argument composition or by having the object directly combine with the coverb). Identifying the INDEX of the object with the ARG3 of the light verb should be moved from _basic-trans-lv-lex_ to _trans-lv-lex_.
+
+### Noun Coverbs
+
+- In the current implementation noun coverbs specify that the COMPS is empty. However, this is not true for all languages, as specifying that the COMPS is empty blocks the noun from taking complements. Future work could further investigate complement-taking noun coverbs.
+- Noun coverbs do not say anything about their subjects. This is to allow for the possibility of identifying the subject of the light verb with the subject of the coverb. There is an analysis of coverbs that allows it to constrain the subject. This is one avenue with which that could be possible. Fully implementing this is left to future work.
+- Future work could factor out similarities between _noun-lex_ and _coverb-noun-lex_ into a common supertype.
+
+## Other
+
+- The LVC library does not support idiomatic meanings for LVCs. Future work could support a lookup table that finds the meaning of the full LVC based on the coverb and light verb combination.
+- I discovered some bugs in my implementation during the testing phase. These are listed in section 5.4 of [Wueger 2025](https://www.proquest.com/dissertations-theses/modeling-light-verb-constructions-lingo-grammar/docview/3230303431/se-2) and are good candidates for future work.
 
 ## References
 
