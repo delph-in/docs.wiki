@@ -6,7 +6,7 @@ Below an incomplete list of words and constructions which another
 language would ideally provide. Note that not all of the entries are
 required for every data generator.
 
-[DMRS demo](http://chimpanzee.ling.washington.edu/demophin/erg/)
+[demo](https://uakari2.ling.washington.edu/demophin/)
 
 Attributes:
 
