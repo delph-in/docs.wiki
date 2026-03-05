@@ -11,7 +11,7 @@ The grammar relies on the Freeling morphophonological analyzer. See the [associa
 
 ## Setting up SRG
 0. For now: Linux only, due to the FreeLing dependency, which is tricky to set up for a Mac OS.
-1. Check out a copy of SRG from github: https://github.com/delph-in/srg. (Note: Do not use the older SVN copy because that would require extra steps.)
+1. Check out a copy of SRG from github: https://github.com/delph-in/srg . (Note: Do not use the older SVN copy because that would require extra steps.)
 2. Install [freeling](https://nlp.lsi.upc.edu/freeling/index.php/node/30), picking the correct deb package for your ubuntu version. For example, for Ubuntu 20, pick freeling-4.2-focal-amd64.deb . 
 3. To check the Freeling is working: try typing something like `analyze -f es.cfg` and then type in a Spanish sentence, like `El gato duerme`. You should see something like:
 
@@ -36,7 +36,7 @@ duerme dormir VMIP3S0 0.989241
 (42, 0, 1, <0:2>, 1, "mi" "mi", 0, "dp1css") (43, 1, 2, <4:8>, 1, "perro" "perro", 0, "ncms000") (44, 2, 3, <9:15>, 1, "dormir" "duerme", 0, "vmip3s0")
 ```
 
-9. To use the graphical interface for the output, [install LUI](https://github.com/delph-in/docs/wiki/AceLui) and use the flag sequence -1Tlf instead of -1Tf in step 8 above. Right now, there is no way of using the LUI interface with the `srg-yy.sh` script.
+9. To use the graphical interface for the output, [install LUI](https://github.com/delph-in/docs/wiki/AceLui) and use the flag sequence `-1Tlf` instead of `-1Tf` in step 8 above. Right now, there is no way of using the LUI interface with the `srg-yy.sh` script.
 
 ## Setting up treebanks
 
@@ -48,7 +48,9 @@ Find the original treebanks, which can be used with the logon version of the LKB
 
 ## Using SRG with LKB-FOS
 
-You can work with the SRG using LKB-FOS. The recent test binary can be downloaded from http://users.sussex.ac.uk/~johnca/lkb.linux_x86_64.2023.04.20 . In the grammar, change the line in lkb/Globals.lsp to the actual address of the freeling2lkb.py script on your machine. Also add srg/util folder to your PYTHONPATH. Then you should be able to run the binary (don't forget to chmod u+x it) and load the SRG successfully.
+You can work with the SRG using [LKB-FOS](https://github.com/delph-in/docs/wiki/LkbFos), using any release from June 2023 onwards. FreeLing is required, so as mentioned above only attempt this on Linux.
+
+In the grammar, change the line in `lkb/globals.lsp` to the actual address of the `freeling2lkb.py` script on your machine. Also add `srg/util` folder to your PYTHONPATH. Then you should be able to run the binary (don't forget to `chmod u+x` it) and load the SRG successfully. See the LKB-FOS README file for technical information on YY input mode in LKB-FOS.
 
 ## References
 [Marimon 2010. The Spanish Resource Grammar.](https://aclanthology.org/L10-1411/)
