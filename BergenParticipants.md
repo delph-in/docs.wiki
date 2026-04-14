@@ -20,7 +20,7 @@ be attending, your mode of participation (i.e. Virtual or In-Person) and, if vir
 
 
 
-Please add times **in LOCAL Netherlands Time**:
+Please add times **in LOCAL Norwegian Time**:
 [worldtimeserver](https://www.worldtimeserver.com/meeting-planner-times.aspx?Day=7&Mon=7&Y=2024&L0=UTC&L1=NL&L2=SG&L3=BR-RJ&L4=US-WA&L5=&L6=&L7=) (E.g. 8:00-16:00 UTC is 10:00-18:00 Norwegian Time.)
 
 | Name | Dates/Time | Mode (Virtual/In-Person) | Comments | Dietary Restrictions | Excursion Plus-ones | No Eduroam |
