@@ -26,4 +26,5 @@ Please add times **in LOCAL Norwegian Time**:
 | Name | Dates/Time | Mode (Virtual/In-Person) | Comments | Dietary Restrictions | Excursion Plus-ones | Staying for HPSG |
 |-------|------|-----|---------|---------|---------|---------|
 |Petter Haugereid|July 27-31|in person |||| yes |
+|Dan Flickinger|July 27-31|in person |||| yes |
 ||||||||
