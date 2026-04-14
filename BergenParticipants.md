@@ -1,4 +1,4 @@
-The following is a list of participants registered for the [**2026 DELPH-IN Summit**](BergenTop), to be held at [Western Norway Universtity of Applied Sciences](https://hvl.no/en), in Norway, during the week of July 27-31, 2026.  Any member of the DELPHIN organization is invited and is encouraged to register here.
+The following is a list of participants registered for the [**2026 DELPH-IN Summit**](BergenTop), to be held at [Western Norway Universtity of Applied Sciences](https://hvl.no/en), in Bergen, Norway, during the week of July 27-31, 2026.  Any member of the DELPHIN organization is invited and is encouraged to register here.
 
 Details about the banquet and excursion will follow.
 
