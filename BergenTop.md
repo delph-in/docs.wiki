@@ -56,7 +56,7 @@ Apart from these three, there are lots of hotels in the city center, and access 
 <br>
 
 # Organization
-The local organization is handled by Petter HAugereid ([phau@hvl.no](mailto:phau@hvl.no)).
+The local organization is handled by Petter Haugereid ([phau@hvl.no](mailto:phau@hvl.no)).
 
 <br>
 
