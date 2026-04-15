@@ -42,10 +42,13 @@ If you arrive by train or boat, you will need to go to the campus from the city 
 ## Accommodation 
 
 There are three hotels within walking distance from the campus:
+<br>
 [Citybox Danmarksplass](https://cityboxhotels.com/no/hotels/bergen/danmarksplass?city=bergen&utm_source=google&utm_medium=cpc&utm_campaign=CBD_search&gad_source=6&gad_campaignid=22908605652&gbraid=0AAAAApkYTirPGFd1eakq0chCL5-FPHm0h&gclid=CjwKCAiAj8LLBhAkEiwAJjbY78BM2Hvv20uWvy-qx5zzGJHeFB-1w0IiWAA-XJnG3-FKKYv4QMIScBoC8nEQAvD_BwE) (1 km)
+<br>
 [Prize by Radisson, Solheimsviken Bergen](https://www.radissonhotels.com/en-us/hotels/prize-by-radisson-solheimsviken-bergen) (1.2 km)
+<br>
 [Moxy Bergen](https://www.marriott.com/en-us/hotels/bgoox-moxy-bergen/overview/) (1.4 km)
-
+<br>
 Apart from these three, there are lots of hotels in the city center, and access to the campus from the city center is easy with the Bybanen.
 
 <br>
