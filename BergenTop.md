@@ -1,6 +1,6 @@
 # Overview
 
-The 22nd DELPH-IN [Summit](SummitTop) will take place over July 27-31 2026, at [Western Norway University of Applied Sciences](https://hvl.no/en), in Bergen, Norway.
+The 22nd DELPH-IN [Summit](SummitTop) will take place over July 27-31 2026, at [Western Norway University of Applied Sciences](https://hvl.no/en), in Bergen, Norway. It is co-located with the [HPSG conference](https://petterha.github.io/hpsg2026/), August 3-4.
 
 ## Program
 
