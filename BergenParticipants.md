@@ -2,17 +2,16 @@ The following is a list of participants registered for the [**2026 DELPH-IN Summ
 
 Details about the banquet and excursion will follow.
 
-We will try to keep costs as low as possible (taking into consideration that accommodation costs will be high). However, a registration fee will be needed for in-person participants. The registration would cover coffee/snacks during the day, excursion and banquet. Virtual participation is free.
+For administrative reasons, we are not allowed to have a registration fee. This means that the banquet and the excursion will be paid by the participants themselves. 
 
 **Registration Cost:**
 
 | Type    | Tentative Price |
 |---------|---------------------:|
-| General | 150 euros            |
-| Student | 100 euros            |
-| Excursion + Banquet (Plus-ones) |  80 euros|
+| General | 0 euros            |
+| Student | 0 euros            |
 
-**Note:** Registration will be collected online. 
+**Note:** Registration will be collected . 
 
 
 Please register your planned participation by editing this table to indicate which dates you'll 
