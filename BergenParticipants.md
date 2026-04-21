@@ -2,16 +2,15 @@ The following is a list of participants registered for the [**2026 DELPH-IN Summ
 
 Details about the banquet and excursion will follow.
 
-For administrative reasons, we are not allowed to have a registration fee. This means that the banquet and the excursion will be paid by the participants themselves. 
+For administrative reasons, we are not allowed to charge a registration fee. Therefore the banquet and the excursion will be paid for by the participants themselves. 
 
 **Registration Cost:**
 
-| Type    | Tentative Price |
+| Type    | Price |
 |---------|---------------------:|
 | General | 0 euros            |
 | Student | 0 euros            |
 
-**Note:** Registration will be collected . 
 
 
 Please register your planned participation by editing this table to indicate which dates you'll 
