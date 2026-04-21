@@ -18,7 +18,7 @@ Please register at the [2026 participants page](BergenParticipants).  We will do
 
 The first three plenary days will happen in **Room C224**, on the **2nd floor (Section C)** of Western Norway University of Applied Sciences' **Main Building** [Google link](https://maps.app.goo.gl/rBqzCGeozDrWkkqg7). Once inside the building, take the big stairs one floor up, and then walk until you find the room. Or you can use [(MazeMap)](https://use.mazemap.com/#v=1&campusid=9&zlevel=1&center=5.350563,60.368798&zoom=18.4&desttype=identifier&dest=Kronstad%201-C224&starttype=identifier&start=Kronstad%201-A101).
 
-It will be summer holidays on campus, so you will need key cards in order to get in (and out). You will be provided with key cards when you arrive. Someone will be at the main entrance to open the door for you at the beginning of day one (Monday 27). If you arrive later, take contact with Petter Haugereid ([phau@hvl.no](mailto:phau@hvl.no)), and he will come and open the door for you.
+It will be summer holidays on campus, so you will need key cards in order to get in (and out). You will be provided with key cards when you arrive. Someone will be at the main entrance to open the door for you at the beginning of day one (Monday 27). If you arrive later, contact Petter Haugereid ([phau@hvl.no](mailto:phau@hvl.no)), and he will come and open the door for you.
 
 <br>
 
