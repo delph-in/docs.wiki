@@ -27,6 +27,5 @@ Please add times **in LOCAL Norwegian Time**:
 |Dan Flickinger|July 27-31|in person |||| yes |
 | Alex Lascarides | July 28 | online | I will try! ||| no |
 | John Carroll | July 27-31 | in person |||| no |
-||||||||
 | Stephan Oepen | July 27–29 | in person |||| no |
 ||||||||
