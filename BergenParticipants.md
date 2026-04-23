@@ -29,4 +29,4 @@ Please add times **in LOCAL Norwegian Time**:
 | John Carroll | July 27-31 | in person |||| no |
 | Stephan Oepen | July 27–29 | in person |||| no |
 | Emily M. Bender | July 27-31 |in person |||| no |
-||||||||
+| Ann Copestake | July 27-31 | in person | leaving morning of 31st|| +1 | no |
