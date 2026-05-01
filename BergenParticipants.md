@@ -30,3 +30,4 @@ Please add times **in LOCAL Norwegian Time**:
 | Stephan Oepen | July 27–29 | in person |||| no |
 | Emily M. Bender | July 27-31 |in person |||| no |
 | Ann Copestake | July 27-31 | in person | leaving morning of 31st|| +1 | no |
+| Spencer Brooks | July 27-31 | in person || no pork, beef, shellfish/seafood || yes |
