@@ -32,3 +32,4 @@ Please add times **in LOCAL Norwegian Time**:
 | Ann Copestake | July 27-31 | in person | leaving morning of 31st|| +1 | no |
 | Spencer Brooks | July 27-31 | in person || no pork, beef, shellfish/seafood || yes |
 | Isaac Schifferer | July 27-31 | in person |||| yes |
+| Elizabeth Conrad | July 27-31 | online |||| no |
