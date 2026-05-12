@@ -33,3 +33,4 @@ Please add times **in LOCAL Norwegian Time**:
 | Spencer Brooks | July 27-31 | in person || no pork, beef, shellfish/seafood || yes |
 | Isaac Schifferer | July 27-31 | in person |||| yes |
 | Elizabeth Conrad | July 27-31 | online |||| no |
+| Luis Morgado da Costa | July 27-31 | in person || pescatarian (no meat) || no |
