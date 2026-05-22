@@ -4,7 +4,7 @@ The 22nd DELPH-IN [Summit](SummitTop) will take place over July 27-31 2026, at [
 
 ## Program
 
-The program committee this year are X and Y (delphinsummit@gmail.com). 
+The program committee this year are Luís Morgado da Costa and Alexandre Rademaker (delphinsummit@gmail.com). 
 
 The program (subject to change) can be found [here](BergenSchedule).
 
