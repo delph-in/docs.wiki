@@ -37,3 +37,5 @@ Please add times **in LOCAL Norwegian Time**:
 | Chris Curtis | July 27-31 | in person ||| no |
 | Emily Luedke | July 27-31 | in person || vegan || yes |
 | Anantha Rao | July 27-31 | online ||n/a||yes|
+| Glenn Slayden | July 27-31 | online ||||no|
+
