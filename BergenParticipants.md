@@ -38,4 +38,5 @@ Please add times **in LOCAL Norwegian Time**:
 | Emily Luedke | July 27-31 | in person || vegan || yes |
 | Anantha Rao | July 27-31 | online ||n/a||yes|
 | Glenn Slayden | July 27-31 | online ||||no|
+| Francis Bond | July 27-31 | online |afternoons only||| 
 
