@@ -8,7 +8,7 @@ The program committee this year are Luís Morgado da Costa and Alexandre Rademak
 
 The program (subject to change) can be found [here](BergenSchedule).
 
-Zoom links are available inside the schedule. There will be different zoom links each day.
+Zoom links are available inside the schedule.
 
 ## Registration
 
