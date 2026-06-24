@@ -27,7 +27,7 @@ It will be summer holidays on campus, so you will need key cards in order to get
 
 ## From the airport
 
-From Bergen Airport the light rail called 'Bybanen' goes to the city centre. Bybanen stops at the campus on Kronstad. (The stop is called Kronstad.) A ticket with Bybanen costs approximately 50 NOK (4.50 euros) and takes approximately 30 minutes to Kronstad and 45 minutes to the city centre. Bybanen is the best and cheapest alternative if you are arriving by plane. Tickets can be bought at every Bybanen-stop, and the card used to pay functions as the ticket.
+From Bergen Airport the light rail called 'Bybanen' goes to the city centre. Bybanen stops at the campus on Kronstad. (The stop is called Kronstad.) A ticket with Bybanen costs approximately 50 NOK (4.50 euros) and takes approximately 30 minutes to Kronstad and 45 minutes to the city centre. Bybanen is the best and cheapest alternative if you are arriving by plane. Tickets can be bought at every Bybanen-stop, and the card used to pay functions as the ticket. Notice that Bybanen will be partly closed for maintenance until July 26. If you arrive on Sunday the 26th, you can take Bybanen from the airport, but you will be transferred to a bus on the way to the city centre. From July 27, Bybanen will run as usual.
 
 There are airport buses running between the airport and the city centre. These do not stop at the campus. A ticket with the airport bus costs approximately 150 NOK.
 
