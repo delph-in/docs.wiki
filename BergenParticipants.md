@@ -39,4 +39,6 @@ Please add times **in LOCAL Norwegian Time**:
 | Anantha Rao | July 27-31 | online ||n/a||yes|
 | Glenn Slayden | July 27-31 | online ||||no|
 | Francis Bond | July 27-31 | online |afternoons only||| 
+| Olga Zamaraeva | July 27-31 | online |not sure how much, but I'll try!||| 
+
 
