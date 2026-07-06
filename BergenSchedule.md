@@ -30,7 +30,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | UW                  |        Emily B.                  
 |              | Cambridge | Ann C. |
 |              | VU Amsterdam                   |      Luis                     |
-|              | Olomouc (at 13:30) |             Francis              |
+|              | Olomouc (⚠ @ 13:30) |             Francis              |
 | 10:00–10:30  |   **_Break_**  ☕ 🍪               |               |
 | **10:30-12:00** | **Grammars & Wordnets (Chair: Luis)** ||
 | 10:30–11:00  | Incorporating Wordnet verb synsets in a hierarchy of construction types | Petter  |
