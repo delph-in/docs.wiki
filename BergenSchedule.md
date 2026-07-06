@@ -43,7 +43,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 15:00–15:30  |   LKB-FOS Update     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-17:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
-| 16:00–17:00  |  What makes an approach to modelling language `symbolic'?           |    Ann                  |
+|   |  What makes an approach to modelling language `symbolic'?           |    Ann                  |
 
 
 ---
@@ -61,7 +61,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
 | **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
 | **11:00-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
-| 11:00–12:00  | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
+|    | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**13:30-15:30**|**Grammars & Lexicons (Chair: ???)**||
 | 13:30–14:00  |  Expanding the Cantonese grammar   | Francis                        |
@@ -73,7 +73,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 16:10–16:20  | Event-based Knowledge Graphs with ERG | Luis  |
 | 16:20–16:30  | Pronunciation Assessment (Project) | Luis  |
 | **16:30-17:30** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
-|16:30-17:30 | Revising the analysis of proper names in the ERG | Dan |
+|  | Revising the analysis of proper names in the ERG | Dan |
 
 
 ---
@@ -88,7 +88,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**9:00–10:00**|**LLMs (Chair: ???)**||
 | 9:00–10:00  | Development of genuinely open LLMs for European languages    |   Stephan    |                
 | **10:00-10:45** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
-| | Teaching HPSG (Gathering advice on how best to teach it)         | Francis |
+|  | Teaching HPSG (Gathering advice on how best to teach it)         | Francis |
 |**10:45-11:15**| **_Break_**  ☕ 🍪 |  | 
 | **11:15-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
 | | DELPH-IN 2046: How can we maintain DELPH-IN tools and support DELPH-IN research 20 years in the future?  | Spencer B. | 
