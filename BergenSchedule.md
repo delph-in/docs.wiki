@@ -69,7 +69,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 14:30–15:30  |  Tropes        | Francis                         |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-16:30** | **Blitz Rounds 5+5 (Chair: ???)** ||
-| 16:00–16:10  | ACL 2026 paper "Contrasting human-authored text and LLM output | Dan  |
+| 16:00–16:10  | ACL 2026 paper "Contrasting human-authored text and LLM output" | Dan  |
 | 16:10–16:20  | Event-based Knowledge Graphs with ERG | Luis  |
 | 16:20–16:30  | Pronunciation Assessment (Project) | Luis  |
 | **16:30-17:30** | **Plenary Discussion (Scribe: ???)** ||
