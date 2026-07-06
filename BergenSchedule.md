@@ -36,7 +36,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:30–11:00  | Incorporating Wordnet verb synsets in a hierarchy of construction types | Petter  |
 | 11:00–12:00  | Aligning WordNet senses with ERG lexical types | Dan                   |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
-|**13:30-16:00**| **DELPH-IN Tools (Chair: ???)** ||
+|**13:30-15:30**| **DELPH-IN Tools (Chair: ???)** ||
 | 13:30–13:35  |  Olomouc Site Update     |     Francis   |
 | 13:35–14:30  |  LTDB and Grammary (Demo: now with tree search)   | Francis                         |
 | 14:30–15:00  |  Grammarium (DELPH-IN Demo) Updates           |  Luis |
@@ -57,25 +57,28 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| **09:00–11:00**   | **Topic (Chair: ???)** |  |
-| 09:00–09:30  |                     |                     |
-| 09:30–10:00  |   |                          |
-| 10:00–11:00  |  |                           |
-| 11:00–11:15  | *SHORT Break*                             |                          |
-| **11:15–12:15**   | **Topic (Chair: ???)** |  |
-| 11:15–11:45  |  |  |
-| 11:45–12:15  |              |                       |
-| 12:15–13:30  | *Lunch*                             |                          |
-|**13:30-16:00**|**Topic (Chair: ???)**||
-| 13:30–14:30  |     |                        |
-| 14:30–15:00  |          |                          |
-|15:00-16:00 |  | |
-| 16:00–16:30  | *Break*                             |                          |
-| **16:30–17:30**   | **Topic (Chair: ???)** |  |
-| 16:30–17:00  | | |       
-| 17:00–17:30  |                   |                      |
-| evening   | Free time and Social Activities                     |                          |
-
+| **09:00–11:00**   | **Grammar Matrix (Chair: ???)** |  |
+| 09:00–09:30  | Noun incorporation library for the Grammar Matrix       |  Emily L.         |
+| 09:30–10:00  | PIGGY: Precise, Interpretable Grammar-based Generation, yippee  | Liz      |
+| 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
+| **10:00–10:30**  |   **_Break_**  ☕ 🍪               |               |
+| **10:30-12:00** | **Blitz Rounds 5+5 (Chair: ???)** ||
+| 10:30–10:40  | ACL 2026 paper "Contrasting human-authored text and LLM output | Dan  |
+| 10:40–10:50  | Event-based Knowledge Graphs with ERG | Luis  |
+| 10:50–11:00  | Pronunciation Assessment (Project) | Luis  |
+| **11:00-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+| 11:00–12:00  | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
+| **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
+|**13:30-15:30**|**Grammars (Chair: ???)**||
+| 13:30–14:00  |  Expanding the Cantonese grammar   | Francis                        |
+| 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
+|15:00-15:30 |  | |
+| **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
+|**16:00-17:30**|**Topic (Chair: ???)**||
+| 16:00–16:30  |             |                      |
+| 16:30–17:00  |             |                       |
+| 17:00–17:30  |                      |                          |
+| evening   | Free time and social activities       |                          |
 ---
 
 ## Wednesday (Room: ???)
@@ -90,7 +93,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |09:30-10:00|                      ||
 |10:00-10:30|*Break*||
 |10:30-11:30| DELPH-IN 2046: How can we maintain DELPH-IN tools and support DELPH-IN research 20 years in the future?  | Spencer B. | 
-| 11:30–12:30  | Business Meeting and SIG Planning   |      John                    |
+| 11:30–12:30  | Business Meeting and SIG Planning   |      John, Luis       |
 | 12:30–14:00  | *Lunch*                             |                          |
 |**afternoon**|**Organized social program**||
 | 14:00-18:00  | ???      |  |
