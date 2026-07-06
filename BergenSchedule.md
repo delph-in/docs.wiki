@@ -43,7 +43,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 15:00–15:30  |   LKB-FOS Update     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-17:00** | **Plenary Discussion (Scribe: ???)** ||
-|   |  What makes an approach to modelling language `symbolic'?           |    Ann                  |
+|   |  What makes an approach to modelling language 'symbolic'?           |    Ann                  |
 
 
 ---
