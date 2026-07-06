@@ -22,7 +22,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 **Zoom Link:** ???
 
-| Time         | Content                             | Presenter (Scribe)       |
+| Time         | Content                             | Presenter       |
 |--------------|-------------------------------------|--------------------------|
 |  **09:00-09:30**        | **Welcome & Introductions (Chair: Petter, Luis)**        |     Organizers + Participants                     |
 | **09:30-10:00**| **Site and other updates (Chair: Luis)** | |
@@ -53,7 +53,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 **Zoom Link:** ???
 
 
-| Time         | Content                             | Presenter (Scribe)       |
+| Time         | Content                             | Presenter       |
 |--------------|-------------------------------------|--------------------------|
 | **09:00–10:30**   | **Grammar Matrix (Chair: ???)** |  |
 | 09:00–09:30  | Noun incorporation library for the Grammar Matrix       |  Emily L.         |
@@ -83,7 +83,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 **Zoom Link:** ???
 
-| Time         | Content                             | Presenter (Scribe)       |
+| Time         | Content                             | Presenter      |
 |--------------|-------------------------------------|--------------------------|
 |**9:00–10:00**|**LLMs (Chair: ???)**||
 | 9:00–10:00  | Development of genuinely open LLMs for European languages    |   Stephan    |                
