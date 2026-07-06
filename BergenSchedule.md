@@ -56,25 +56,26 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter (Scribe)       |
 |--------------|-------------------------------------|--------------------------|
-| **09:00–11:00**   | **Grammar Matrix (Chair: ???)** |  |
+| **09:00–10:30**   | **Grammar Matrix (Chair: ???)** |  |
 | 09:00–09:30  | Noun incorporation library for the Grammar Matrix       |  Emily L.         |
 | 09:30–10:00  | PIGGY: Precise, Interpretable Grammar-based Generation, yippee  | Liz      |
 | 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
-| **10:00–10:30**  |   **_Break_**  ☕ 🍪               |               |
-| **10:30-12:00** | **Blitz Rounds 5+5 (Chair: ???)** ||
-| 10:30–10:40  | ACL 2026 paper "Contrasting human-authored text and LLM output | Dan  |
-| 10:40–10:50  | Event-based Knowledge Graphs with ERG | Luis  |
-| 10:50–11:00  | Pronunciation Assessment (Project) | Luis  |
+| **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
 | **11:00-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
 | 11:00–12:00  | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
-|**13:30-15:30**|**Grammars & Lexicons (Chair: ???)**||
+|**13:30-15:30**|** Grammars & Lexicons (Chair: ???)**||
 | 13:30–14:00  |  Expanding the Cantonese grammar   | Francis                        |
 | 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
 | 14:30–15:30  |  Tropes        | Francis                         |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
-| **16:00-17:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
-|16:00-17:00 | Revising the analysis of proper names in the ERG | Dan |
+| **16:00-16:30** | **Blitz Rounds 5+5 (Chair: ???)** ||
+| 16:00–16:10  | ACL 2026 paper "Contrasting human-authored text and LLM output | Dan  |
+| 16:10–16:20  | Event-based Knowledge Graphs with ERG | Luis  |
+| 16:20–16:30  | Pronunciation Assessment (Project) | Luis  |
+| **16:30-17:30** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+|16:30-17:30 | Revising the analysis of proper names in the ERG | Dan |
+
 
 ---
 
