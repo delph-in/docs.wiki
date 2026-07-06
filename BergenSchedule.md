@@ -30,8 +30,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | UW                  |        Emily B.                  
 |              | Cambridge | Ann C. |
 |              | VU Amsterdam                   |      Luis                     |
-|              | Olomouc (⚠ @ 13:30) |             Francis              |
-| 10:00–10:30  |   **_Break_**  ☕ 🍪               |               |
+|              | Olomouc (⚠ @13:30) |             Francis              |
+| **10:00–10:30**  |   **_Break_**  ☕ 🍪               |               |
 | **10:30-12:00** | **Grammars & Wordnets (Chair: Luis)** ||
 | 10:30–11:00  | Incorporating Wordnet verb synsets in a hierarchy of construction types | Petter  |
 | 11:00–12:00  | Aligning WordNet senses with ERG lexical types | Dan                   |
@@ -42,7 +42,6 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 14:30–15:00  |  Grammarium (DELPH-IN Demo) Updates           |  Luis |
 | 15:00–15:30  |   LKB-FOS Update     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
-|**16:00-17:30**|**Topic (Chair: ???)**||
 | **16:00-17:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
 | 16:00–17:00  |  What makes an approach to modelling language `symbolic'?           |    Ann                  |
 
@@ -64,7 +63,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **11:00-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
 | 11:00–12:00  | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
-|**13:30-15:30**|** Grammars & Lexicons (Chair: ???)**||
+|**13:30-15:30**|**Grammars & Lexicons (Chair: ???)**||
 | 13:30–14:00  |  Expanding the Cantonese grammar   | Francis                        |
 | 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
 | 14:30–15:30  |  Tropes        | Francis                         |
