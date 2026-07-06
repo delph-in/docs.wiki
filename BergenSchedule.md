@@ -42,7 +42,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 14:30–15:00  |  Grammarium (DELPH-IN Demo) Updates           |  Luis |
 | 15:00–15:30  |   LKB-FOS Update     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
-| **16:00-17:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+| **16:00-17:00** | **Plenary Discussion (Scribe: ???)** ||
 |   |  What makes an approach to modelling language `symbolic'?           |    Ann                  |
 
 
@@ -60,7 +60,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 09:30–10:00  | PIGGY: Precise, Interpretable Grammar-based Generation, yippee  | Liz      |
 | 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
 | **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
-| **11:00-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+| **11:00-12:00** | **Plenary Discussion (Scribe: ???)** ||
 |    | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**13:30-15:30**|**Grammars & Lexicons (Chair: ???)**||
@@ -72,7 +72,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 16:00–16:10  | ACL 2026 paper "Contrasting human-authored text and LLM output | Dan  |
 | 16:10–16:20  | Event-based Knowledge Graphs with ERG | Luis  |
 | 16:20–16:30  | Pronunciation Assessment (Project) | Luis  |
-| **16:30-17:30** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+| **16:30-17:30** | **Plenary Discussion (Scribe: ???)** ||
 |  | Revising the analysis of proper names in the ERG | Dan |
 
 
@@ -87,10 +87,10 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 |**9:00–10:00**|**LLMs (Chair: ???)**||
 | 9:00–10:00  | Development of genuinely open LLMs for European languages    |   Stephan    |                
-| **10:00-10:45** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+| **10:00-10:45** | **Plenary Discussion (Scribe: ???)** ||
 |  | Teaching HPSG (Gathering advice on how best to teach it)         | Francis |
 | **10:45–11:15**  | **_Break_**  ☕ 🍪 |  | 
-| **11:15-12:00** | **Plenary Discussion (Chair: ???, Scribe: ???)** ||
+| **11:15-12:00** | **Plenary Discussion (Scribe: ???)** ||
 | | DELPH-IN 2046: How can we maintain DELPH-IN tools and support DELPH-IN research 20 years in the future?  | Spencer B. | 
 | **12:00–12:30**  | **_Business Meeting and SIG Planning_**   |      John, Luis       |
 | **12:30–14:00** | **_Lunch_** 🍴🥗🍱🥘                              |                          |
