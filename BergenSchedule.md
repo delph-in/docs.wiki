@@ -21,6 +21,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 ## Monday (Room: C225)
 
 **Zoom Link:** https://hvl.zoom.us/my/krn1.c225.vm
+**Password:** 168061
 
 | Time         | Content                             | Presenter       |
 |--------------|-------------------------------------|--------------------------|
@@ -49,7 +50,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 ---
 ## Tuesday (Room: C225)
 
-**Zoom Link:** ???
+**Zoom Link:** https://hvl.zoom.us/my/krn1.c225.vm
 
 
 | Time         | Content                             | Presenter       |
@@ -80,7 +81,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 ## Wednesday (Room: C225)
 
 
-**Zoom Link:** ???
+**Zoom Link:** https://hvl.zoom.us/my/krn1.c225.vm
 
 | Time         | Content                             | Presenter      |
 |--------------|-------------------------------------|--------------------------|
@@ -99,9 +100,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## Thursday (Rooms: C225 and D226)
 
-**Zoom Link (Room A): ???
+**Zoom Link (Room A):** https://hvl.zoom.us/my/krn1.c225.vm
 
-**Zoom Link (Room B): ???
+**Zoom Link (Room B):** ???
 
 
 | Time         | Content                             | Leader (Scribe)          |
@@ -120,9 +121,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## Friday (Rooms: C225 and D226)
 
-**Zoom Link (Room A): ???
+**Zoom Link (Room A):** https://hvl.zoom.us/my/krn1.c225.vm
 
-**Zoom Link (Room B): ???
+**Zoom Link (Room B):** ???
 
 
 | Time         | Content                             | Leader (Scribe)          |
