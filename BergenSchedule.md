@@ -18,9 +18,9 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Monday (Room: ???)
+## Monday (Room: C225)
 
-**Zoom Link:** ???
+**Zoom Link:** https://hvl.zoom.us/my/krn1.c225.vm
 
 | Time         | Content                             | Presenter       |
 |--------------|-------------------------------------|--------------------------|
@@ -47,8 +47,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 
 ---
-
-## Tuesday (Room: ???)
+## Tuesday (Room: C225)
 
 **Zoom Link:** ???
 
@@ -78,7 +77,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Wednesday (Room: ???)
+## Wednesday (Room: C225)
 
 
 **Zoom Link:** ???
@@ -98,7 +97,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ---
 
-## Thursday (Rooms: ???)
+## Thursday (Rooms: C225 and D226)
 
 **Zoom Link (Room A): ???
 
@@ -119,7 +118,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 ---
 
 
-## Friday (Rooms: ???)
+## Friday (Rooms: C225 and D226)
 
 **Zoom Link (Room A): ???
 
