@@ -105,7 +105,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 **Zoom Link (Room A):** https://hvl.zoom.us/my/krn1.c225.vm
 **Password:** 168061
 
-**Zoom Link (Room B):** ???
+**Zoom Link (Room B):** https://hvl.zoom.us/j/66080047313?pwd=ECE4WtnW6ZHZuUPXwl5n6qSGa0kgaf.1
 
 
 | Time         | Content                             | Leader (Scribe)          |
@@ -127,7 +127,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 **Zoom Link (Room A):** https://hvl.zoom.us/my/krn1.c225.vm
 **Password:** 168061
 
-**Zoom Link (Room B):** ???
+**Zoom Link (Room B):** https://hvl.zoom.us/j/67925762871?pwd=9sLvRsDKI3JzykLxqlRBIpjNM5kj9l.1
 
 
 | Time         | Content                             | Leader (Scribe)          |
