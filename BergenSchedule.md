@@ -12,7 +12,7 @@
 
 # Full Program
 
-This is the program for the DELPH-IN Summit-2026. Monday to Wednesday morning are plenary sessions. Thursday and Friday are Special Interest Groups (SIGs).  All times are local summit time.
+This is the program for the [DELPH-IN Summit-2026](https://github.com/delph-in/docs/wiki/BergenTop). Monday to Wednesday morning are plenary sessions. Thursday and Friday are Special Interest Groups (SIGs).  All times are local summit time.
 
 Presentation materials should be uploaded [here](https://github.com/delph-in/docs/tree/main/summits/2026).
 
