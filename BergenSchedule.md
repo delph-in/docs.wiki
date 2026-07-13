@@ -78,7 +78,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 16:10–16:20  | Event-based Knowledge Graphs with ERG | Luis  |
 | 16:20–16:30  | Pronunciation Assessment (Project) | Luis  |
 | **16:30-17:30** | **Plenary Discussion (Scribe: ???)** ||
-|  | Revising the analysis of proper names in the ERG | Dan |
+|  | Teaching HPSG (Gathering advice on how best to teach it) | Francis |
 
 
 ---
@@ -95,7 +95,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**9:00–10:00**|**LLMs (Chair: ???)**||
 | 9:00–10:00  | Development of genuinely open LLMs for European languages    |   Stephan    |                
 | **10:00-10:45** | **Plenary Discussion (Scribe: ???)** ||
-|  | Teaching HPSG (Gathering advice on how best to teach it)         | Francis |
+|  | Revising the analysis of proper names in the ERG         |  Dan|
 | **10:45–11:15**  | **_Break_**  ☕ 🍪 |  | 
 | **11:15-12:00** | **Plenary Discussion (Scribe: ???)** ||
 | | DELPH-IN 2046: How can we maintain DELPH-IN tools and support DELPH-IN research 20 years in the future?  | Spencer B. | 
