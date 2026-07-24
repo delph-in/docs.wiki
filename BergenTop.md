@@ -54,7 +54,16 @@ Apart from these three, there are lots of hotels in the city center, and access 
 <br>
 
 # Excursion
-The excursion on Wednesday will be a bus trip to the island Herdla, north-west of Bergen.
+The excursion on Wednesday will be a bus trip to the island of Herdla, north-west of Bergen. Herdla is a nature reserve and is known for its rich birdlife. During the Second World War, there was an airfield on the island.
+
+We will depart from the campus. The bus trip takes approximately 45 minutes. Once there, there are several options:
+
+i) You can walk past the old airfield to a small beach, observing the bird life. The walk takes about 30 minutes each way.<br>
+ii) You can inspect the World War 2 fortifications.<br>
+iii) You can play a game of disc golf (bring your own frisbee). <br>
+There will be refreshments.
+
+We will stay at Herdla for about two and a half hours. Afterwards, we will return to campus. 
 
 <br>
 
