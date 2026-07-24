@@ -53,8 +53,8 @@ Apart from these three, there are lots of hotels in the city center, and access 
 
 <br>
 
-# Local Guide
-
+# Excursion
+The excursion on Wednesday will be a bus trip to the island Herdla, north-west of Bergen.
 
 <br>
 
