@@ -27,8 +27,8 @@ Please add times **in LOCAL Norwegian Time**:
 |Dan Flickinger|July 27-31|in person |||| yes |
 | Alex Lascarides | July 28 | online | I will try! ||| no |
 | Alexandre Rademaker | July 27-31 | online | I would love to attend in person ||| no |
-| John Carroll | July 27-31 | in person ||no seafood|| no |
-| Stephan Oepen | July 27–29 | in person |||| no |
+| John Carroll | July 27-31 | in person |||| no |
+| Stephan Oepen | July 27–29 | in person || no seafood || no |
 | Emily M. Bender | July 27-31 |in person ||low salt, to the extent possible|| no |
 | Ann Copestake | July 27-31 | in person | leaving morning of 31st|| +1 | no |
 | Spencer Brooks | July 27-31 | in person || no pork, beef, shellfish/seafood || yes |
