@@ -124,7 +124,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 14:00–15:30  |                       |                         |
 | 15:30–16:00  | *Break*                             |                          |
 | 16:00–17:30  |                       |                         |
-| 20:00–22:00  | *Banquet:Fløirestauranten*             |                         |
+| 20:00–22:00  | **Banquet at Fløirestauranten**             |                         |
 
 
 ---
