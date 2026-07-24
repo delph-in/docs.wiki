@@ -63,7 +63,7 @@ ii) You can inspect the World War 2 fortifications.<br>
 iii) You can play a game of disc golf (bring your own frisbee). <br>
 There will be refreshments.
 
-We will stay at Herdla for about two and a half hours. Afterwards, we will return to campus. 
+We will stay at Herdla for about two hours. Afterwards, we will return to campus. It may rain, so bring appropriate clothing.
 
 <br>
 
