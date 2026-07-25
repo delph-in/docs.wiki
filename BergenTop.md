@@ -53,7 +53,9 @@ Apart from these three, there are lots of hotels in the city center, and access 
 
 <br>
 
-# Excursion
+# Social activities
+
+## Excursion
 The excursion on Wednesday will be a bus trip to the island of Herdla, north-west of Bergen. Herdla is a nature reserve and is known for its rich birdlife. During the Second World War, there was an airfield on the island.
 
 We will depart from the campus. The bus trip takes approximately 45 minutes. Once there, there are several options:
@@ -71,5 +73,13 @@ We will stay at Herdla for about two hours. Afterwards, we will return to campus
 The local organization is handled by Petter Haugereid ([phau@hvl.no](mailto:phau@hvl.no)).
 
 <br>
+
+## Banquet
+
+The banquet on Thursday will be held at Fløirestauranten, located on the hillside above Bergen. It will start at 20:00.
+
+The restaurant is at the upper station of the Fløibanen funicular, and we will take the funicular up to the restaurant together. We will meet at the lower station at 19:30. 
+
+Those who wish, may walk down after the meal. Otherwise, we will take the funicular down again.
 
 # Photos
