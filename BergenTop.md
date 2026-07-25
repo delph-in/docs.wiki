@@ -67,13 +67,6 @@ There will be refreshments.
 
 We will stay at Herdla for about two hours. Afterwards, we will return to campus. It may rain, so bring appropriate clothing.
 
-<br>
-
-# Organization
-The local organization is handled by Petter Haugereid ([phau@hvl.no](mailto:phau@hvl.no)).
-
-<br>
-
 ## Banquet
 
 The banquet on Thursday will be held at Fløirestauranten, located on the hillside above Bergen. It will start at 20:00.
@@ -81,5 +74,13 @@ The banquet on Thursday will be held at Fløirestauranten, located on the hillsi
 The restaurant is at the upper station of the Fløibanen funicular, and we will take the funicular up to the restaurant together. We will meet at the lower station at 19:30. 
 
 Those who wish, may walk down after the meal. Otherwise, we will take the funicular down again.
+
+<br>
+
+# Organization
+The local organization is handled by Petter Haugereid ([phau@hvl.no](mailto:phau@hvl.no)).
+
+<br>
+
 
 # Photos
