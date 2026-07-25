@@ -9,7 +9,7 @@ compilers, runtime environments or code libraries. The source code is in
 the DELPH-IN public repository
 <http://svn.delph-in.net/lkb/branches/fos/>. For convenience,
 precompiled binaries for macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[92.4
+[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz) \[93.3
 MB\]. A Windows binary may be available at some point in the future.
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
@@ -131,7 +131,9 @@ Experienced LKB users might notice further refinements:
     and generation.
 -   Bug fixes and enhancements, as suggested in [LkbBugs](LkbBugs) and
     [LkbWishlist](LkbWishlist).
--   Support for the revised DELPH-IN TDL format, as specified in [TdlRfc](TdlRfc).
+-   Support for the revised DELPH-IN TDL format, as specified in [TdlRfc](TdlRfc),
+    and for loading grammars using the TDL-inspired DELPH-IN configuration
+    file format.
 -   A new handy command 'Evaluate Lisp expression...' in the Lkb Top
     Advanced menu.
 
