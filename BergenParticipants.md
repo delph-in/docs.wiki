@@ -35,7 +35,7 @@ Please add times **in LOCAL Norwegian Time**:
 | Isaac Schifferer | July 27-31 | in person |||| yes |
 | Elizabeth Conrad | July 27-31 | online |||| no |
 | Luis Morgado da Costa | July 27-31 | in person || pescatarian (no meat) || no |
-| Chris Curtis | July 27-31 | in person ||| no |
+| Chris Curtis | July 27-31 | ~in person~ online | had to cancel trip 😞  || no |
 | Emily Luedke | July 27-31 | in person || vegan || yes |
 | Anantha Rao | July 27-31 | online ||n/a||yes|
 | Glenn Slayden | July 27-31 | online ||||no|
