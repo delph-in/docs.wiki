@@ -43,7 +43,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 13:30–13:35  |  Olomouc Site Update     |     Francis   |
 | 13:35–14:30  |  LTDB and Grammary (Demo: now with tree search)   | Francis                         |
 | 14:30–15:00  |  Grammarium (DELPH-IN Demo) Updates           |  Luis |
-| 15:00–15:30  |   LKB-FOS Update     |    John                   |
+| 15:00–15:30  |   [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2026/lkb-fos-update-26.pdf)     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-17:00** | **Plenary Discussion (Scribe: ???)** ||
 |   |  What makes an approach to modelling language 'symbolic'?           |    Ann                  |
