@@ -37,7 +37,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **10:00–10:30**  |   **_Break_**  ☕ 🍪               |               |
 |**10:30-12:00**| **Grammars & Wordnets (Chair: Luis)** ||
 | 10:30–11:00  | [Incorporating Wordnet verb synsets in a hierarchy of construction types](https://github.com/delph-in/docs/blob/main/summits/2026/Petter_Wordnet.pdf) | Petter  |
-| 11:00–12:00  | [Aligning WordNet senses with ERG lexical types](https://github.com/delph-in/docs/blob/main/summits/2026/ERG-WN-aligh.pdf) | Dan                   |
+| 11:00–12:00  | [Aligning WordNet senses with ERG lexical types](https://github.com/delph-in/docs/blob/main/summits/2026/ERG-WN-align.pdf) | Dan                   |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**13:30-15:30**| **DELPH-IN Tools (Chair: ???)** ||
 | 13:30–13:35  |  Olomouc Site Update     |     Francis   |
