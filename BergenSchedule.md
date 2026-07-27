@@ -30,7 +30,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |  **09:00-09:30**        | **Welcome & Introductions (Chair: Petter, Luis)**        |     Organizers + Participants                     |
 | **09:30-10:00**| **Site and other updates (Chair: Luis)** | |
 |              | [Bergen](https://github.com/delph-in/docs/blob/main/summits/2026/Welcome_HVL.pdf)                  |        Petter                   
-|              | UW                  |        Emily B.                  
+|              | [UW](https://github.com/delph-in/docs/blob/main/summits/2026/UW-site-update.pdf)                   |        Emily B.                  
 |              | Cambridge | Ann C. |
 |              | VU Amsterdam                   |      Luis                     |
 |              | Olomouc (⚠ @13:30) |             Francis              |
