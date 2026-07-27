@@ -32,7 +32,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |              | [Bergen](https://github.com/delph-in/docs/blob/main/summits/2026/Welcome_HVL.pdf)                  |        Petter                   
 |              | [UW](https://github.com/delph-in/docs/blob/main/summits/2026/UW-site-update.pdf)                   |        Emily B.                  
 |              | Cambridge | Ann C. |
-|              | VU Amsterdam                   |      Luis                     |
+|              | [VU Amsterdam](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN%202026-VUAmsterdam-SiteUpdate.pdf)                   |      Luis                     |
 |              | Olomouc (⚠ @13:30) |             Francis              |
 | **10:00–10:30**  |   **_Break_**  ☕ 🍪               |               |
 |**10:30-12:00**| **Grammars & Wordnets (Chair: Luis)** ||
