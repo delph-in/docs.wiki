@@ -39,7 +39,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:30–11:00  | [Incorporating Wordnet verb synsets in a hierarchy of construction types](https://github.com/delph-in/docs/blob/main/summits/2026/Petter_Wordnet.pdf) | Petter  |
 | 11:00–12:00  | [Aligning WordNet senses with ERG lexical types](https://github.com/delph-in/docs/blob/main/summits/2026/ERG-WN-align.pdf) | Dan                   |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
-|**13:30-15:30**| **DELPH-IN Tools (Chair: ???)** ||
+|**13:30-15:30**| **DELPH-IN Tools (Chair: Stephan)** ||
 | 13:30–13:35  |  Olomouc Site Update     |     Francis   |
 | 13:35–14:30  |  LTDB and Grammary (Demo: now with tree search)   | Francis                         |
 | 14:30–15:00  |  Grammarium (DELPH-IN Demo) Updates           |  Luis |
@@ -60,7 +60,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 | Time         | Content                             | Presenter       |
 |--------------|-------------------------------------|--------------------------|
-| **09:00–10:30**   | **Grammar Matrix (Chair: ???)** |  |
+| **09:00–10:30**   | **Grammar Matrix (Chair: Petter)** |  |
 | 09:00–09:30  | Noun incorporation library for the Grammar Matrix       |  Emily L.         |
 | 09:30–10:00  | PIGGY: Precise, Interpretable Grammar-based Generation, yippee  | Liz      |
 | 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
@@ -68,7 +68,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **11:00-12:00** | **Plenary Discussion (Scribe: ???)** ||
 |    | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
-|**13:30-15:30**|**Grammars & Lexicons (Chair: ???)**||
+|**13:30-15:30**|**Grammars & Lexicons (Chair: Dan)**||
 | 13:30–14:00  |  Expanding the Cantonese grammar   | Francis                        |
 | 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
 | 14:30–15:30  |  Tropes        | Francis                         |
