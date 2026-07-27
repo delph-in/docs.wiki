@@ -160,6 +160,6 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Lars H.: Verbal Semantics Classification
 - Spencer B.: LKB Default Unification
 - Liz C.: How to evaluate similarity of MRS structures?
-- John C.: The Grammar Configuration File Format
+- John C.: DELPH-IN Unified Grammar Configuration File Format
 
 
