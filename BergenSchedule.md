@@ -96,7 +96,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **10:00-10:45** | **Plenary Discussion (Scribe: ???)** ||
 |  | Revising the analysis of proper names in the ERG         |  Dan|
 | **10:45–11:15**  | **_Break_**  ☕ 🍪 |  | 
-| **11:15-12:00** | **Plenary Discussion (Scribe: ???)** ||
+| **11:15-12:00** | **Plenary Discussion (Scribe: Isaac)** ||
 | | DELPH-IN 2046: How can we maintain DELPH-IN tools and support DELPH-IN research 20 years in the future?  | Spencer B. | 
 | **12:00–12:30**  | **_Business Meeting and SIG Planning_**   |      John, Luis       |
 | **12:30–14:00** | **_Lunch_** 🍴🥗🍱🥘                              |                          |
