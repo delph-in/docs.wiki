@@ -46,7 +46,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 15:00–15:30  |   [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2026/lkb-fos-update-26.pdf)     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-17:00** | **Plenary Discussion (Scribe: Emily B.)** ||
-|   |  [What makes an approach to modelling language 'symbolic'?](https://github.com/delph-in/docs/blob/main/summits/2026/symbolic_.pdf)           |    Ann                  |
+|   |  [What makes an approach to modelling language 'symbolic'?](https://github.com/delph-in/docs/blob/main/summits/2026/symbolic_.pdf) [Notes](BergenSymbolic)          |    Ann                  |
 
 
 ---
