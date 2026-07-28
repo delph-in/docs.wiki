@@ -45,7 +45,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 14:30–15:00  |  [Grammarium (DELPH-IN Demo) Updates](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN2026-Grammarium.pdf)           |  Luis |
 | 15:00–15:30  |   [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2026/lkb-fos-update-26.pdf)     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
-| **16:00-17:00** | **Plenary Discussion (Scribe: ???)** ||
+| **16:00-17:00** | **Plenary Discussion (Scribe: Emily B.)** ||
 |   |  [What makes an approach to modelling language 'symbolic'?](https://github.com/delph-in/docs/blob/main/summits/2026/symbolic_.pdf)           |    Ann                  |
 
 
@@ -65,7 +65,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 09:30–10:00  | PIGGY: Precise, Interpretable Grammar-based Generation, yippee  | Liz      |
 | 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
 | **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
-| **11:00-12:00** | **Plenary Discussion (Scribe: ???)** ||
+| **11:00-12:00** | **Plenary Discussion (Scribe: Emily B.)** ||
 |    | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
 | **12:00–14:00**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**14:00-15:30**|**Grammars & Lexicons (Chair: Dan)**||
