@@ -63,7 +63,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **09:00–10:30**   | **Grammar Matrix (Chair: Petter)** |  |
 | 09:00–09:30  | Noun incorporation library for the Grammar Matrix       |  Emily L.         |
 | 09:30–10:00  | PIGGY: Precise, Interpretable Grammar-based Generation, yippee  | Liz      |
-| 10:00–10:30  | Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System | Isaac        |
+| 10:00–10:30  | [Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System](https://github.com/delph-in/docs/blob/main/summits/2026/Schifferer_morphotactics.pdf) | Isaac        |
 | **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
 | **11:00-12:00** | **Plenary Discussion (Scribe: Emily B.)** ||
 |    | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
