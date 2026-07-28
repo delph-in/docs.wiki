@@ -46,7 +46,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 15:00–15:30  |   [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2026/lkb-fos-update-26.pdf)     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-17:00** | **Plenary Discussion (Scribe: Emily B.)** ||
-|   |  [What makes an approach to modelling language 'symbolic'?](https://github.com/delph-in/docs/blob/main/summits/2026/symbolic_.pdf) [Notes](BergenSymbolic)          |    Ann                  |
+|   |  [What makes an approach to modelling language 'symbolic'?](https://github.com/delph-in/docs/blob/main/summits/2026/symbolic_.pdf) [(Notes)](BergenSymbolic)          |    Ann                  |
 
 
 ---
@@ -66,7 +66,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:00–10:30  | [Using Grammatical Features to Improve Morphotactic Inference in the AGGREGATION System](https://github.com/delph-in/docs/blob/main/summits/2026/Schifferer_morphotactics.pdf) | Isaac        |
 | **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
 | **11:00-12:00** | **Plenary Discussion (Scribe: Emily B.)** ||
-|    | Potpourri of issues with non-grammar-based MRS Composition [notes](BergenNonGrammarComposition)| Liz          |
+|    | Potpourri of issues with non-grammar-based MRS Composition [(Notes)](BergenNonGrammarComposition)| Liz          |
 | **12:00–14:00**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**14:00-15:30**|**Grammars & Lexicons (Chair: Dan)**||
 | 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
