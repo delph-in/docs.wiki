@@ -40,8 +40,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 11:00–12:00  | [Aligning WordNet senses with ERG lexical types](https://github.com/delph-in/docs/blob/main/summits/2026/ERG-WN-align.pdf) | Dan                   |
 | **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**13:30-15:30**| **DELPH-IN Tools (Chair: Stephan)** ||
-| 13:30–13:35  |  Olomouc Site Update     |     Francis   |
-| 13:35–14:30  |  LTDB and Grammary (Demo: now with tree search)   | Francis                         |
+| 13:30–13:35  |  [Olomouc Site Update](https://github.com/delph-in/docs/blob/main/summits/2026/upol-update-2026.pdf)     |     Francis   |
+| 13:35–14:30  |  [LTDB and Grammary (Demo: now with tree search)](https://github.com/delph-in/docs/blob/main/summits/2026/ltdb-2026-summit.pdf)   | Francis                         |
 | 14:30–15:00  |  [Grammarium (DELPH-IN Demo) Updates](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN2026-Grammarium.pdf)           |  Luis |
 | 15:00–15:30  |   [LKB-FOS Update](https://github.com/delph-in/docs/blob/main/summits/2026/lkb-fos-update-26.pdf)     |    John                   |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
@@ -70,14 +70,14 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **12:00–14:00**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
 |**14:00-15:30**|**Grammars & Lexicons (Chair: Dan)**||
 | 14:00–14:30  |  [From Zhong to MRG (Mandarin Resource Grammar)](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN%202026%20-%20MRG.pdf)        | Luis                         |
-| 14:30–15:30  |  Tropes        | Francis                         |
+| 14:30–15:30  |  [Tropes](https://github.com/delph-in/docs/blob/main/summits/2026/tropes-talk.pdf)        | Francis                         |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
 | **16:00-16:30** | **Blitz Rounds 5+5 (Chair: Emily)** ||
 | 16:00–16:10  | [ACL 2026 paper "More Aligned, Less Diverse? Analyzing the Grammar and Lexicon of Two Generations of LLMs"](https://github.com/delph-in/docs/blob/main/summits/2026/Blitz-ACL26.pdf) | Dan  |
 | 16:10–16:20  | [Event-based Knowledge Graphs with ERG](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN%202026%20-%20Event-based%20KGs%20with%20ERG.pdf) | Luis  |
 | 16:20–16:30  | [Pronunciation Assessment](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN%202026%20-%20Pronunciation%20Assessment.pdf) | Luis  |
 | **16:30-17:30** | **Plenary Discussion (Scribe: ???)** ||
-|  | Teaching HPSG (Gathering advice on how best to teach it) | Francis |
+|  | [Teaching HPSG (Gathering advice on how best to teach it)](https://github.com/delph-in/docs/blob/main/summits/2026/teaching-discussion.pdf) | Francis |
 
 
 ---
