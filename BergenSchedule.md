@@ -72,7 +72,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
 | 14:30–15:30  |  Tropes        | Francis                         |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
-| **16:00-16:30** | **Blitz Rounds 5+5 (Chair: ???)** ||
+| **16:00-16:30** | **Blitz Rounds 5+5 (Chair: Emily)** ||
 | 16:00–16:10  | ACL 2026 paper "More Aligned, Less Diverse? Analyzing the Grammar and Lexicon of Two Generations of LLMs" | Dan  |
 | 16:10–16:20  | Event-based Knowledge Graphs with ERG | Luis  |
 | 16:20–16:30  | Pronunciation Assessment (Project) | Luis  |
