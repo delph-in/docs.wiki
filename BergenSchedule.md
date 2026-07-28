@@ -67,9 +67,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | **10:30–11:00**  |   **_Break_**  ☕ 🍪               |               |
 | **11:00-12:00** | **Plenary Discussion (Scribe: ???)** ||
 |    | Potpourri of issues with non-grammar-based MRS Composition | Liz          |
-| **12:00–13:30**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
-|**13:30-15:30**|**Grammars & Lexicons (Chair: Dan)**||
-| 13:30–14:00  |  Expanding the Cantonese grammar   | Francis                        |
+| **12:00–14:00**  | **_Lunch_** 🍴🥗🍱🥘                           |                          |
+|**14:00-15:30**|**Grammars & Lexicons (Chair: Dan)**||
 | 14:00–14:30  |  From Zhong to MRG (Mandarin Resource Grammar)        | Luis                         |
 | 14:30–15:30  |  Tropes        | Francis                         |
 | **15:30–16:00**  |   **_Break_**  ☕ 🍪                              |                          |
