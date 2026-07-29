@@ -161,4 +161,5 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - Liz C.: How to evaluate similarity of MRS structures?
 - John C.: DELPH-IN Unified Grammar Configuration File Format
 - Luis M.C.: Grammar Lexicons and Wordnets (incl. maintenance)
+- Dan: Presentation, maintenance, and demos for DELPH-IN grammars
 
