@@ -148,7 +148,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 12:30–14:00  | -                             |           -               |
 | 14:00–15:30  |  DELPH-IN Unified Grammar Configuration File Format                     |                         |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  |  Verbal Semantics Classification (Room: C225);  How to evaluate similarity of MRS structures?  (Room: D226)                   |                         |
+| 16:00–17:30  |  Verbal Semantics Classification (Room: C225); <br>  How to evaluate similarity of MRS structures?  (Room: D226)                   |                         |
 
 
 
