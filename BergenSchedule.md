@@ -153,6 +153,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## SIG Suggestions
   
+[Please fill out your SIG preferences here!](https://docs.google.com/spreadsheets/d/1gnew1TCfUUT-i7cmVqGZJfqOyUSIuYoE91hH34wGiJw/edit?gid=0#gid=0)
+
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
 
