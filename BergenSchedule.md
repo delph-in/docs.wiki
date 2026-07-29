@@ -156,7 +156,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
 - **Add your SIG suggestion here!** 
 
-- Lars H.: Verbal Semantics Classification
+- Lars H.: Verbal Semantics Classification (only Friday)
 - Spencer B.: LKB Default Unification
 - Liz C.: How to evaluate similarity of MRS structures?
 - John C.: DELPH-IN Unified Grammar Configuration File Format
