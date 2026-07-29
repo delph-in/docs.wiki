@@ -153,10 +153,10 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 ## SIG Suggestions
   
-[Please fill out your SIG preferences here!](https://docs.google.com/spreadsheets/d/1gnew1TCfUUT-i7cmVqGZJfqOyUSIuYoE91hH34wGiJw/edit?gid=0#gid=0)
+[Please fill out your SIG preferences here!](https://docs.google.com/spreadsheets/d/1gnew1TCfUUT-i7cmVqGZJfqOyUSIuYoE91hH34wGiJw/edit?gid=0#gid=0)  (max: 5.5 points)
 
 - **Name: Topic (constraints, e.g. "Only Thursday afternoon")**
-- **Add your SIG suggestion here! (max: 5.5 points)** 
+- **Add your SIG suggestion here!** 
 
 - Lars H.: Verbal Semantics Classification (only Friday)
 - Spencer B.: LKB Default Unification
