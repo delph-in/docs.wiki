@@ -114,15 +114,15 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 **Zoom Link (Room B):** https://hvl.zoom.us/j/66080047313?pwd=ECE4WtnW6ZHZuUPXwl5n6qSGa0kgaf.1
 
 
-| Time         | Content                             | Leader (Scribe)          |
+| Time         | Content     (Room: C225)                        | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
-| 09:00–10:30  |                        |                       |
+| 09:00–10:30  | Projects and Funding                       |                       |
 | 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  |                |         |
+| 11:00–12:30  |  Maintenance and documentation of DELPH-IN tools (non-demos)              |         |
 | 12:30–14:00  | *Lunch*                             |                          |
-| 14:00–15:30  |                       |                         |
+| 14:00–15:30  |  Presentation, maintenance, and demos for DELPH-IN grammars                     |                         |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  |                       |                         |
+| 16:00–17:30  |  Grammar Lexicons and Wordnets                     |                         |
 | 20:00–22:00  | **Banquet at Fløirestauranten**             |                         |
 
 
@@ -139,15 +139,18 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 **Zoom Link (Room B):** https://hvl.zoom.us/j/67925762871?pwd=9sLvRsDKI3JzykLxqlRBIpjNM5kj9l.1
 
 
-| Time         | Content                             | Leader (Scribe)          |
+
+| Time         | Content                            | Leader (Scribe)          |
 |--------------|-------------------------------------|--------------------------|
-| 09:00–10:30  |                        |                       |
-| 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  |                |         |
-| 12:30–14:00  | *Lunch*                             |                          |
-| 14:00–15:30  |                       |                         |
+| 09:00–10:30  | -                        |         -              |
+| 10:30–11:00  | -                            |     -                     |
+| 11:00–12:30  |  -              |         |-
+| 12:30–14:00  | -                             |           -               |
+| 14:00–15:30  |  DELPH-IN Unified Grammar Configuration File Format                     |                         |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  |                       |                         |
+| 16:00–17:30  |  Verbal Semantics Classification (Room: C225);  How to evaluate similarity of MRS structures?  (Room: D226)                   |                         |
+
+
 
 ---
 
