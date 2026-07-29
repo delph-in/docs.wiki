@@ -92,7 +92,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | Time         | Content                             | Presenter      |
 |--------------|-------------------------------------|--------------------------|
 |**9:00–10:00**|**LLMs (Chair: Luis)**||
-| 9:00–10:00  | Development of genuinely open LLMs for European languages    |   Stephan    |                
+| 9:00–10:00  | [Transparent Language Model Development in Europe](https://github.com/delph-in/docs/tree/main/summits/2026/hplt.pdf)    |   Stephan    |                
 | **10:00-10:45** | **Plenary Discussion (Scribe: Stephan)** ||
 |  | Revising the analysis of proper names in the ERG         |  Dan|
 | **10:45–11:15**  | **_Break_**  ☕ 🍪 |  | 
