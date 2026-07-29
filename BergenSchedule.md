@@ -162,4 +162,5 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 - John C.: DELPH-IN Unified Grammar Configuration File Format (Thursday after 15:00 if possible)
 - Luis M.C.: Grammar Lexicons and Wordnets (incl. maintenance)
 - Dan: Presentation, maintenance, and demos for DELPH-IN grammars
-
+- Spencer+: Maintenance and documentation of DELPH-IN tools (non-demos)  
+- Spencer+: Projects and Funding
