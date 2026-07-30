@@ -69,6 +69,17 @@ Or, a number of tests starting with some string:
 
     (py3env) [~/matrix/trunk] ./rtest.py adj*
 
+### Expected regression test output
+
+As of July 30, 2026, the expected regression test output is as follows:
+```
+************* SUMMARY *************
+Passed  599/608 tests
+Failed    0/608 tests
+Errors    0/608 tests
+Skipped   9/608 tests (run rtest.py --list --skipped --verbose for more info)
+```
+
 ### Creating a new regression test
 
 To add a new regression test:
