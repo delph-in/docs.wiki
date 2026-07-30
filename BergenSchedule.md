@@ -120,7 +120,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:30–11:00  | *Break*                             |                          |
 | 11:00–12:30  |  Maintenance and documentation of DELPH-IN tools (non-demos) [(Notes)](https://github.com/delph-in/docs/tree/main/summits/2026/delphin-maintenance_scribenotes.md)             | Isaac        |
 | 12:30–14:00  | *Lunch*                             |                          |
-| 14:00–15:30  |  Presentation, maintenance, and demos for DELPH-IN grammars                     |                         |
+| 14:00–15:30  |  [Presentation, maintenance, and demos for DELPH-IN grammars](https://github.com/delph-in/docs/wiki/2026-SIG%E2%80%90notes-(Presentation,-maintenance,-and-demos-for-DELPH%E2%80%90IN-grammars))             | Luis           |
 | 15:30–16:00  | *Break*                             |                          |
 | 16:00–17:30  |  Grammar Lexicons and Wordnets                     |                         |
 | 20:00–22:00  | **Banquet at Fløirestauranten**             |                         |
