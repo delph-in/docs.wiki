@@ -118,7 +118,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |--------------|-------------------------------------|--------------------------|
 | 09:00–10:30  | Projects and Funding                       |                       |
 | 10:30–11:00  | *Break*                             |                          |
-| 11:00–12:30  |  Maintenance and documentation of DELPH-IN tools (non-demos)              |         |
+| 11:00–12:30  |  Maintenance and documentation of DELPH-IN tools (non-demos) [(Notes)](https://github.com/delph-in/docs/tree/main/summits/2026/delphin-maintenance_scribenotes.md)             | Isaac        |
 | 12:30–14:00  | *Lunch*                             |                          |
 | 14:00–15:30  |  Presentation, maintenance, and demos for DELPH-IN grammars                     |                         |
 | 15:30–16:00  | *Break*                             |                          |
