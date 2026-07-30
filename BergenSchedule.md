@@ -114,7 +114,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 **Zoom Link (Room B):** https://hvl.zoom.us/j/66080047313?pwd=ECE4WtnW6ZHZuUPXwl5n6qSGa0kgaf.1
 
 
-| Time         | Content     (Room: C225)                        | Leader (Scribe)          |
+| Time         | Content     (Room: C225)                        | Scribe          |
 |--------------|-------------------------------------|--------------------------|
 | 09:00–10:30  | Projects and Funding                       |                       |
 | 10:30–11:00  | *Break*                             |                          |
@@ -140,7 +140,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 
 
-| Time         | Content                            | Leader (Scribe)          |
+| Time         | Content                            | Scribe          |
 |--------------|-------------------------------------|--------------------------|
 | 09:00–10:30  | -                        |         -              |
 | 10:30–11:00  | -                            |     -                     |
