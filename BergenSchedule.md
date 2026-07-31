@@ -133,10 +133,10 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 
 **Rooms:** C225 and D226
 
-**Zoom Link (Room A):** https://hvl.zoom.us/my/krn1.c225.vm
+**Zoom Link (Room C225):** https://hvl.zoom.us/my/krn1.c225.vm
 **Password:** 168061
 
-**Zoom Link (Room B):** https://hvl.zoom.us/j/67925762871?pwd=9sLvRsDKI3JzykLxqlRBIpjNM5kj9l.1
+**Zoom Link (Room D226):** https://hvl.zoom.us/j/67925762871?pwd=9sLvRsDKI3JzykLxqlRBIpjNM5kj9l.1
 
 
 
@@ -148,7 +148,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 12:30–14:00  | -                             |           -               |
 | 14:00–15:30  |  DELPH-IN Unified Grammar Configuration File Format  (Room: C225)                   |                         |
 | 15:30–16:00  | *Break*                             |                          |
-| 16:00–17:30  |  Verbal Semantics Classification (Room: C225); <br>  How to evaluate similarity of MRS structures?  (Room: D226)                   |                         |
+| 16:00–17:30  |  How to evaluate similarity of MRS structures? (Room: C225); <br>  Verbal Semantics Classification  (Room: D226)                   |                         |
 
 
 
