@@ -76,8 +76,8 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 16:00–16:10  | [ACL 2026 paper "More Aligned, Less Diverse? Analyzing the Grammar and Lexicon of Two Generations of LLMs"](https://github.com/delph-in/docs/blob/main/summits/2026/Blitz-ACL26.pdf) | Dan  |
 | 16:10–16:20  | [Event-based Knowledge Graphs with ERG](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN%202026%20-%20Event-based%20KGs%20with%20ERG.pdf) | Luis  |
 | 16:20–16:30  | [Pronunciation Assessment](https://github.com/delph-in/docs/blob/main/summits/2026/DELPH-IN%202026%20-%20Pronunciation%20Assessment.pdf) | Luis  |
-| **16:30-17:30** | **Plenary Discussion (Scribe: ???)** ||
-|  | [Teaching HPSG (Gathering advice on how best to teach it)](https://github.com/delph-in/docs/blob/main/summits/2026/teaching-discussion.pdf) | Francis |
+| **16:30-17:30** | **Plenary Discussion (Scribe: Dan)** ||
+|  | [Teaching HPSG (Gathering advice on how best to teach it)](https://github.com/delph-in/docs/blob/main/summits/2026/teaching-discussion.pdf) [(Notes)](https://github.com/delph-in/docs/blob/main/summits/2026/Notes-teaching.pdf)| Francis |
 
 
 ---
