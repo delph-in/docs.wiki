@@ -94,7 +94,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 |**9:00–10:00**|**LLMs (Chair: Luis)**||
 | 9:00–10:00  | [Transparent Language Model Development in Europe](https://github.com/delph-in/docs/tree/main/summits/2026/hplt.pdf)    |   Stephan    |                
 | **10:00-10:45** | **Plenary Discussion (Scribe: Stephan)** ||
-|  | Revising the analysis of proper names in the ERG         |  Dan|
+|  | [Revising the analysis of proper names in the ERG](https://github.com/delph-in/docs/tree/main/summits/2026/ERG-names.pdf)         |  Dan|
 | **10:45–11:15**  | **_Break_**  ☕ 🍪 |  | 
 | **11:15-12:00** | **Plenary Discussion (Scribe: Isaac)** ||
 | | DELPH-IN 2046: How can we maintain DELPH-IN tools and support DELPH-IN research 20 years in the future? [(Notes)](https://github.com/delph-in/docs/tree/main/summits/2026/delphin2046_scribenotes.md) | Spencer B. | 
