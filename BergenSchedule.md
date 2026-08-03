@@ -146,7 +146,7 @@ Presentation materials should be uploaded [here](https://github.com/delph-in/doc
 | 10:30–11:00  | -                            |     -                     |
 | 11:00–12:30  |  -              |         |-
 | 12:30–14:00  | -                             |           -               |
-| 14:00–15:30  |  [DELPH-IN Unified Grammar Configuration File Format](https://github.com/delph-in/docs/blob/main/summits/2026/grammar-config.pdf)  (Room: C225)                   |                         |
+| 14:00–15:30  |  [DELPH-IN Unified Grammar Configuration File Format](https://github.com/delph-in/docs/blob/main/summits/2026/grammar-config.pdf) (Room: C225) <br> Example grammar files: [lkb/config.tdl](https://github.com/delph-in/docs/blob/main/summits/2026/config.tdl), [english-lkb.tdl](https://github.com/delph-in/docs/blob/main/summits/2026/english-lkb.tdl)                   |  Dan  |
 | 15:30–16:00  | *Break*                             |                          |
 | 16:00–17:30  |  How to evaluate similarity of MRS structures? (Room: C225); <br>  Verbal Semantics Classification  (Room: D226)                   |                         |
 
