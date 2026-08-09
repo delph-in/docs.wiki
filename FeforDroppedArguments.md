@@ -3,7 +3,7 @@ include pronoun rels? Is it sufficient to constrain the u variable with
 e.g., png or definiteness information?
 
 [Emily's slides
-(pdf)](http://faculty.washington.edu/ebender/prodrop.pdf)
+(pdf)](https://github.com/delph-in/docs/blob/main/summits/2006/prodrop.pdf)
 
 The 'eat' example can be misleading, since then we have to worry about
 whether there's two separate relations. 'earlier' as in "The earlier
