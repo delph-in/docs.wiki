@@ -1,5 +1,5 @@
-Dan presented a plethora of reasons to abandon the EP representation of
-illocutionary force as message relations in favor of a represenation as
+Dan presented a plethora of [reasons](https://github.com/delph-in/docs/blob/main/summits/2006/nomsg.pdf) to abandon the EP representation of
+illocutionary force as message relations in favor of a representation as
 a feature of events. No one expressed any strong desire to keep them
 around, but it was noted that we should make the shift in a coordinated
 fashion. Dan has produced a message-free version of the ERG, which will
