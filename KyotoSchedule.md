@@ -3,7 +3,7 @@ This is the timetable for the [DELPH-IN 2008 Summit](KyotoTop).
 ### Jul-31
 
 -   Short Site Updates (5-15 min: presenter bracketed)
-    -   *[UW](http://faculty.washington.edu/ebender/papers/DELPHIN08-UWupdate.pdf)*
+    -   *[UW](https://github.com/delph-in/docs/blob/main/summits/2008/DELPHIN08-UWupdate.pdf)*
         ([EmilyBender](EmilyBender))
 
     -   *Saarbruecken (UdS & DFKI)* ([HansUszkoreit](HansUszkoreit))
@@ -46,11 +46,11 @@ This is the timetable for the [DELPH-IN 2008 Summit](KyotoTop).
 More detailed updates.
 
 -   Grammars
-    -   *Next steps in simplifying DELPH-IN MRS representations*
+    -   *[Next steps](https://github.com/delph-in/docs/blob/main/summits/2008/dpfmrs.pdf) in simplifying DELPH-IN MRS representations*
         ([DanFlickinger](DanFlickinger))
 
     -   *[Radical non-configurationality and semantic
-        composition](http://faculty.washington.edu/ebender/papers/Bender-DELPHIN08.pdf)*
+        composition](https://github.com/delph-in/docs/blob/main/summits/2008/Bender-DELPHIN08.pdf)*
         ([EmilyBender](EmilyBender))
 
     -   *The Spanish Resource Grammar*
