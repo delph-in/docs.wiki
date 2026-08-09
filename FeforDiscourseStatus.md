@@ -1,7 +1,7 @@
 Notes on discussion of representation of discourse status and separating
 it from quantifier rels.
 
-[Emily's slides](http://faculty.washington.edu/ebender/def_q_rel.pdf)
+[Emily's slides](https://github.com/delph-in/docs/blob/main/summits/2006/def_q_rel.pdf)
 
 Lars and Dorothee's presentation on the treatment of definiteness in
 [NorSource](/NorSource): We show how the morpho-syntactic encoding of
