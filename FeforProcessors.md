@@ -37,7 +37,7 @@ volunteer.
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 09:30 - 10:30 | [Small group activities](FeforSmallGroups)                                                                                                                  |
 | 10:30 - 11:00 | Coffee                                                                                                                                                      |
-| 11:00 - 12:30 | Presentation/Demonstration: [LkbTrollet](LkbTrollet): tool for multilingual grammar engineering - a wrapper around the LKB ([PavelMihaylov](PavelMihaylov)) |
+| 11:00 - 12:30 | [Presentation](https://github.com/delph-in/docs/blob/main/summits/2006/trollet.pdf)/Demonstration: [LkbTrollet](LkbTrollet): tool for multilingual grammar engineering - a wrapper around the LKB ([PavelMihaylov](PavelMihaylov)) |
 |               | Other tools, small groups                                                                                                                                   |
 | 12:30 - 14:00 | Lunch                                                                                                                                                       |
 | 14:00         | Begin joint discussion on [MRS/RMRS](FeforRmrs)                                                                                                             |
