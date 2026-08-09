@@ -42,7 +42,7 @@ put together the programme for each of the sections:
 -   |                |                |                                           |                                      |                                                                 |
     |----------------|----------------|-------------------------------------------|--------------------------------------|-----------------------------------------------------------------|
     | **Start**      | **End**        | **Session**                               | **Schedule**                         | **Coordinator**                                                 |
-    | 13-jun 09:30   |                | Organisation meeting for all participants |                                      |                                                                 |
+    | 13-jun 09:30   |                | [Organisation](https://github.com/delph-in/docs/blob/main/summits/2006/intro.pdf) meeting for all participants |                                      |                                                                 |
     | 13-jun         | 14-jun (lunch) | Grammars                                  | [FeforGrammarians](FeforGrammarians) | [DanFlickinger](DanFlickinger)                                  |
     | 13-jun         | 14-jun (lunch) | Processing Tools                          | [FeforProcessors](FeforProcessors)   | [AnnCopestake](AnnCopestake)                                    |
     | 14-jun         | 15-jun (lunch) | Processing Tools                          | [FeforRmrs](FeforRmrs)               | [AnnCopestake](AnnCopestake) and [DanFlickinger](DanFlickinger) |
