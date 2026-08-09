@@ -4,7 +4,7 @@ Moderators: Berthold Crysmann and Stephan Oepen Scribe: Petter Haugereid
 
 ### Stephan's list of possible formalism extensions:
 
-[Introductory Slides](http://www.delph-in.net/2006/formalism.pdf)
+[Introductory Slides](https://github.com/delph-in/docs/blob/main/summits/2006/formalism.pdf)
 
 Default unification
 
@@ -90,5 +90,5 @@ for lexical definitions.
 
 ### Defaults
 
-Francis mentioned that there will work with defaults in the japanese
+Francis mentioned that there will be work with defaults in the Japanese
 grammar.
