@@ -170,4 +170,4 @@ obtained, with mildly increased coverage (due to fewer time-outs) and
 moderately better parse selection accuracy (due to the reduced search
 space). End-to-end parsing results for these experiments are presented
 in the slides from his [MSc
-presentation](http://www.delph-in.net/2013/ltg/fares.slides.pdf).
+presentation](https://github.com/delph-in/docs/blob/main/summits/2013/fares.slides.pdf).
