@@ -1,4 +1,4 @@
-<img src="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" title="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" class="external_image" alt="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" />
+<img src="https://github.com/delph-in/docs/blob/main/summits/2017/20170808-delphin-oslo.jpg" title="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" class="external_image" alt="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" />
 
 # Background
 
