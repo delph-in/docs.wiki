@@ -1,6 +1,6 @@
 # TDL formalism discussion
 
-[Yi's slides](http://www.delph-in.net/2013/tdl.pdf)
+[Yi's slides](https://github.com/delph-in/docs/blob/main/summits/2013/tdl.pdf)
 
 ### Open questions:
 
