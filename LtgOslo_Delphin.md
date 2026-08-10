@@ -165,7 +165,7 @@ assigning ERG lexical types. When putting these together, i.e. parsing
 inputs with disambiguated ERG tokenization and annoated with lexical
 types (selectively, i.e. only constraining the parser when lexical
 categorization was above an experimentally set confidence threshold),
-improvements in parsing effiency of factors between two and three were
+improvements in parsing efficiency of factors between two and three were
 obtained, with mildly increased coverage (due to fewer time-outs) and
 moderately better parse selection accuracy (due to the reduced search
 space). End-to-end parsing results for these experiments are presented
