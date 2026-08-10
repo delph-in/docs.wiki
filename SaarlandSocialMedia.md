@@ -1,6 +1,6 @@
 Discussion: Parsing Social Media Data
 
-First, [Tim's slides](http://www.delph-in.net/2013/tim.pdf)
+First, [Tim's slides](https://github.com/delph-in/docs/blob/main/summits/2013/tim.pdf)
 
 Glenn: Should we hold this on twitter?
 
