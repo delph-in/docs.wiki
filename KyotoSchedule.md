@@ -38,7 +38,7 @@ This is the timetable for the [DELPH-IN 2008 Summit](KyotoTop).
         (Scott Drellishak)
 
     -   *[A preliminary report: Tense and Aspect in the
-        Matrix](http://students.washington.edu/lpoulson/Kyotopresentation.pdf)*
+        Matrix](https://github.com/delph-in/docs/blob/main/summits/2008/Kyotopresentation.pdf)*
         (Laurie Poulson)
 
 ### Aug-01
